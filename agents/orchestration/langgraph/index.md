@@ -1,7 +1,7 @@
 ---
 title: LangGraph
 created: 2026-10-06
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-framework, graph-runtime, durable-execution, python, typescript]
 readability: 3
@@ -23,31 +23,15 @@ LangGraph shows up in eight other section articles (this category's feature matr
 
 ## Status
 
-Active and enormous: 43,293 stars, 7,364 forks, and 100+ contributors as of 2026-10-15, with the repository created in August 2023.
+**Active.**
+Pushed 2026-12-27 (repo-level, GitHub API, as of 2026-12-28), with 820 open issues as of 2026-10-05.
+Latest release 1.3.6, published 2026-12-22.
 
-As of 2026-12-16 the CLI line has moved to cli==0.5.2 (2026-12-15), with 1.3.3 still the newest core release, per the GitHub releases feed.
-As of 2026-12-17 the core line has moved to 1.3.4 (2026-12-16) past 1.3.3, with the checkpoint package at checkpoint==4.4.1 (2026-12-16) past checkpoint==4.4.0 (2026-12-14), per the GitHub releases feed.
-As of 2026-12-23 the core line has moved to 1.3.6 (2026-12-22) past 1.3.5, with the checkpoint package at checkpoint==4.4.2 (2026-12-22) past checkpoint==4.4.1, per the GitHub releases feed.
-As of 2026-12-15 the package lines have moved past it, checkpoint==4.4.0 and checkpointconformance==0.0.3 (both 2026-12-14), with 1.3.3 still the newest core release, per the GitHub releases feed.
-  As of 2026-12-12 LangGraph's release line stands at 1.3.3 (2026-12-12, v3 event streaming deprecated, with fixes keeping two runs on one TranscriptChannel thread from cutting each other off), per the GitHub releases feed.
-As of 2026-12-19 the core line has moved to 1.3.5 (2026-12-18) past 1.3.4, with the prebuilt package at prebuilt==1.2.0 (2026-12-18), per the GitHub releases feed.
-As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 2026-12-19 (side branches) with 1.3.5 (2026-12-18) still the core-line head and prebuilt==1.2.0 (2026-12-18) beside it (GitHub API), per the GitHub releases feed.
-As of 2026-12-29 the core line still stands at 1.3.6 (2026-12-22) with checkpoint==4.4.2 (2026-12-22) and prebuilt==1.2.0 (2026-12-18) beside it, and the releases list's newest tag, checkpointpostgres==3.3.1 (2026-12-29), opens a checkpointpostgres package line, per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/langgraph&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=langchain-ai/langgraph&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=langchain-ai/langgraph&type=date&legend=top-left" />
 </picture>
-
-Release 1.2.24 shipped 2026-11-20 (a `REMOVE_ALL_MESSAGES` fix in `_messages_delta_reducer` and `None`-checkpoint handling in `DeltaChannel`, PyPI matching at 1.2.24) after 1.2.23 (2026-11-19, Send-dispatched tool calls carrying the same state as an edge, dynamic-schema warning races closed, and `langgraph-prebuilt` 1.1.3 in step), 1.2.22 (2026-11-14), 1.2.21 (2026-11-12), 1.2.20 (2026-11-05), 1.2.19 (2026-10-30), and 1.2.18 (2026-10-26, an error_handler that recovers on every path with failed task results streamed, and delta snapshots defaulting to a full snapshot every 100 updates instead of 1,000, faster reads on long threads at the cost of storage, tunable through snapshot_frequency), 1.2.17 (2026-10-24), and 1.2.16 (2026-10-16, GitHub and PyPI alike), continuing a 1.2.x line that has run all year, with the default branch's newest commit on 2026-11-20 (a CLI fix omitting an empty secrets list when updating a deployment) and repository-level pushes through 2026-11-24 on other branches (GitHub API, as of 2026-11-24); the separate `langgraph-sdk` package sits at 0.4.14 (2026-11-06) and the `langgraph-cli` line at 0.4.43 (2026-11-12).
-As of 2026-11-27 the CLI line has moved to cli==0.4.44 (2026-11-25, the URL added to `deploy list --json` and an empty secrets list omitted when updating a deployment) while 1.2.24 remains the newest core release (GitHub releases feed).
-As of 2026-12-11 the CLI line has run to cli==0.5.1 (2026-12-11, the inmem extra requiring langgraph-api 0.20.1 or newer and the agent server type honored for implied deployments), now the release feed's head, per the GitHub releases feed.
-As of 2026-12-03 the core line has moved to 1.2.25 (2026-12-01, `add_messages` writes and StateGraph input message ids fixed) and the CLI line to cli==0.4.45 (2026-12-01, unchanged create-only flags accepted when updating an Agent Server), per the GitHub releases feed.
-
-npm `@langchain/langgraph` served 3,725,541 downloads in the week ending 2026-10-07, down from 4,552,953 the week before, 3,765,811 in the week ending 2026-10-08, 3,789,072 in the week ending 2026-10-09, 3,802,787 in the week ending 2026-10-10, 3,795,517 in the week ending 2026-10-11, and 3,741,572 in the week ending 2026-10-12, so the dip held roughly flat in the 3.7 to 3.8 million band rather than deepening (npm API, as of 2026-10-17), and then 5,114,655 in the week ending 2026-11-22, a step above that band (npm API, fetched 2026-11-24), and 4,811,350 in the week ending 2026-12-27, back under the step (npm API, fetched 2026-12-28).
-**For scale: that is more weekly installs than any other column in this matrix by a wide margin, and probably more than the rest of the table combined.**
-
-As of 2026-12-28 the repository reads pushed 2026-12-27 (repo-level) with 1.3.6 (2026-12-22) still the latest release and PyPI matching at 1.3.6 (GitHub API).
 
 ## Strengths
 
@@ -118,6 +102,7 @@ Not for engineers who want a dashboard, worktrees, and a review flow around exis
 - 2026-12-23 - Volatile refresh: recorded the core line at 1.3.6 and the checkpoint package at checkpoint==4.4.2 (both 2026-12-22).
 - 2026-12-28 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the npm last-week endpoint re-read at 4,811,350 downloads for the week ending 2026-12-27 and the push refreshed to 2026-12-27 (repo-level), with 1.3.6 still the latest release and PyPI matching.
 - 2026-12-29 - Volatile refresh: recorded the checkpointpostgres package line opening at checkpointpostgres==3.3.1 (2026-12-29).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -129,10 +114,10 @@ Not for engineers who want a dashboard, worktrees, and a review flow around exis
 
 ## References
 
-- https://api.github.com/repos/langchain-ai/langgraph - stars, forks, open issues, MIT license, and push date as of 2026-10-05
+- https://api.github.com/repos/langchain-ai/langgraph - open issues, MIT license, and push date as of 2026-10-05
 - https://docs.langchain.com/oss/python/langgraph/ - durable execution, streaming, human-in-the-loop, persistence, and the LangSmith references throughout
 - https://api.github.com/repos/langchain-ai/langgraph/releases - release 1.2.14 (2026-10-06) and the cadence behind it
-- https://api.npmjs.org/downloads/point/last-week/@langchain/langgraph - 3,795,517 downloads in the week ending 2026-10-11, after 4,552,953 the week ending 2026-10-04; re-fetched 2026-11-24 at 5,114,655 for the week ending 2026-11-22
-- https://pypi.org/pypi/langgraph/json - PyPI version 1.2.15, re-fetched 2026-11-24 at 1.2.24
+- https://api.npmjs.org/downloads/point/last-week/@langchain/langgraph - the weekly-installs endpoint behind the download-scale claims (read 2026-11-24 at 5,114,655 for the week ending 2026-11-22)
+- https://pypi.org/pypi/langgraph/json - the PyPI package behind the PyPI-matches-the-latest-release claim
 - https://news.ycombinator.com/item?id=43468435 - qodo's "We chose LangGraph to build our coding agent" at 83 points, the practitioner discussion
 - https://www.langchain.com/pricing - LangSmith Developer, Plus, and Enterprise plans and the LangChain Standard Unit rates (rendered fetch, 2026-12-03)

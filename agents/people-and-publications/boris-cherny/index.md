@@ -1,7 +1,7 @@
 ---
 title: Boris Cherny
 created: 2026-09-24
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, people, publications, developer, coding-agents]
 readability: 3
@@ -23,12 +23,8 @@ His interviews and rare posts are aimed at engineers who want to understand how 
 
 ## Status
 
-Active at Anthropic and still shipping on the product side.
-His blog was nearly dormant for two years (June 2024 to September 2026 held one post) and picked up in late 2026: after "I am often wrong" (2026-09-19) came "We are entering the software singularity" (2026-12-21).
-The September note is addressed to his team ("I shared this note with my team earlier this week"), which I read as a signal he now leads people rather than only writing code.
-The singularity post is his biggest claim yet: prompting AI is software's third era after machine code and high-level languages, and it reports Claude writing nearly 100% of Anthropic's merged code, with him not having written a line by hand in over a year.
-The Pragmatic Engineer's September 2025 interview records the origin story: he joined Anthropic in September 2024, built the first prototype as a terminal toy wired to AppleScript, discovered the "product overhang" of a model exploring a filesystem, and grew the tool into a product that Orosz reported at over $500M annual run-rate revenue at the time.
-Claude Code itself keeps a fast release pace, which our [Harnesses note](../../harnesses/claude-code/index.md) tracks separately.
+**Active.**
+His newest post is "We are entering the software singularity" (2026-12-21).
 
 ## Strengths
 
@@ -81,6 +77,7 @@ Not for anyone looking for a regular feed, tool comparisons, or engagement with 
 - 2026-12-17 - Rotation re-verification, every cited URL re-fetched and live: GitHub followers still 12.2k as of 2026-12-17 (the API reading 12,282), the blog still ending at the 2026-09-19 post (the post index checked), the about page still linking Threads, X, GitHub, and LinkedIn, and the Top 5 exercise-answers repository verified live (563 stars, last pushed 2021); no other claim moved.
 - 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live, with material movement: the blog gained "We are entering the software singularity" (2026-12-21), so the Status dormancy framing was rewritten to two posts in three months after two nearly silent years and the post joined Status, Top 5 (displacing the no-fifth-durable-piece placeholder line), and References; GitHub followers moved to 12.6k as of 2026-12-25 (the API reading 12,589).
 - 2027-01-01 - Rotation re-verification, every cited URL re-fetched and live: GitHub followers moved to 12.8k as of 2027-01-01 (the API reading 12,791), the blog still ends at the 2026-12-21 singularity post (the post index checked), and no other claim moved.
+- 2027-01-02 - Reduced the Status section to the activity verdict and the newest-post evidence per the owner Status ruling, removing the blog-train narrative and the interview and release-pace commentary.
 
 ## See also
 

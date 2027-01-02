@@ -1,7 +1,7 @@
 ---
 title: Heym
 created: 2026-12-14
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, agent-platform, workflow-automation, self-hosted]
 readability: 3
@@ -26,21 +26,9 @@ The stack is a Vue 3 and Bun frontend over a Python 3.11 FastAPI backend with Po
 
 ## Status
 
-Active and young: the repository was created 2026-03-28 and was pushed 2026-12-14, and it held 1,861 stars and 137 forks as of 2026-12-14 (GitHub API, as of 2026-12-14).
-The release train is pre-1.0 and near-daily: v0.0.185 (2026-12-15) is the head, with sixteen releases between v0.0.170 (2026-11-25) and the head (GitHub releases feed, as of 2026-12-16).
-As of 2026-12-17 the train stands at v0.0.186 (2026-12-16) past v0.0.185 (2026-12-15), per the GitHub releases feed.
-No project story on Hacker News exists: the name query returns only the Aaron Swartz prosecutor story family and unrelated strings, and refined queries on "heym.run" and "heym agentic" return nothing relevant (checked 2026-12-14).
-Independent coverage is otherwise absent: no review, benchmark, or hands-on write-up surfaced in this run, so the adoption record is the star count alone.
-
-As of 2026-12-19 the train stands at v0.0.188 (2026-12-18) past v0.0.187 (2026-12-17), per the GitHub releases feed.
-As of 2026-12-20 the train stands at v0.0.189 (2026-12-19), with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
-As of 2026-12-22 the train stands at v0.0.191 (2026-12-21), per the GitHub releases feed.
-As of 2026-12-23 the train stands at v0.0.192 (2026-12-22) past v0.0.191, per the GitHub releases feed.
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.0.195 (2026-12-25) the train head past v0.0.192 (GitHub API).
-As of 2026-12-26 the release head reads v0.1.0 (2026-12-26), the first cut past the v0.0.x pre-1.0 train (GitHub API).
-As of 2026-12-30 the train stands at v0.1.1 (2026-12-29), the line having crossed into v0.1 through v0.1.0 (2026-12-26) and the v0.0.192 through v0.0.195 patches (2026-12-22 to 2026-12-25) past the v0.0.186 recorded here, per the GitHub releases feed.
-As of 2027-01-01 the train stands at v0.1.2 (2026-12-31) past v0.1.1 (2026-12-29), with the default branch pushed 2026-12-31 (GitHub API).
+**Active.**
+Pushed 2026-12-31 (GitHub API, as of 2027-01-01).
+Latest release v0.1.2, published 2026-12-31.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=heymrun/heym&type=date&theme=dark&legend=top-left" />
@@ -98,6 +86,7 @@ Not for anyone who needs an OSI license, a stability promise, or independent val
 - 2026-12-23 - Volatile refresh: recorded the train at v0.0.192 (2026-12-22).
 - 2026-12-25 - Volatile refresh: recorded v0.0.195 (2026-12-25) as the train head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v0.1.0 (2026-12-26) as the release head, the first cut past the v0.0.x pre-1.0 train (GitHub API).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -109,11 +98,11 @@ Not for anyone who needs an OSI license, a stability promise, or independent val
 
 ## References
 
-- https://api.github.com/repos/heymrun/heym - repository, license, counts, and dates (as of 2026-12-14)
+- https://api.github.com/repos/heymrun/heym - repository, license, and dates (as of 2026-12-14)
 - https://raw.githubusercontent.com/heymrun/heym/main/README.md - the product surface, lifecycle stages, integrations, stack, and deployment paths
-- https://api.github.com/repos/heymrun/heym/releases - the v0.0.185 head and the near-daily pre-1.0 train (as of 2026-12-16)
+- https://api.github.com/repos/heymrun/heym/releases - the release feed behind the latest-release line, read through 2027-01-01
 - https://raw.githubusercontent.com/heymrun/heym/main/LICENSE - the MIT text <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/heymrun/heym/main/COMMONS-CLAUSE.md - the Commons Clause v1.0 sell restriction naming Heym and heym.run
 - https://heym.run - the Core and Work product split and the solutions marketing
 - https://heym.run/pricing - the Work seat license, the Enterprise floor, and the no-fee model (as of 2026-12-14)
-- https://hn.algolia.com/api/v1/search?query=heym&tags=story&hitsPerPage=20 - the name-collision hits and the absent project footprint (checked 2026-12-14)
+- https://hn.algolia.com/api/v1/search?query=heym&tags=story&hitsPerPage=20 - the absent project footprint grounding the Cautions zero-coverage line (checked 2026-12-14)

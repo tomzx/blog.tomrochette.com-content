@@ -1,7 +1,7 @@
 ---
 title: Harper Reed
 created: 2026-09-24
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, llm-codegen, spec-first, agentic-coding, workflows]
 readability: 3
@@ -23,12 +23,8 @@ Everything ships with the actual prompts inline, and posts carry his "written 98
 
 ## Status
 
-Active and still iterating in public.
-As of 2026-12-28 the homepage still leads with "Why Don't My Agents Break Containment?" (2026-09-22), an agent-containment experiment out of his 2389.ai research, as the newest long-form post, with long-form posts in January, March, August, and September 2026, and the notes stream stayed silent after 2026-10-03 until a single "Happy holidays" note on 2026-12-20 (notes page fetched this run).
-He is CEO of 2389.ai, where his whole team adopted the Claude Code workflow, and his history page records the arc: CTO of Obama for America from April 2011, Modest sold to PayPal in 2015, 2389 started in 2024.
-The workflow post's footprint is verifiable on Hacker News: commenters in the Kiro IDE launch, the Claude 4, and the GitHub Copilot Coding Agent threads point to it as the popular workflow, one calling it "basically best practice today" (as of 2026-10-04).
-He also translates major posts into Japanese, Spanish, Korean, and Chinese.
-The experiments ship as open source: the 2389-research GitHub org holds breakaway-agent and observatory, the repos behind the containment work, alongside a long tail of small agent tooling (both named repos fetched 2026-11-08 via the GitHub API).
+**Active.**
+Last active 2026-12-20 with the notes-stream "Happy holidays" note; the newest long-form post is 2026-09-22.
 
 ## Strengths
 
@@ -78,6 +74,7 @@ Not for readers wanting evaluation methodology, organization-level platform stra
 - 2026-12-12 - Rotation re-verification, every cited URL re-fetched and all live: the homepage still leads with the 2026-09-22 containment essay, and the notes stream has carried nothing since 2026-10-03, now ten weeks (notes page fetched this run); the about-page figures hold (about 1444 posts, about 1.03 posts per week).
 - 2026-12-20 - Rotation re-verification, every cited URL re-fetched and all live: the homepage still leads with the 2026-09-22 containment essay, and the notes stream has carried nothing since 2026-10-03, now eleven weeks (notes page fetched this run); the about-page figures hold (about 1444 posts, about 1.03 posts per week).
 - 2026-12-28 - Rotation re-verification, every cited URL re-fetched and all live: the notes stream resumed, a single "Happy holidays" note on 2026-12-20 ending the eight-week silence after 2026-10-03 (notes page and homepage fetched this run), while the homepage still leads with the 2026-09-22 containment essay and the about-page figures hold (about 1444 posts, about 1.03 posts per week).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

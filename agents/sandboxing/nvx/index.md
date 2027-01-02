@@ -1,13 +1,13 @@
 ---
 title: NVX
 created: 2026-10-07
-updated: 2026-12-28
+updated: 2027-01-02
 readability: 3
 audience_notes: >
   Platform engineers tracking where Microsoft research is taking microVM isolation for agentic workloads, especially on Windows hypervisors.
   Assumes you know what a microVM, OpenVMM, and a snapshot ABI are.
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, isolation, microsoft, research, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, isolation, microsoft, research, open-source, llm=deepseek-v4.1-flash]
 ---
 
 NVX is Microsoft's MIT-licensed microVM sandbox for agentic workloads, built on OpenVMM by the MSR Systems Research Group and Azure Research with a guest derived from the Nanvix research system, running Linux guests on Linux/KVM, Linux/MSHV, and Windows/WHP behind a Python harness.
@@ -23,28 +23,15 @@ This is a research artifact with a release train of daily `v0.1.0-dev` prereleas
 
 ## Status
 
-Young, institutional, and quiet in public: 400 stars, pushed 2026-12-19, created 2026-08-27.
+**Active.**
+Pushed 2026-12-23 (GitHub API).
+Newest release the daily v0.1.0-dev prerelease cut 2026-12-23, with no stable release.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/nvx&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=microsoft/nvx&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=microsoft/nvx&type=date&legend=top-left" />
 </picture>
-
-Daily dev prereleases have cut continuously since late September 2026, the newest on 2026-12-10 (the automated cuts carry no notes beyond the commit hash); the 2026-12-03 and 2026-12-04 train upgrades the guest kernel from Linux 6.18.38 to 7.3.7, rebases the OpenVMM pin onto microVM v9.1 over upstream main with the packed-completion-notification, unicast ARP neighbor-probe, and Windows share-entry creator fixes pinned, and has CI measure an AMD performance series per backend, require Intel runners for the platform jobs, and split the Windows CLI tests in two shards; the 2026-11-08 train pinned OpenVMM's wait for a guest TSC offset within its bound (with the clock-design and roadmap documentation following) and measuring the nvx-rs host code the KVM microVM scenarios reach in CI.
-Main's train through 2026-12-08 adds test coverage for restore work and the discipline poll, names the bundled guests' contracts and boot tokens in the host, and refreshes the performance baselines, still with no stable release; the 2026-12-09 batch pins the OpenVMM base onto the reorganized microVM v10.0 over upstream main, adds namespace isolation to the guest execution launcher, and maps the OpenVMM roadmap onto that reorganization in a new doc.
-The dev prerelease train ran on through 2026-12-11 with three cuts, the newest at 05:25 UTC: the manifest's block, time, and CPU-profile decoders moved to submodules, a VM's memory and a capture's capacity bounded by 64-bit bytes, the OpenVMM roadmap doc recording upstream main past the v10.0 base and naming seven more open upstream pull requests, a foreground launch printing its OpenVMM command through one helper, and the performance baselines and module diagrams refreshed, still with no stable release and the repository pushed 2026-12-11.
-The train cut six more prerelease builds through 2026-12-12 (two later on 2026-12-11 and four on 2026-12-12) while main added a busy exec refusal reported instead of a protocol violation, a timeout bound on the post-OOM cleanup probe, capture capacities taken before the store, a snapshot-view foreign-file fix, and the reference-time spike's WHP and KVM results recorded with the performance baselines refreshed, still with no stable release and the repository pushed 2026-12-12.
-The train ran on through 2026-12-14: the reference-time plan recorded in docs across three phases (the CPU profile's configuration pinned outside the time ABI, the time ABI's reference-time mode pinned behind an opt-in, and the reference-time capture and restore pinned), supervised runs running in the sandbox-lifecycle scenario with a supervisor gating a run on --json-status-fd, the host export's boot tokens rendered beside their parser, a GPT root expecting the nil disk GUID refused, and the performance baselines refreshed, with the newest dev prerelease cut 2026-12-14 07:34 UTC and the repository pushed 2026-12-14.
-
-The train ran on through 2026-12-15: the time ABI reached its reference-time mode end to end (microVMs running in the time ABI's reference-time mode with the guest's time ABI on the reference TSC page, the plan's phases 6 through 8 recorded, OpenVMM pinning reference-time verification and page invalidation, and the verification mapped in the OpenVMM roadmap doc), a guest kernel crash now ends the VM, and the performance baselines refreshed, with the newest dev prerelease cut 2026-12-15 06:52 UTC, still no stable release, and the repository pushed 2026-12-15.
-The train ran on through 2026-12-17: the reference-time plan's phase 9 recorded (a script restoring a microVM at another TSC rate with its validation recorded), the downtime machinery's removal pinned in OpenVMM and mapped in the roadmap doc, and the performance baselines refreshed, with the newest dev prerelease cut 2026-12-17 01:18 UTC, still no stable release, and the repository pushed 2026-12-17.
-The train ran on through 2026-12-18: the OpenVMM pin rebased onto microVM v11.0, reorganized onto upstream main, with the reorganization's formats described in docs and the roadmap mapped onto it, the reference-time plan's stage 4 recorded, and device-io benchmark attempts given 90 seconds for their unmeasured work, with the newest dev prerelease cut 2026-12-18 06:52 UTC, still no stable release, and the repository pushed 2026-12-18.
-The train ran on through 2026-12-19: the time ABI's design dropping the snapshot's saved rates with the drop pinned in OpenVMM and mapped in the roadmap doc, the restore packet CLI fix pinned and mapped in the roadmap doc, a guest time daemon-loop test, the S04 item withdrawn from the OpenVMM upstream plan with S03 and S09 moved to its fixes wave, the perf gate allowing a regression exactly at its thresholds, and the performance baselines refreshed, with the newest dev prerelease cut 2026-12-19 06:07 UTC, still no stable release, and the repository pushed 2026-12-19.
-The train ran on through 2026-12-20: the OpenVMM pin rebased onto microVM v12.0, reorganized onto upstream main, with the roadmap mapped onto the reorganization, restore following the v12.0 option and capture phases, a restore path refused when it is not valid Unicode, and docs recording how --restore splits a bracketed path and that Windows snapshot generation held at microVM v12.0, and the performance baselines refreshed, with the newest dev prerelease cut 2026-12-20 04:57 UTC, still no stable release, and the repository pushed 2026-12-20.
-The train ran on through 2026-12-23: virtio-blk's inline file I/O pinned on the queue's thread and mapped in the OpenVMM roadmap, the persist regression test extended to a partially persisted history, third-party notices updated for serde 1.0.230, and the performance baselines refreshed, with the newest dev prerelease cut 2026-12-23 01:11 UTC, still no stable release, and the repository pushed 2026-12-23.
-Three more cuts landed on 2026-12-05, the newest at 02:38 UTC: the guest agent gains an agent client, a failed exec cancels the workload it abandons, the host checks agent state before mapping validation, the OpenVMM pin restores the virtio queue settings guests set, and the processor timekeeping checks gain test coverage.
-**The single Hacker News thread drew 4 points on 2026-10-03, so this is a Microsoft research release being watched by almost nobody yet, and its substance lives in the design and non-goals documents rather than community debate.**
 
 ## Strengths
 
@@ -106,6 +93,7 @@ Not for running agents today, which is what Brig, OpenShell, or the hosted APIs 
 - 2026-12-20 - Volatile refresh: the OpenVMM pin rebased onto microVM v12.0 with the restore, Unicode-refusal, and documentation changes beside it and the performance baselines refreshed, the newest dev prerelease cut 2026-12-20 04:57 UTC, still no stable release, repository pushed 2026-12-20.
 - 2026-12-23 - Volatile refresh: the train ran on through 2026-12-23 (virtio-blk's inline file I/O pinned on the queue's thread and mapped in the OpenVMM roadmap, the persist regression test covering a partially persisted history, serde 1.0.230 third-party notices, and refreshed baselines) with the newest dev prerelease cut 2026-12-23 01:11 UTC, still no stable release, and the repository pushed 2026-12-23.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and alive (the repository data and releases, the design and non-goals documents, the benchmarks record, the HN item, and the star-history charts); the train holds since the 2026-12-23 read (the newest dev prerelease still the 01:11 UTC cut, the day's performance-baselines commit behind it), still no stable release, and the repository pushed 2026-12-23, the research-preview reading unchanged.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -120,6 +108,6 @@ Not for running agents today, which is what Brig, OpenShell, or the hosted APIs 
 - https://raw.githubusercontent.com/microsoft/nvx/dev/doc/benchmarks.md - the benchmark methodology and CI gating
 - https://raw.githubusercontent.com/microsoft/nvx/dev/doc/design/README.md - the architecture-guide index the 2026-10-14 restructure created
 - https://raw.githubusercontent.com/microsoft/nvx/dev/doc/design/1.2-non-goals.md - the ABI's own non-goals list, the critical source
-- https://api.github.com/repos/microsoft/nvx - stars, creation and push dates, license as of 2026-10-07
+- https://api.github.com/repos/microsoft/nvx - creation and push dates, license
 - https://api.github.com/repos/microsoft/nvx/releases - the daily v0.1.0-dev prerelease train
 - https://hn.algolia.com/api/v1/items/49941250 - the 4-point HN submission of 2026-10-03

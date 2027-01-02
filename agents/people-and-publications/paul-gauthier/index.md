@@ -1,7 +1,7 @@
 ---
 title: Paul Gauthier
 created: 2026-09-24
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, coding-agents, open-source, pair-programming, cli-tools]
 readability: 3
@@ -23,12 +23,9 @@ He also built the field's independent yardstick: the polyglot leaderboard of 225
 
 ## Status
 
-**Development stalled; the writing and the tool still matter.**
-The repo shows 49.5k stars, 5.0k forks, and 13,138 commits as of 2026-10-12, and his site claims 6.8M installs and 15B tokens processed per week.
-Per the section's aider note and the repo, the default branch has had no commits since May 22, 2026, and the last tagged release is v0.86.0 from August 2025.
-The release history tells the story: v0.86.0 notes that aider itself wrote 88% of its code (the usual share is 70 to 80 percent), and the main-branch notes (Claude 4.5/4.6 and GPT-5.x support) never shipped as a tagged release.
-The polyglot leaderboard is still published, but its newest dated submissions are from October 2025.
-His footprint on Hacker News is durable: 97 hits for "paul gauthier" aider, overwhelmingly reader recommendations in coding threads rather than self-promotion.
+**Dormant.**
+The default branch's last commit was 2026-05-22.
+The latest tagged release is v0.86.0, published 2025-08-09.
 
 ## Strengths
 
@@ -77,6 +74,7 @@ Not for teams that need an actively maintained tool or current-model guidance, a
 - 2026-12-12 - Rotation re-verification, every cited URL re-fetched and all live: the default branch's last commit remains 2026-05-22, the latest tagged release remains v0.86.0 (2025-08-09), the leaderboard's newest dated submission remains 2025-10-03, and the HN record holds at 97 hits with the critical thread still at 139 points and 105 comments (all fetched this run).
 - 2026-12-22 - Rotation re-verification, every cited URL re-fetched and all live: the default branch's last commit remains 2026-05-22, the latest tagged release remains v0.86.0 (2025-08-09), the leaderboard's newest dated submissions remain 2025-10-03, and the HN record holds at 97 hits with the critical thread still at 139 points and 105 comments (all fetched this run).
 - 2026-12-30 - Rotation re-verification, every cited URL re-fetched and all live: the default branch's last commit remains 2026-05-22, the latest tagged release remains v0.86.0 (2025-08-09), the leaderboard's newest dated submissions remain 2025-10-03, and the HN record holds at 97 hits with the critical thread still at 139 points and 105 comments (all fetched this run).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -87,11 +85,10 @@ Not for teams that need an actively maintained tool or current-model guidance, a
 
 ## References
 
-- https://aider.chat/ - homepage: features, install and token stats as of 2026-09-24
-- https://github.com/Aider-AI/aider - repository scale, license, and commit count as of 2026-10-04
+- https://aider.chat/ - homepage: features and install
+- https://github.com/Aider-AI/aider - the repository: license, and the default branch's last commit 2026-05-22
 - https://aider.chat/2023/10/22/repomap.html - his repo map essay
 - https://aider.chat/docs/repomap.html - the repo map documentation he maintains
 - https://aider.chat/HISTORY.html - release history: v0.86.0 (August 2025), self-written code percentages, unshipped main-branch work
 - https://aider.chat/docs/leaderboards/ - the polyglot leaderboard, newest dated submissions October 2025
-- https://hn.algolia.com/api/v1/search?query=%22paul%20gauthier%22%20aider&hitsPerPage=8 - 97 HN hits evidencing his recommendation footprint
 - https://hn.algolia.com/api/v1/items/43672712 - the critical "Wasting Inferences with Aider" thread (139 points, 105 comments)

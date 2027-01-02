@@ -1,7 +1,7 @@
 ---
 title: Agent Manager
 created: 2026-10-06
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, tmux, tui, multi-cli, worktrees]
 readability: 3
@@ -23,28 +23,15 @@ It is distributed as brew, an install script, an AUR package, mise, go install, 
 
 ## Status
 
-Active and young: 595 stars and 60 forks as of 2026-10-15, created 2026-07-15, pushed 2026-12-10 (GitHub API, as of 2026-12-10), with 29 contributors and v0.50.0 (2026-11-24) the latest release, after v0.49.0 (2026-11-14), v0.48.1 (2026-11-07), v0.47.1 (2026-11-02), v0.47.0 (2026-11-01), v0.46.0 (2026-10-31), v0.45.0 (2026-10-30), and v0.44.0 (2026-10-25) (GitHub API, as of 2026-11-15).
-As of 2026-11-27 the default branch's latest commit is 2026-11-26, v0.50.0 still the latest release, and main's unreleased batch reads: session actions shown on the row at once, alt+Enter sending and keeping the text in the quick view, cached palette colors resolved once (GitHub API).
-As of 2026-12-18 the default branch pushed 2026-12-18, v0.50.0 (2026-11-24) still the latest release, with the nightly tag train publishing through nightly-16ee1c64 (2026-12-15), per the GitHub API and releases feed.
-As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 2026-12-19 (side branches), v0.50.0 (2026-11-24) still the latest release, with the nightly tag train publishing through nightly-60f66a38 (2026-12-20), per the GitHub API.
-As of 2026-12-23 v0.51.0 (2026-12-22) is the latest release past v0.50.0, with the nightly tag train publishing through nightly-501c040b (2026-12-21), per the GitHub releases feed.
-The README and the v0.50.0 release body list fourteen CLIs with status detection (Claude Code, OpenCode, Codex, Grok Build, Gemini CLI, Antigravity CLI, Pi, Command Code, Hermes Agent, Muse Code, Oh My Pi, Cursor CLI, Kiro CLI, and GitHub Copilot CLI), and the manager runs on macOS, Linux, Windows through psmux, and WSL2, with a Windows install script, a Scoop bucket, and prebuilt Windows binaries attached to the release (README and release body, as of 2026-11-25).
-
-**The repository moved from YoanWai's account to the wainmann account by 2026-11-07, the old path a 301 redirect, the same identity churn this section records wherever it appears.**
-
-As of 2026-12-22 the nightly tag train publishes through nightly-501c040b (2026-12-21), v0.50.0 (2026-11-24) still the latest release, per the GitHub releases feed.
+**Active.**
+Pushed 2026-12-28 (GitHub API, as of 2026-12-28).
+Latest release v0.51.0, published 2026-12-22.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=wainmann/agent-manager&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=wainmann/agent-manager&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=wainmann/agent-manager&type=date&legend=top-left" />
 </picture>
-
-Releases run roughly weekly: v0.41.0 shipped 2026-10-09, three days after v0.40.0 (2026-10-06), which itself capped a September with five releases.
-The Show HN thread from 2026-07-30 reached 98 points and about 80 comments, dominated by the genre question: one commenter argued submissions like it should be filtered automatically "since there are dozen of these and they are barely distinguishable except for couple of opinioned choices".
-
-As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) (GitHub API).
-As of 2026-12-28 the repository reads pushed 2026-12-28 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -96,6 +83,7 @@ Not for teams that need cost tracking, per-task worktree defaults, or a GUI.
 - 2026-12-23 - Volatile refresh: recorded the v0.51.0 release head (2026-12-22) past v0.50.0, with the nightly train through nightly-501c040b (2026-12-21).
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
 - 2026-12-28 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the push refreshed to 2026-12-28 (repo-level) with v0.51.0 (2026-12-22) still the latest release.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -107,8 +95,8 @@ Not for teams that need cost tracking, per-task worktree defaults, or a GUI.
 
 ## References
 
-- https://api.github.com/repos/wainmann/agent-manager - stars, forks, Apache-2.0 license, creation date, and push date as of 2026-10-05
+- https://api.github.com/repos/wainmann/agent-manager - the Apache-2.0 license history and the push date (GitHub API)
 - https://agent-manager.dev - the FAQ: license history, the "Nothing" pricing answer, distribution, the CLI list, and the cost-tracking gap
 - https://raw.githubusercontent.com/wainmann/agent-manager/main/README.md - status detection, review mode, kill and revive, worktree spawning, and the private tmux server
-- https://api.github.com/repos/wainmann/agent-manager/releases - v0.39.0 (2026-09-26) and the weekly cadence, continuing through v0.45.0 (2026-10-30)
+- https://api.github.com/repos/wainmann/agent-manager/releases - the release feed grounding the latest-release claim (v0.51.0, 2026-12-22)
 - https://news.ycombinator.com/item?id=49107749 - the Show HN thread (98 points, about 80 comments) and the distinguishability debate

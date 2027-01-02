@@ -1,7 +1,7 @@
 ---
 title: Chonkie
 created: 2026-09-16
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, chunking, rag, retrieval, llm=glm-5.4]
 readability: 3
@@ -23,17 +23,15 @@ It also ships refineries, pipelines stored in a local SQLite database, a self-ho
 
 ## Status
 
-The open source library is active and widely used; the company around it has visibly moved on.
-The repository shows 4,790 stars (as of 2026-10-13) and a repository-level push on 2026-12-30, again a side-branch push with the default branch's latest commit still dated 2026-08-26 (GitHub API, as of 2026-12-30), and PyPI shows version 1.7.0 released 2026-07-07 across 62 releases (re-fetched unchanged 2026-12-30), with 1,312,195 downloads in the last month as of 2026-12-30, up about 0.3 percent against the 1,308,800 reading of 2026-12-26 (roughly flat), which was down about 0.2 percent against the 1,310,937 reading of 2026-12-23, which had been up about 4 percent against the 1,264,776 reading of 2026-12-22, which had been down about 1 percent against the 1,283,886 reading of 2026-12-19, which had been roughly flat against the 1,278,633 reading of 2026-12-14, which had been down about 5 percent against the 1,339,967 reading of 2026-12-10, which had been up about 5 percent against the 1,272,525 reading of 2026-12-05, which had been roughly flat against the 1,274,828 reading of 2026-12-03, which had sat up about 3 percent (against the 1,235,024 reading of 2026-12-01, the 1,363,019 reading of 2026-11-25, the 1,429,687 reading of 2026-11-21 and the 1,479,752 reading of 2026-11-19; the 2026-11-14 reading of 1,500,669 had ended the frozen 1,255,276 figure the endpoint had served unchanged from 2026-10-06 through 2026-11-12); the TypeScript port, renamed alongside the org to feyninc/chonkiejs, was last pushed 2026-10-03.
+**Active.**
+Repository-level push 2026-12-30, a side-branch push with the default branch's latest commit still dated 2026-08-26 (GitHub API, as of 2026-12-30).
+Latest release 1.7.0, published 2026-07-07 (PyPI).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=feyninc/chonkie&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=feyninc/chonkie&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=feyninc/chonkie&type=date&legend=top-left" />
 </picture>
-
-**The caution is the corporate trail: chonkie.ai, the domain in the Launch HN, now redirects to Feyn Labs (through usefeyn.com, which on the 2026-12-03 and 2026-12-05 fetches 301s on to feyn.ai), a venture whose founder letter, now a memo on the feyn.ai site, is signed by Chonkie's co-founder Shreyash Nigam, the repository itself moved under the Feyn org (feyninc/chonkie, with the old chonkie-inc URL redirecting), the hosted endpoints (cloud.chonkie.ai, hub.chonkie.ai, labs.chonkie.ai) are dead or 404, and the README still links Cloud to the dead labs domain.**
-The community footprint earlier scans missed exists: two major HN threads (199 points in 2024, 151 in 2025) plus a 153-point technical post ("So, you want to chunk really fast?", December 2025) by co-founder Bhavnick Minhas on his delimiter-based memchunk approach.
 
 ## Strengths
 
@@ -95,6 +93,7 @@ My disagreeable claim: Chonkie's actual innovation was packaging, not algorithms
 - 2026-12-19 - Rotation re-verification re-fetched every cited URL live (the repository API still at the 2026-08-26 default-branch head with the 2026-11-24 side-branch push, the README's eleven-chunker table, 505KB badge, and stale labs.chonkie.ai Cloud link unchanged, PyPI still at 1.7.0 across 62 releases, the docs up, the three HN threads still at 151, 199, and 153 points, the memchunk post up, chonkie.ai and usefeyn.com both landing on feyn.ai, and the YC entry still redirecting to /companies/feyn, with the TypeScript port still parked at 2026-10-03) and re-read the trailing-month downloads at 1,283,886 as of 2026-12-19, roughly flat against the 2026-12-14 reading.
 - 2026-12-26 - Rotation re-verification re-fetched every cited URL live (the repository API still at the 2026-08-26 default-branch head with the 2026-12-25 side-branch push, the README's eleven-chunker table, 505KB badge, and stale labs.chonkie.ai Cloud link unchanged, PyPI still at 1.7.0 across 62 releases, the docs, the three HN threads still at 151, 199, and 153 points, the memchunk post up, chonkie.ai and usefeyn.com both landing on feyn.ai, and the YC entry still redirecting to /companies/feyn, with the TypeScript port still parked at 2026-10-03) and re-read the trailing-month downloads at 1,308,800 as of 2026-12-26, roughly flat against the 1,310,937 reading of 2026-12-23.
 - 2026-12-30 - Refreshed the repository activity (a repository-level push on 2026-12-30, again a side-branch push with the default branch's latest commit still dated 2026-08-26) and re-read the trailing-month downloads at 1,312,195, up about 0.3 percent against the 1,308,800 reading of 2026-12-26, roughly flat; PyPI still at 1.7.0 across 62 releases.
+- 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner Status ruling, removing the star and download figures and the month-by-month download chain, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -105,15 +104,14 @@ My disagreeable claim: Chonkie's actual innovation was packaging, not algorithms
 
 ## References
 
-- https://github.com/feyninc/chonkie - repository: 4,790 stars (as of 2026-10-13), MIT, created 2025-03-29, pushed 2026-12-30 at the repository level, again a side-branch push with the default branch's latest commit still dated 2026-08-26 (GitHub API, as of 2026-12-30)
-- https://raw.githubusercontent.com/feyninc/chonkie/main/README.md - chunker table (11 chunkers), 505KB core, self-hosted API server, stale Cloud link (re-verified unchanged 2026-12-19)
-- https://pypi.org/pypi/chonkie/json - version 1.7.0 (2026-07-07), 62 releases, Python >=3.10, MIT (re-verified unchanged 2026-12-26)
-- https://pypistats.org/api/packages/chonkie/recent - 1,312,195 downloads last month as of 2026-12-30, up about 0.3 percent against the 1,308,800 reading of 2026-12-26 (roughly flat), which was down about 0.2 percent against the 1,310,937 reading of 2026-12-23, which had been up about 4 percent against the 1,264,776 reading of 2026-12-22, which had been down about 1 percent against the 1,283,886 reading of 2026-12-19, roughly flat against the 1,278,633 reading of 2026-12-14, against the 1,339,967 reading of 2026-12-10, the 1,272,525 reading of 2026-12-05, the 1,274,828 reading of 2026-12-03, the 1,235,024 reading of 2026-12-01, the 1,363,019 reading of 2026-11-25, the 1,429,687 reading of 2026-11-21, against the 1,479,752 reading of 2026-11-19; the 2026-11-17 reading of 1,430,371 and the 2026-11-14 reading of 1,500,669 bracket the end of the frozen 1,255,276 window served unchanged 2026-10-06 through 2026-11-12
-- https://docs.chonkie.ai - official docs, Python and JavaScript support, agent skills distribution (re-verified 2026-12-05; serves a 308 to /common/welcome, final 200)
-- https://news.ycombinator.com/item?id=44225930 - Launch HN, 151 points, 2025-06-09: founders, 15MB versus 80-170MB, 33x token chunking claims (vendor tests); the title's batch label has read both X25 (Algolia crawl) and P25 (live page)
+- https://github.com/feyninc/chonkie - repository: MIT, created 2025-03-29, pushed 2026-12-30 at the repository level, a side-branch push with the default branch's latest commit still dated 2026-08-26 (GitHub API, as of 2026-12-30)
+- https://raw.githubusercontent.com/feyninc/chonkie/main/README.md - chunker table (11 chunkers), 505KB core, self-hosted API server, stale Cloud link
+- https://pypi.org/pypi/chonkie/json - version 1.7.0 (2026-07-07), 62 releases, Python >=3.10, MIT
+- https://pypistats.org/api/packages/chonkie/recent - trailing-month PyPI downloads, 1,312,195 as of 2026-12-30, grounding the Strengths over-a-million-a-month line
+- https://docs.chonkie.ai - official docs, Python and JavaScript support, agent skills distribution
+- https://news.ycombinator.com/item?id=44225930 - Launch HN, 151 points, 2025-06-09: founders, 15MB versus 80-170MB, 33x token chunking claims (vendor tests)
 - https://news.ycombinator.com/item?id=42100819 - original Show HN, 199 points, 2024-11-10, under the now-deleted bhavnicksm/chonkie
 - https://news.ycombinator.com/item?id=46501665 - "So, you want to chunk really fast?", 153 points, 2026-01-05
 - https://minha.sh/posts/so,-you-want-to-chunk-really-fast - co-founder's memchunk post (delimiter-based SIMD chunking), December 2025
-- https://usefeyn.com - the redirect target of chonkie.ai, a 301 on to https://feyn.ai since the 2026-12-03 fetch, the Feyn Labs site whose memo is signed by Shreyash Nigam (fetched 2026-12-03, re-fetched 2026-12-05)
+- https://usefeyn.com - the redirect target of chonkie.ai, a 301 on to https://feyn.ai, the Feyn Labs site whose memo is signed by Chonkie's co-founder Shreyash Nigam
 - https://www.ycombinator.com/companies/chonkie - the YC directory entry (redirects to /companies/feyn): Feyn, Spring 2025 batch, founders Shreyash Nigam and Bhavnick Minhas
-- https://hn.algolia.com/api/v1/search?query=chonkie - the footprint scan: launch threads, JS port, Cloud, and code-chunking Show HNs

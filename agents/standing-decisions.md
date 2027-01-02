@@ -1,7 +1,7 @@
 ---
 title: Standing decisions digest
 created: 2026-10-14
-updated: 2026-12-24
+updated: 2027-01-02
 status: finished
 tags: [agents]
 readability: 0
@@ -13,6 +13,7 @@ Line format: `- YYYY-MM-DD | category | decision | one-line reason or trigger` (
 
 ## Scope rulings
 
+- 2027-01-02 | all categories | Status sections carry exactly three facts, one line each: activity verdict with the last-active date, issue and PR flow with the evidence at hand, last release with version and date; no stars, forks, downloads, version trains, or fetch trails in Status prose, and every existing star-history chart stays exactly where it is | owner Status ruling of 2027-01-02 delivered in chat, chart retention clarified the same day; agents/AGENTS.md updated to match
 - 2027-01-01 | evaluation-review | meridianlabs-ai/inspect_scout (110 stars as of 2027-01-01, MIT, active, agent-transcript analysis) holds on the coverage band with zero HN footprint, reopen at 751+ stars or independent coverage | surfaced through the anhermon list in the session-analytics pass, resolved at coordinator level on repo metadata plus HN searches
 - 2027-01-01 | evaluation-review | Noveum/noveum-trace (15 stars, pushed 2026-12-28) rejects on the thin-record tail, reopen on traction | surfaced through the anhermon list in the session-analytics pass
 - 2027-01-01 | protocols | a third-party implementation's tag-only read expires at the releases endpoint, so a tag-only claim is repeated only after a fresh read | the langchain-agent-protocol rotation of 2026-12-27 recorded Aegra's v0.14.0 as a tag-only cut with no GitHub release object, and the v0.14.1 release object (published 2026-12-27 11:44 UTC) landed hours behind that read, the 2027-01-01 rotation correcting the reference line; extending the 2026-11-25 afternoon-release ruling to third-party implementations named in a member note

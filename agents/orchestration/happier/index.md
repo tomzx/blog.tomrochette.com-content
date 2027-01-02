@@ -1,7 +1,7 @@
 ---
 title: Happier
 created: 2026-11-01
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, mobile, end-to-end-encryption]
 readability: 3
@@ -25,30 +25,16 @@ By the happier-dev org, repository created 2025-12-16, MIT licensed, docs at doc
 
 ## Status
 
-Active: 2,102 stars, 209 forks, and 212 open issues and pull requests as of 2026-11-01 (GitHub API), pushed 2026-11-25, with the v0.2.22 line shipping across the ui-web, ui-mobile, and ui-desktop tracks on 2026-11-17 (stack at v0.2.21 the same day), 100-plus releases on parallel dev tracks and the train pushing daily. Main, pushed 2026-11-25, carries a release materialized as 2026-11-25.1 with no new GitHub tag, beside an unreleased Claude fix that correlates prompt echoes before terminal injection (GitHub API, as of 2026-11-25).
-As of 2026-12-01 the v0.2.26 line has shipped across web and desktop: ui-web-v0.2.26 (2026-11-30), ui-desktop-v0.2.26, and server-v0.2.26 (both 2026-12-01, ACP replies staying with the messages that prompted them and fresh reasoning no longer merging into an earlier answer), with the stable pointers moving 2026-12-01, after the v0.2.25 line across ui-web, ui-mobile, ui-desktop, and server (all 2026-11-30, sharing Pi's native terminal, continuing the last Pi session, and resuming sessions in the background from the CLI) and the v0.2.24 line (ui-web, ui-mobile, and ui-desktop on 2026-11-28, server on 2026-11-29), with cli-v0.2.25 released 2026-12-01 (GitHub releases feed).
-As of 2026-12-03 the v0.2.27 line has opened with ui-mobile-v0.2.27 (2026-12-02, the native Markdown crash fix from the urgent December 1 update folded in) and ui-web-v0.2.27, while stack-v0.2.27-preview.1 (2026-12-03) announces the preview channel no longer receives updates (switch to Stable or Dev) and ui-web-v0.2.27-dev.437 (2026-12-03) is a nightly dev build, per the GitHub releases feed.
-As of 2026-12-05 the feed's newest entries are server-v0.2.28-preview.1 and server-v0.2.28-dev.1 (both 2026-12-03, prereleases whose notes announce that the preview channel no longer receives updates) above the v0.2.27 line's ui-mobile-v0.2.27 and ui-web-v0.2.27 (both 2026-12-02), with the default branch pushed 2026-12-05 and 345 open issues and pull requests on that date (GitHub API), the default branch pushed 2026-12-14 as of the 2026-12-14 re-verification.
-As of 2026-12-17 the v0.2.29 line has shipped ui-web-v0.2.29 and server-v0.2.29 (both 2026-12-17) past the ui-web-v0.2.28 line (2026-12-07), with stack-v0.2.28 (2026-12-17) on the stack line and the ui-web-stable and stack-stable pointers re-cut 2026-12-17, per the GitHub releases feed.
-As of 2026-12-05 the `@happier-dev/cli` npm package reads 61 versions since its first (0.1.0-preview.72.1, 2026-02-13), npm latest at 0.2.26 (published 2026-12-02, up from 0.2.21 on 2026-11-19) with the next tag at 0.2.27-preview.1, and October 2026 downloads answering 4,234 on re-read (3,624 on 2026-11-19; npm registry and downloads API).
-
-As of 2026-12-09 Happier's release line stands at ui-mobile-v0.2.28 and ui-web-v0.2.28 (both 2026-12-07), per the GitHub releases feed.
-As of 2026-12-19 the v0.2.29 line's dev builds have run to ui-web-v0.2.29-dev.6, ui-desktop-v0.2.29-dev.5, server-v0.2.29-dev.7, and stack-v0.2.28-dev.5 (all 2026-12-18 or 2026-12-19), with no new stable tag past the v0.2.28 line, per the GitHub releases feed.
-As of 2026-12-20 main pushed 2026-12-20 with the v0.2.29 line's dev builds still the newest cuts and ui-web-v0.2.29 (2026-12-17) the newest stable-tagged head (GitHub API).
-As of 2026-12-22 the v0.2.29 line's dev builds have run to ui-web-v0.2.29-dev.9, ui-desktop-v0.2.29-dev.7, server-v0.2.29-dev.9, and stack-v0.2.28-dev.8 (all 2026-12-21), with no new stable tag past ui-web-v0.2.29 (2026-12-17), per the GitHub releases feed.
-
-As of 2027-01-01 the dev trains ride past those stable heads (ui-web-v0.2.31-dev.3, ui-desktop-v0.2.31-dev.2, stack-v0.2.30-dev.3, and server-v0.2.30-dev.3, 2026-12-31 to 2027-01-01) with the default branch pushed 2026-12-31 (GitHub API).
+**Active.**
+Pushed 2026-12-31 (GitHub API, as of 2027-01-01).
+345 open issues and pull requests as of 2026-12-05 (GitHub API).
+Latest stable release ui-web-v0.2.31, published 2026-12-29, with ui-desktop-v0.2.31 and stack-v0.2.30 the same day.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=happier-dev/happier&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=happier-dev/happier&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=happier-dev/happier&type=date&legend=top-left" />
 </picture>
-
-Zero independent coverage found: a Hacker News story search returns no thread about the project as of 2026-12-05, so the footprint is the repository, the CLI downloads, and the docs site itself.
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with the stable line moved to ui-web-v0.2.30 and ui-desktop-v0.2.30 (both 2026-12-24), past ui-web-v0.2.29 (2026-12-17), with the v0.2.29 line's dev builds continuing (GitHub API).
-As of 2026-12-30 the stable heads read ui-web-v0.2.31 and ui-desktop-v0.2.31 (both 2026-12-29) with stack-v0.2.30 (2026-12-29) on the stack line, past the v0.2.30 stable heads recorded here (GitHub releases feed).
 
 ## Strengths
 
@@ -111,6 +97,7 @@ Not for anyone who needs a battle-tested 1.0 or a kanban board, which the README
 - 2026-12-17 - Recorded the v0.2.29 line (ui-web and server, both 2026-12-17) past the ui-web-v0.2.28 line, with stack-v0.2.28 (2026-12-17) and the stable pointers re-cut.
 - 2026-12-22 - Volatile refresh: recorded the v0.2.29 dev builds advancing to ui-web-v0.2.29-dev.9, ui-desktop-v0.2.29-dev.7, server-v0.2.29-dev.9, and stack-v0.2.28-dev.8 (all 2026-12-21).
 - 2026-12-25 - Volatile refresh: recorded ui-web-v0.2.30 and ui-desktop-v0.2.30 (both 2026-12-24) as the stable heads past ui-web-v0.2.29 with the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -121,11 +108,11 @@ Not for anyone who needs a battle-tested 1.0 or a kanban board, which the README
 
 ## References
 
-- https://api.github.com/repos/happier-dev/happier - stars, license, activity, and creation date as of 2026-11-01
+- https://api.github.com/repos/happier-dev/happier - license, activity, and creation date as of 2026-11-01
 - https://raw.githubusercontent.com/happier-dev/happier/HEAD/README.md - the control-room model, supported agents, encryption, and install paths
 - https://api.github.com/repos/happier-dev/happier/releases?per_page=100 - the 100-release dev train
-- https://registry.npmjs.org/@happier-dev/cli - the CLI package, 61 versions with latest 0.2.26 and next 0.2.27-preview.1 (as of 2026-12-05; 50 versions and latest 0.2.21 on 2026-11-19)
-- https://api.npmjs.org/downloads/point/2026-10-01:2026-10-31/@happier-dev/cli - October 2026 downloads (3,624 on 2026-11-19, 4,234 on re-read 2026-12-05)
+- https://registry.npmjs.org/@happier-dev/cli - the CLI package grounding the 0.2.x line (latest 0.2.26 as of 2026-12-05)
+- https://api.npmjs.org/downloads/point/2026-10-01:2026-10-31/@happier-dev/cli - October 2026 downloads grounding the CLI-downloads adoption evidence in Cautions
 - https://happier.dev/ - the product site
 - https://docs.happier.dev/releases - the release channels documentation
 - https://hn.algolia.com/api/v1/search?query=happier&tags=story&hitsPerPage=20 - the zero-story Hacker News footprint as of 2026-11-01

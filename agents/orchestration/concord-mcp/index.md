@@ -1,7 +1,7 @@
 ---
 title: Concord MCP
 created: 2026-11-06
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, coordination, mcp, messaging, multi-agent]
 readability: 3
@@ -26,20 +26,10 @@ The project states explicitly that it is not an orchestrator, code reviewer, hos
 
 ## Status
 
-**Active and fast-moving, pre-1.0.**
-The repository was created 2026-07-14 and surfaced on Show HN on 2026-08-27, where it stood at 9 points and 4 comments as of 2026-11-06.
-It reached 978 stars as of 2026-11-06.
-The latest release, v0.24.0, shipped 2026-11-23 (an MCP SDK bump to 1.32.2 with only the set resumption options passed, a retry on the relay monitor's workspace check, and overlap detection matching non-Latin module, domain, and risk-tag labels), after v0.23.0 (2026-11-17), v0.22.0 (2026-11-11), v0.21.1 (2026-11-11), and v0.21.0 (2026-11-09), and FollowAgents counted thirteen releases between its review snapshot of 2026-10-04 and its writing.
-As of 2026-12-01 the latest release is v0.26.0 (2026-11-27, the relay draining unseen messages before Claude Code asks its user, and forced reassignment of stale tasks with no human owner) after v0.25.0 (2026-11-25, the CLI loading only the invoked command so hooks stay off Ink and the MCP SDK, with dependency bumps), per the GitHub releases feed.
-As of 2026-12-07 the latest release is v0.27.0 (2026-12-06, spawned agents recording their parent agent and a refused relay push staying pending for the sweep).
-The npm package (@concord-ai/concord-mcp, 37 published versions, latest 0.24.0) drew 3,985 downloads in the trailing month (2026-10-25 to 2026-11-24), against the 4,366 of the prior window, the 5,184 the 2026-11-06 verification recorded, the 4,131 before that, and the 3,618 before that.
-Independent coverage exists: Hlido's public-surface review scored it 70/100 on 2026-09-11 and FollowAgents' source review scored it 67/100 on 2026-10-04.
-The hosted cloud tier Hlido recorded as unshipped in September reached early access by 2026-11-06.
+**Active.**
+Pushed 2026-12-18 (repository level, GitHub API, as of 2026-12-25).
+Latest release v0.29.1, published 2026-12-16.
 
-As of 2026-12-15 the release line stands at v0.29.0 (2026-12-14), per the GitHub releases feed.
-As of 2026-12-17 the release line stands at v0.29.1 (2026-12-16), per the GitHub releases feed.
-  As of 2026-12-09 Concord MCP's release line stands at v0.28.0 (2026-12-08), per the GitHub releases feed.
-As of 2026-12-25 v0.29.1 (2026-12-16) still the release head with the repository pushed 2026-12-18 (repo-level), and npm caught up: latest 0.29.1 across 43 published versions (against 0.24.0 across 37 on 2026-11-24), drawing 4,621 downloads in the trailing month (2026-11-25 to 2026-12-24), past the 3,985 of the window before.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Get-Concord-AI/concord-mcp&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Get-Concord-AI/concord-mcp&type=date&legend=top-left" />
@@ -68,7 +58,6 @@ As of 2026-12-25 v0.29.1 (2026-12-16) still the release head with the repository
 The local open-source server is free under MIT on one machine.
 The cloud free tier is $0 in early access and adds multi-machine state, a dashboard, and Claude and ChatGPT apps.
 The Team tier is $15 per seat per month, where a seat is a human member and agents are not seats; the site's own example prices four members at $60 per month for 12 agents.
-As of 2026-12-25, re-fetched and unchanged since 2026-11-06; the $15 per seat per month Team tier re-read on the page.
 
 ## Price history
 
@@ -102,6 +91,7 @@ Not for single-agent workflows, for teams needing enforced isolation rather than
 - 2026-12-17 - Recorded the v0.29.1 release (2026-12-16).
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the pricing page re-read unchanged at $15 per seat per month, npm re-read at 0.29.1 across 43 versions with the trailing-month window re-queried at 4,621, the FollowAgents review page 403 to scripted clients again with its recorded facts standing); v0.29.1 (2026-12-16) still the release head, the push recorded at 2026-12-18.
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository, pricing re-read unchanged at $15 per seat per month, npm, the Hlido review); the FollowAgents review page 403 to both scripted clients and curl with a browser UA, now serving a Cloudflare challenge, its recorded facts standing.
+- 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner Status ruling, removing the star and download figures and the run-by-run release-train chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -112,12 +102,10 @@ Not for single-agent workflows, for teams needing enforced isolation rather than
 
 ## References
 
-- https://github.com/Get-Concord-AI/concord-mcp - repository, README with the five tools, MIT license, 978 stars as of 2026-11-06, release v0.20.0 (2026-11-05).
+- https://github.com/Get-Concord-AI/concord-mcp - repository, README with the five tools, MIT license, pushed 2026-12-18 (as of 2026-12-25).
 - https://getconcord.ai/ - product surface, deployment model, and the not-an-orchestrator self-description.
 - https://getconcord.ai/pricing - the free local and cloud tiers, Team at $15 per seat per month as of 2026-11-06, re-fetched unchanged 2026-11-24.
-- https://api.npmjs.org/downloads/point/2026-11-25:2026-12-24/@concord-ai/concord-mcp - 4,621 downloads in the trailing month (2026-12-25 fetch); the 2026-10-25 to 2026-11-24 window read 3,985, the window before it 4,366, and 4,131 before that.
-- https://registry.npmjs.org/@concord-ai/concord-mcp - the npm package's 37 published versions and latest 0.24.0 (as of 2026-11-24).
-- https://api.github.com/repos/Get-Concord-AI/concord-mcp/releases?per_page=6 - the release feed, v0.24.0 (2026-11-23) back to v0.20.0 (2026-11-05).
-- https://news.ycombinator.com/item?id=49464704 - the Show HN thread of 2026-08-27, 9 points and 4 comments.
+- https://registry.npmjs.org/@concord-ai/concord-mcp - the npm package's latest 0.29.1 (as of 2026-12-25).
+- https://api.github.com/repos/Get-Concord-AI/concord-mcp/releases?per_page=6 - the GitHub releases feed grounding the v0.29.1 (2026-12-16) release head.
 - https://followagents.com/en/agents/concord-mcp - critical source review (67/100, telemetry-on-by-default, tool-name drift, pre-1.0 cautions).
 - https://hlido.eu/reviews/get-concord-ai-concord-mcp/ - critical public-surface review (70/100 on 2026-09-11, cloud tier then unshipped, no at-scale evidence).

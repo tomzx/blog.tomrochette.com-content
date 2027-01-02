@@ -1,7 +1,7 @@
 ---
 title: Armin Ronacher
 created: 2026-09-24
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, coding-agents, skepticism, llm-tooling, llm=glm-5.4]
 readability: 3
@@ -22,11 +22,8 @@ He also ships agent tooling himself, including the agent-stuff repository of com
 
 ## Status
 
-Active and near the peak of his relevance.
-As of 2026-12-29 the homepage leads with "Endings and Beginnings" (27 December, his year-in-review reversing the January call that models had peaked: humans are no longer the bottleneck as work increasingly leaves the loop, and the push is now toward languages and environments built for agent-speed iteration), the newest of nineteen essays between 4 July and 27 December 2026, with "A Language For Nobody" (13 December, ten months after his language-for-agents post he finds the question answered from the other side: rather than people designing languages for agents, agents now build languages for agents) behind it, then "Debugging Routers" (12 December, running Pi for non-coding troubleshooting: it lives on remote servers and recovery consoles, where it debugs networking equipment) behind it, then "Bob's Company" (28 November, a vignette of a small-software-company owner who vibe-codes with Claude and Codex, fires all but three of his 16 engineers after a revenue-per-employee reckoning, and finds the same tools now let others replace his niche) behind it, then "Abolish Lock Poisoning" (25 November, a Rust essay arguing mutex poisoning should go, written as the libs team discusses making non-poisoning locks the edition default), "AI and Irontown" (9 November, a Princess Mononoke-framed essay on reconciling incompatible needs), and behind that "Custom Voices With Qwen3-TTS" (29 October, cloning and blending voices with Qwen3-TTS), "What is Codemode" (6 October), his explainer of the codemode extension layer behind pi 1.0's MCP support (sandboxed JavaScript in the harness that composes tool calls, exposes image-generation and classifier APIs, and mediates MCP servers), with "Deser: Rethinking Rust Serialization" (29 September), "Astra for Coding: Why Are We Doing This Again?" (7 September), "The Tower Keeps Rising" on vibecoding and team coordination (13 July), and "Better Models: Worse Tools" on Claude tool-call regressions (4 July) behind it.
-His company shipped Pi 1.0 plus the experimental Pi Durable package on 2026-10-01, the durable harness for long-running agents that his own and Dan's recent build videos center on, so his essays and his company's releases keep moving together.
-He runs Earendil after a decade building Sentry, and is based in Vienna.
-The essays reliably reach the Hacker News front page: "996" drew 1,058 points, "Some things just take time" 853, "Before GitHub" 680, and "The Tower Keeps Rising" 558 points with 269 comments, while the Astra essay reached 456 points and 342 comments (all as of 2026-09-24), and "Bob's Company" drew 520 points and 305 comments as of 2026-12-22.
+**Active.**
+His newest essay is "Endings and Beginnings" (2026-12-27), his year-in-review reversing the January call that models had peaked.
 
 ## Strengths
 
@@ -81,6 +78,7 @@ Not for daily tool churn, model news, or anyone who wants enthusiasm without inv
 - 2026-12-13 - Rotation re-verification, every cited URL re-fetched and live: the newest essay moved to "Debugging Routers" (2026-12-12), running Pi for non-coding troubleshooting on remote servers and recovery consoles, making seventeen between July 4 and December 12; "Bob's Company" now reads 519 points and 305 comments on Hacker News as of 2026-12-13; the GitHub profile still reads 26.9k followers.
 - 2026-12-22 - Rotation re-verification, every cited URL re-fetched and live: the newest essay moved to "A Language For Nobody" (2026-12-13, agents now build languages for agents), making eighteen between July 4 and December 13; "Bob's Company" now reads 520 points and 305 comments on Hacker News as of 2026-12-22; the GitHub profile still reads about 26.9k followers.
 - 2026-12-29 - Rotation re-verification, every cited URL re-fetched and live: the newest essay moved to "Endings and Beginnings" (2026-12-27), his year-in-review reversing the January call that models had peaked, with humans no longer the bottleneck as work increasingly leaves the loop, making nineteen between July 4 and December 27; the GitHub profile now reads about 27.0k followers.
+- 2027-01-02 - Reduced the Status section to the activity verdict and the newest-essay evidence per the owner Status ruling, removing the essay-by-essay train, the Hacker News point counts, and the Pi 1.0 shipment line, and trimmed the References to match.
 
 ## See also
 
@@ -93,19 +91,10 @@ Not for daily tool churn, model news, or anyone who wants enthusiasm without inv
 ## References
 
 - https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/ - the 2026-12-27 "Endings and Beginnings" year-in-review, the newest essay
-- https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/ - the 2026-12-13 "A Language For Nobody" essay, on agents building languages for agents
-- https://lucumr.pocoo.org/2026/12/12/debugging-routers/ - the 2026-12-12 "Debugging Routers" essay, on running Pi for non-coding troubleshooting
-- https://lucumr.pocoo.org/2026/11/28/bob/ - "Bob's Company" (2026-11-28), the essay behind it, grounding the Status line on it
-- https://lucumr.pocoo.org/2026/11/25/poisoning/ - "Abolish Lock Poisoning" (2026-11-25), the Rust essay behind it
 - https://lucumr.pocoo.org/ - homepage: posting cadence and the July to December 2026 essay list
-- https://lucumr.pocoo.org/2026/11/9/irontown/ - the 2026-11-09 "AI and Irontown" essay, third in the current run
-- https://lucumr.pocoo.org/2026/10/29/qwen3-custom-voices/ - the 2026-10-29 essay on cloning and blending voices with Qwen3-TTS, fourth in the current run
 - https://lucumr.pocoo.org/about/ - Flask and Jinja2 creator, Earendil founder, decade at Sentry, Vienna
 - https://lucumr.pocoo.org/2026/9/7/astra-why/ - the Astra essay: software-factory costs, the involution framing, why he does not trust long-horizon models for engineering
 - https://lucumr.pocoo.org/2026/7/4/better-models-worse-tools/ - the tool-call regression analysis and the Claude-Code-trained-prior hypothesis
 - https://lucumr.pocoo.org/2026/7/13/the-tower-keeps-rising/ - the vibecoding and shared-language essay
-- https://lucumr.pocoo.org/2026/10/6/codemode/ - the 2026-10-06 codemode explainer: sandboxed harness-side JavaScript, the brain-versus-hands split, and what MCP through codemode still gets wrong
-- https://earendil.com/posts/pi-durable/ - the Pi 1.0 and Pi Durable announcement (2026-10-01) from his own company, grounding the Status line on what Earendil shipped
-- https://github.com/mitsuhiko - profile: 26.9k followers as of 2026-12-04, pinned Flask, Pi, Jinja, Click, and MiniJinja repositories plus agent-stuff, Earendil affiliation
-- https://hn.algolia.com/api/v1/search?query=lucumr&tags=story&hitsPerPage=10 - the Hacker News record of his essays and their point counts
-- https://hn.algolia.com/api/v1/items/49654229 - the Astra essay's 456-point, 342-comment discussion thread
+- https://earendil.com/posts/pi-durable/ - the Pi 1.0 and Pi Durable announcement (2026-10-01) from his own company
+- https://github.com/mitsuhiko - profile: pinned Flask, Pi, Jinja, Click, and MiniJinja repositories plus agent-stuff, Earendil affiliation

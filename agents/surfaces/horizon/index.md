@@ -1,9 +1,9 @@
 ---
 title: Horizon
 created: 2026-12-05
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, terminal, agent-hosts, rust]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, terminal, agent-hosts, rust, llm=glm-5.3-flash]
 readability: 3
 audience_notes: >
   Developers who juggle many shells and coding-agent CLIs across tmux windows and terminal tabs and want them laid out on one spatial board.
@@ -21,11 +21,9 @@ It is written in Rust (edition 2024) on eframe/egui with wgpu rendering over ala
 
 ## Status
 
-**Horizon is active and small: 726 stars and 32 forks as of 2026-12-05, nine releases since March 2026, and one 84-point Show HN thread, while its newest release is more than four months behind its default branch.**
-Created 2026-03-15, pushed January 1, 2027, and 9 open issues by the search API as of 2027-01-01 (the repository endpoint reading 14 with pull requests included), and 6 contributors as of 2026-12-05.
-Nine releases run from v0.1.1 (March 21, 2026) through v0.2.0 (March 23) to v0.2.7 (August 2, 2026), which added Pi agent panels, minimap navigation, and opt-in local speech-to-text dictation for source builds.
-The README says it plainly: v0.2.7 predates browser panels, Device panels, Device Sync, and casting, and until the next release you build from source to get them.
-On Hacker News the self-submitted Show HN of 2026-03-17 read 84 points and 32 descendants as of 2026-12-05, with 16 top-level comments and 32 in the tree, 22 distinct commenters besides the submitter, and no top-level comment from the submitter.
+**Active.**
+Pushed January 1, 2027, with 9 open issues by the search API as of 2027-01-01 (the repository endpoint reading 14 with pull requests included).
+Latest release v0.2.7, published 2026-08-02.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=peters/horizon&type=date&theme=dark&legend=top-left" />
@@ -82,6 +80,7 @@ Not for anyone who needs a packaged release with the current features, a Windows
 - 2026-12-23 - Volatile re-verification on the pushed signal: the repository pushed December 23, 2026 (MIT, not archived), the release train unchanged at v0.2.7 (August 2), main still taking commits daily.
 - 2026-12-30 - Rotation re-verification with every cited URL re-fetched live (all 200): the README re-read with the one-canvas pitch, the agent panels, and the Linux and macOS platform notes standing, the release train unchanged at v0.2.7 (August 2) with main still taking commits daily, and the repository pushed December 30, 2026 (MIT, not archived).
 - 2027-01-01 - Volatile re-verification on the pushed signal: the repository pushed January 1, 2027 (MIT, not archived), the release train unchanged at v0.2.7 (August 2) with main still taking commits daily, and the open-issue count re-read at 9 by the search API.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -94,12 +93,12 @@ Not for anyone who needs a packaged release with the current features, a Windows
 
 - https://raw.githubusercontent.com/peters/horizon/HEAD/README.md - the README: the canvas, workspace, panel, preset, and session model; the panel kinds and agent roster (Grok, Claude Code, Codex, OpenCode, `agy`, KiloCode, and Pi); session persistence, the browser automation and its MCP contract; install paths and the Linux and macOS support table; Device Sync; and the note that v0.2.7 predates browser and Device panels, read 2026-12-05
 - https://raw.githubusercontent.com/peters/horizon/HEAD/LICENSE - the MIT license text (Copyright (c) 2026 Peter Rekdal Khan-Sunde), read 2026-12-05
-- https://api.github.com/repos/peters/horizon - stars, forks, creation and push dates, the MIT license field, and the repository description and topics, read 2026-12-05
+- https://api.github.com/repos/peters/horizon - creation and push dates, the MIT license field, and the repository description and topics, read 2026-12-05, re-read January 1, 2027
 - https://api.github.com/repos/peters/horizon/releases - the nine releases from v0.1.1 (2026-03-21) to v0.2.7 (2026-08-02), read 2026-12-05
 - https://api.github.com/repos/peters/horizon/releases/tags/v0.2.7 - the release body: Pi agent panels, minimap navigation, speech-to-text dictation for source builds, and the fixes list
-- https://api.github.com/repos/peters/horizon/commits - main's three newest commits of 2026-12-05, re-read 2026-12-15 with the three newest all dated December 15
+- https://api.github.com/repos/peters/horizon/commits - main's newest commits, grounding the takes-commits-daily caution, re-read 2026-12-15
 - https://api.github.com/repos/peters/horizon/contributors - the six contributors
-- https://api.github.com/search/issues?q=repo:peters/horizon+type:issue+state:open - the nine open issues on 2026-12-05, re-read at 13 on 2026-12-15
+- https://api.github.com/search/issues?q=repo:peters/horizon+type:issue+state:open - the 9 open issues as of 2027-01-01
 - https://hn.algolia.com/api/v1/items/47416227 - the Show HN thread: 84 points, 16 top-level comments, 32 in the tree, and the skeptical replies
 - https://hacker-news.firebaseio.com/v0/item/47416227.json - the same thread's 32 descendants
 - https://hn.algolia.com/api/v1/search?query=github.com%2Fpeters%2Fhorizon&tags=story&hitsPerPage=8 - the repository URL search: the Show HN and two other authors' stories at 6 and 3 points

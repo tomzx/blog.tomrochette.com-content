@@ -1,7 +1,7 @@
 ---
 title: The Perfect Orchestrator
 created: 2026-09-27
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, orchestration, tmux, verification, claude-code]
 readability: 3
@@ -24,17 +24,15 @@ The README includes a comparison table against SDK and headless approaches, a se
 
 ## Status
 
-Quiet and tiny: about 1 star and 1 fork as of 2026-09-27, created 2026-06-05, with the last commit on 2026-06-30 and a latest release of v0.2.0 (2026-06-06).
+**Dormant.**
+Last commit 2026-06-30 (GitHub API).
+Latest release v0.2.0, published 2026-06-06.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=daman8271/the-perfect-orchestrator&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=daman8271/the-perfect-orchestrator&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=daman8271/the-perfect-orchestrator&type=date&legend=top-left" />
 </picture>
-
-It is a single-author project with no community footprint on Hacker News or Reddit during this run; the README notes the recorded fleet run and a website that it says were themselves built and QA'd by the tool's own fleet.
-The Awesome Multi-Agent Orchestrators directory removed it on 2026-10-05 (PR 64, among seven low-star players), which a 1-star repository will not feel, but which records the curator's verdict.
-**A one-star repository with a three-month-old last commit is best read as a well-documented pattern to copy, not a dependency to adopt.**
 
 ## Strengths
 
@@ -81,6 +79,7 @@ Not for anyone who needs a maintained tool, multiple harnesses, worktree isolati
 - 2026-12-12 - Re-verified in rotation: every cited URL re-fetched live; no push since 2026-06-30, v0.2.0 (2026-06-06) still the last release, and the site still answering, no factual drift.
 - 2026-12-22 - Re-verified in rotation: every cited URL re-fetched live; still dormant since the 2026-06-30 push with v0.2.0 (2026-06-06) the last release, no factual drift.
 - 2026-12-29 - Re-verified in rotation: every cited URL re-fetched live; still dormant since the 2026-06-30 push with v0.2.0 (2026-06-06) the last release, no factual drift.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -92,8 +91,7 @@ Not for anyone who needs a maintained tool, multiple harnesses, worktree isolati
 
 ## References
 
-- https://github.com/daman8271/the-perfect-orchestrator - repository, protocol, security model, roadmap, license, and stars
+- https://github.com/daman8271/the-perfect-orchestrator - repository, protocol, security model, roadmap, and license
 - https://raw.githubusercontent.com/daman8271/the-perfect-orchestrator/HEAD/README.md - the lead-and-worker design, the adversarial verification rule, and the FAQ
 - https://the-perfect-orchestrator.vercel.app - the site the README says its own fleet built and QA'd
 - https://github.com/daman8271/the-perfect-orchestrator/tree/main/docs/realrun-2026-06-06 - the recorded fleet run referenced as evidence
-- https://openorchestrators.org/ - the curated directory (the the-perfect-orchestrator entry was removed 2026-10-05, the removal recorded above; re-fetched 2026-11-16, the page live with the entry gone)

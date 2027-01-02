@@ -1,7 +1,7 @@
 ---
 title: Symphony
 created: 2026-10-10
-updated: 2026-12-27
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, multi-agent, elixir, openai]
 readability: 3
@@ -23,18 +23,15 @@ It is made by OpenAI, works best in codebases that have adopted its harness-engi
 
 ## Status
 
-Quiet preview: 27,630 stars as of 2026-10-11 on a repository created 2026-02-26 (GitHub API), with both the default branch and the release line last touched 2026-09-15, a quiet stretch still unbroken as of 2026-11-04.
-The GitHub release line holds four tags: v0.0.1 (2026-07-18), v0.0.2 (2026-07-24), v0.0.3 and a nightly (both 2026-09-15), and nothing since.
-The Elixir reference implementation carries its own warning that it is prototype software for evaluation only.
+**Dormant.**
+Last push 2026-09-15 (GitHub API), with zero open issues as of 2026-11-29.
+Latest release v0.0.3, published 2026-09-15.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=openai/symphony&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=openai/symphony&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=openai/symphony&type=date&legend=top-left" />
 </picture>
-
-**The independent footprint is thin for 27.6k stars: the biggest Hacker News thread about it is 25 points with three comments (2026-03-04), and the sharpest comment there calls the spec "inscrutable agent slop" that lists database fields without describing its own state machine.**
-The spec has nonetheless spawned third-party implementations, including a one-file sandboxed example, a Codex-and-Linear bootstrap, and a Go port called Contrabass, which is evidence the contract, not the code, is what spread.
 
 ## Strengths
 
@@ -78,6 +75,7 @@ My disagreeable claim: **the 27.6k stars measure OpenAI's brand on a preview, be
 - 2026-12-12 - Re-verified in rotation: every cited URL re-fetched live (the repo and releases APIs behind the shared unauthenticated limit re-read through gh api); no push since 2026-09-15 and v0.0.3 still the last release, no factual drift.
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the repo and releases APIs behind the shared unauthenticated limit re-read through gh api); no push since 2026-09-15 and v0.0.3 still the last release, no factual drift.
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v0.0.3 still the only release, quiet since 2026-09-15.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -90,7 +88,7 @@ My disagreeable claim: **the 27.6k stars measure OpenAI's brand on a preview, be
 ## References
 
 - https://github.com/openai/symphony - repository, README positioning, preview warning, and license
-- https://api.github.com/repos/openai/symphony - stars, created and pushed dates, and license, as of 2026-10-10
+- https://api.github.com/repos/openai/symphony - created and pushed dates, and license, as of 2026-10-10
 - https://api.github.com/repos/openai/symphony/releases - the release line: v0.0.2 (2026-07-24), v0.0.3 and nightly (2026-09-15)
 - https://raw.githubusercontent.com/openai/symphony/main/SPEC.md - Draft v1 spec: problem statement, goals, non-goals, and implementation-defined policy
 - https://raw.githubusercontent.com/openai/symphony/main/elixir/README.md - the reference implementation: Codex App Server mode, five tracker adapters, host-side auth, blocked-state behavior

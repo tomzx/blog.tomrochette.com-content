@@ -1,7 +1,7 @@
 ---
 title: AutoGen
 created: 2026-09-27
-updated: 2026-12-26
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, multi-agent, python, microsoft]
 readability: 3
@@ -24,9 +24,10 @@ Its research lineage is real: the framework came out of Microsoft Research and P
 
 ## Status
 
-Archived, by its own declaration: on 2026-10-16 the README moved from the orange maintenance-mode badge to a red status-archived badge and a caution box stating "Project archived and no longer maintained", that "Microsoft is not providing bug fixes, security fixes, new features, or support", and that the repository remains available for historical and reference purposes only (the repo is not GitHub-formally archived, so issues and pulls stay open; GitHub's archived flag reads true as of 2026-12-26, the platform flag catching up with the declaration while the issues and pulls remain open).
-New users are pointed to Microsoft Agent Framework (MAF), the enterprise successor that merged the AutoGen and Semantic Kernel lines; MAF showed 14,066 stars as of 2026-10-12, MIT, with a push on 2026-11-14, and on 2026-11-21 the microsoft/agent-framework repository started returning 404 with no redirect, on the API and the web alike, while the satellite repositories remain live (the Go port pushed 2026-11-20, still naming the vanished path as upstream) and the Learn documentation serves 200, so the successor's canonical home is unresolvable as of this run (GitHub API, as of 2026-11-21).
-The archive caution now also advises against production use outright, citing unaddressed vulnerabilities in archived projects.
+**Dead.**
+Not active: the README declared the project archived on 2026-10-16 and the repository was last pushed 2026-11-12.
+Issues and pulls remain open, with GitHub's archived flag reading true as of 2026-12-26.
+Latest release python-v0.7.5, published 2025-09-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/autogen&type=date&theme=dark&legend=top-left" />
@@ -34,13 +35,6 @@ The archive caution now also advises against production use outright, citing una
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=microsoft/autogen&type=date&legend=top-left" />
 </picture>
 
-AutoGen's own repo was last pushed 2026-11-12, a docs commit building the stable documentation from the caution docs branch, after the 2026-10-28 commit that added the archive caution to the documentation landing page and the 2026-10-16 commit that re-labeled the project archived, and its latest release is python-v0.7.5 from 2025-09-30, so the code is stable and now formally abandoned.
-The 2026-11-12 push confirms the archive statement stands: the README still carries the red status-archived badge and the caution box as of 2026-11-13.
-Microsoft ships a migration guide on Learn, and the README also still carries the v0.2-to-v0.4 migration path, a reminder that this project already survived one breaking rewrite.
-The successor is production-ready per the README, which calls MAF 1.0 stable with long-term support and A2A plus MCP interoperability.
-
-Re-fetched 2026-12-12, the repository returned: microsoft/agent-framework answers again, MIT, 300 stars as of 2026-12-12 (a reset count against the 14.1k it showed before going dark), python-1.29.0 (2026-12-18) after python-1.28.0 (2026-12-15) on the python train and dotnet-1.29.0 (2026-12-08) on the dotnet train, with a push on 2026-12-20, so the successor's canonical home resolves again (GitHub API, re-read 2026-12-20).
-Re-read 2026-12-26, the train heads stand at python-1.29.0 (2026-12-18) and dotnet-1.29.0 (2026-12-08) with the repository pushed 2026-12-24 (GitHub API).
 ## Strengths
 
 - **Conversation as the coordination primitive was the right abstraction for research**, and it made multi-agent experimentation accessible to thousands of teams that could not write their own message loop.
@@ -86,6 +80,8 @@ My disagreeable claim: conversation-first multi-agent programming, the pattern A
 - 2026-12-12 - Rotation re-verified, every cited URL re-fetched live (the repo APIs behind the shared unauthenticated limit re-read through gh api); the 2026-11-21 reopen trigger met, microsoft/agent-framework back with 300 stars (a reset count), MIT, and 2026-12-08 releases on both trains, the archived-and-dead record on AutoGen itself unchanged.
 - 2026-12-20 - Rotation re-verified, every cited URL re-fetched live; microsoft/agent-framework's python train advanced to python-1.29.0 (2026-12-18) past python-1.28.0 (2026-12-15) with the dotnet train still at dotnet-1.29.0 (2026-12-08), the archived-and-dead record on AutoGen itself unchanged.
 - 2026-12-26 - Rotation re-verified: every cited URL re-fetched live; GitHub's archived flag reads true as of 2026-12-26 (repo API), the platform flag catching up with the project's own archive declaration while issues and pulls stay open, and the successor repository re-read at pushed 2026-12-24 with both release trains unchanged.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [MetaGPT](../metagpt/index.md) - the other museum-piece multi-agent framework from the same wave
@@ -95,13 +91,13 @@ My disagreeable claim: conversation-first multi-agent programming, the pattern A
 
 ## References
 
-- https://api.github.com/repos/microsoft/autogen - GitHub API (200): 61,179 stars, pushed 2026-04-15, created 2023-08-18, license detection CC-BY-4.0 (as of 2026-09-27)
-- https://raw.githubusercontent.com/microsoft/autogen/main/README.md - archived badge and caution box, successor pointer, install and migration text (200, re-fetched 2026-10-18) (critical source)
+- https://api.github.com/repos/microsoft/autogen - GitHub API: created 2023-08-18, license detection CC-BY-4.0
+- https://raw.githubusercontent.com/microsoft/autogen/main/README.md - archived badge and caution box, successor pointer, install and migration text (critical source)
 - https://github.com/microsoft/autogen/releases - releases (200): python-v0.7.5 latest, published 2025-09-30
 - https://microsoft.github.io/autogen/stable/ - official documentation, live (200)
 - https://pypi.org/pypi/autogen-agentchat/json - PyPI metadata (200): autogen-agentchat 0.7.5, MIT, Python 3.10+
 - https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/ - Microsoft's AutoGen to MAF migration guide (200)
-- https://api.github.com/repos/microsoft/agent-framework - successor repo (200): 13,816 stars, MIT, pushed 2026-09-25 (as of 2026-09-27); 404 with no redirect on the API and the web on re-fetch 2026-11-21 (critical signal) <!-- preflight-allow: https://api.github.com/repos/microsoft/agent-framework -->
+- https://api.github.com/repos/microsoft/agent-framework - successor repository, MIT (GitHub API) <!-- preflight-allow: https://api.github.com/repos/microsoft/agent-framework -->
 - https://hn.algolia.com/api/v1/items/37926741 - launch thread (200): 163 points, 54 comments, 2023-10-18
 - https://hn.algolia.com/api/v1/items/38398775 - plagiarism-accusation thread (200): 8 points, 2023-11-23 (critical source)
 - https://hn.algolia.com/api/v1/items/46377537 - Microsoft Agent Framework thread (200): 58 points, 27 comments, 2025-12-24

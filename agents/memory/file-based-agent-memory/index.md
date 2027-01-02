@@ -1,7 +1,7 @@
 ---
 title: File-based agent memory
 created: 2026-08-24
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, context-engineering]
 readability: 3
@@ -25,9 +25,8 @@ Products are forming around the convention, notably [memU](../memu/index.md) (14
 
 ## Status
 
-**The de facto standard.**
-AGENTS.md reports 60k open-source projects carrying the file as of 2026-10-16, and every major harness ships a variant with the same converged features: generator commands (`/init`), nested files, and path scoping.
-The failure mode is known and documented too: bloat kills adherence.
+**Active.**
+The convention keeps gaining harness support, with Claude Code reading AGENTS.md directly since v2.1.277 (2026-11-15) and the AGENTS.md site reporting 60k open-source projects carrying the file as of 2026-10-16.
 
 ## Strengths
 
@@ -80,6 +79,8 @@ Reach for a memory service only for cross-user or cross-app memory; my disagreea
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched live (the memory docs and best-practices pages, both Hacker News threads, the Jules changelog, and the liao.gg essay answering 200 again), no facts changed; no subject repository.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (the memory docs and best-practices pages, the AGENTS.md site, the Cursor rules docs, both Hacker News threads, the Jules changelog, the Karpathy gist, and the liao.gg essay), no facts changed; no subject repository.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the AGENTS.md site, the Karpathy gist, the liao.gg essay, the Claude Code best-practices page, and the HN items), no facts changed.
+
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

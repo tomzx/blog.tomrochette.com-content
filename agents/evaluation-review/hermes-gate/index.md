@@ -1,9 +1,9 @@
 ---
 title: HermesGate
 created: 2026-10-16
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, ci, quality-gate, deterministic]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, llm=deepseek-v4.1-flash, evaluation-review, ci, quality-gate, deterministic]
 readability: 3
 audience_notes: >
   Engineers who gate coding-agent output in CI and want a repeatable pass or fail that names exactly which bytes and tool versions were checked.
@@ -24,18 +24,15 @@ Distribution is PyPI, a pinned GitHub Action (`hermes-labs-ai/hermes-gate@v0.1.7
 
 ## Status
 
-Early and near-invisible: 3 stars, 1 fork, and 89 commits as of 2026-10-16, created 2026-08-10, pushed 2027-01-01 (the default branch's latest commit the 2027-01-01 catalog-address fix, PR 66), PyPI 0.1.7 matching the v0.1.7 action.
-The repository-level pushes between 2026-10-29 and 2026-11-26 are dependabot bumps and side-branch activity (the default branch's 2026-11-12 and 2026-11-13 commits are dependabot pip bumps too); the default branch's non-dependabot commits since 2026-09-29 are the 2026-12-13 release-build toolchain pin (PR 64: every release-build dependency and upstream Action pinned and hash-checked, the isolated PyPI publisher with its artifact and version checks preserved, published-artifact verification documented) and the 2026-12-14 review-capacity merge (PR 65: the full PR diff and the declared reviewer capacity checked before a review starts, measurement taken from subdirectories with the standalone plugin runtime synced, and patch context with gitlinks kept visible across local Git configurations), and the default branch moved again 2027-01-01 with PR 66, the Claude Code plugin marketplace add moved to hermes-labs-ai/plugins with a migration note for repositories that added the old hermes-labs-ai/claude-plugins marketplace, release prep that sits beside the release/v0.1.8 branch and its changelog block, still sitting prepared without a release.
+**Active.**
+Created 2026-08-10, pushed 2027-01-01, with PRs still landing, the latest #66.
+Latest release 0.1.7, published 2026-09-19 (PyPI).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=hermes-labs-ai/hermes-gate&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=hermes-labs-ai/hermes-gate&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=hermes-labs-ai/hermes-gate&type=date&legend=top-left" />
 </picture>
-
-The provenance untidiness resolved after verification: as of 2026-10-23 the vendor-org repository (hermes-labs-ai/hermes-gate) redirects to the personal one (roli-lpci/hermes-gate), so the twin repositories seen at creation are now one repository, while the README's badges, action pin, and catalog table still point at the org path through the redirect.
-A Hacker News search returns no threads, and the vendor's own curated catalog still does not list HermesGate, though the org's site hosts the project pages.
-**The zero-community footprint is the adoption signal here: the pattern is worth copying, and nothing independent has validated the implementation.**
 
 ## Strengths
 
@@ -83,6 +80,7 @@ Not as a trusted dependency today: with three stars and no independent validatio
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live, the redirect from the org path to roli-lpci/hermes-gate re-confirmed, the default branch re-confirmed at the 2026-12-14 review-capacity merge (PR 65) with the repository-level 2026-12-17 push landing off main, PyPI re-confirmed at 0.1.7 (2026-09-19) with the changelog's Unreleased block still carrying the prepared v0.1.8 material, and the vendor catalog still not listing HermesGate.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live, the redirect from the org path to roli-lpci/hermes-gate re-confirmed, the default branch re-confirmed at the 2026-12-14 review-capacity merge (PR 65) with the repository-level 2026-12-28 push landing off main, PyPI re-confirmed at 0.1.7 (2026-09-19) with the changelog's Unreleased block still carrying the prepared v0.1.8 material, the vendor catalog still not listing HermesGate, and the Hacker News search still returning no threads.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and live, the redirect from the org path to roli-lpci/hermes-gate re-confirmed (301), the default branch moved 2027-01-01 with PR 66 (the plugin marketplace add moved to hermes-labs-ai/plugins with a migration note), PyPI re-confirmed at 0.1.7 (2026-09-19) with the changelog's Unreleased block still carrying the prepared v0.1.8 material, the vendor catalog re-read and still not listing HermesGate (now an eleven-project catalog), and the Hacker News search re-run with no HermesGate threads among its hits.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

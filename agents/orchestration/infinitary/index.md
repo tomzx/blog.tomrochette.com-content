@@ -1,7 +1,7 @@
 ---
 title: Infinitary
 created: 2026-12-31
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, agent-teams, desktop, open-source]
 readability: 3
@@ -23,10 +23,9 @@ Beyond the crew loop, the README names intelligent model routing across your pro
 
 ## Status
 
-Active and young: created 2026-11-19 and pushed 2026-12-31, with 2,177 stars and 508 forks as of 2026-12-31 (GitHub API), six weeks after creation.
-The release line is pre-1.0 and alpha-heavy: stable v0.8.24 published 2026-12-31 and v0.8.23 on 2026-12-28, with an alpha train running between and under them, thirty-one alpha builds (alpha.276 through alpha.306) published in the five days to 2026-12-30, and the docs keep an alpha page covering source-build updates.
-The community footprint is thin: Hacker News carries one project story, a 1-point submission of 2026-11-30, and the Discord and X channels are vendor-run; the homepage's social proof is user testimonials, and I found no independent hands-on test or benchmark.
-An installed build sends anonymous usage events with a random install ID and a daily first update check, both disclosed at first launch and switchable off in Settings; a source build sends nothing.
+**Active.**
+Pushed 2026-12-31 (GitHub API, as of 2026-12-31).
+Latest release v0.8.24, published 2026-12-31.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=infinitary-labs/infinitary-apps&type=date&theme=dark&legend=top-left" />
@@ -67,6 +66,7 @@ Not for teams that need an independently tested tool, Windows-primary users need
 ## Changes
 
 - 2026-12-31 - Created.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -79,8 +79,8 @@ Not for teams that need an independently tested tool, Windows-primary users need
 ## References
 
 - https://github.com/infinitary-labs/infinitary-apps - repository, metadata, MIT and NOTICE licensing, README facts (first mate, crewmates, working copies, providers, privacy section).
-- https://github.com/infinitary-labs/infinitary-apps/releases - the release line (v0.8.24 of 2026-12-31) and the alpha train cadence.
-- https://getinfinitary.com/ - product positioning, testimonials, downloads, and the free-and-open-source statement.
+- https://github.com/infinitary-labs/infinitary-apps/releases - the release line (v0.8.24 of 2026-12-31)
+- https://getinfinitary.com/ - product positioning, testimonials, and the free-and-open-source statement.
 - https://docs.getinfinitary.com/ - documentation structure: first mate, tasks and crewmates, cards, knowledge, runbooks, and the firstmate migration page.
 - https://news.ycombinator.com/item?id=50708421 - the only project story on Hacker News (1 point, 2026-11-30), the thin-footprint signal.
 - https://discord.gg/Wsy2NpnZDu - the vendor-run Discord community channel cited by the README.

@@ -1,7 +1,7 @@
 ---
 title: Agent Orchestrator
 created: 2026-10-06
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, kanban, worktrees, multi-harness, desktop]
 readability: 3
@@ -22,30 +22,16 @@ The product is branded Orchestrator.inc, the name its docs site docs.orchestrato
 
 ## Status
 
-Active and shipping daily: 13,193 stars as of 2026-10-15 (1,788 forks, 821 open issues and pull requests, and 30 contributors as of 2026-10-11), created 2026-02-13 (GitHub API, as of 2026-10-15).
-As of 2026-12-13 v0.16.0 (2026-12-12, the minor cut aggregating 310 added, 89 changed, and 456 fixed pull requests, the full notes in the RELEASE_NOTES.md asset) is the latest release, per the GitHub releases feed.
-As of 2026-12-18 v0.16.1 (2026-12-17, the first stable cut on the v0.16 line, its body carrying no linked pull requests) is the latest release, the nightly train running on to the v0.16.2-nightly builds (2026-12-18) and the default branch pushed 2026-12-18, per the GitHub releases feed.
-As of 2026-12-20 v0.16.2 (2026-12-19) is the latest stable release past v0.16.1, the nightly train riding to v0.16.3-nightly.202612201101 (2026-12-20), with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
-Stable releases ride the nightly train, v0.15.6 (2026-11-24, remote-host artifacts listed and published from the desktop, review runs as an explicit state machine with a run supervisor, large attachments streamed to the daemon, and a Turkish locale) the latest stable after v0.15.5 (2026-11-23, a stable backport grouping desktop and mobile Sentry errors by code or normalized message) after v0.15.4 (2026-11-22, a stable hotfix preserving Sentry error messages and splitting issue groups) after v0.15.3 (2026-11-16, PR details, actions, comments, and activity in the session inspector, plus a title bar on every pane to drag and unsplit) after v0.15.2 (2026-11-15, a stable hotfix rotating the desktop and daemon DSNs) after v0.15.1 (2026-11-14) after v0.15.0 (2026-11-13) and v0.14.10 (2026-11-06), v0.14.9 (2026-11-04), v0.14.8 (2026-10-30), and v0.14.7 (2026-10-28), v0.14.6 (2026-10-24), v0.14.5 (2026-10-22), and v0.14.3 (2026-10-19, a full-screen editable artifact viewer and copyable workspace paths with open-in-terminal shortcuts), with a push on 2026-11-27 (GitHub API, as of 2026-11-25).
-As of 2026-11-29 the latest stable is v0.15.8 (2026-11-29, the stable cherry-pick of the RC-builds-report-telemetry-as-stable fix plus the 2026-11-28 stable hotfix carrying 71 fixes) after v0.15.7 (2026-11-28, event Date timestamps kept through the PostHog sanitizer), per the GitHub releases feed, with a push on 2026-11-29 (GitHub API).
-As of 2026-12-03 v0.15.9 (2026-12-02, the stable hotfix carrying 44 fixes from main on v0.15.8, after v0.15.9-rc.1 the same day) is the latest stable, with the nightly train running on to v0.15.10-nightly.202612022056 (2026-12-02), per the GitHub releases feed.
-As of 2026-12-09 v0.15.10 (2026-12-06, the stable picks for telemetry, mobile, cloud, CLI, and onboarding carrying 57 pull requests) is the latest stable, published three days after the note's 2026-12-03 verification and carried only by the pushed signal in the work list, with the nightly train running on to the v0.15.11-nightly builds (2026-12-07 through 2026-12-09), per the GitHub releases API.
-
-As of 2026-12-22 v0.16.2 (2026-12-19) is still the latest stable, the nightly train riding to v0.16.3-nightly.202612212145 (2026-12-21), per the GitHub releases feed.
-As of 2026-12-31 the stable head reads v0.16.3 (2026-12-28) past v0.16.2 (2026-12-19) recorded here, with the nightly train riding and the repository pushed 2026-12-31 (repo-level) (GitHub API and releases feed).
+**Active.**
+Pushed 2026-12-31 (GitHub API, as of 2026-12-31).
+821 open issues and pull requests as of 2026-10-11, and pull requests still landing, the v0.16.0 cut alone aggregating 456 fixed ones (2026-12-12).
+Latest release v0.16.3, published 2026-12-28.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=OrchestratorInc/agent-orchestrator&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=OrchestratorInc/agent-orchestrator&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=OrchestratorInc/agent-orchestrator&type=date&legend=top-left" />
 </picture>
-
-The stable line has moved to v0.15.x, with v0.15.6 (2026-11-24) the newest stable promoted from the nightly train, which publishes most days (GitHub releases API).
-**The identity record is the caution: the repository has lived under four organizations in eight months (ComposioHQ, AgentWrapper, Untrivial-ai, and now OrchestratorInc), each old URL a 301 today, which is the same rename churn this section flagged on Ruflo but repeated.**
-The community footprint is thin for the star count: the Show HN launch drew only 15 points on 2026-03-29 (a text post with no external link, HN Algolia), so the 12.8k stars spread through GitHub, X, and Discord rather than press, and the only third-party coverage I found is a competitor's roundup (Tembo, June 2026) and one technical review (Starlog, July 2026, at 8.6k stars).
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
-As of 2026-12-28 the repository reads pushed 2026-12-28 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -106,6 +92,7 @@ Not for anyone who needs a stable identity to standardize on (four renames and c
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-28 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the push refreshed to 2026-12-28 (repo-level) with v0.16.2 (2026-12-19) still the latest release.
 - 2026-12-31 - Recorded the stable head moving to v0.16.3 (2026-12-28) past v0.16.2 (GitHub releases feed).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -116,13 +103,12 @@ Not for anyone who needs a stable identity to standardize on (four renames and c
 
 ## References
 
-- https://github.com/OrchestratorInc/agent-orchestrator - repository, description, harness count, license, and stars (GitHub API, as of 2026-10-06)
+- https://github.com/OrchestratorInc/agent-orchestrator - repository, description, harness count, and license (GitHub API, as of 2026-10-06)
 - https://docs.orchestrator.inc/ - documentation index, daemon install model, and platform list
 - https://docs.orchestrator.inc/guides/cloud - cloud sessions behind account access
 - https://starlog.is/articles/ai-agents/untrivial-ai-agent-orchestrator - the July 2026 technical review grounding the architecture cells (SQLite CDC, Electron, worktree per agent)
 - https://www.tembo.io/blog/ai-agent-orchestration-tools - the June 2026 roundup tracking it as Composio's coding-native open-source orchestrator
 - https://news.ycombinator.com/item?id=47562440 - the 15-point Show HN launch (2026-03-29) grounding the community-footprint claim
 - https://github.com/ComposioHQ/agent-orchestrator - the 301 redirect that grounds the rename chain
-- https://api.github.com/repos/OrchestratorInc/agent-orchestrator/releases?per_page=6 - the release feed, v0.15.5 (2026-11-23) back to the v0.15.4-nightly prerelease of 2026-11-22, as of 2026-11-24; re-fetched 2026-11-25 through v0.15.6 (2026-11-24) and 2026-12-09 through v0.15.10 (2026-12-06) and the v0.15.11 nightlies
-- https://api.github.com/repos/OrchestratorInc/agent-orchestrator/releases/tags/v0.15.6 - the v0.15.6 release notes (2026-11-24): remote-host artifacts, the review-run state machine, streamed attachments (fetched 2026-11-25)
+- https://api.github.com/repos/OrchestratorInc/agent-orchestrator/releases?per_page=6 - the release feed grounding the latest-release claim (v0.16.3, 2026-12-28)
 - https://raw.githubusercontent.com/andyrewlee/awesome-agent-orchestrators/main/README.md - the curated listing's entry reads Claude Code, Codex, and 30-plus harnesses (2026-12-09 re-check), below the repository description's 35-plus count.

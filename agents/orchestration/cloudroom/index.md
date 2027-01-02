@@ -1,9 +1,9 @@
 ---
 title: Cloudroom
 created: 2026-11-24
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, cloud-agents, desktop-app, rust, apache-2.0]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, cloud-agents, desktop-app, rust, apache-2.0]
 readability: 3
 audience_notes: >
   Engineers who already pay for Claude Code, Codex, or another coding-agent subscription and want
@@ -28,42 +28,15 @@ Model calls go from the harness straight to your own provider, so Cloudroom does
 
 ## Status
 
-Active on a near-daily release train: gui-v167 and core-v0.1.124 both published 2026-11-25 (subagents nesting six levels deep), after gui-v166 and core-v0.1.123 on 2026-11-24 (side chats picking their own agent and model, and the Cloudroom Agent plugin keeping a plan-limited Claude Code or Codex thread going on open source models), gui-v165 and core-v0.1.122 also on 2026-11-24 (cloud agents reach Windows PCs), after v164 on 2026-11-23, v163 on 2026-11-22, v161 and v162 on 2026-11-21, v159 and v160 on 2026-11-19, and v158 on 2026-11-18, with the default branch pushed 2026-11-25 (GitHub API, as of 2026-11-25).
-As of 2026-12-15 the gui line stands at gui-v203 (2026-12-15) and the core line at core-v0.1.160 (2026-12-15), per the GitHub releases feed.
-As of 2026-12-17 the gui line stands at gui-v206 (2026-12-17) past gui-v204 and gui-v205 (both 2026-12-15), and the core line at core-v0.1.163 (2026-12-17) past core-v0.1.162 (2026-12-15), per the GitHub releases feed.
-  As of 2026-12-14 the gui line stands at gui-v202 (2026-12-13), per the GitHub releases feed.
-As of 2026-12-13 the gui line stands at gui-v201 (2026-12-13, interrupted voice recordings retryable and long clips granted more patience), per the GitHub releases feed.
-Since then the train has run through gui-v179 (2026-12-01, Teleport working inside monorepos) after gui-v177 and gui-v178 (both 2026-11-30, a parent agent hearing once when a subagent goes silent, and Codex running again on Linux), with core-v0.1.134 through core-v0.1.136 (2026-11-30 to 2026-12-01), past gui-v176 and core-v0.1.133 (both 2026-11-29), past gui-v168 (2026-11-25, Cloudroom Connect listing every phone and computer connected), gui-v169 and gui-v170 (both 2026-11-26, Full Access no longer stopping Claude Code for shell-command questions, and cloud threads using the Mac's Computer Use), and gui-v171 (2026-11-27, the Director plugin that wakes on a timer and reads stopped threads) shipped beside core-v0.1.126 and core-v0.1.127 (both 2026-11-26) and core-v0.1.128 (2026-11-27, `room-cli provider models` listing Antigravity models), per the GitHub releases feed as of 2026-12-01.
-The repository was created 2026-09-17 and stands at 1,841 stars with 318 forks and 82 open issues as of 2026-11-24.
-It is a solo project with help: the owner accounts for 234 of the top contributors' commits against 3 for the next (GitHub API, as of 2026-12-05).
-The site says Cloudroom is built by David Ondrej and a small team who previously built DeepAPI and the open-source Immortal Agents project, and that he runs a YouTube channel about AI with over 400,000 subscribers, so the launch audience is the founder's own.
-The repository was first published as `davidondrej/cloudroom-core`, the path the launch comment linked, and that path now resolves to `davidondrej/cloudroom`.
-**The independent record is one 2-point Hacker News story with a single comment (the submitter's own launch video link, 2026-10-17) and one third-party review that stress-tests the founder's claims and found no outside test of them.**
-The home page's own headline metric, that the typical user makes 84 percent more GitHub contributions in their four weeks with Cloudroom, is the vendor's measurement.
-
-As of 2026-12-12 Cloudroom's release line stands at gui-v200 (2026-12-11, GPT 6.3 Astra working in Cloud threads on Apple Silicon Macs, Linux x64, and Windows x64), per the GitHub releases feed.
-As of 2026-12-11 the release line stands at gui-v198 (2026-12-10, cloud threads reconnecting right away and skills from the person's claude.ai syncing in), past gui-v195, per the GitHub releases feed.
-As of 2026-12-19 the gui line stands at gui-v210 (2026-12-19) past gui-v207 through gui-v209 (2026-12-17 to 2026-12-18), and the core line at core-v0.1.167 (2026-12-19) past core-v0.1.164 through core-v0.1.166, per the GitHub releases feed.
-As of 2026-12-20 the gui line stands at gui-v213 (2026-12-20) past gui-v211 and gui-v212 (both 2026-12-19), the core line at core-v0.1.170 (2026-12-20) past core-v0.1.169 (2026-12-19), with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
-As of 2026-12-22 the gui line stands at gui-v216 (2026-12-21) and core at core-v0.1.173 (2026-12-21), per the GitHub releases feed.
-As of 2026-12-23 the gui line stands at gui-v217 (2026-12-22) and the core line at core-v0.1.174 (2026-12-22), per the GitHub releases feed.
-
-As of 2026-12-29 the gui line stands at gui-v226 (2026-12-28) and the core line at core-v0.1.183 (2026-12-28), the two trains having run past the gui-v217 and core-v0.1.174 pair recorded here through gui-v225 and core-v0.1.182 (both 2026-12-27), per the GitHub releases feed.
-As of 2026-12-31 the gui head reads gui-v229 (2026-12-30) past gui-v226 (2026-12-28) recorded here and the core line stands at core-v0.1.186 (2026-12-30) (GitHub releases feed).
+**Active.**
+Pushed 2026-12-25 (repo-level, GitHub API), with 82 open issues as of 2026-11-24.
+Latest release gui-v229 (2026-12-30) on the gui line, core at core-v0.1.186 (2026-12-30).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=davidondrej/cloudroom&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=davidondrej/cloudroom&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=davidondrej/cloudroom&type=date&legend=top-left" />
 </picture>
-
-As of 2026-12-03 the gui train has run on to gui-v180 (2026-12-01, one Cloud setup per team or repo), gui-v181, gui-v182, and gui-v183 (all 2026-12-02: slash commands opening controls, long chats opening without freezing, and Cloud threads waking up quicker), with core-v0.1.137 (2026-12-01, Hermes running more reliably in Cloud) through core-v0.1.140 (2026-12-02) beside them, per the GitHub releases feed.
-As of 2026-12-05 the gui train has run on to gui-v184 (2026-12-03) and gui-v185, gui-v186, and gui-v187 (all 2026-12-04, Antigravity error cards explaining Google outages and paused accounts, then a sign-in button in the chat when a Cloud Claude Code login stops mid-thread, with Hermes offering sign-in or a pasted API key in the chat), with core-v0.1.141 and core-v0.1.142 (both 2026-12-03) through core-v0.1.144 (2026-12-04) beside them, per the GitHub releases feed.
-As of 2026-12-07 the latest release is gui-v192 (2026-12-06, turning on the Director starts a short tour and it can offer to take over the thread), with core at core-v0.1.149 (2026-12-06).
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with gui-v221 (2026-12-25) the gui head with core at core-v0.1.178 (2026-12-25), both past the gui-v192 and core-v0.1.149 the Status carried (GitHub API).
-As of 2026-12-26 the gui head reads gui-v222 (2026-12-25) with core still at core-v0.1.178 (GitHub API).
-As of 2026-12-27 the gui head reads gui-v224 (2026-12-26) past gui-v223 and the core line stands at core-v0.1.181 (2026-12-26) (GitHub releases feed).
-As of 2026-12-28 the gui head reads gui-v225 (2026-12-27) past gui-v224 (2026-12-26) and the core line stands at core-v0.1.182 (2026-12-27) (GitHub releases feed).
 
 ## Strengths
 
@@ -143,6 +116,7 @@ Not for teams that need approval prompts on cloud agents, several users on one s
 - 2026-12-28 - Volatile refresh: recorded gui-v225 (2026-12-27) as the gui head with core at core-v0.1.182 (GitHub releases feed).
 - 2026-12-29 - Volatile refresh: recorded the gui and core trains moving to gui-v226 and core-v0.1.183 (both 2026-12-28).
 - 2026-12-31 - Recorded the gui head at gui-v229 and the core line at core-v0.1.186 (both 2026-12-30) (GitHub releases feed).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -155,21 +129,20 @@ Not for teams that need approval prompts on cloud agents, several users on one s
 
 ## References
 
-- https://api.github.com/repos/davidondrej/cloudroom - repository metadata: created 2026-09-17, pushed 2026-11-24, 1,841 stars, 318 forks, 82 open issues, Apache-2.0, as of 2026-11-24.
+- https://api.github.com/repos/davidondrej/cloudroom - repository metadata: created 2026-09-17, 82 open issues (as of 2026-11-24), Apache-2.0; pushed 2026-12-25 (repo-level).
 - https://raw.githubusercontent.com/davidondrej/cloudroom/main/README.md - the harness-plus-core split, the 7-harnesses-over-4-protocols count, Teleport, the three desktop platforms, self-hosting, and the security section.
 - https://raw.githubusercontent.com/davidondrej/cloudroom/main/core/docs/setup.md - the self-host guide: one trusted user per fresh Ubuntu 24.04 VM, agents without approval prompts, a loopback HTTP API behind Tailscale or an HTTPS proxy.
 - https://raw.githubusercontent.com/davidondrej/cloudroom/main/core/docs/harnesses.md - the harness adapters: Codex and Pi on native protocols, Claude Code over stream JSON, the shared ACP adapter, and the Agent Zero bridge.
 - https://raw.githubusercontent.com/davidondrej/cloudroom/main/LICENSE - the Apache-2.0 license; the NOTICE file carries bb's MIT notice.
-- https://api.github.com/repos/davidondrej/cloudroom/releases?per_page=10 - the two-line release train, gui-v167 and core-v0.1.124 (2026-11-25) back to gui-v164 and core-v0.1.121 (2026-11-23); re-fetched 2026-11-25.
+- https://api.github.com/repos/davidondrej/cloudroom/releases?per_page=10 - the two-line release train; gui-v229 (2026-12-30) the gui head with core at core-v0.1.186.
 - https://api.github.com/repos/davidondrej/cloudroom/contributors?per_page=10 - the solo-author split (davidondrej 210 commits against 3 for the next contributor).
-- https://api.github.com/repos/davidondrej/cloudroom-core - the earlier repository path, which resolves to davidondrej/cloudroom.
-- https://www.cloudroom.dev/ - the home page: the vendor-measured 84 percent contribution claim, the live agent counters, and the comparison table against Conductor, OpenHands, Warp, Codex, and Claude Code dated 2026-10-26.
+- https://www.cloudroom.dev/ - the home page: the comparison table against Conductor, OpenHands, Warp, Codex, and Claude Code dated 2026-10-26.
 - https://www.cloudroom.dev/pricing - the Free, Pro, Super, and Ultra plans with Cloud Credits and the yearly terms, as of 2026-12-09 (re-read unchanged since 2026-12-03).
 - https://www.cloudroom.dev/security - the limits page: agents without approval prompts, full admin inside the sandbox, Mac access, Command Guard's scope, and the domains the project owns.
 - https://www.cloudroom.dev/docs/teleport - what Teleport moves (five harnesses, parent threads), what stays behind, and the both-sides-changed rule.
 - https://www.cloudroom.dev/docs/harnesses - the twelve cloud-capable harnesses, the local-only Cursor and Grok, and the Teleport subset.
 - https://www.cloudroom.dev/docs/faq - the credit pricing restated, self-hosting without a database, and the Cloud-only features (GPUs, Cloud loops, computer use).
-- https://www.cloudroom.dev/about - the team paragraph (David Ondrej, DeepAPI, Immortal Agents, the 400,000-subscriber channel) and the vendor's first-free-cloud-agents claim.
-- https://www.cloudroom.dev/changelog - the per-version notes, v165 (2026-11-24) back to v160 (2026-11-19), with the pull request counts.
+- https://www.cloudroom.dev/about - the team paragraph (David Ondrej, DeepAPI, Immortal Agents).
+- https://www.cloudroom.dev/changelog - the per-version release notes.
 - https://hn.algolia.com/api/v1/search?query=Cloudroom&hitsPerPage=30 - the single Hacker News story (2 points, 1 comment, 2026-10-17) and its comment linking the launch video and the cloudroom-core path.
 - https://wkndagency.com/blog/cloudroom-review/ - the 2026-10-29 third-party review: the founder's launch claim, the 2026-10-15 pricing snapshot, the security-page reading, and the finding of no outside test; intermittent as of 2026-12-05 (dead to the morning preflight and to the midday scripted checks, 200 on direct fetches the same day), kept on purpose as the citation of a page read on 2026-10-29. <!-- preflight-allow: https://wkndagency.com/blog/cloudroom-review/ -->

@@ -1,9 +1,9 @@
 ---
 title: slop-grader
 created: 2026-10-21
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation-review, jev, decision-models, linting, writing-quality]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation-review, jev, decision-models, linting, writing-quality, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers who want repeatable, rule-based grading of AI-written documents and diffs without paying chat-model prices per check.
@@ -25,9 +25,9 @@ Five built-in rulesets ship (no-ai-slop, article-scores, tech-docs, and English 
 
 ## Status
 
-New and shipping fast: 35 stars and 2 forks as of 2026-10-21, created 2026-09-20, pushed 2026-10-29, with eighteen GitHub releases in six weeks and npm at 0.5.0 (2026-10-29, which adds standard-input reading with `-`) after sixteen published versions.
-Adoption is early but measurable: 2,727 npm downloads in the first month, 180 in the week of 2026-10-12 to 2026-10-18, and 471 over the trailing month ending 2026-12-30, a rolling-window figure with no release behind it since 0.5.0.
-**The independent footprint is one Show HN thread (2026-09-21, 3 points, zero comments) and no third-party coverage anywhere, so every performance claim on record comes from the author's own README.**
+**Dormant.**
+Pushed 2026-10-29, with no repository movement since.
+Latest release npm 0.5.0, published 2026-10-29.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=lukstei/slop-grader&type=date&theme=dark&legend=top-left" />
@@ -86,6 +86,7 @@ Not as a validated quality gate yet: one month old, one maintainer, and no indep
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live (the star-history dark chart's batch 403 settled 200 image/svg+xml on a solo retry), the repository re-confirmed unchanged (pushed 2026-10-29, npm still 0.5.0 with sixteen versions, the Show HN thread re-confirmed at 3 points and zero comments), and the trailing-month npm download figure refreshed with a fresh as-of date (339 through 2026-12-13 to 486 through 2026-12-19).
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed unchanged (pushed 2026-10-29, npm still 0.5.0 with sixteen versions, the Show HN thread re-confirmed at 3 points and zero comments), and the trailing-month npm download figure refreshed with a fresh as-of date (486 through 2026-12-19 to 490 through 2026-12-26).
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and live (the star-history dark chart's batch 403 settled 200 image/svg+xml on a solo retry), the repository re-confirmed unchanged (pushed 2026-10-29, npm still 0.5.0 with sixteen versions, the Show HN thread re-confirmed at 3 points and zero comments), and the trailing-month npm download figure refreshed with a fresh as-of date (490 through 2026-12-26 to 471 through 2026-12-30).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -96,9 +97,8 @@ Not as a validated quality gate yet: one month old, one maintainer, and no indep
 
 ## References
 
-- https://github.com/lukstei/slop-grader - repository, description, MIT license, stars and dates as of 2026-10-21
+- https://github.com/lukstei/slop-grader - repository, description, MIT license, created and pushed dates as of 2026-10-21
 - https://raw.githubusercontent.com/lukstei/slop-grader/main/README.md - the two-step loop, batching and context padding, caching, cost examples, and the built-in rulesets
 - https://raw.githubusercontent.com/lukstei/slop-grader/main/docs/CHANGELOG.md - release history from v0.1.x to v0.5.0
 - https://registry.npmjs.org/@lukstei/slop-grader - package: 0.5.0 (2026-10-29), sixteen published versions
-- https://api.npmjs.org/downloads/point/last-month/@lukstei/slop-grader - 2,727 downloads in the first month; the weekly point read 180 for 2026-10-12 to 2026-10-18
 - https://hn.algolia.com/api/v1/search?query=slop-grader&hitsPerPage=5 - the single Show HN thread (2026-09-21, 3 points, zero comments), the thin-footprint evidence

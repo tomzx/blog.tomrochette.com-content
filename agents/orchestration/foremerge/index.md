@@ -1,7 +1,7 @@
 ---
 title: Foremerge
 created: 2026-09-22
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, parallel-agents, coordination, git-worktrees, open-source]
 readability: 3
@@ -25,23 +25,15 @@ The author is Nick Woodhead, who built it as internal tooling at GPTree, a compa
 
 ## Status
 
-Active, young, and gaining traction fast.
-As of 2026-12-14 the release line counts its first 1.0 stable, v1.0.0 (2026-12-14), past v0.7.0 (2026-11-12), per the GitHub releases feed.
-The repository was created 2026-08-21 and shows 538 stars and 25 forks as of 2026-10-11, pushed 2026-11-13 (GitHub API, as of 2026-11-13).
+**Active.**
+Pushed 2026-12-21 (GitHub API, as of 2026-12-25).
+Latest release v1.0.0, published 2026-12-14.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=naw103/foremerge&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=naw103/foremerge&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=naw103/foremerge&type=date&legend=top-left" />
 </picture>
-
-Its Show HN on 2026-09-21 drew 45 points and 16 comments, modest by this category's standards but substantive, with real pushback answered in the thread.
-v0.4.3 shipped 2026-09-18, v0.5.0 on 2026-09-23, and v0.7.0 became the latest published release on 2026-11-12, after v0.6.0 (2026-10-25) and v0.5.1 (2026-10-03), still pre-1.0 with public schemas that may change.
-v0.5.1 is a ledger-compatible patch: it fixes `doctor` on Windows and for setups installed as `fmg`, and keeps `foremerge mcp` answering when the CLI binary is renamed.
-The author reports it has been a critical part of GPTree's development flow since January, which makes it one of the few tools in this section dogfooded in production before it was a product.
-No published benchmark results exist yet; the project says so itself rather than claiming them.
-
-As of 2026-12-25 the repository reads pushed 2026-12-21 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -93,6 +85,7 @@ My disagreeable claim: this is the missing layer the whole worktree-manager cate
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; the repository pushed 2026-12-14 with v1.0.0 (2026-12-14) still the latest release, no factual drift; the two run-on Changes bullets above split onto their own lines.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-21 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api: pushed 2026-12-21, repo-level, not archived); v1.0.0 (2026-12-14) still the latest release with the README banner reading 1.0.0 first-stable, no factual drift.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -103,9 +96,9 @@ My disagreeable claim: this is the missing layer the whole worktree-manager cate
 
 ## References
 
-- https://github.com/naw103/foremerge - repository, Apache-2.0, 522 stars, Rust, created 2026-08-21 (GitHub API, as of 2026-10-04)
+- https://github.com/naw103/foremerge - repository, Apache-2.0, Rust, created 2026-08-21 (GitHub API, as of 2026-10-04)
 - https://raw.githubusercontent.com/naw103/foremerge/HEAD/README.md - protocol, scope vocabulary, status banner, and the deterministic no-LLM design
 - https://foremerge.com - official site: MCP tools, the intent lifecycle, semantic scopes, and the "what it does not claim" section
-- https://github.com/naw103/foremerge/releases - v0.4.3 (2026-09-18), v0.5.0 (2026-09-23), v0.5.1 (2026-10-03), v0.6.0 (2026-10-25), and v0.7.0 (2026-11-12) the latest (GitHub API, fetched 2026-10-03, re-fetched 2026-11-08, re-fetched 2026-11-13)
+- https://github.com/naw103/foremerge/releases - the release history grounding v1.0.0 (2026-12-14) as the latest
 - https://naw103.substack.com/p/parallel-coding-agents-without-the - the founding post: the PaymentService failure, leased claims, verification gates, and limitations
 - https://hn.algolia.com/api/v1/items/49789356 - the 45-point Show HN thread (2026-09-21) with the determinism pushback and the author's answers

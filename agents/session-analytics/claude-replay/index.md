@@ -1,9 +1,9 @@
 ---
 title: claude-replay
 created: 2026-10-07
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, replay, shareable-artifacts]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, llm=deepseek-v4.1-flash, session-analytics, replay, shareable-artifacts]
 readability: 3
 audience_notes: >
   Engineers who need to show someone else what an agent session actually did, and anyone comparing session-analytics mechanisms.
@@ -23,16 +23,15 @@ A built-in web editor lets you exclude turns, add bookmarks, and edit prompts be
 
 ## Status
 
-Active but quiet since mid-September: created 2026-03-02, 844 stars (the dated baseline), 69 forks, nothing default-branch-pushed since 2026-10-31 (the 2026-11-13 and 2026-12-11 pushes landed on side branches; the default branch's own last commit is the 2026-10-31 GitHub Actions dependency bump, the only commits since 2026-09-18 being actions bumps on 10-16 and 10-31), as of 2026-12-30.
+**Dormant.**
+No default-branch commit since the 2026-10-31 GitHub Actions dependency bump, with the 2026-12-11 push landing on a side branch.
+Latest release v0.11.0, already the newest by 2026-10-17.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=es617/claude-replay&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=es617/claude-replay&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=es617/claude-replay&type=date&legend=top-left" />
 </picture>
-
-The project carries an explicit endorsement listing in the awesome-claude-code directory, which calls the output "fantastic".
-Its own traction numbers are modest: 10,276 npm downloads in the trailing month to 2026-12-29 (after 9,504 to 2026-12-26, 9,703 to 2026-12-19, and 7,963 to 2026-12-15), a new peak after the 12-26 easing, and no Hacker News thread of its own, so adoption evidence is the star curve and the directory listing, not download volume.
 
 ## Strengths
 
@@ -79,6 +78,8 @@ Not for cost auditing, search, or analytics, and not for teams needing many acti
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live (the repository page and API record, the es617.dev converter page, the npm range endpoint, and the awesome-claude-code endorsement listing still naming the output fantastic); the release line unchanged at v0.11.0 and npm latest still 0.11.0, the default branch still quiet since the 2026-10-31 actions bump with nothing pushed since 2026-12-11, and trailing-month downloads refreshed (7,963 to 9,703, window 2026-11-20 to 2026-12-19, rebounding past the earlier peaks); repository counts unchanged (forks 69).
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched and live (the chart URLs answered 403 in the batch, one 200 on solo retry, the known transient); the release line unchanged at v0.11.0 and npm latest still 0.11.0, the default branch still quiet since the 2026-10-31 actions bump with nothing pushed since 2026-12-11, and trailing-month downloads refreshed (9,703 to 9,504, window 2026-11-27 to 2026-12-26, easing off the rebound peak but above every earlier window); repository counts unchanged (forks 69); the awesome-claude-code listing still calls the output fantastic.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live (the repository page and API record, the es617.dev converter page, the npm range endpoint, and the awesome-claude-code endorsement listing still naming the output fantastic); the release line unchanged at v0.11.0 and npm latest still 0.11.0, the default branch still quiet since the 2026-10-31 actions bump with nothing pushed since 2026-12-11, and trailing-month downloads refreshed (9,504 to 10,276, window 2026-11-30 to 2026-12-29, a new peak after the 12-26 easing); forks unchanged at 69.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Memex](../memex/index.md) - the resume-in-place counterpart in this category
@@ -89,11 +90,5 @@ Not for cost auditing, search, or analytics, and not for teams needing many acti
 ## References
 
 - https://github.com/es617/claude-replay - repository, MIT license, the seven-harness table with transcript locations, and the feature list (re-fetched 2026-12-09)
-- https://api.github.com/repos/es617/claude-replay - stars, forks, created date, and push date for the as-of status (re-fetched 2026-12-09)
+- https://api.github.com/repos/es617/claude-replay - the push and default-branch commit dates behind the activity fact
 - https://es617.dev/claude-replay/ - the web conversion surface, themes, export options, redaction, and Docker mode (re-fetched 2026-12-09)
-- https://api.npmjs.org/downloads/point/2026-11-09:2026-12-08/claude-replay - trailing-month download volume for the adoption claim (8,632 to 2026-12-08, fetched 2026-12-09)
-- https://api.npmjs.org/downloads/point/2026-11-16:2026-12-15/claude-replay - trailing-month download volume for the adoption claim (7,963 to 2026-12-15, fetched 2026-12-16)
-- https://api.npmjs.org/downloads/point/2026-11-20:2026-12-19/claude-replay - trailing-month download volume for the adoption claim (9,703 to 2026-12-19, fetched 2026-12-20)
-- https://api.npmjs.org/downloads/point/2026-11-27:2026-12-26/claude-replay - trailing-month download volume for the adoption claim (9,504 to 2026-12-26, fetched 2026-12-26)
-- https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/HEAD/README.md - the directory endorsement grounding the community-recognition claim (re-fetched 2026-12-09)
-- https://api.npmjs.org/downloads/point/2026-11-30:2026-12-29/claude-replay - trailing-month download volume for the adoption claim (10,276 to 2026-12-29, fetched 2026-12-30)

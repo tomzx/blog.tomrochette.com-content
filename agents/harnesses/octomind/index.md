@@ -1,9 +1,9 @@
 ---
 title: Octomind
 created: 2026-11-29
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, harnesses, coding-agents, rust, terminal, mcp]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, rust, terminal, mcp]
 readability: 3
 audience_notes: >
   Engineers who want a headless-first coding-agent harness for CI, daemons, and scheduled runs,
@@ -27,19 +27,15 @@ The maker is Muvon (Don Karter), the team behind the octomind.dev hosted UI-test
 
 ## Status
 
-Active on a daily release train: 0.86.4 on December 30, 2026 (session probe commands closing stdin and the multilingual README documentation refreshed, with dependency updates), 30 seconds after 0.86.3 the same day (PowerShell completion completing agent, role, workflow, and tap names, session titles read once per resume picker, the @ file completion cache refreshing on each new prompt, and role switch notices kept out of JSONL and ACP responses), after 0.86.2 on December 27, 2026 (session listings showing saved usage and the active session, effort surviving resumes, workflow branches clearing skipped outputs, and oversized tool images shrunk), after 0.86.1 on December 26, 2026 (workflow runs enforcing shared cost limits, octolib updated to 0.63.2, and the engine, provider, and use-case guides clarified), after 0.86.0 on December 25, 2026 (external engines supported in websocket sessions and the Antigravity ACP engine joining, with releases delegated to the reusable Rust workflow), after 0.85.0 on December 25, 2026 (OAuth requests routed to capable connections, with out-of-turn sign-in supported), after 0.84.0 on December 23, 2026 (session monitoring moving to adaptive status checks instead of job timeouts, setup supporting local model servers, and MCP subcommands ignoring case), after 0.83.1 on December 22, 2026 (gated skill activation advice and account handling recognizing API errors with prefixed codes), after 0.83.0 on December 21, 2026 (skill activation advice gated and prefixed API error codes matched in account handling), after 0.82.0 on December 19, 2026 (session pickers prioritizing current-project sessions and handling cancellation, hangups, and structured-output schemas, configuration reloads notifying sessions, and job timeouts configurable, with a breaking change unifying background job timeout handling), after 0.81.0 on December 18, 2026 (browser-mediated OAuth supported for MCP, with development and architecture guidance reworked and SIGHUP configuration reloads documented), after 0.80.2 on December 17, 2026 (configuration reloaded by sending the process SIGHUP), after 0.80.1 on December 17, 2026 (tap delegation instructions tightened and knowledge findings within budget skipping embedding ranking), after 0.80.0 on December 16, 2026 (MCP script tool calls running as background jobs reported in code results, and compression summaries skipped in layer last-response input and visible assistant views), after 0.79.7 on December 15, 2026 (role dependency installation deferred until ACP sessions start), after 0.79.6 the same day (closed cancellation channels no longer treated as cancellation), after 0.79.5 the same day (activity rows no longer wrapping in the TUI), after 0.79.4 on December 15, 2026 (resumed sessions showing only visible messages, compression accounting for unparseable decision-call costs, and skill parsing handling whitespace, CRLF, and glob edge cases), after 0.79.3 on December 14, 2026 (recent usage and spend windows shown in session info, failed turns notifying plugins, and per-call model pricing and ACP, OAuth, and tap handling fixed), after 0.79.2 the same day (non-yielding tool calls skipping detached-job waits, with tests for queued handoffs and nonblocking monitor stops), after 0.79.1 on December 13, 2026 (spending limits checked before each model request of a turn, workflow input resolved and validated across sources, conditions, and graph edges, schedule trigger-mode updates with idle and time edit validation, MCP authentication and callback fixes, a separate producer for graph condition outputs, and install context passed into the telemetry classifier), after 0.79.0 on December 11, 2026 (sessions surfacing spending and usage, async tools supporting handoff and waiting, eligible ACP agents running in-process, and telemetry reporting expanded with a breaking log-only mode), after 0.78.0 on December 6, 2026 (terminal plugins rendering typed views and standing blocks, benchmark comparisons carrying charts, and workflow totals counting failed parallel attempts and the spent cost of timed-out steps), after 0.77.0 on December 5 (a breaking change scoping tap skills to their owning namespace, background jobs and shell commands in the chat TUI, skills activated on ACP, inbox, and WS turns, direct handoffs to named roles, and qualified cross-namespace skill references), after 0.76.7 on December 1, after 0.76.4 through 0.76.6 on November 30 and 0.76.0 through 0.76.3 on November 29 (0.76.7 preserving MCP tool hints in model output, reporting unanswered OAuth sign-ins once, and keeping tokens renewed by concurrent refreshes), after 0.75.1 on November 29, 0.75.0 on November 28, and 0.74.0 on November 26, across 145 GitHub releases (as of 2026-12-08) and 141 crate versions (as of 2026-12-08).
+**Active.**
+Pushed 2027-01-01 (GitHub API, as of 2027-01-01).
+Latest release 0.86.4, published 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Muvon/octomind&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Muvon/octomind&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Muvon/octomind&type=date&legend=top-left" />
 </picture>
-
-The footprint is small: 659 stars and 92 forks as of 2026-11-29, 7,004 total crate downloads with 898 in the recent window as of 2026-12-18, and 31 contributors dominated by two accounts (1,616 and 1,254 commits).
-Its one Hacker News thread, self-submitted on November 3, 2026, drew 56 points and 39 comments, and the discussion was mostly skeptical: the README read as generated copy, the benchmark read as outdated, and several commenters asked whether token savings matter next to quality.
-The evidence behind the token thesis is octobench, a benchmark the maker built and ran: 25 fail-to-pass tasks harvested from merged pull requests across five languages, graded by each project's held-out tests plus a judge, with per-case artifacts and a reproduction guide published.
-On the July 30, 2026 run, octomind with glm-5.2 solved 24 of 25 for $63.43 against Claude Code with Opus 5 at 23 of 25 for $81.79, Codex with gpt-5.6-sol at 21 of 25 for $14.86, and OpenCode with the same glm-5.2 at 19 of 25 for $129.54.
-**I read that as a promising maker-run result on a small board, not an independent measurement, and the safest status label is early.**
 
 ## Strengths
 
@@ -100,6 +96,7 @@ Not for anyone who needs a TUI, a large community, or benchmarks verified by som
 - 2026-12-27 - Recorded the 0.86.0 release (published December 25: external engines supported in websocket sessions and the Antigravity ACP engine joining, with releases delegated to the reusable Rust workflow and the Rust dependencies refreshed) and the 0.86.1 release (published December 26: workflow runs enforcing shared cost limits and octolib updated to 0.63.2), both with empty release bodies and summarized through the tag compares, sweeping the Status head from 0.85.0, with the default branch pushed 2026-12-27 (GitHub API), against the GitHub releases API and the two tag compares.
 - 2026-12-28 - Recorded the 0.86.2 release (published December 27, after the same-day 0.86.0 and 0.86.1 recording: session listings showing saved usage and the active session, effort surviving resumes, workflow branches clearing skipped outputs, and oversized tool images shrunk, read through the release body and the 22-commit compare), sweeping the Status head from 0.86.1 and moving the pushed date to 2026-12-28 (GitHub API), against the GitHub releases API and the tag compare.
 - 2027-01-01 - Recorded the 0.86.3 release (published December 30: PowerShell completion completing agent, role, workflow, and tap names, session titles read once per resume picker, the @ file completion cache refreshing on each new prompt, and role switch notices kept out of JSONL and ACP responses) and the 0.86.4 release (published December 30, 30 seconds later: session probe commands closing stdin and the multilingual README refreshed), sweeping the Status head from 0.86.2 and moving the pushed date to 2027-01-01 (GitHub API), against the GitHub releases API.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -111,10 +108,10 @@ Not for anyone who needs a TUI, a large community, or benchmarks verified by som
 
 ## References
 
-- https://github.com/Muvon/octomind - repository, README, Apache-2.0 license, stars, forks, and contributors as of 2026-11-29
+- https://github.com/Muvon/octomind - repository, README, and Apache-2.0 license as of 2026-11-29
 - https://octomind.run/product/octomind - product page: providers, runtime modes, tap registry
 - https://octomind.run/docs/ - documentation index
-- https://crates.io/api/v1/crates/octomind - crate versions and download counts as of 2026-12-18
+- https://crates.io/api/v1/crates/octomind - crate version history as of 2026-12-18
 - https://raw.githubusercontent.com/Muvon/octobench/8aa39684ff6103782aacb1bd79ea98e96e50d6cf/BENCHMARK.md - the per-case benchmark table (results updated 2026-07-30)
 - https://octomind.run/blog/coding-agent-benchmark-real-prs - the benchmark methodology post (July 31, 2026, updated October 22, 2026)
 - https://octomind.run/pricing - hub credits and cloud plans as of 2026-11-29

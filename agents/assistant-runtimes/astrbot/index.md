@@ -1,7 +1,7 @@
 ---
 title: AstrBot
 created: 2026-10-06
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, chat-channels, plugins, open-source]
 readability: 3
@@ -24,21 +24,15 @@ The agent layer has sub-agents, tool calls, workflow orchestration, context comp
 
 ## Status
 
-Active and long-lived: 41,837 stars and 3,058 forks as of 2026-10-14, created 2022-12-08, 1,426 open issues and pull requests (764 of them issues) with the last push on 2027-01-01 as of 2027-01-01, AGPL-3.0.
+**Active.**
+Pushed 2027-01-01, with 1,426 open issues and pull requests (764 of them issues) as of 2027-01-01.
+Latest release v4.30.5, published 2026-12-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AstrBotDevs/AstrBot&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=AstrBotDevs/AstrBot&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=AstrBotDevs/AstrBot&type=date&legend=top-left" />
 </picture>
-
-The cadence is steady: v4.28.1 (2026-09-14), v4.28.2 (2026-09-27), the v4.29.0 prerelease line (beta.1 on 2026-10-01, beta.2 on 2026-10-10), v4.29.0 stable, published 2026-10-14, v4.29.1, published 2026-10-17 as the line's first patch, and v4.29.3, published 2026-10-24 (message tracing for all inbound events, a redacted diagnostics export, a multilingual installer with mainland-China mirrors, and backup and Gemini fixes), with the v4.29.2 tag skipped, and v4.29.4 following 2026-10-31 (portable cross-platform message buttons, a Decision Provider for structured plugin choices beside the chat model, SerpApi Google News search with WebUI citations, unified session-source selection, bot-deletion cleanup options, and TLS certificate verification for the default PyPI mirror), and the v4.30.0 line opening with v4.30.0-alpha.1 on 2026-11-15 and v4.30.0-beta.1 following on 2026-11-18 (steering additions move pending tool calls to background tasks while the foreground keeps taking input, QQ official adapter fixes for streaming replies and user names, and plugin Views upgrades), a migration release that moves the conversation database, agent configuration, and session settings, with the upgrade note telling operators to back up data and configuration first.
-The v4.30.0 line advanced to beta.2 on 2026-11-26, then v4.30.0 stable landed on 2026-12-01 and v4.30.2 on 2026-12-02 (GitHub publish dates, the v4.30.1 tag skipped).
-v4.30.0 asks for a backup before upgrading because it migrates the storage of conversations, agents, sessions, tools and skills, and button callbacks (downgrading afterwards hides conversations until you upgrade back), starts requiring Python 3.12 or newer, renames MCP tools to the `mcp__<server>__<tool>` pattern, and rebuilds sub-agents as background tasks with their own context, and v4.30.2 is a plugin, messaging-platform, session, and dashboard fixes train.
-v4.30.3, published 2026-12-03, moves the model-parameter entry into the model configuration's advanced settings with thinking strength surfaced in the main area and adds Gemini provider-level thinking controls, and v4.30.4, published 2026-12-09, adds inter-plugin service calls (registered services, on-demand invocation, dependency injection, and service invalidation with automatic rebinding when a plugin unloads or reloads), plugin dependency declarations in metadata.yaml with PEP 440 version ranges and ordered initialization checks, embedded, reranking, and judge model selectors in plugin configuration, and plugin-dependency pip installs moved into a separate Python subprocess, and v4.30.5, published 2026-12-16, fixes the digit-code verification step of personal-WeChat QR login and the loss of tool-call metadata and thinking signatures when some models are re-requested, smooths OneBot v11 reconnects, speeds large-data backups and the startup, restart, and sensitive-information-masking flows, and polishes the plugin card and detail UI, with group-chat context awareness gaining a custom image-relay prompt for shared pictures.
-On the morning of 2026-10-12 the maintainers ran a tracker triage sweep, batch-closing old issues in same-second runs (the search API attributes 334 issues and 29 pull requests to that day), the largest single move behind the open issues-and-PRs count falling from the 1,630 recorded on 2026-10-11 to 1,052, a gap closes alone do not fully cover.
-The community runs through 15-plus QQ groups, a Discord server, HelloGitHub, and Trendshift, not through HN or the Western blogosphere, and that shows in the record: an Algolia story search for AstrBot returns only astroturfing threads it typo-matches, no AstrBot story at all.
-**The missing independent footprint is the signal to weigh before trusting it: adoption this size with zero English-language technical scrutiny means the vetting has happened in QQ groups you are probably not reading.**
 
 ## Strengths
 
@@ -104,6 +98,7 @@ Not for anyone who needs permissive licensing for a hosted offering, or who cann
 - 2026-12-29 - Refreshed the open issue count and the last push date (v4.30.5 still the latest release).
 - 2026-12-30 - Refreshed the open issue count and the last push date (v4.30.5 still the latest release).
 - 2027-01-01 - Refreshed the open issue count and the last push date (v4.30.5 stable still the latest release).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -115,14 +110,11 @@ Not for anyone who needs permissive licensing for a hosted offering, or who cann
 ## References
 
 - https://github.com/AstrBotDevs/AstrBot - repository, description, license, adoption numbers as of 2026-10-07 (via the API)
-- https://raw.githubusercontent.com/AstrBotDevs/AstrBot/HEAD/README.md - features, platform and provider tables, deployment paths, community surfaces
-- https://api.github.com/repos/AstrBotDevs/AstrBot - stars, forks, issues, license, and dates as of 2026-10-10
+- https://raw.githubusercontent.com/AstrBotDevs/AstrBot/HEAD/README.md - features, platform and provider tables, deployment paths
+- https://api.github.com/repos/AstrBotDevs/AstrBot - issues, license, and dates as of 2026-10-10
 - https://api.github.com/repos/AstrBotDevs/AstrBot/releases?per_page=3 - the newest releases re-read 2026-12-28, v4.30.5 (published 2026-12-16) the latest
-- https://api.github.com/repos/AstrBotDevs/AstrBot/releases/tags/v4.30.0 - the v4.30.0 release notes (the upgrade warning, the Python 3.12 floor, the MCP tool renaming, the sub-agent rebuild)
-- https://api.github.com/repos/AstrBotDevs/AstrBot/releases/tags/v4.30.2 - the v4.30.2 release notes (the plugin, messaging-platform, session, and dashboard fixes)
 - https://astrbot.app/ - the product landing, a thin page whose body renders client-side (the "Agentic AI 助手" tagline and the docs, blog, roadmap, and plugin portals serve in the HTML)
 - https://docs.astrbot.app/en/ - the English documentation entry
 - https://github.com/AstrBotDevs/AstrBot/issues/8131 - the QQ official adapter's silent drop of non-@ group messages, fixed by PR 8838 in June 2026, the critical source (via the API)
 - https://hn.algolia.com/api/v1/search?query=AstrBot&tags=story&hitsPerPage=10 - the HN footprint search returning only astroturfing typo-matches, the zero-footprint evidence
-- https://api.github.com/repos/AstrBotDevs/AstrBot/releases/tags/v4.30.3 - the v4.30.3 release notes (the model-configuration regrouping, the per-model Gemini thinking effort, the `max_output_tokens` switch, the upgrade guides)
 - https://api.soulter.top/astrbot/plugin-num - the README marketplace badge's data source (1,329 plugins as of 2026-12-28)

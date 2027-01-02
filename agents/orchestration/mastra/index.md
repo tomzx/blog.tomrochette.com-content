@@ -1,7 +1,7 @@
 ---
 title: Mastra
 created: 2026-09-29
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, typescript]
 readability: 3
@@ -22,20 +22,10 @@ The repo sits at 28,829 stars with 2,984 forks, created 2024-08-06; the core is 
 
 ## Status
 
-Active and shipping fast: last push 2026-11-19, `@mastra/core` 1.84.0 published to npm 2026-11-18 (experimental storageVersion 2 for durable and evented agents, runs stored as a header plus per-step rows so long runs write only deltas, an example dropping from 98 MB to 11 MB published), after 1.83.0 on 2026-11-13 (resumable agent streams on every Agent: replay caching, cross-instance observe/abort, and reconnect without killing the run, plus a built-in MCP server at `/api/mcp`), after 1.82.0 on 2026-11-04 (experimental storage-backed MCP tasks in `@mastra/mcp`, where long-running tools return a task immediately and survive restarts), after 1.80.0 on 2026-10-28 (per-resource, user-scoped OAuth connections in `@mastra/connect`) and 1.79.0 on 2026-10-21 (GitHub API, npm, as of 2026-11-19), nine releases after 1.75.0 (2026-10-07).
-As of 2026-12-01 `@mastra/core` 1.86.0 is still the newest release (2026-11-25, durable, crash-safe dataset experiments that run as durable evented workflows through `durable: true` on `startExperimentAsync()` and the server and client trigger APIs), per the GitHub releases feed.
-As of 2026-12-03 `@mastra/core` 1.87.0 (2026-12-03, tenant-aware schedules with an external tick runner through `runScheduleTick` and `SchedulesStorage.forTenant`, plus batch reads and writes on knowledge storage that the notes say drops a 20-page flush on PostgreSQL from about 950 statements to under 60) is the newest release, per the GitHub releases feed.
-As of 2026-12-10 the newest release is `@mastra/core` 1.89.0 (2026-12-10, Mastra Gateway credits awareness: a new `MastraGateway.fetchCredits()` with client and server support surfacing out-of-credits state, remaining USD, BYO-key flag, and a top-up URL), per the GitHub releases feed.
-Main has not stopped: 443 commits past the 1.86.0 tag through 2026-12-01, the newest fixes for DeepGram voice language and properties, custom-route request retention through production builds, Review Queue scores read from the scores store, every configured rubric criterion graded in evals, and generated default index names truncated at 63 bytes for Postgres (GitHub API, as of 2026-12-01).
-npm recorded 14,229,220 downloads of `@mastra/core` in the trailing month to 2026-11-29, the largest install base in this note set (npm API, as of 2026-12-01, after 13,046,270 for the month ending 2026-11-19, 12,149,358 for the month ending 2026-11-14, and 7,432,042 for the month ending 2026-10-27).
-  As of 2026-12-15 the trailing month reads 15,553,929 downloads (npm API, month to 2026-12-13), the default branch pushed 2026-12-15 with `@mastra/core` 1.89.0 (2026-12-10) still the newest release.
-  As of 2026-12-18 the default branch pushed 2026-12-18 with `@mastra/core` 1.90.0 (2026-12-17, Enterprise Vault storage domains with expiring sessions, scoped grant revocation, and server/sandbox bindings, plus AgentIdentity short-lived agent tokens with a WorkOS provider) the newest release, per the GitHub releases feed.
-Funding: $13M seed announced 2025-10-08 from 120+ investors including YC, Paul Graham, Gradient, and Guillermo Rauch, then a $22M Series A led by Spark Capital on 2026-04-09, totaling $35M (mastra.ai blog).
-On 2026-06-16 Mastra disclosed a supply-chain attack that compromised multiple npm packages, with an incident report and fixes.
+**Active.**
+Pushed 2026-12-30 (repo-level, GitHub API, as of 2026-12-30).
+Latest release @mastra/core 1.91.0, published 2026-12-18.
 
-As of 2026-12-19 the newest release is @mastra/core 1.91.0 (2026-12-18), with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
-As of 2026-12-20 main pushed 2026-12-20 with `@mastra/core` 1.91.0 (2026-12-18) still the newest release (GitHub API), per the GitHub releases feed.
-As of 2026-12-30 the repository reads pushed 2026-12-30 (repo-level), `@mastra/core` 1.91.0 (2026-12-18) still the newest release, and npm's trailing month reads 15,944,451 downloads (to 2026-12-28) (GitHub API, npm).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mastra-ai/mastra&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=mastra-ai/mastra&type=date&legend=top-left" />
@@ -108,6 +98,7 @@ Not for security-strict environments that cannot accept a recent npm supply-chai
 - 2026-12-18 - Volatile refresh: recorded `@mastra/core` 1.90.0 (2026-12-17, Enterprise Vault storage domains and AgentIdentity short-lived agent tokens) as the newest release, the push date to 2026-12-18.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api`); `@mastra/core` 1.91.0 (2026-12-18) still the newest release, npm's trailing month re-read at 15,944,451 (to 2026-12-28), and the pricing page answered its browser-UA fetch with the $25 Starter tier visible, the four tiers standing as last renderer-read.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -118,12 +109,12 @@ Not for security-strict environments that cannot accept a recent npm supply-chai
 
 ## References
 
-- https://api.github.com/repos/mastra-ai/mastra - GitHub API (200): 28,407 stars, 2,879 forks, pushed 2026-09-29, created 2024-08-06 (as of 2026-09-29)
+- https://api.github.com/repos/mastra-ai/mastra - GitHub API (200): push and creation dates (as of 2026-09-29)
 - https://www.mastra.ai/pricing - pricing page (rendered 2026-12-03): Free $0, Starter $25/month, Team $250/month, Enterprise custom, and the Project Sizes table
 - https://mastra.ai/blog/seed-round - $13M seed announcement (200): YC, pg, Gradient, 120+ investors, 2025-10-08
 - https://mastra.ai/blog/series-a - $22M Series A announcement (200): Spark Capital, total $35M, platform launch, 2026-04-09
 - https://registry.npmjs.org/@mastra%2Fcore - npm metadata (200): @mastra/core 1.71.0, Apache-2.0
-- https://api.npmjs.org/downloads/point/last-month/@mastra/core - npm downloads API (200): 12,149,358 downloads, month ending 2026-11-14
+- https://api.npmjs.org/downloads/point/last-month/@mastra/core - the npm downloads endpoint behind the install-scale claims (12,149,358 downloads, month ending 2026-11-14)
 - https://raw.githubusercontent.com/mastra-ai/mastra/main/LICENSE.md - license text (200): Apache-2.0 with commercially licensed ee/ directories <!-- preflight-license: unknown -->
 - https://hn.algolia.com/api/v1/items/43103073 - launch thread (200): 442 points, 154 comments, 2025-02-19
 - https://hn.algolia.com/api/v1/items/46693959 - Mastra 1.0 thread (200): 213 points, 70 comments, 2026-01-20

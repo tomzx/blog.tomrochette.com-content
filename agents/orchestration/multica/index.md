@@ -1,7 +1,7 @@
 ---
 title: Multica
 created: 2026-09-27
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, self-hosted, issue-tracking, agents-as-teammates]
 readability: 3
@@ -23,34 +23,15 @@ It self-describes as supporting 26 agent CLIs (Claude Code, Codex, Cursor, Copil
 
 ## Status
 
-Actively shipped and unusually high-profile: about 52,857 stars and 6,913 forks as of 2026-10-15, created 2026-01-13, with 1,873 open issues and pull requests, pushed 2026-11-25, and a latest release of v0.12.1 on 2026-11-23 (quick-action management and run commands in the CLI, and duplicate references redacted per realtime reader in the activity feed) after v0.12.0 on 2026-11-23 (a guest role scoped to shared projects, Cloud guests released alongside what the changelog calls the commercial launch, and a cap on Free workspace members that excludes guests, with upgrade and invite paths) after v0.11.1 on 2026-11-19 (doc and folder deletion restricted to creators and admins, and a dev-fixtures task kind holding a running agent) after v0.11.0 on 2026-11-18 (an @mention of an assigned squad leader running as a leader task, payload conditions on webhook event filters, and a native QR-linked WeChat integration) after v0.10.0 on 2026-11-16 (GitHub installation control verified before workspace binding, with daemon fixes; after v0.9.0 on 2026-11-13 and v0.8.2 on 2026-11-10; v0.8.1 on 2026-11-06; v0.8.0 on 2026-11-03 added native ZCode protocol support, MiniMax-M3 standard-tier pricing, and filesystem-allocated skill-name advertising; v0.7.2 was 2026-10-30, after v0.7.1 on 2026-10-27, a host-local Devin CLI over ACP, issue outlines carrying sub-issues, and mention parsing that skips code blocks; v0.7.0 was 2026-10-23, v0.6.5 2026-10-21, after the 2026-10-16 v0.6.3 that added project-workflow columns and handoffs and fixed Git-content preservation during artifact cleanup) (GitHub API, as of 2026-11-24); the site changelog already lists a v0.12.2 dated 2026-11-24 that has no GitHub release yet (multica.ai changelog, as of 2026-11-24; the v0.12.2 tag is on GitHub with no release published, GitHub API, as of 2026-11-24).
-As of 2026-11-29 the latest release is still v0.13.0 (2026-11-25, a changelog-list release led by a dashboard fix keeping standalone runs out of the Squads leaderboard), per the GitHub releases feed, while the default branch carries unreleased security hardening: auth hardened with agent secrets encrypted at rest and integration keys rotated, sign-in and API access restricted to listed accounts (ACCESS_ALLOWED_EMAILS), and Brazilian Portuguese docs added (GitHub API, as of 2026-11-29).
-As of 2026-12-03 v0.14.0 (2026-12-02, a changelog-list release led by sub-issues ordered with stages and blockers documented on their own, plus Telegram rate-limit waits and a community docs update) is the latest release, per the GitHub releases feed.
-As of 2026-12-05 v0.14.1 (2026-12-04, a changelog-list release led by account-deletion billing copy fixes and a PAT lookup failure distinguished from an invalid token) is the latest release, per the GitHub releases feed.
-
-As of 2026-12-16 v0.16.0 (2026-12-15) is the latest release after v0.15.1 (2026-12-14) and v0.15.0 (2026-12-11), per the GitHub releases feed.
-As of 2026-12-17 v0.16.1 (2026-12-16) is the latest release past v0.16.0 (2026-12-15), per the GitHub releases feed.
-As of 2026-12-15 the release line stands at v0.15.1 (2026-12-14), per the GitHub releases feed.
-  As of 2026-12-12 Multica's release line stands at v0.15.0 (2026-12-11, desktop workspace pages loading as their routes render), per the GitHub releases feed.
-
-As of 2026-12-19 the release line stands at v0.17.0 (2026-12-18) past v0.16.1 (2026-12-16), with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
-As of 2026-12-20 main pushed 2026-12-20 with v0.17.0 (2026-12-18) still the latest release (GitHub API), per the GitHub releases feed.
-As of 2026-12-22 the latest release is v0.17.1 (2026-12-21) past v0.17.0 (2026-12-18), per the GitHub releases feed.
-As of 2026-12-28 the latest release is v0.18.0 (2026-12-28) past v0.17.4 (2026-12-25), v0.17.3 (2026-12-24), and v0.17.2 (2026-12-23), with main pushed 2026-12-28 (GitHub API), per the GitHub releases feed; the pricing page's first public table was fetched this read.
-As of 2026-12-31 the release head reads v0.19.1 (2026-12-30) past v0.19.0 (2026-12-29), with the repository pushed 2026-12-31 (repo-level) (GitHub releases feed).
+**Active.**
+Pushed 2026-12-31 (repo-level, GitHub API, as of 2026-12-31), with 1,873 open issues and pull requests as of 2026-11-24.
+Latest release v0.19.1, published 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=multica-ai/multica&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=multica-ai/multica&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=multica-ai/multica&type=date&legend=top-left" />
 </picture>
-
-Releases land every one to three days, which corroborates real maintenance.
-**Two caveats travel with the headline number: the star count is extraordinary for an eight-month-old repo, and independent reviewers found at least eight near-identical zero-star clones carrying the same marketing description, a pattern associated with star farming, while the license is a custom Apache-2.0-derived "Multica License" that GitHub reports as NOASSERTION.**
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.17.3 (2026-12-24) the release head past v0.17.2 (GitHub API).
-As of 2026-12-26 the release head reads v0.17.4 (2026-12-25) (GitHub API).
-As of 2026-12-30 the release head reads v0.19.0 (2026-12-29), the v0.19 line having run past v0.18.0 (2026-12-28) and the v0.17.4 recorded here, per the GitHub releases feed.
 
 ## Strengths
 
@@ -124,6 +105,7 @@ Not for solo developers running one agent, teams needing per-agent budget caps t
 - 2026-12-25 - Volatile refresh: recorded v0.17.3 (2026-12-24) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v0.17.4 (2026-12-25) as the release head (GitHub API).
 - 2026-12-31 - Recorded the release head moving to v0.19.1 (2026-12-30) past v0.19.0 (GitHub releases feed).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -135,13 +117,11 @@ Not for solo developers running one agent, teams needing per-agent budget caps t
 
 ## References
 
-- https://github.com/multica-ai/multica - repository, architecture, agent support, license metadata, stars, and release data
+- https://github.com/multica-ai/multica - repository, architecture, agent support, license metadata, and release data
 - https://multica.ai/ - product positioning, teammate model, runtimes, and integrations
 - https://multica.ai/docs - issues, agents, squads, skills, autopilots, runtimes, runs, and security model
 - https://raw.githubusercontent.com/multica-ai/multica/HEAD/LICENSE - the custom Multica License and its hosted-service and commercial-embedding conditions <!-- preflight-license: unknown -->
 - https://www.promptquorum.com/power-local-llm/multica-review - the star-count caveat, the license analysis, and the absence of a public price table
 - https://andrew.ooo/posts/multica-open-source-managed-agents-platform/ - independent review of the runtime abstraction and its limitations
 - https://api.github.com/repos/multica-ai/multica/releases?per_page=6 - the release feed, v0.18.0 (2026-12-28) back through v0.17.2 (2026-12-23) this read, the 2026-11-24 read having topped at v0.12.1 with the guest role and Free workspace member cap notes (as of 2026-12-28).
-- https://multica.ai/changelog - the site's release list, which already carries a v0.12.2 dated 2026-11-24 with no GitHub release yet (as of 2026-11-24).
 - https://multica.ai/pricing - the hosted price table (Free, Pro, Business, Scale, Enterprise) first readable on this route 2026-12-28 after the 2026-09-27 and 2026-11-24 no-table reads.
-- https://api.github.com/repos/multica-ai/multica/tags?per_page=3 - the tag list headed by v0.12.2, whose release is not published (the release-by-tag endpoint returns 404 and the feed tops at v0.12.1; fetched 2026-11-24)

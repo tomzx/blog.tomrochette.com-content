@@ -1,9 +1,9 @@
 ---
 title: Sourcegraph code context platform
 created: 2026-08-24
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, code-search, code-retrieval, enterprise-tools, mcp, llm=glm-5.3-flash, llm=glm-5.4]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, code-search, code-retrieval, enterprise-tools, mcp, llm=glm-5.3-flash, llm=glm-5.4, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers deciding how agents should retrieve context across large or multi-repo codebases.
@@ -26,12 +26,9 @@ Deployment is single-tenant cloud or self-hosted, SOC 2 Type II and ISO 27001, s
 
 ## Status
 
-**Active, independent, and shipping weekly.**
-Sourcegraph and Amp split into two companies on December 2, 2025, with founders Quinn Slack and Beyang Liu leaving for Amp Inc. (both stay on Sourcegraph's board) and investors Sequoia, a16z, Redpoint, Craft, and Goldcrest on both cap tables.
-Version 7.0 (February 25, 2026) declared the "intelligence layer for AI coding agents" positioning and removed Cody Web and Search Notebooks, and the November 9, 2026 sunset announcement puts the remaining Cody product on end-of-life for January 31, 2027, closing the Cody chapter.
-SCIP moved to a community-driven open source project in March 2026, and Cloud ships weekly.
-The September 2026 blog run added the Agentic Batch Changes GA and its outcome-based pricing (September 14 and 16, 2026) and a "autonomous codebase" essay (September 21, 2026), and the blog's newest posts as of 2026-12-30 are a December 18 CVE year-in-review piece (14 CVEs an hour, every hour, all year), a December 17 triple (the PHP shell-escaping search for CVE-2026-128988, the CISA-flagged 2025 Next.js middleware bypass CVE-2025-29927, and the Node.js 26 search for CVE-2026-143945), and a December 13 Vite dev-server exposure piece (CVE-2026-140097), sitting above a NemesIIS piece (December 8, 2026, the searches that find first-party ASP.NET apps exposed to CVE-2026-142748), an MCP-server user-experience piece (December 3, 2026, on what questions, unfinished work, and stopping an agent taught about building MCP tools people can delegate to), and an RSA migration guide (November 30, 2026, updated December 1), sitting above the vulnerability-scan use-case pair (a java4shell piece on finding vulnerable JDKs, November 18, and a ruby2shell piece on finding vulnerable Ruby, November 20), which sit above the November 19 credit-rate cut (the same credits now cover 40 percent more Deep Searches and over 3.5 times as many Code Finder calls, and service accounts began billing like human users), a November 17 monorepo code-search piece, the November 16 Big Code report, the Cody sunset announcement (November 9, 2026: Cody reaches end of life on January 31, 2027, closing the assistant chapter the 7.0 release had already wound down) and a PR-approval-bot use-case piece (November 10, 2026).
-I found little independent 2026 community discussion of the post-split platform; the HN thread on the split (90 points) is mostly about Amp, so the audience for its claims is buyers, not discourse.
+**Active.**
+The blog's newest post dates December 18, 2026 (as of 2026-12-30).
+Latest version 7.0, published February 25, 2026.
 
 ## Strengths
 
@@ -89,6 +86,7 @@ My disagreeable claim: below roughly 400K LOC, buying Sourcegraph for your agent
 - 2026-12-19 - Full rotation re-verification: every cited URL re-fetched and intact (the pricing page re-read directly with the $16K Enterprise floor standing, both Code Finder changelog entries, the platform site, the split announcement, the 7.0 post, the 400K LOC analysis, the outcome-based pricing post, the Stripe minions post, the NemesIIS piece, and the split's HN thread); recorded the December 13 to 18 blog wave above the NemesIIS piece (the CVE year-in-review of December 18, the PHP shell-escaping, CISA-flagged Next.js, and Node.js 26 pieces of December 17, and the Vite exposure piece of December 13) through the blog index and its RSS feed, the feed added to the references; no other claim changed.
 - 2026-12-25 - Full rotation re-verification: every cited URL re-fetched and intact (the pricing page re-read with the $16K Enterprise floor standing, the platform site, the split announcement, the 7.0 post, both Code Finder changelog entries, the 400K LOC analysis, the outcome-based pricing post, the Stripe minions post, the credit-rate cut, the Cody sunset post, the PR-approval piece, the RSA guide, the MCP UX piece, the security page, and the split's HN thread still at 90 points); the blog feed still ends at the December 18 CVE year-in-review above the NemesIIS piece, so the newest-post claim stands as of 2026-12-25; no claim changed.
 - 2026-12-30 - Full rotation re-verification: every cited URL re-fetched and intact (the platform site, the pricing page re-read with the $16K Enterprise floor standing ("Starting at $16K minimum annual contract"), the split announcement, the 7.0 post, both Code Finder changelog entries, the 400K LOC analysis, the outcome-based pricing post, the Stripe minions post, the blog index and its RSS feed, the credit-rate cut, the Cody sunset post, the PR-approval piece, the RSA guide, the MCP UX piece, the NemesIIS piece, the security page, and the split's HN thread); the blog feed still ends at the December 18 CVE year-in-review above the NemesIIS piece, so the newest-post claim stands as of 2026-12-30; no claim changed.
+- 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner Status ruling, removing the split and sunset narrative, the blog-run post chain, and the reception commentary, keeping the note without its Status chart (the subject is not one repository), and trimmed the References to match.
 
 ## See also
 
@@ -102,7 +100,7 @@ My disagreeable claim: below roughly 400K LOC, buying Sourcegraph for your agent
 - https://sourcegraph.com/ - platform surfaces (Code Search, Deep Search, MCP, Agentic Batch Changes) and enterprise claims, including the page's SOC 2 Type II plus ISO 27001 compliance line (re-fetched 2026-12-08)
 - https://sourcegraph.com/pricing - Enterprise entry at $16K, credits model, support tiers
 - https://sourcegraph.com/blog/why-sourcegraph-and-amp-are-becoming-independent-companies - the December 2, 2025 split, new CEO, and the agent-search-volume claim
-- https://sourcegraph.com/blog/a-new-era-for-sourcegraph-the-intelligence-layer-for-ai-coding-agents-and-developers - 7.0 positioning and the Cody Web / Search Notebooks removals
+- https://sourcegraph.com/blog/a-new-era-for-sourcegraph-the-intelligence-layer-for-ai-coding-agents-and-developers - the 7.0 release post (February 25, 2026)
 - https://sourcegraph.com/changelog/code-finder-beta - Code Finder benchmark numbers and beta-to-billable credits plan, with the GA update notice
 - https://sourcegraph.com/changelog/code-finder-ga - Code Finder generally available (August 20, 2026), billable with credits through Enterprise Portal
 - https://sourcegraph.com/blog/why-coding-agents-fail-large-codebases - the five agent failure modes, the 400K LOC threshold, and cost/speed deltas
@@ -110,11 +108,5 @@ My disagreeable claim: below roughly 400K LOC, buying Sourcegraph for your agent
 - https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents - customer's own account of agents using Sourcegraph MCP for retrieval (re-verified live 2026-12-08)
 - https://sourcegraph.com/blog - the blog index, grounds the newest-post claim (re-fetched 2026-12-08)
 - https://sourcegraph.com/blog/credit-pricing-update - the November 19, 2026 credit-rate cut and the service-account billing change (re-fetched 2026-12-08)
-- https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence - the Cody sunset announcement: end of life January 31, 2027 (re-fetched 2026-12-08)
-- https://sourcegraph.com/blog/what-we-learned-building-a-pr-approval-bot - the PR-approval-bot use-case piece, November 10, 2026 (re-fetched 2026-12-08)
-- https://sourcegraph.com/blog/find-and-migrate-rsa-across-your-codebase - the RSA migration guide, November 30, 2026, updated December 1 (fetched 2026-12-08)
-- https://sourcegraph.com/blog/your-mcp-server-has-a-user-experience - the MCP-server user-experience piece, December 3, 2026 (fetched 2026-12-08)
-- https://sourcegraph.com/blog/dotnet-framework-aspnet-cve-2026-142748-find-affected-apps - the NemesIIS piece, December 8, 2026, the blog's newest, finding first-party ASP.NET apps exposed to CVE-2026-142748 (fetched 2026-12-13)
-- https://sourcegraph.com/blog/feed.rss - the blog's dating feed, listing the December 13 to 18 wave (the CVE year-in-review of December 18, the PHP, Next.js, and Node.js pieces of December 17, and the Vite piece of December 13) above the NemesIIS piece (fetched 2026-12-19)
+- https://sourcegraph.com/blog/feed.rss - the blog's dating feed, ending at the December 18, 2026 CVE year-in-review (fetched 2026-12-19)
 - https://sourcegraph.com/security - the security page's SOC 2 report line and the self-hosted deployment option (fetched 2026-12-08)
-- https://news.ycombinator.com/item?id=46124649 - community discussion of the Sourcegraph/Amp split (re-verified live via Algolia at 90 points, 2026-12-08)

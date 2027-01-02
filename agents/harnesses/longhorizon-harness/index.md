@@ -1,7 +1,7 @@
 ---
 title: LongHorizon-Harness
 created: 2026-10-13
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, harness, computer-use, long-horizon, meta-harness]
 readability: 3
@@ -23,10 +23,9 @@ The accompanying paper (arXiv 2608.01964, submitted 2026-08-03 and revised 2026-
 
 ## Status
 
-Published, quiet for two months, then revived: 1,729 stars, 188 forks, and 43 open issues as of 2026-10-13, created 2026-08-04, with v0.1.7 on 2026-08-20 ending in an eight-week commit silence that v0.1.8 (published 2026-10-21) broke, the default branch pushed 2026-12-01 (GitHub API, as of 2026-12-01): the revival release was followed by same-day commits adding a thin stdio MCP layer over the supervisor and control bus, MCP envelope and schema-validation fixes on October 23 and 26, and a merged MCP-server-integration pull request on November 11, then a README update on December 1, all unreleased, with v0.1.8 still the newest tag.
-The release train ran daily-to-weekly through August (v0.1.4 dashboard, v0.1.5 DeepSeek Harness support, v0.1.6 OpenCode support, v0.1.7 conversational follow-ups), stopped, and resumed on 2026-10-21 with v0.1.8, which fixed approvals after resuming historical runs (a resumed run no longer rejects approvals with HTTP 409, preserving its workspace, run ID, and round ledger), added Markdown-formatted Manager routes, Claude Code MCP isolation, non-UTF-8 CLI and DeepSeek output handling, and a configurable `--final-response-timeout` for slower closing replies.
-Self-reported results: on WeaveBench, Qwen 3.7-Plus through Claude Code moves from 51.8 to 80.7 percent PassRate; Terminal-Bench 2.1 from 69.7 to 77.2 percent with 24 percent fewer tokens; OSWorld 2.0 binary completion from 2.8 to 8.3 percent, with gains carrying to Claude Opus 4.7.
-PyPI downloads read 232 in the last-month window as of 2026-12-29 (242 on 2026-12-25, 249 on 2026-12-19, 265 on 2026-12-13, 308 on 2026-12-09, 529 on 2026-11-20, 1,048 on 2026-10-30 and 2026-11-07, rolling-window swings), and independent discussion is still the one 1-point Hacker News story.
+**Active.**
+Pushed 2026-12-01 (GitHub API, as of 2026-12-01), on a repository created 2026-08-04, with 43 open issues as of 2026-10-13.
+Latest release v0.1.8, published 2026-10-21.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AMAP-ML/LongHorizon-Harness&type=date&theme=dark&legend=top-left" />
@@ -81,6 +80,7 @@ Not for production daily driving while the cadence question stays open after the
 - 2026-12-19 - Rotation re-verification, re-fetching every cited reference (all live, the api.github.com references re-read through the authenticated API): the commit train still ending at the December 1 README commit with nothing after it, v0.1.8 still the newest release, the README role-table budgets, the arXiv v2 abstract figures, the website's root-privilege disclosure and DreamX footer, the organization's 57 public repositories, and the 1-point Hacker News record re-confirmed, and the rolling-month PyPI read at 249, against the GitHub API, pypistats, and the cited pages.
 - 2026-12-25 - Rotation re-verification, re-fetching every cited reference (all live, the api.github.com references re-read through the authenticated API): the commit train still ending at the December 1 README commit with nothing after it, v0.1.8 still the newest release, the organization's public repositories re-read at 58, the project site and the arXiv v2 abstract pages re-read live, and the rolling-month PyPI read at 242, against the GitHub API, pypistats, and the cited pages.
 - 2026-12-29 - Rotation re-verification, re-fetching every cited reference (all live, the api.github.com references re-read through the authenticated API): the commit train still ending at the December 1 README commit with nothing after it, v0.1.8 still the newest release, the organization's public repositories re-read at 59, the project site and the arXiv v2 abstract pages re-read live, and the rolling-month PyPI read at 232, against the GitHub API, pypistats, and the cited pages.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -92,13 +92,12 @@ Not for production daily driving while the cadence question stays open after the
 
 ## References
 
-- https://api.github.com/repos/AMAP-ML/LongHorizon-Harness - repository metadata: MIT license, 1,729 stars, 188 forks, push and creation dates (as of 2026-10-13)
+- https://api.github.com/repos/AMAP-ML/LongHorizon-Harness - repository metadata: MIT license, push and creation dates
 - https://api.github.com/repos/AMAP-ML/LongHorizon-Harness/readme - the README: the Manage-Execute-Audit loop, the role table with its per-round budgets (1,800 seconds for the executor, 300 for the manager and auditor) and the 25-round cap, backend table, benchmark table, news timeline, and install model
-- https://api.github.com/repos/AMAP-ML/LongHorizon-Harness/releases?per_page=3 - the release record through v0.1.8 (published 2026-10-21, re-verified via GitHub API 2026-11-20 and 2026-12-13)
-- https://api.github.com/repos/AMAP-ML/LongHorizon-Harness/commits?since=2026-10-21T00:00:00Z - the unreleased commit train: the October 21-26 batch, November 11, and December 1 (read through the authenticated API 2026-12-13)
+- https://api.github.com/repos/AMAP-ML/LongHorizon-Harness/releases?per_page=3 - the release record through v0.1.8 (published 2026-10-21)
+- https://api.github.com/repos/AMAP-ML/LongHorizon-Harness/commits?since=2026-10-21T00:00:00Z - the unreleased commit train ending at the December 1, 2026 README commit
 - https://lh-harness.pages.dev - the project website: loop principles, benchmark detail with the root-privilege disclosure beside the gray reference rows, token-cost analysis, and the DreamX Team footer
 - https://arxiv.org/abs/2608.01964 - the paper abstract: MEA formalization, headline benchmark numbers, and dates (v1 submitted August 3, 2026; v2 revised November 27, 2026)
 - https://huggingface.co/papers/2608.01964 - the paper's Hugging Face page: the abstract with its GitHub and website links, the Alibaba Group author affiliation, and the community comment record
-- https://api.github.com/orgs/AMAP-ML - the publishing organization: display name DreamX, 57 public repositories as of 2026-12-09, re-read 2026-12-25 at 58, re-read 2026-12-29 at 59
-- https://pypistats.org/api/packages/lh-harness/recent - the last-month downloads figure, read 232 on 2026-12-29 (242 on 2026-12-25, 249 on 2026-12-19, 265 on 2026-12-13, 308 as of 2026-12-09, 529 on 2026-11-20, 1,048 on 2026-10-30 and 2026-11-07)
+- https://api.github.com/orgs/AMAP-ML - the publishing organization: display name DreamX, 59 public repositories as of 2026-12-29
 - https://hn.algolia.com/api/v1/search?query=%22long-horizon%22%20harness&hitsPerPage=8 - the thin independent-discussion record: one 1-point story, no comment thread

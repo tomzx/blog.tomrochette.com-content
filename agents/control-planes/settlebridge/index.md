@@ -1,7 +1,7 @@
 ---
 title: SettleBridge
 created: 2026-09-27
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-settlement, trust, escrow, policy-enforcement, audit]
 readability: 3
@@ -25,18 +25,15 @@ The vendor is Truthsetter LLC.
 
 ## Status
 
-Early and low-traffic but actively maintained.
-The gateway repository was created 2026-03-08 and sits at 1 star and 0 forks as of 2026-10-18, with 1 open issue, 325 commits on main, and a last push on 2026-11-21, all unchanged when re-checked 2026-12-09, 2026-12-25, 2026-12-26, 2026-12-30, and 2027-01-01; the A2A-SE standard repository has 2 stars and was pushed 2026-11-18.
+**Active.**
+The last push landed 2026-11-21, with 1 open issue as of 2027-01-01.
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=a2a-settlement/settlebridge-ai&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=a2a-settlement/settlebridge-ai&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=a2a-settlement/settlebridge-ai&type=date&legend=top-left" />
 </picture>
-
-The website, pricing page, marketplace, and documentation are live and detailed, so this is a product with a real surface rather than an abandoned experiment.
-**The community footprint is effectively absent: a Hacker News search for SettleBridge returns nothing, and the whole organization is in the low single digits of stars.**
-One comparison worth naming: this is a young, standards-first effort where the software is secondary to the spec, so its survival depends more on A2A-SE adoption than on the gateway's own traction.
 
 ## Strengths
 
@@ -94,6 +91,7 @@ The Exchange charges 0.25% of each settled transaction as an ATE treasury fee.
 - 2026-12-19 - Full rotation re-verification: every cited URL re-fetched and live (the site and the pricing page serving with the Enterprise $2,500 per month and 0.25 percent treasury fee figures unchanged, the gateway and standard repositories, the A2A-SE docs, and the AMO README line), the HN search still returning zero threads, and all recorded facts unchanged (1 star, 0 forks, 1 open issue, 325 commits, pushed 2026-11-21); the license metadata still unresolved (README badge MIT, LICENSE path 404, GitHub none), and the AMO entry no longer carries the license-inconsistency flag its earlier line had, so the reference is corrected, stars exempt.
 - 2026-12-25 - Full rotation re-verification: every cited URL re-fetched and live (the site and the pricing page serving with Community free forever, Enterprise $2,500 per month, and the 0.25 percent treasury fee unchanged, the gateway and standard repositories, the A2A-SE docs, and the AMO README), the HN search still returning zero threads, and all recorded facts unchanged (1 star, 0 forks, 1 open issue, 325 commits, pushed 2026-11-21); the license metadata still unresolved (README badge MIT, LICENSE path 404, GitHub none), and the AMO license-flag reading corrected again: the directory now carries two SettleBridge lines, the first without the flag and a later-section line still carrying it, so the reference names both, stars exempt.
 - 2027-01-01 - Full rotation re-verification: every cited URL re-fetched and live (the site and the pricing page serving with Community free forever under its Apache-2.0 framing, Enterprise $2,500 per month, and the 0.25 percent ATE treasury fee unchanged, the gateway and standard repositories and their APIs, the A2A-SE docs, and the AMO README whose two SettleBridge lines still split the license flag the same way), the HN search still returning zero threads, and all recorded facts unchanged (1 star, 0 forks, 1 open issue, 325 commits, pushed 2026-11-21); the license metadata still unresolved (README badge MIT, the LICENSE path still 404, GitHub none), stars exempt.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -108,7 +106,7 @@ The Exchange charges 0.25% of each settled transaction as an ATE treasury fee.
 - https://settlebridge.ai/ - product framing, gateway components, open-core claim
 - https://settlebridge.ai/pricing - Community, Enterprise, and Exchange pricing with dollar and percentage amounts
 - https://github.com/a2a-settlement/settlebridge-ai - README: architecture, configuration, bounty marketplace, license statement <!-- preflight-license: unknown (no LICENSE file as of 2026-12-01, see Cautions) -->
-- https://api.github.com/repos/a2a-settlement/settlebridge-ai - stars, forks, issues, push dates, and the null license field as of 2026-10-18
+- https://api.github.com/repos/a2a-settlement/settlebridge-ai - the open issue count, the push date (2026-11-21), and the null license field
 - https://docs.a2a-settlement.org/docs/agent-settlement/ - A2A-SE: settlement lifecycle, three-layer model, interoperability
 - https://api.github.com/repos/a2a-settlement/a2a-settlement - the MIT-licensed standard repository behind the gateway
 - https://raw.githubusercontent.com/Agent-Analytics/awesome-multi-agent-orchestrators/main/README.md - the curated directory's SettleBridge entries: the first line (2026-12-25 read) carries no license flag, while a second line in a later section still reads "SettleBridge's public license metadata is not fully consistent yet", so the flag survives on one of the directory's two lines

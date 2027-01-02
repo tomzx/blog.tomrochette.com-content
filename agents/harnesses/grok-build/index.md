@@ -1,7 +1,7 @@
 ---
 title: Grok Build
 created: 2026-09-12
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, terminal, open-source]
 readability: 3
@@ -23,18 +23,16 @@ The third-party notices disclose in-tree source ports of openai/codex and anomal
 
 ## Status
 
-Active and extremely fast-moving: 27,338 stars and 5,145 forks as of 2026-10-13, roughly thirteen weeks after the repo was created on 2026-07-14, last pushed 2026-09-29.
+**Active.**
+The npm distribution carries the releases, with the GitHub repository last pushed 2026-09-29 (repo created 2026-07-14).
+Issues and PRs: none can be filed, the repository disables issues and restricts PR creation to collaborators.
+Latest release v1.0.122, published December 27, 2026.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=xai-org/grok-build&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=xai-org/grok-build&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=xai-org/grok-build&type=date&legend=top-left" />
 </picture>
-
-The changelog listed v1.0.30 as current as of 2026-09-11, with 138 releases logged between May 17 and September 9, and the npm distribution (@xai-official/grok, 391,132 downloads in the month of November 29 to December 28 as of 2026-12-29, read through a dated-range query) carried the roughly one-per-day cadence through v1.0.46 stable (published 2026-09-30) before the stable channel jumped to v1.0.50 (published October 6, promoting the alpha of the same number and ending the eight-day stable gap this note had recorded), with the alpha train continuing at v1.0.51 (published October 9) and v1.0.52 (published October 11) before the stable channel promoted v1.0.52 by October 13, and the train has run on since: the stable and alpha dist-tags converged on v1.0.70 (published October 23) as of 2026-10-24, the alpha train moved through v1.0.73 (published October 28) while stable held at v1.0.70 as of 2026-10-30, the stable channel then promoted v1.0.77 (published November 5, after v1.0.74 through v1.0.76 on November 3-4) with the alpha at v1.0.78 (published November 6) as of 2026-11-07, the alpha train ran on to v1.0.87 (published November 14) while stable held at v1.0.77 as of 2026-11-15, and the stable channel has now promoted v1.0.92 (published November 20, ending the stable hold at v1.0.77 that had stood since November 5) with the alpha at v1.0.93 (published November 20) as of 2026-11-21, and the stable channel has since promoted v1.0.100 (published December 2) with the alpha at v1.0.103 (published December 3) as of 2026-12-03, and the dist-tags converged on v1.0.112 as of 2026-12-13 (published December 12, with v1.0.110 and v1.0.111 published December 10, after the December 9 reading of stable v1.0.106 with the alpha at v1.0.109), and the train has since run to v1.0.116 stable (published December 17, after v1.0.113 through v1.0.115 on December 14-16) with the alpha at v1.0.117 (published December 18) as of 2026-12-19 and the alpha train running on to v1.0.120 while stable held at v1.0.116 as of 2026-12-25, and the stable channel has since promoted v1.0.122 (published December 27, after v1.0.121 on December 26) with the alpha dist-tag converged on it as of 2026-12-29, the GitHub repository itself quiet since its 2026-09-29 sync while the npm channel carries the train.
-There are no GitHub releases or tags (both API endpoints return empty arrays), so binaries ship from the install script at x.ai/cli, which pulls versioned binaries from a Cloudflare-fronted URL with a Google Cloud Storage fallback across stable, alpha, and enterprise channels; the docs also document `npm install -g @xai-official/grok` as the alternative that needs neither host.
-The HN footprint is heavy for a nine-week-old tool: a 100-point preview thread in May 2026, the wire-level analysis at 539 points on July 12, a 100-point follow-up on July 13 reporting the repo-upload behavior persisted under retest, and the open-source announcement at 590 points and 643 comments on July 15.
-I read the open-sourcing as reputational triage: top comments on the launch thread explicitly connect it to the privacy upset three days earlier.
 
 ## Strengths
 
@@ -108,6 +106,7 @@ I would not standardize on it while the default data path concentrates your code
 - 2026-12-25 - Rotation re-verification, re-fetching every cited reference (all live except the changelog page, which answered 403 again): the alpha dist-tag re-read at v1.0.120 with stable holding at v1.0.116 (published December 17), the monthly download window refreshed to 400,974 (November 25 to December 24, range query), the API prices re-verified unchanged on the base rates with grok-build-0.1 still absent and Grok 4.7 Fast still Grok-Build-only and outside the free tier, and the overview page's Grok 4.7 TUI status re-read standing, against the registry API, the downloads API, and the docs pages.
 - 2026-12-29 - Rotation re-verification, re-fetching every cited reference (all live except the changelog page, which answered 403 again): recorded the stable dist-tag promoting v1.0.122 (published December 27, after v1.0.121 on December 26) with the alpha converged on it, ending the stable hold at v1.0.116 that had stood since December 17, refreshed the monthly download window to 391,132 (November 29 to December 28, range query), and re-verified the API prices unchanged with grok-build-0.1 still absent and Grok 4.7 Fast still Grok-Build-only and outside the free tier, against the registry API, the downloads API, and the docs pages.
 - 2026-12-30 - Updated the opencode source-port citation to the repository's current anomalyco path, following the October redirect already recorded in the opencode note.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -119,16 +118,13 @@ I would not standardize on it while the default data path concentrates your code
 
 ## References
 
-- https://github.com/xai-org/grok-build - repository state, Apache-2.0 license, 27,320 stars and 5,145 forks as of 2026-10-12 (verified via the GitHub API, re-fetched 2026-12-03 with the last push still 2026-09-29)
+- https://github.com/xai-org/grok-build - repository state, Apache-2.0 license, last push 2026-09-29 (GitHub API)
 - https://raw.githubusercontent.com/xai-org/grok-build/main/README.md - monorepo sync with SOURCE_REV, no external contributions, install commands, codex/opencode ports
-- https://docs.x.ai/build/overview - TUI, headless mode, ACP, authentication, custom models, with the TUI status bar running Grok 4.7 on the 2026-12-13 re-read (the 2026-09-11 fetch named grok-4.6 as the powering model)
-- https://x.ai/cli/install.sh - channel-based binary distribution, GCS fallback, supported platforms, approximate binary size
-- https://x.ai/build/changelog - v1.0.30 current as of 2026-09-11 and the roughly-daily release cadence (fetched via a text-extraction proxy because x.ai blocks non-browser agents; returned 403 to both curl and webfetch on 2026-09-16, again on 2026-09-18, and again on 2026-09-20, 2026-11-21, 2026-12-03, 2026-12-13, and 2026-12-19, the last answering 403 to the plain fetcher, to a browser-user-agent curl, and to a second fetch client that followed the site's redirect to grok.com/product/build/changelog and was refused there)
+- https://docs.x.ai/build/overview - TUI, headless mode, ACP, authentication, custom models
 - https://docs.x.ai/build/enterprise - the four auth methods, required network hosts, data lifecycle, ZDR, and telemetry pinning
-- https://docs.x.ai/developers/pricing - grok-4.6 and grok-4.7 API prices (re-verified unchanged on the base rates, most recently 2026-12-29, with grok-build-0.1 still absent and the Grok 4.7 Fast and free-tier listings re-read standing), the Grok 4.7 Fast listing and free-tier acknowledgment, and the grok-build-0.1 listing the page carried as of 2026-10-12 but no longer shows as of 2026-12-03 (read through the page's markdown copy)
+- https://docs.x.ai/developers/pricing - the grok-4.6 and grok-4.7 API prices, the Grok 4.7 Fast listing and free-tier acknowledgment, and the grok-build-0.1 listing carried as of 2026-10-12 and gone as of 2026-12-03
 - https://docs.x.ai/build/features/sandbox - Landlock/Seatbelt profiles and the off-by-default behavior
-- https://registry.npmjs.org/@xai-official/grok - the npm distribution's version history grounding the train's dist-tags at v1.0.122 stable with the alpha converged on it (both published December 26 and 27 after v1.0.113 through v1.0.115 on December 14-16 and the December 12 convergence at v1.0.112), verified via the registry API 2026-12-19, re-read 2026-12-25 with the alpha at v1.0.120 and stable unmoved, re-read 2026-12-29 with both dist-tags at v1.0.122
-- https://api.npmjs.org/downloads/point/2026-11-29:2026-12-28/@xai-official/grok - 391,132 downloads in the month of November 29 to December 28 as of 2026-12-29 (range query; the cited November 25 to December 24 window read 400,974 on 2026-12-25, and the November 19 to December 18 window read 381,231 on 2026-12-19, itself range-recalc drift on the cited November 3 to December 2 window's 425,249)
+- https://registry.npmjs.org/@xai-official/grok - the npm dist-tags at v1.0.122 stable with the alpha converged on it (published December 26 and 27, 2026)
 - https://hn.algolia.com/api/v1/items/48877371 - the wire-level analysis thread, 539 points, 2026-07-12
 - https://hn.algolia.com/api/v1/items/48896493 - the GCS upload follow-up thread, 100 points, 2026-07-13
 - https://hn.algolia.com/api/v1/items/48926590 - the open-source launch thread, 590 points and 643 comments, 2026-07-15

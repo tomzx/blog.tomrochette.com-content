@@ -1,7 +1,7 @@
 ---
 title: Continue
 created: 2026-08-26
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, open-source, byok]
 readability: 3
@@ -22,19 +22,15 @@ The final 2.x releases (2.0.0 and 2.1.0, both tagged 2026-06-19) removed anonymo
 
 ## Status
 
-Dead as an independent, by acquisition.
-The [homepage](https://www.continue.dev/) reads "Continue has been acquired by Cursor" (title "Continue (acquired by Cursor)"), announced 2026-06-15 (the [HN thread](https://news.ycombinator.com/item?id=48548758) dates it).
-The README states the repository "is no longer actively maintained and is read-only for all users", a notice that still stands even though the repo API recorded metadata pushes as recently as December 2026.
-As of 2026-10-16 the repo shows about 36.2k stars (36,230) and 5.5k forks (5,479), the docs remain online, and the marketplace extension still installs at a 3.2 average rating (as of 2026-10-27) with the install counter at 4,661,488 as of 2026-12-05.
-The frozen docs' feature list is the as-they-were surface record: Agent, Chat, Edit, and Autocomplete modes plus the Continue CLI, with rules managed in `.continue/rules`, no AGENTS.md support documented, and no cloud-agent, session-grid, scheduled-work, or mobile-remote surface anywhere in them.
+**Dead.**
+The homepage reads "Continue has been acquired by Cursor", announced June 15, 2026, and the README states the repository "is no longer actively maintained and is read-only for all users".
+Final releases 2.0.0 and 2.1.0, both tagged June 19, 2026.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=continuedev/continue&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=continuedev/continue&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=continuedev/continue&type=date&legend=top-left" />
 </picture>
-
-**A 2026-08-22 Ask HN titled "Continue coding agent is dead. Alternatives?" ([4 points](https://news.ycombinator.com/item?id=49398366)) is a fittingly quiet funeral for a tool with four million installs.**
 
 ## Strengths
 
@@ -90,6 +86,7 @@ For the workflow it pioneered, use Cline or an ACP-speaking host.
 - 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 20, 2026 with the read-only acquisition notice and the Apache-2.0 license field standing, no release above the June 2026 tags.
 - 2026-12-28 - Rotation re-verification with every cited URL re-fetched live: the acquisition notice stands with its title reading "Continue (acquired by Cursor)", the read-only README notice and the Apache-2.0 license field stand with pushed_at reading December 28, 2026 (metadata pushes continuing, not archived, the default branch's latest commit still 2026-07-21), the frozen docs and the Ollama guide stand, both threads re-read at 13 and 4 points, no release above the June 2026 tags, and the marketplace counter refreshed to 4,760,565 installs.
 - 2027-01-01 - Volatile re-verification on the pushed signal: the repository pushed January 1, 2027 (metadata pushes continuing, not archived), the release tags unchanged.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -100,12 +97,11 @@ For the workflow it pioneered, use Cline or an ACP-speaking host.
 
 ## References
 
-- https://www.continue.dev/ - the acquisition notice and FAQ, re-fetched 2026-12-19 with the notice standing, re-fetched 2026-12-28 with the title reading "Continue (acquired by Cursor)" and the description "Continue has been acquired by Cursor."
+- https://www.continue.dev/ - the acquisition notice and FAQ
 - https://github.com/continuedev/continue - README: read-only, final 2.1.0, telemetry and auth removed
-- https://api.github.com/repos/continuedev/continue - stars, forks, last push date as of 2026-10-16, re-fetched 2026-11-01 with the push date now November 1, 2026 and the notice standing, re-fetched again 2026-11-14 (pushed November 13, not archived, Apache-2.0 license field live), re-fetched again 2026-11-19 (pushed November 18, not archived, Apache-2.0 live, the read-only notice standing), re-fetched again 2026-11-29 (pushed November 28, not archived, the default branch's latest commit still 2026-07-21), re-fetched again 2026-12-12 (pushed December 9, not archived, Apache-2.0 live), re-fetched 2026-12-19 (pushed still December 9, not archived, Apache-2.0 live), re-fetched 2026-12-28 (pushed December 28, not archived, Apache-2.0 live, latest commit still 2026-07-21)
-- https://news.ycombinator.com/item?id=48548758 - the June 15, 2026 acquisition thread, re-verified 2026-10-16, re-read 2026-12-12 at 13 points, re-read 2026-12-19 at 13 points
-- https://news.ycombinator.com/item?id=49398366 - the August 2026 "dead, alternatives?" thread, re-verified 2026-10-16, re-read 2026-12-12 at 4 points, re-read 2026-12-19 at 4 points
+- https://api.github.com/repos/continuedev/continue - the push date and the Apache-2.0 license field with the read-only notice standing (GitHub API, as of 2027-01-01)
+- https://news.ycombinator.com/item?id=48548758 - the June 15, 2026 acquisition thread
 - https://docs.continue.dev/guides/ollama-guide - the local-model path, still live, re-verified 2026-12-05
-- https://docs.continue.dev/ - the frozen docs index: the as-they-were surface record (Agent, Chat, Edit, Autocomplete modes, the Continue CLI), re-verified 2026-12-05, re-verified 2026-12-19
+- https://docs.continue.dev/ - the frozen docs index: the as-they-were surface record (Agent, Chat, Edit, Autocomplete modes, the Continue CLI), re-verified 2026-12-19
 - https://docs.continue.dev/customize/rules - the rules system: rules managed in `.continue/rules`, with no AGENTS.md support documented, re-verified 2026-12-05
-- https://marketplace.visualstudio.com/items?itemName=Continue.continue - install count and rating, as of 2026-12-28 (4,760,565 installs; the 3.2 average rating stands dated 2026-10-27)
+- https://marketplace.visualstudio.com/items?itemName=Continue.continue - the marketplace listing grounding the 3.2 average rating (as of 2026-10-27)

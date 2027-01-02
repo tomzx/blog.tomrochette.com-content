@@ -1,9 +1,9 @@
 ---
 title: kanban-md
 created: 2026-10-11
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, kanban, markdown, multi-agent, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, llm=deepseek-v4.1-flash, task-management, kanban, markdown, multi-agent, open-source]
 readability: 3
 audience_notes: >
   Engineers running several coding agents over one repository who want the board to stay plain markdown files without losing coordination between agents.
@@ -24,17 +24,16 @@ The antopolskiy identity maintains it under MIT, and two installable skills ship
 
 ## Status
 
-Active and young.
-As of 2026-12-31: 224 stars (as of 2026-10-11), 35 forks, 10 open issues and pull requests, created 2026-02-07, pushed 2026-12-04, latest release v0.40.0 on 2026-12-04.
-v0.40.0 (2026-12-04) is the first release since October: image references in tasks, with Ctrl+O importing a PNG, JPEG, or GIF into the board's `attachments/` directory as a relative Markdown link and Ctrl+V or Cmd+V in cmux pasting a clipboard image, RFC 3339 start and completion times on `kanban-md edit --started` and `--completed` that lead and cycle times keep to the minute, and hierarchy labels beside card IDs made opt-in, with existing boards migrating to config version 13.
+**Active.**
+Pushed 2026-12-04.
+10 open issues and pull requests as of 2026-12-31.
+Latest release v0.40.0, published 2026-12-04.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=antopolskiy/kanban-md&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=antopolskiy/kanban-md&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=antopolskiy/kanban-md&type=date&legend=top-left" />
 </picture>
-
-The Show HN thread reached 19 points and 4 comments on 2026-02-10, and independent coverage has stayed thin since, so the adoption curve is the repository's own; the bundled development-loop skill has at least one downstream user, the Batty supervisor project, which wraps kanban-md as its board.
 
 ## Strengths
 
@@ -84,6 +83,7 @@ My disagreeable claim: markdown files plus expiring leases cover the small-team 
 - 2026-12-22 - Rotation re-verification with every cited URL re-fetched live (repository, API, releases, the kanban-based-development SKILL.md, the HN search, the chart): nothing material changed with pushed still 2026-12-04, and counts refreshed (10 open issues and pull requests); v0.40.0 (2026-12-04) still the newest release.
 - 2026-12-28 - Rotation re-verification with every cited URL re-fetched live (repository page with the config schema still at version 13 and the two bundled skills still listed, the kanban-based-development SKILL.md, API, releases, the HN search with the launch thread still at 19 points, the chart): nothing material changed, with v0.40.0 (2026-12-04) still the newest release, the last push still 2026-12-04, and main level with the tag, and counts refreshed (35 forks, 10 open issues and pull requests).
 - 2026-12-31 - Rotation re-verification with every cited URL re-fetched live (repository page, the kanban-based-development SKILL.md, API, releases, the HN search with the launch thread still at 19 points, the chart): nothing material changed, with v0.40.0 (2026-12-04) still the newest release, the last push still 2026-12-04 with main level with the tag, and counts unchanged (35 forks, 10 open issues and pull requests).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -96,6 +96,6 @@ My disagreeable claim: markdown files plus expiring leases cover the small-team 
 
 - https://github.com/antopolskiy/kanban-md - README: storage, claims, classes of service, TUI, skills, design principles (re-fetched 2026-12-28)
 - https://raw.githubusercontent.com/antopolskiy/kanban-md/main/.agents/skills/kanban-based-development/SKILL.md - the bundled development-loop skill: worktrees, board-home discipline, handoffs, defer-to-user rules
-- https://api.github.com/repos/antopolskiy/kanban-md - stars, forks, dates, MIT license as of 2026-12-28
-- https://api.github.com/repos/antopolskiy/kanban-md/releases - v0.40.0 (2026-12-04) newest after v0.39.0 (2026-10-05), re-fetched 2026-12-28, and the release history
-- https://hn.algolia.com/api/v1/search?query=%22kanban-md%22&tags=story - the 19-point Show HN thread (2026-02-10), the main independent footprint
+- https://api.github.com/repos/antopolskiy/kanban-md - dates, MIT license as of 2026-12-28
+- https://api.github.com/repos/antopolskiy/kanban-md/releases - v0.40.0 (2026-12-04) the newest release (re-fetched 2026-12-28)
+- https://hn.algolia.com/api/v1/search?query=%22kanban-md%22&tags=story - the 19-point Show HN thread (2026-02-10)

@@ -1,7 +1,7 @@
 ---
 title: LobeHub
 created: 2026-09-27
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-platform, source-available, self-hosted]
 readability: 3
@@ -24,31 +24,15 @@ The vendor is LobeHub LLC, which grew the product from the LobeChat project crea
 
 ## Status
 
-Active and shipping fast: the repo shows 83,237 stars, about 16k forks, and a push on 2026-11-27 (GitHub API, as of 2026-11-25), with v2.3.4 stable shipped 2026-11-18 (the weekly release turning Channels into a place where people and agents work together, 291 commits and 13 contributors since v2.3.3), then v2.3.5 stable shipped 2026-11-22 (a community-release backport: the cyan, green, and red agent cover colors from #23624, because a fresh install of main could resolve `@lobehub/ui` 6.19.0 inside the declared range and the old seven-entry palette failed type-checking there, plus the share upload lock's canary test), then v2.3.6 stable shipped 2026-11-24 (the weekly release making Agents easier to share and to work with in Channels, regrouping Skills, Connectors, and Agents into one Marketplace of 175 official MCP servers, adding on-demand tools that load only when a run activates them, and a Compact interface density, 358 merged pull requests from 12 contributors), and a v2.3.7-canary.1 riding ahead since 2026-11-24 (GitHub releases, as of 2026-11-25).
-As of 2026-12-10 v2.3.7 has shipped stable (2026-12-03) with v2.3.8-canary.2 riding ahead (GitHub releases, as of 2026-12-10).
-As of 2026-12-11 v2.3.9 has shipped stable (2026-12-10, the release body dated December 11 counting 28 merged pull requests since v2.3.8), per the GitHub releases feed.
-As of 2026-12-18 v2.3.9 (2026-12-10) is still the newest stable with the canary train riding to v2.3.10-canary.2 (2026-12-17) and the default branch pushed 2026-12-18, per the GitHub releases feed.
-As of 2026-11-27 the default branch's latest commit is 2026-11-27, no new stable release on the train the note follows, and main's unreleased batch reads: a removed former main agent kept out of members, selected OTEL metrics dropped through OTEL_METRICS_DROP, accumulated token totals widened to bigint (GitHub API).
-
-As of 2026-12-19 v2.3.10 has shipped stable (2026-12-18) with the canary train riding to v2.3.11-canary.1 (2026-12-18) and the default branch pushed 2026-12-19, per the GitHub releases feed and the GitHub API.
-As of 2026-12-20 v2.3.11 has shipped stable (2026-12-20) past v2.3.10, the canary line riding, with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
-As of 2026-12-22 v2.3.11 (2026-12-20) is still the newest stable with the canary train riding to v2.3.12-canary.3 (2026-12-22), per the GitHub releases feed.
-
-As of 2027-01-01 v2.3.12 (2026-12-26) is still the newest stable with the canary line riding to v2.3.13-canary.14 (2026-12-31) and the default branch pushed 2027-01-01 (GitHub API).
+**Active.**
+Pushed 2027-01-01 (GitHub API, as of 2027-01-01).
+Latest stable release v2.3.12, published 2026-12-26.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=lobehub/lobehub&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=lobehub/lobehub&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=lobehub/lobehub&type=date&legend=top-left" />
 </picture>
-
-The release train is canary-grade desktop builds published several times a day; the v2.2.19 line shipped stable on 2026-10-07, v2.2.20 followed on 2026-10-18 after canaries through 2026-10-17, and v2.3.0 shipped stable on 2026-11-01 with v2.3.1 (2026-11-03), v2.3.2 (2026-11-06), v2.3.3 (2026-11-12), v2.3.4 (2026-11-18), v2.3.5 (2026-11-22), and v2.3.6 (2026-11-24) following (GitHub releases, as of 2026-11-25).
-The rebrand from LobeChat is visible in the license text itself, which reads "From 1.0, LobeChat is licensed under the LobeHub Community License".
-Community footprint outside its own channels is thin: the best HN thread about it (as LobeChat) reached 7 points in July 2024, and my HN search for the current name returned nothing above noise.
-A Product Hunt "top post" badge for the multi-agent-work launch and a Trendshift badge suggest its audience lives on Product Hunt and Chinese-language channels, not HN.
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
-As of 2026-12-26 the stable head reads v2.3.12 (2026-12-26) past v2.3.11 (2026-12-20), the repository pushed 2026-12-26 (GitHub API).
 
 ## Strengths
 
@@ -118,6 +102,7 @@ My disagreeable claim: the hire-and-schedule framing will not hold, because the 
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v2.3.12 (2026-12-26) as the stable head past v2.3.11 (2026-12-20) with the push refreshed to 2026-12-26 (GitHub API).
 - 2027-01-01 - Volatile refresh: v2.3.12 (2026-12-26) still the newest stable with the canary line riding to v2.3.13-canary.14 (2026-12-31), and the pricing re-read first-observed the Max tier ($200 monthly, $180 billed yearly) beside unchanged Free, Plus, and Pro readings.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -128,7 +113,7 @@ My disagreeable claim: the hire-and-schedule framing will not hold, because the 
 
 ## References
 
-- https://api.github.com/repos/lobehub/lobehub - GitHub API (200): 82,839 stars, pushed 2026-09-27, TypeScript, created 2023-05-21 (as of 2026-09-27)
+- https://api.github.com/repos/lobehub/lobehub - GitHub API (200): push dates, TypeScript, created 2023-05-21 (as of 2026-09-27)
 - https://raw.githubusercontent.com/lobehub/lobehub/canary/README.md - Chief Agent Operator pitch, 7x24 hire/schedule/report language, 10,000+ skills (200)
 - https://raw.githubusercontent.com/lobehub/lobehub/canary/LICENSE - LobeHub Community License text: Apache 2.0 plus commercial conditions (200) (critical source) <!-- preflight-license: unknown -->
 - https://lobehub.com/pricing - Free/Starter/Premium/Ultimate tiers, credit system, self-host and private-model options (200, 2026-09-27)
@@ -136,6 +121,4 @@ My disagreeable claim: the hire-and-schedule framing will not hold, because the 
 - https://lobehub.com/docs - documentation root (200; re-fetched 2026-11-13, when the path began redirecting to lobehub.com/only-ai/markdown/docs/en)
 - https://hn.algolia.com/api/v1/items/41070091 - the main LobeChat HN thread (200): 7 points, 2024-07-25, includes the creator's design-engineer answer and a safety question (critical source)
 - https://hn.algolia.com/api/v1/search?query=lobehub&tags=story - search API (200): no LobeHub-named thread above noise, grounding the thin-footprint observation
-- https://api.github.com/repos/lobehub/lobehub/releases/tags/v2.3.5 - the v2.3.5 release notes (2026-11-22): the agent cover-color backport from #23624 and the share upload lock canary test (fetched 2026-11-24)
-- https://api.github.com/repos/lobehub/lobehub/releases/tags/v2.3.6 - the v2.3.6 release notes (2026-11-24): Agent Share, Channels agents act in, the Marketplace, on-demand tools, and Compact density (fetched 2026-11-25)
 - https://api.github.com/repos/lobehub/lobehub/releases?per_page=6 - the release feed, v2.3.7-canary.1 (2026-11-24) back to v2.3.5 (2026-11-22), as of 2026-11-25

@@ -1,9 +1,9 @@
 ---
 title: Semble
 created: 2026-08-30
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, code-search, context-engines, local-first, developer-tools, llm=glm-5.4]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, code-search, context-engines, local-first, developer-tools, llm=glm-5.4, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers deciding whether agents should retrieve code by search instead of grep-and-read,
@@ -25,17 +25,16 @@ It is built by MinishLab, the two-person team (Stephan and Thomas, per the launc
 
 ## Status
 
-**Young, active, and unusually well received for a search tool.**
-6,212 stars as of 2026-10-17 and 303 forks as of 2026-12-29 since the repo appeared on 2026-04-06, pushed 2026-12-29, with v0.9.2, released 2026-12-15 (the vicinity index bumped to 0.5.0 and orjson replaced with pydantic, #351, and rg matches sorted so the grep baselines run deterministic, #350), main three commits above the tag, the extensionless-script indexing by its shebang (#353, recorded 2026-12-18), the language and path filters enforced in search and find_related (#356, merged 2026-12-28), and the MCP server returning the current code after the CLI updates the index (#360, merged 2026-12-29; compare re-checked 2026-12-29), following v0.9.1, released 2026-12-12 (the MCP tool-error, model-load-timeout, parent-ignore-file, and search-wording fixes, #344, the GitHub Copilot CLI detected via the copilot binary and ~/.copilot, #338, and agent instructions and sub-agents matched to the installed MCP setup, #345), following v0.9.0, released 2026-12-05 (BM25 replaced by the learned sparse Shimmer model with a reranker retuned for it, #341, which the pull request says lifts NDCG@10 from 0.850 to 0.856 while cutting index time from 155 to 121 ms, and the change emitting literal Unicode in the CLI and MCP JSON output, #340, which the pull request says can save context tokens for agents that consume raw snippets directly), following v0.8.0 on 2026-11-28 (the search root honoring `.git/info/exclude`), v0.7.4 on 2026-11-25 (the embedding model switched to blink-code-16m with int8 quantization), v0.7.3 on 2026-11-08 (a fallback to in-process chunking when the worker pool fails), v0.7.2 on 2026-11-03 (a patch making the generated skill description valid YAML), and v0.7.1 on 2026-10-29 (the `semble` skill option shipping in a release, an opt-in HTTP transport joining stdio on the MCP server, and a clearer Hub model-download error) (GitHub API and release notes, stars as of 2026-10-17, forks as of 2026-12-08).
+**Active.**
+Pushed 2026-12-29 (as of 2026-12-29).
+PRs still landing, the latest #360 merged 2026-12-29.
+Latest release v0.9.2, published 2026-12-15.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MinishLab/semble&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=MinishLab/semble&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=MinishLab/semble&type=date&legend=top-left" />
 </picture>
-
-128,550 PyPI downloads in the trailing month (PyPIstats, re-fetched 2026-12-29; the prior readings were 138,362 on 2026-12-25, 137,571 on 2026-12-20, 139,752 on 2026-12-18, 128,384 on 2026-12-15, 122,249 on 2026-12-12, 125,101 on 2026-12-08, 123,084 on 2026-12-05, 124,907 on 2026-11-29, 113,859 on 2026-11-21 and 105,728 on 2026-11-16, which had itself arrived as a jump from 97,003 held from 2026-11-05 through 2026-11-11, the endpoint's freeze-then-jump pattern).
-The launch Show HN (May 17, 2026) drew 445 points and 151 comments, on top of two quiet warm-up Show HN threads on April 26 and May 3 (7 and 8 points, no comments); a third-party VS Code extension appeared in August, which is the usual early-ecosystem signal.
 
 ## Strengths
 
@@ -93,6 +92,7 @@ Not for small repos where a Repomix pack or plain grep is already enough, and no
 - 2026-12-20 - The pushed date refreshed (2026-12-20, the movement reading as non-default-branch activity) and the trailing-month PyPI figure refreshed (137,571 on 2026-12-20 beside the 139,752 read on 2026-12-18); no release since v0.9.2 and main still one commit above the tag (#353).
 - 2026-12-25 - Full rotation re-verification: every cited URL re-fetched and intact (the repository and README, the release-tag objects from v0.7.1 through v0.9.0 standing from their earlier reads with the releases feed re-checked to v0.9.2, the #340 and #341 pull bodies, the 445-point launch thread, the PyPI package page at 0.9.2, PyPIstats, the Hugging Face model pages, and the benchmarks README with its methodology); no release since v0.9.2 and main still one commit above the tag (the #353 shebang-indexing feature, commits feed re-checked); refreshed the trailing-month PyPI figure (138,362) and the fork count (302); the no-paid-plan claim unchanged.
 - 2026-12-29 - Recorded main's unreleased 2026-12-28 and 12-29 commits (the language and path filters enforced in search and find_related, #356, and the MCP server returning the current code after the CLI updates the index, #360), three commits above the v0.9.2 tag at the compare re-check (was one); no release since v0.9.2 (releases feed re-checked); pushed refreshed to 2026-12-29 and the fork count refreshed (303); the trailing-month PyPI figure refreshed (128,550, beside the 138,362 read on 2026-12-25).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -103,22 +103,14 @@ Not for small repos where a Repomix pack or plain grep is already enough, and no
 
 ## References
 
-- https://github.com/MinishLab/semble - repo, README (architecture, installer with the MCP, instructions, sub-agent, and skill options, CLI, MCP, savings counter), forks and activity as of 2026-12-25, stars kept at the 2026-10-17 baseline
-- https://api.github.com/repos/MinishLab/semble/releases/tags/v0.8.0 - the v0.8.0 release notes: the search root honoring `.git/info/exclude` (re-fetched 2026-12-08)
+- https://github.com/MinishLab/semble - repo, README (architecture, installer with the MCP, instructions, sub-agent, and skill options, CLI, MCP, savings counter), activity as of 2026-12-25
 - https://api.github.com/repos/MinishLab/semble/releases/tags/v0.9.0 - the v0.9.0 release notes: the literal-Unicode output change (#340) and BM25 replaced by Shimmer (#341), published 2026-12-05 (fetched 2026-12-08)
-- https://api.github.com/repos/MinishLab/semble/releases/tags/v0.9.1 - the v0.9.1 release notes: #344, #338, and #345, published 2026-12-12 08:05 UTC (fetched 2026-12-12)
 - https://api.github.com/repos/MinishLab/semble/pulls/341 - the pull request replacing BM25 with Shimmer and retuning the reranker, with its benchmark table (NDCG@10 0.850 to 0.856, index 155 to 121 ms), merged 2026-12-05 (fetched 2026-12-08)
-- https://api.github.com/repos/MinishLab/semble/pulls/340 - the change emitting literal Unicode in the CLI and MCP JSON output, merged to main 2026-12-04 and shipped in v0.9.0 (re-fetched 2026-12-08)
 - https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.4 - the v0.7.4 release notes: the embedding model switched to blink-code-16m with int8 quantization (re-fetched 2026-12-08)
-- https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.3 - the v0.7.3 release notes: the in-process chunking fallback when the worker pool fails (re-fetched 2026-12-08)
-- https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.2 - the v0.7.2 release notes: the generated skill description made valid YAML (re-fetched 2026-12-08)
 - https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.1 - the v0.7.1 release notes: the skill option, the opt-in MCP HTTP transport, and the Hub-download error fix (re-fetched 2026-12-08)
 - https://news.ycombinator.com/item?id=48169874 - the 445-point launch thread, including the founders' no-agent-level-claim statement and the baseline criticisms (re-verified via the Algolia search API 2026-12-08)
-- https://hn.algolia.com/api/v1/search?query=semble&tags=story&hitsPerPage=10 - the launch thread's 445 points and 151 comments beside the two warm-up Show HN threads (April 26 and May 3, 2026, 7 and 8 points) and the August 2026 VS Code extension post (fetched 2026-12-08)
 - https://pypi.org/project/semble/ - the package page at version 0.9.2 (re-fetched 2026-12-15)
-- https://pypistats.org/api/packages/semble/recent - 138,362 downloads in the trailing month as of 2026-12-25 (137,571 on 2026-12-20, 139,752 on 2026-12-18, 128,384 on 2026-12-15, 122,249 on 2026-12-12, 125,101 on 2026-12-08, 123,084 on 2026-12-05, 124,907 on 2026-11-29, 113,859 on 2026-11-21, 105,728 on 2026-11-16, 97,003 held from 2026-11-05 through 2026-11-11 before that)
 - https://huggingface.co/minishlab/blink-code-16m - the embedding model the index runs on since v0.7.4, replacing potion-code-16M-v2 (re-fetched 200, 2026-12-08; the README now names its int8 quantization, https://huggingface.co/minishlab/blink-code-16M-int8, fetched 200 the same day)
 - https://huggingface.co/minishlab/shimmer - the learned sparse model Shimmer that replaced BM25 in v0.9.0 (fetched 200, 2026-12-08)
 - https://github.com/MinishLab/semble/blob/main/benchmarks/README.md - benchmark methodology and tables (re-fetched 2026-12-15): 0.856 NDCG@10 against CodeRankEmbed's 0.839, the 1,251-query recall-at-token-budget table, and 382 expected tokens per query against 46,578 for ripgrep-plus-read
 - https://api.github.com/repos/MinishLab/semble/releases - the release feed read 2026-12-15: v0.9.2 published 2026-12-15 carrying #350 and #351, following v0.9.1 of 2026-12-12
-- https://api.github.com/repos/MinishLab/semble/commits?since=2026-12-14T00:00:00Z - the commits around v0.9.2 and the unreleased #353 shebang-indexing feature above it (fetched 2026-12-18)

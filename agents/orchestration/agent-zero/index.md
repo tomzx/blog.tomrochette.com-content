@@ -1,9 +1,9 @@
 ---
 title: Agent Zero
 created: 2026-11-24
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, autonomous-agents, sandboxing, security]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, autonomous-agents, sandboxing, security]
 readability: 3
 audience_notes: >
   Engineers comparing open-source multi-agent and autonomous-agent frameworks who already run model APIs
@@ -27,18 +27,10 @@ The stack is Python 3.12 or later with Flask, Alpine.js, LiteLLM, and Socket.IO,
 
 ## Status
 
-Active: v2.16 on 2026-11-17 (A0Cleaner weekly cleanup, scheduled-task catch-up after downtime, Time Travel snapshot expiry on by default, OAuth proxy and A2A credential hardening) after v2.15 (2026-11-01, bundled tools promoted to plugins and per-action tool permissions), v2.14 (2026-10-13), and v2.13 (2026-09-23), the eighth release since v2.9 on 2026-08-12, with the default branch pushed 2026-11-23 (GitHub API, as of 2026-11-24).
-The repository was created 2024-06-10 as `frdel/agent-zero` and stands at 19,966 stars with 3,901 forks and 187 open issues as of 2026-11-24; the old path still resolves to it.
-Two accounts carry the work, at 1,395 and 1,051 commits against 139 for the third (GitHub API, as of 2026-11-24).
-**Almost none of that adoption shows up in discussion: Hacker News carries five stories about it since 2024, every one between 1 and 3 points with no comments.**
-The independent coverage that exists is critical: a Linux Foundation Research profile, a 2025 security write-up, a 2026 user report of credentials in logs, and a third-party review that grades it D.
-A third major version that moves agent-run code into disposable gVisor sandboxes was announced as a sneak peek on 2026-08-17, not as a release.
-
-As of 2026-12-19 the default branch's latest commit reads 2026-11-20 while the repository-level pushed timestamp reads 2026-12-18 (side branches), and v2.16 (2026-11-17) is still the latest release (GitHub API).
-As of 2026-12-20 the repository-level pushed timestamp reads 2026-12-20 (side branches) while the default branch's latest commit stays 2026-11-20, and v2.16 (2026-11-17) is still the latest release (GitHub API).
-
-As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) (GitHub API).
-As of 2026-12-28 the repository reads pushed 2026-12-27 (repo-level) (GitHub API).
+**Active.**
+Pushed 2026-12-27 (GitHub API, as of 2026-12-28).
+187 open issues as of 2026-11-24 (GitHub API).
+Latest release v2.16, published 2026-11-17.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=agent0ai/agent-zero&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=agent0ai/agent-zero&type=date&legend=top-left" />
@@ -92,6 +84,7 @@ Not for unattended use on anything you care about, for exposure to the internet,
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations re-grounded through the authenticated API); the NVD keyword search still reads thirteen CVE records; the repository-level pushed timestamp reads 2026-12-20 (side branches) while the default branch's latest commit stays 2026-11-20; the p/architecture/ citation removed (infinite redirect loop on re-fetch) and the A2A claim re-grounded on the README.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
 - 2026-12-28 - Rotation re-verified: every cited URL re-fetched and live (repo state, the NVD keyword search, and the HN Algolia query re-read); the NVD keyword search re-read at thirteen CVE records, unchanged since 2026-12-05, and the push refreshed to 2026-12-27 (repo-level) with v2.16 still the latest release.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -104,25 +97,23 @@ Not for unattended use on anything you care about, for exposure to the internet,
 
 ## References
 
-- https://api.github.com/repos/agent0ai/agent-zero - repository metadata: created 2024-06-10, pushed 2026-11-23, 19,966 stars, 3,901 forks, 187 open issues, license detected NOASSERTION, as of 2026-11-24.
+- https://api.github.com/repos/agent0ai/agent-zero - repository metadata: 187 open issues as of 2026-11-24, license detected NOASSERTION (GitHub API).
 - https://raw.githubusercontent.com/agent0ai/agent-zero/main/README.md - the Linux-workspace pitch, the install paths, the Multi-Agent Cooperation section, Projects, the A0 CLI connector, the safety model, and the MIT statement.
 - https://raw.githubusercontent.com/agent0ai/agent-zero/main/LICENSE - the MIT text headed "Agent Zero, s.r.o.", which GitHub does not classify. <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/agent0ai/agent-zero/main/AGENTS.md - the stack line (Python 3.12+ framework, Python 3.13 agent execution runtime, Flask, Alpine.js, LiteLLM, Socket.IO).
 - https://raw.githubusercontent.com/agent0ai/agent-zero/main/docs/guides/agent-profiles.md - Agent Profiles as repeatable roles for a chat, and the bundled profiles left unchanged under /a0/agents.
 - https://api.github.com/repos/agent0ai/agent-zero/releases?per_page=8 - the release feed, v2.16 (2026-11-17) back to v2.9 (2026-08-12), with the v2.15 and v2.16 notes.
 - https://api.github.com/repos/agent0ai/agent-zero/contributors?per_page=8 - the two-account commit split (3clyp50 1,395, frdel 1,051, linuztx 139).
-- https://api.github.com/repos/frdel/agent-zero - the original repository path, which resolves to agent0ai/agent-zero.
 - https://agent-zero.ai/ - the site's framework pitch, the A0T token description, and the Agent Zero, s.r.o. company line.
 - https://www.agent-zero.ai/p/linux-foundation-article/ - the Linux Foundation Research "Decentralization and AI" profile by Alan Majer: founder Jan Tomášek, agents summoning sub-agents recursively, the "genius engineer" and "foolish child" remark, and the no-commercial-plans statement.
 - https://www.linuxfoundation.org/research/decentralized-internet - the report's page at the Linux Foundation.
 - https://www.agent-zero.ai/p/articles/agent-zero-v2-16/ - the v2.16 release article of 2026-11-17 with its security and upgrade notes.
-- https://www.agent-zero.ai/p/articles/agent-zero-v3-sandboxing-sneak-peek/ - the 2026-08-17 sneak peek at gVisor sandboxes for agent-run code, marked as work in progress.
 - https://www.agent-zero.ai/p/articles/agent-zero-kali-linux/ - the 2026-05-20 article on the dedicated Kali Linux environment the agent runs in.
 - https://www.agent-zero.ai/p/docs/installation/ - the Docker command bound to localhost and the rule never to expose the instance without Web UI authentication.
 - https://www.agent-zero.ai/p/token - the A0T token on Base, sponsorship, and governance.
 - https://www.agent-zero.ai/p/community/api-dashboard/about/ - the LLM API proxy: A0T staking unlocks Venice.ai model access.
 - https://hn.algolia.com/api/v1/search?query=%22Agent%20Zero%22&tags=story&hitsPerPage=30 - the Hacker News stories naming the project, six on the 2026-12-05 re-read at 1 to 3 points (three framework posts at 3, a Docker Linux system post at 2, a computer-use post at 1 with one comment, and a third-party starter template at 1).
 - https://www.anchorterminal.com/tools/agent-zero - the third-party review grading it D (49.7 of 100): no approval step, Tool Access defaulting to allow, Infection Check disabled, the update check, and third-party CVEs with no vendor advisory, evidence checked 2026-11-04.
-- https://julian-b.xyz/posts/agentZeroSecurityWriteup.html - the 2025-06-27 security write-up: no login by default on the Web UI and cross-site request forgery file uploads into the container (fetched in full through a second client after the first returned 403).
+- https://julian-b.xyz/posts/agentZeroSecurityWriteup.html - the 2025-06-27 security write-up: no login by default on the Web UI and cross-site request forgery file uploads into the container.
 - https://api.github.com/repos/agent0ai/agent-zero/issues/1474 - the user report of clear-text credentials in logs and persisted histories on v1.7, opened 2026-04-08 and closed 2026-07-08.
 - https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch=agent-zero - the National Vulnerability Database keyword search returning thirteen CVE records as of 2026-12-05 (ten on 2026-11-24, twelve on 2026-12-03; CVE-2026-138389 and CVE-2026-138390 published 2026-11-30, CVE-2026-143808 published 2026-12-03).

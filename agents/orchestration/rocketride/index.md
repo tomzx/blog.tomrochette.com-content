@@ -1,9 +1,9 @@
 ---
 title: RocketRide
 created: 2026-11-25
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, meta-harness, agent-pipelines, mcp]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, meta-harness, agent-pipelines, mcp]
 readability: 3
 audience_notes: >
   Engineers who want one runtime that builds, tests, and serves agent and data pipelines, and who are choosing between a pipeline engine and a layer over coding agents.
@@ -22,26 +22,15 @@ Coding agents drive it rather than run under it: the engine serves an MCP endpoi
 
 ## Status
 
-**Active, nine and a half months old, with a star count near 20k and an independent record close to empty.**
-19,989 stars, 8,661 forks, and 596 open issues as of 2026-11-25 (GitHub API), with the repository created 2026-02-11 and its default branch, develop, pushed 2026-12-18.
-The server train runs about monthly: v3.3.1 (2026-07-07), v3.4.0 (2026-09-23), v3.5.0 (2026-10-21), v3.6.0 (2026-11-04), and server-v3.7.0 (2026-12-11, a Linux-only Sanitize build configuration pairing ASan and UBSan with an opt-in sanitizer CI job), with server-v3.6.0-prerelease, last re-cut 2026-12-04, beside the client trains' stable v1.7.0 releases (vscode, typescript, and python clients, all 2026-12-11).
-GitHub's releases/latest endpoint keys a different package than the server, so the server train is the line this note follows.
-The Python client reached 1.6.0 on PyPI on 2026-11-05.
+**Active.**
+Pushed 2026-12-30 (repo-level, GitHub API), with 596 open issues as of 2026-11-25.
+Latest release server-v4.0.0-prerelease, published 2026-12-30, past the stable v1.7.0 trains (2026-12-11).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=rocketride-org/rocketride-server&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=rocketride-org/rocketride-server&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=rocketride-org/rocketride-server&type=date&legend=top-left" />
 </picture>
-
-The HN footprint is one five-point thread from 2026-03-17, posted by a maker, with two replies, both supportive and one from a commenter who speaks as a builder.
-The one directory listing is self-submitted: a pull request to andyrewlee's awesome-agent-orchestrators list, opened 2026-11-24 by a contributor who states they work on RocketRide and merged 2026-11-26.
-I found no critical or skeptical coverage, and that absence is the signal: nothing outside the project tests its throughput and production-readiness claims.
-As of 2026-12-20 the repository was pushed 2026-12-20 (GitHub API) with the four v1.7.0 trains (server-v3.7.0, vscode-v1.7.0, client-typescript-v1.7.0, client-python-v1.7.0, all 2026-12-11) still the newest releases.
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
-As of 2026-12-27 the repository reads pushed 2026-12-26 (repo-level) with the default branch develop's latest commit on 2026-12-25 and the four v1.7.0 trains still the newest releases (GitHub API).
-As of 2026-12-30 the repository reads pushed 2026-12-30 (repo-level) with a new prerelease line opened that day: server-v4.0.0-prerelease and vscode-v2.0.0-prerelease (both published 2026-12-30) past the four v1.7.0 stable trains (GitHub API).
 
 ## Strengths
 
@@ -85,6 +74,7 @@ Not for anyone looking to orchestrate parallel coding agents, since RocketRide h
 - 2026-12-20 - Volatile refresh: recorded the client trains' stable v1.7.0 releases (vscode, typescript, python clients, all 2026-12-11), the prerelease-only client description replaced.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the four v1.7.0 trains still the newest stable releases with the server-v4.0.0-prerelease and vscode-v2.0.0-prerelease line opened 2026-12-30 recorded past them; the README re-read still carrying the CrewAI and LangChain node support, the no-enterprise-edition MIT statement, and the battle-tested claim.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -95,8 +85,8 @@ Not for anyone looking to orchestrate parallel coding agents, since RocketRide h
 
 ## References
 
-- https://api.github.com/repos/rocketride-org/rocketride-server - repository facts (19,989 stars, 8,661 forks, 596 open issues, MIT, created 2026-02-11, default branch develop, pushed 2026-11-24, as of 2026-11-25)
-- https://api.github.com/repos/rocketride-org/rocketride-server/releases - the server train (v3.3.1 through v3.6.0 and server-v3.6.0-prerelease) and the client packages
+- https://api.github.com/repos/rocketride-org/rocketride-server - repository facts (596 open issues, MIT, created 2026-02-11, default branch develop, pushed 2026-11-24, as of 2026-11-25)
+- https://api.github.com/repos/rocketride-org/rocketride-server/releases - the server and client release trains (server-v4.0.0-prerelease published 2026-12-30, the stable v1.7.0 trains 2026-12-11)
 - https://raw.githubusercontent.com/rocketride-org/rocketride-server/develop/README.md - meta-harness pitch, features table, .pipe format, node library, CrewAI and LangChain support, MIT statement, RocketRide Cloud
 - https://raw.githubusercontent.com/rocketride-org/rocketride-server/develop/GOVERNANCE.md - contributor, reviewer, and maintainer roles and decision rules
 - https://docs.rocketride.ai/llms.txt - documentation overview (engine as nodes for CrewAI, LangChain, LlamaIndex, and Deep Agents agents; four ways to run the engine)
@@ -104,5 +94,4 @@ Not for anyone looking to orchestrate parallel coding agents, since RocketRide h
 - https://docs.rocketride.ai/connect/mcp/http - the built-in MCP server (33 tools, 32 on an engine not bound to localhost; OAuth or API key)
 - https://github.com/andyrewlee/awesome-agent-orchestrators/pull/412 - the self-submitted listing, opened 2026-11-24 and merged 2026-11-26
 - https://news.ycombinator.com/item?id=47415771 - the five-point thread of 2026-03-17 and its two replies
-- https://pypi.org/pypi/rocketride/json - Python client 1.6.0 uploaded 2026-11-05, Python 3.10+
 - https://cloud.rocketride.ai/ - the hosted engine page (serves the home page text with no price or tier, plain and browser-rendered, 2026-12-05)

@@ -1,7 +1,7 @@
 ---
 title: Conor Bronsdon (Chain of Thought)
 created: 2026-12-24
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, podcast, newsletter]
 readability: 3
@@ -20,10 +20,8 @@ The about page grounds his vantage: evaluation and infrastructure experience at 
 
 ## Status
 
-Active as of 2027-01-01.
-The newest essay is "The Era of Headcount-Driven Promotions Must End" (2026-12-09), and the feed shows twelve 2026 posts with a monthly-ish to clustered cadence (three in March, two in September, singles in October, November, and December), down from the early-2026 interview-episode rhythm.
-The subject matter stays in-kind throughout: the state of agent memory, code review by robot army, why software engineering becomes product engineering, the Block layoff analysis, and the Intercom episode on cutting $250K/month by switching GPT for Qwen.
-The newsletter itself is small (over 1,000 subscribers, per the subscribe page); the podcast is the operation's reach.
+**Active.**
+The newest essay is "The Era of Headcount-Driven Promotions Must End" (2026-12-09), as of 2027-01-01.
 
 ## Strengths
 
@@ -65,6 +63,7 @@ Not for hands-on harness technique or model-layer depth; the register is adoptio
 
 - 2026-12-24 - Created from the alternbits/awesome-ai-newsletters wiring run's handoff, admitted on the named-voice check (Bronsdon hosts and signs) and active cadence (twelve 2026 posts through 2026-12-09).
 - 2027-01-01 - Rotation re-verification, every cited URL re-fetched and live, no claim moved: the feed still ends at the 2026-12-09 essay with twelve 2026 posts and the counter still reads over 1,000 subscribers.
+- 2027-01-02 - Reduced the Status section to the activity verdict and the newest-essay evidence per the owner Status ruling, removing the cadence train, the topic list, and the subscriber line.
 
 ## See also
 

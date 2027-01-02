@@ -1,7 +1,7 @@
 ---
 title: Matt Pocock
 created: 2026-09-24
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, developer, education, ai-coding]
 readability: 3
@@ -23,13 +23,9 @@ The skills are deliberately small, composable, and forkable: grill-me, grill-wit
 
 ## Status
 
-Active and at the center of the agent-skills wave.
-The AI Hero discovery index lists well over a hundred public items, including roughly two dozen documented skills with per-skill pages and a changelog, and the skills repo shows about 628 commits as of 2026-12-29 and roughly 287,000 stars as of 2026-10-12.
-Development continues: the commit history runs through 2026-12-28 (December wayfinder resolved-decisions work, the switch to AGENTS.md as the instructions file dropping the CLAUDE.md symlink, a tdd mock-drift anti-pattern entry, domain-modeling ADR work, a GitLab glab MR-template commit, and December docs commits adding internal aihero.dev links to skill docs, per the commit history fetched this run), a new chief-of-staff skill keeping memory in a dated commit-cited wiki landed 2026-10-19, and the patch release v1.3.2 shipped 2026-10-29 (ask-matt now reads a skill's SKILL.md before stating what it does or recommending a step be skipped, per the repo's releases fetched this run) with nothing tagged after it, while the site's own skills changelog still lists v1.3 as its newest entry as of 2026-12-20.
-The repo merged its release/v1.3 branch on 2026-09-29, capping the September 24 batch that graduated implement-spec, pr, and retro to the engineering set and renamed the CONTEXT.md convention to GLOSSARY.md, and shipped that work as tagged releases v1.3.0 and v1.3.1 on 2026-10-04 (per the repo's releases), with the site's own skills changelog catching up on 2026-10-06 to list v1.3 as its newest entry.
-His /grill-me skill went viral by his own account (his post on it was last updated 2026-03-23), and an Ask HN thread from 2026-09-08 names it as the one skill a respondent "found gets regular mileage".
-Scale is real: in a May 2026 video he said his AI-coding cohort starting June 1 had around 4,000 to 4,500 students, his most subscribed course ever.
-The trajectory is complete: TypeScript education is now the on-ramp, AI Hero and the skills repo are the main event.
+**Active.**
+Last active 2026-12-28 per the skills repo's commit history.
+Last release skills v1.3.2 (2026-10-29), with nothing tagged after it.
 
 ## Strengths
 
@@ -83,6 +79,7 @@ Not for anyone seeking model research, benchmarks, or vendor-neutral evaluation 
 - 2026-12-12 - Rotation re-verification, every cited URL re-fetched (GitHub facts via the API, as in earlier runs): commit activity through 2026-12-12 with the wayfinder resolved-decisions, AGENTS.md-instructions, mock-drift, and ADR work and no tagged release after v1.3.2, commits refreshed to about 605, GitHub followers moved to 59.4k (both as of 2026-12-12), and the site changelog still listing v1.3 as newest; the 2026-10-12 star figure keeps its date per the stars-never-refreshed rule.
 - 2026-12-20 - Rotation re-verification, every cited URL re-fetched (GitHub facts via the API, as in earlier runs): commit activity through 2026-12-19 (the GitLab glab MR-template commit) with no tagged release after v1.3.2, commits refreshed to about 620, GitHub followers moved to 60.9k (both as of 2026-12-20), and the site changelog still listing v1.3 as newest; the 2026-10-12 star figure keeps its date per the stars-never-refreshed rule.
 - 2026-12-29 - Rotation re-verification, every cited URL re-fetched (GitHub facts via the API, as in earlier runs): commit activity through 2026-12-28 (the skill-docs internal-link commits) with no tagged release after v1.3.2, commits refreshed to about 628, GitHub followers moved to 62.1k (both as of 2026-12-29), and the site changelog still listing v1.3 as newest; the 2026-10-12 star figure keeps its date per the stars-never-refreshed rule.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

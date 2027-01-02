@@ -1,7 +1,7 @@
 ---
 title: Crystal
 created: 2026-08-24
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, orchestration, git-worktrees, desktop-app]
 readability: 3
@@ -24,18 +24,16 @@ Nimbalyst's desktop and iOS apps are MIT-licensed and free for individuals.
 
 ## Status
 
-Dead, superseded by design.
-The repository README says "Deprecated: February 2026", and the last push landed 2026-02-26, which matches.
-The last release is v0.3.5 (2026-02-26), whose notes recommend migrating to Nimbalyst, the successor product, and say Crystal "will not be updated in the future" (GitHub release, as of 2026-12-07).
-As of 2026-10-02 the repo showed 3,123 stars, 196 forks, and 672 commits, with 68 open issues that will not be worked on; 3,130 stars as of 2026-10-15.
+**Dead.**
+Quiet since a last push on 2026-02-26 (GitHub API).
+68 open issues as of 2026-10-02 (GitHub API).
+Latest release v0.3.5, published 2026-02-26.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=stravu/crystal&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=stravu/crystal&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=stravu/crystal&type=date&legend=top-left" />
 </picture>
-
-Nimbalyst itself is actively marketed, with team collaboration free during its beta and SOC-2 positioning on its site.
 
 ## Strengths
 
@@ -81,6 +79,7 @@ My disagreeable claim: Stravu read the market correctly, because harness CLIs we
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit re-read through gh api); the death record stands, repository quiet since 2026-02-26 with v0.3.5 the last release, no factual drift.
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); the dead record stands unchanged (v0.3.5, default branch quiet since 2026-02-26).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations re-read through the authenticated client, v0.3.5 re-confirmed at 2026-02-26, the repository still quiet); nimbalyst.com still carrying the agent-management successor.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -92,7 +91,7 @@ My disagreeable claim: Stravu read the market correctly, because harness CLIs we
 ## References
 
 - https://github.com/stravu/crystal - deprecation notice, migration links, feature history
-- https://api.github.com/repos/stravu/crystal - last push 2026-02-26, stars, MIT license
+- https://api.github.com/repos/stravu/crystal - last push 2026-02-26, MIT license
 - https://api.github.com/repos/stravu/crystal/releases/tags/v0.3.5 - the v0.3.5 release of 2026-02-26, the last one, whose notes name Nimbalyst the successor (as of 2026-12-07)
 - https://nimbalyst.com/ - successor product, licensing, feature set
 - https://news.ycombinator.com/item?id=44259353 - author's June 2025 launch thread

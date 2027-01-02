@@ -1,7 +1,7 @@
 ---
 title: Yao
 created: 2026-10-06
-updated: 2026-12-27
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, agent-workspaces, self-hosted]
 readability: 3
@@ -23,8 +23,9 @@ The license is a modified Apache-2.0 that GitHub reports as NOASSERTION.
 
 ## Status
 
-Active on the product side and old on the clock: the repository was created 2021-09-06 and shows 8,122 stars and 722 forks as of 2026-10-13, pushed 2026-11-26 (GitHub API, as of 2026-11-14).
-As of 2026-11-27 the default branch's latest commit is 2026-11-26, v1.0.0 still the latest release, and main's unreleased batch reads: cloud worker loop panics contained and the worker recovered when the app database closes (GitHub API).
+**Active.**
+Pushed 2026-12-06 (GitHub API).
+Latest release v1.0.0, published 2026-10-13.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=YaoApp/yao&type=date&theme=dark&legend=top-left" />
@@ -32,10 +33,6 @@ As of 2026-11-27 the default branch's latest commit is 2026-11-26, v1.0.0 still 
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=YaoApp/yao&type=date&legend=top-left" />
 </picture>
 
-The release line reached v1.0.0 on 2026-10-13, the engine's first stable major: the train had moved roughly weekly since summer 2026 through v1.0.0-rc26 (2026-10-05) after five years of pre-1.0 releases, so the stable gate fell to a routine two-pull changelog rather than a launch.
-The only HN story remains the 2-point, zero-comment 2022 launch of the low-code era, and I found no independent coverage of the agent pivot this run, which is the adoption signal to weigh against the star count.
-
-Re-fetched 2026-12-12, the repository pushed 2026-12-06 with v1.0.0 (2026-10-13) still the latest stable and a nightly tag beyond it heading the releases list (GitHub API, as of 2026-12-12).
 ## Strengths
 
 - The cross-device spread (desktop, Android, browser, API) is rare in a category that is mostly one desktop app or one terminal TUI.
@@ -78,6 +75,7 @@ Not for anyone reading the 8k stars as agent-era adoption, and not for pure open
 - 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the repo, license, and releases APIs behind the shared unauthenticated limit re-read through gh api); pushed 2026-12-06, v1.0.0 still the latest stable, no factual drift.
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the repo, license, and releases APIs behind the shared unauthenticated limit re-read through gh api); pushed 2026-12-06 with v1.0.0 still the latest stable, no factual drift.
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v1.0.0 (2026-10-13) still the latest release, pushed 2026-12-06 unchanged.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -91,7 +89,7 @@ Not for anyone reading the 8k stars as agent-era adoption, and not for pure open
 - https://api.github.com/repos/YaoApp/yao - repository metadata, counts, and topics as of 2026-10-06
 - https://api.github.com/repos/YaoApp/yao/readme - the Yao Agents product surface: workspaces, task board, Open API, and the DeepSeek Harness and Jev announcements
 - https://api.github.com/repos/YaoApp/yao/license - the modified Apache-2.0 terms, including the 50-employee and $1M commercial-license conditions <!-- preflight-license: unknown -->
-- https://api.github.com/repos/YaoApp/yao/releases - the v1.0.0-rc26 release line and cadence
+- https://api.github.com/repos/YaoApp/yao/releases - the release line, latest stable v1.0.0 (2026-10-13)
 - https://yaoagents.com - the product family (Yao Agents, Tai Link, Yao Engine) and self-hosting positioning
 - https://yaoagents.com/blog/en-us/2026/release/deepseek-harness - the DeepSeek Harness integration, dated 2026-08-18
 - https://yaoagents.com/blog/en-us/2026/release/jev - the Jev typed-decision integration through Tao, dated 2026-09-24

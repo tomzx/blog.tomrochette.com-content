@@ -1,9 +1,9 @@
 ---
 title: Mission Control
 created: 2026-11-01
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, agent-operations, task-dispatch, self-hosted, open-source, llm=glm-5.4]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, agent-operations, task-dispatch, self-hosted, open-source, llm=glm-5.4, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Operators running several AI agent runtimes (OpenClaw, Claude Code, Codex) who want one local plane for dispatch, review-gated completion, and spend visibility, and who are deciding whether an alpha-stage plane is worth the churn.
@@ -26,16 +26,16 @@ Adapters and observation surfaces cover OpenClaw, Claude Code, Codex, CrewAI, La
 
 ## Status
 
-Active alpha and adopted for its age: 6,424 stars as of 2026-11-01, 134 forks, and 21 open issues and pull requests (9 issues and 12 pull requests by the search API) as of 2027-01-01 (20 with 9 issues and 11 pull requests on 2026-12-29, 23 with 9 issues and 14 pull requests on 2026-12-28, the same counts as 2026-12-27), created 2026-02-13, with the default branch's latest commit on 2026-12-31 (the scheduled workflow triggers removal, #1070, after the recurring-tasks fix honoring day-of-month and month in cron schedules, #1068, after the v3.0.0 release commit, #1061, and the MiniMax Flash catalog addition preserving model routing, #1002, behind the js-deps group bump of 6 updates, #1067, the CodeQL upload bump, #1066, and the node base image bump to 24.24.0-slim, #1065, after the task-comment file paths made clickable with memory-browser deep links, #961, after the fix making local CLI sessions responsive and inspectable, #993, after the toolchain upgrade to ESLint 10, Vitest 5, and jsdom 31, #1064, after the Ukrainian i18n fix, #1063, after the 2026-12-18 js-deps group bump of 9 updates, #1051, and the actions/setup-node bump, #1050, landing minutes after the v2.4.1 release commit #1053, after the 2026-12-07 js-deps group bump of 8 updates, #1044, after the #1034 maintenance pass covering the Docker runtime, orchestration fixes, security, performance, and community fixes, the dispatch handshake, dependency, and Docker WebSocket fixes and a Built by Builderz README section), and v3.0.0 (2026-12-28) the latest tagged release, a security release completing the confinement of agent-scoped API keys and strict workspaces and fixing header authentication that could be forged, every version up to and including 2.4.1 affected, with breaking changes its upgrade notes lead with: agent keys now receive only their own agent's events, runs, sessions, messages, notifications, activity, usage, and tasks and can no longer use operator and host functions or change their own session key, runtime config, or task dispatch settings, strict workspaces can no longer reach deployment-wide administration, header authentication requires a proxy-shared secret (`MC_PROXY_HEADER_SECRET` replacing the `MC_PROXY_AUTH_HEADER` trust, whose `MC_PROXY_AUTH_TRUSTED_IPS` is no longer used), and the settings API no longer exposes the API key hash, beside Next.js 16.5.3 and ws 8.23.4 security updates with caller checks on four API routes, after v2.4.1 (2026-12-18, a security patch closing two privately reported advisories, every version up to and including 2.4.0 affected), after v2.4.0 (2026-12-05, a security and maintenance release fixing seven advisories, with docker-compose binding to 127.0.0.1 by default).
+**Active.**
+The default branch's latest commit landed 2026-12-31.
+9 open issues and 12 open pull requests as of 2027-01-01.
+Latest release v3.0.0, published 2026-12-28.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=builderz-labs/mission-control&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=builderz-labs/mission-control&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=builderz-labs/mission-control&type=date&legend=top-left" />
 </picture>
-
-The maintainer is nyk (Builderz Labs), and the changelog shows a sustained security habit: hashed API keys at rest, a dependency-advisory patch release, prompt-injection guards, property-based fuzzing at trust boundaries, and strict-workspace enforcement.
-**The community footprint is effectively absent: a Hacker News search returns no thread about this project, only same-name lookalikes (a 45-point Show HN for a different Mission Control task manager, pixel-art and terminal dashboards), so the adoption evidence is the star count and the release work, and the name makes coverage searches unreliable.**
 
 ## Strengths
 
@@ -88,6 +88,7 @@ Not for tool-call policy enforcement (there is no policy engine), for teams need
 - 2026-12-27 - Volatile refresh: the default branch moved to the 2026-12-27 fix making local CLI sessions responsive and inspectable (#993) behind the toolchain upgrade to ESLint 10, Vitest 5, and jsdom 31 (#1064); the counters refreshed by type (9 open issues, 14 open pull requests as of 2026-12-27) with no release past v2.4.1.
 - 2026-12-29 - Release line moved to v3.0.0 (2026-12-28), a security release completing agent-key and strict-workspace confinement and fixing forgeable header authentication with every version up to and including 2.4.1 affected, its breaking changes read from the release note (the proxy-shared `MC_PROXY_HEADER_SECRET` replacing `MC_PROXY_AUTH_HEADER`, agent keys stripped of operator and host functions and self-serve settings changes, strict workspaces cut off from deployment-wide administration); the quiet-train caution was rewritten for the resumed train's three security releases, and the counters refreshed by type (9 open issues, 11 open pull requests as of 2026-12-29).
 - 2027-01-01 - Volatile refresh: the default branch moved to the scheduled workflow triggers removal (#1070); the counters refreshed by type (9 open issues, 12 open pull requests as of 2027-01-01).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -102,6 +103,5 @@ Not for tool-call policy enforcement (there is no policy engine), for teams need
 - https://github.com/builderz-labs/mission-control - README: the governance row, the dispatch loop, the adapters, the alpha warning, and the security boundary
 - https://raw.githubusercontent.com/builderz-labs/mission-control/main/docs/orchestration.md - the task lifecycle, the seven dispatch patterns, and the Aegis review flow this note traces
 - https://raw.githubusercontent.com/builderz-labs/mission-control/main/CHANGELOG.md - the release history, the opt-in sandbox flags, and the no-approval-policy-engine statement
-- https://mc.builderz.dev - homepage: positioning, scale figures, and the Agent OS Setup package
-- https://api.github.com/repos/builderz-labs/mission-control - stars, forks, issues, license, creation and push dates as of 2026-11-01
-- https://hn.algolia.com/api/v1/search?query=mission-control%20agents&tags=story - the zero-thread footprint check and the same-name collisions, as of 2026-11-01
+- https://mc.builderz.dev - homepage: positioning and the Agent OS Setup package
+- https://api.github.com/repos/builderz-labs/mission-control - the issue and pull request counts, license, and the default branch's push date

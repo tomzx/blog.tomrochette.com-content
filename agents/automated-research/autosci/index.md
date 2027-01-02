@@ -1,7 +1,7 @@
 ---
 title: AutoSci
 created: 2026-10-11
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, research-wiki, memory, multi-harness, open-source]
 readability: 3
@@ -24,12 +24,10 @@ The paper-branch README traces the project to an earlier OmegaWiki prototype, an
 
 ## Status
 
-Active and beta: 1,698 stars as of 2026-10-11, 214 forks, created 2026-04-09, last pushed 2026-12-14 (the Feishu group QR code restored to its previous image, #106, the newest commit on main, after #105 refreshed it and removed the WeChat group QR; before it, a pull request and a discussion event with no commit behind them, and the December 9 documentation commit at 09:06 UTC, which removed the scheduled daily-arXiv workflow from main, so scheduled ingestion lives in the paper build's /daily-arxiv skill rather than the repository's automation), with one open issue and pull request by the repository API as of 2026-12-12.
-The first release arrived on December 9, 2026: v1.5.0, published 07:30 UTC as the version described in the paper, with the arxiv-v1 tag pointing at the same commit and the release notes describing the agent as running on Claude Code.
-The December restructure cut the branch list to main and paper (branches API, read 2026-12-09), removing the codex and opencode previews, and rewrote the main README around the hosted platform, with GitHub Discussions and Feishu and WeChat user groups added alongside.
-The branch list re-read on 2026-12-18 shows seven branches: the codex and opencode preview refs back at July 12 and September 28 heads, beside Morrow-Yang-patch-1 (a December 12 README update), dev-dcy-biology, and hiera-opencode-dev; the push stays at the December 14 Feishu QR restore (#106) and v1.5.0 the latest release.
-The paper-branch README still lists the works-produced table with three papers generated end to end (Triton GPU-kernel optimization, PTM-aware degrader target nomination for biomedical drug discovery, and an LLM attitude-ratings study), and still badges the project an internal beta.
-No relevant Hacker News threads surfaced this run: the story search's hits are other projects (AutoScientists, AutoScientist, Carl, AWS autoscaling), none this project.
+**Active and beta.**
+Last pushed 2026-12-14, the Feishu group QR restore (#106), the newest commit on main, as of 2026-12-28.
+One open issue and pull request by the repository API as of 2026-12-12.
+Latest release v1.5.0, published 2026-12-09, the paper version.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=PKU-DAIR/AutoSci&type=date&theme=dark&legend=top-left" />
@@ -49,7 +47,7 @@ No relevant Hacker News threads surfaced this run: the story search's hits are o
 - The multi-harness bet narrowed in December 2026 and has not un-narrowed: the Codex and OpenCode preview refs returned without work past their July and September heads, so the maintained open-source route is Claude Code (or the paper-branch code), and the hosted platform side is closed-source.
 - The review layer is an LLM: cross-model review runs a second LLM (any OpenAI-compatible API) as the independent reviewer for ideas, experiments, and drafts, so quality gates inherit a model's judgment rather than any external oracle.
 - Daily arXiv ingestion is recommendation-only by default: inform mode just notifies, and auto-ingest into the wiki requires an explicit `--mode auto-ingest` flag.
-- Internal beta by the badge, no independent evaluation surfaced, and platform pricing unpublished (as of 2026-12-09): 1,698 stars arrived without visible technical discussion, and the hosted side's terms are not on its README or portal pages.
+- Internal beta by the badge, no independent evaluation surfaced and no visible technical discussion, and platform pricing unpublished (as of 2026-12-09); the hosted side's terms are not on its README or portal pages.
 
 ## Pricing
 
@@ -79,6 +77,7 @@ Not for anyone needing a self-hosted multi-harness release: the preview branches
 - 2026-12-16 - Volatile re-verification: the push unchanged at the December 14 Feishu QR commit (#106) and v1.5.0 still the latest release, so the Status reading stands.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live, with the push unchanged at the December 14 Feishu QR commit (#106), v1.5.0 still the latest release, and the Hacker News search still returning only other projects' threads; the December 9 branch-removal reading expired, the branches API listing seven branches again with the autosci-codex and autosci-opencode refs back at heads predating the removal (July 12 and September 28) beside Morrow-Yang-patch-1, dev-dcy-biology, and hiera-opencode-dev, so the What-it-is, Status, caution, and bottom-line readings moved to the stale-ref state with the restored OpenCode README fetched live.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live (the four api.github.com references re-read through the authenticated API), the push unchanged at the December 14 Feishu QR commit (#106), v1.5.0 still the latest release, the seven-branch list unchanged with the codex and opencode preview refs at their July 12 and September 28 heads (re-read from the commits API), and the platform pages still up.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -89,8 +88,8 @@ Not for anyone needing a self-hosted multi-harness release: the preview branches
 
 ## References
 
-- https://github.com/PKU-DAIR/AutoSci - repository (the skyllwt/AutoSci URL redirects here), MIT license, 1,698 stars, last push 2026-10-30 (as of 2026-10-30; fetched 200, 2026-11-20, 2026-12-05 and 2026-12-09, 2026-12-28)
-- https://api.github.com/repos/PKU-DAIR/AutoSci - pushed_at 2026-12-08 (the README BibTeX and community-group commits), zero open issues, license MIT, and the repository state behind the 2026-12-09 status line (fetched 200 through the GitHub API, 2026-11-14, 2026-11-20, 2026-12-03, 2026-12-05 and 2026-12-09, 2026-12-28)
+- https://github.com/PKU-DAIR/AutoSci - repository (the skyllwt/AutoSci URL redirects here), MIT license (fetched 200, 2026-11-20, 2026-12-05 and 2026-12-09, 2026-12-28)
+- https://api.github.com/repos/PKU-DAIR/AutoSci - the pushed date and open-issue count behind the status line, license MIT (fetched 200 through the GitHub API, 2026-11-14, 2026-11-20, 2026-12-03, 2026-12-05 and 2026-12-09, 2026-12-28)
 - https://api.github.com/repos/PKU-DAIR/AutoSci/branches - the branch list: main and paper only at the 2026-12-09 read, seven branches at the 2026-12-18 re-read with the autosci-codex and autosci-opencode refs back at July 12 and September 28 heads beside Morrow-Yang-patch-1, dev-dcy-biology, and hiera-opencode-dev (fetched 200, 2026-12-09 and 2026-12-18, 2026-12-28)
 - https://api.github.com/repos/PKU-DAIR/AutoSci/releases/latest - v1.5.0, published 07:30 UTC December 9, 2026, the paper version with the arxiv-v1 tag at the same commit, its notes naming SciMem, SciFlow, SciDAG, and SciEvolve and Claude Code as the runtime (fetched 200, 2026-12-09, 2026-12-28)
 - https://api.github.com/orgs/PKU-DAIR - the organization: Data and Intelligence Research (DAIR) Lab at Peking University, email bin.cui@pku.edu.cn (fetched 200, 2026-10-25, 2026-11-20, 2026-12-05 and 2026-12-09, 2026-12-28)

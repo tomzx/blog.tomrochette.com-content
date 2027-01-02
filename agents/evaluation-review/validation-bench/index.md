@@ -1,9 +1,9 @@
 ---
 title: Validation Bench
 created: 2026-12-26
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, benchmark, evaluation, code-review, ai-review-agents]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, benchmark, evaluation, code-review, ai-review-agents, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers choosing among AI code-review agents who want a second yardstick beside ReviewBench and need to know how far a vendor-run board can be trusted.
@@ -24,19 +24,14 @@ Each reviewer ran three attempts per PR with one of three catches credited, and 
 
 ## Status
 
-New, launched 2026-12-23 at v0.1: the repository (greptileai/validation-bench) was created 2026-12-22 and pushed 2026-12-23, sitting at 6 stars and 3 forks as of 2026-12-26, Apache-2.0 with a separate LICENSE-DATA file for the dataset.
-The board launched with 33 configurations, every one run by the Validation Bench team itself: Greptile v5 and v6 at Base, Plus, and Apex; CodeRabbit's CLI in deep mode; Qodo's CLI in Auto; GitHub Copilot's CLI review agent; Devin Review via API; Claude Code at four effort levels on Opus 5.5 and Fable 5.2; Codex at four effort levels on Astra 6.2, Astra 6.3, and Sol 6.2; and Gemini CLI at three thinking levels on Gemini 4 Neon (configs in REVIEWERS.md).
-The headline: Greptile v6 Apex reads 83.3 percent recall on critical and severe bugs at 81.5 percent judged precision (F1 82.4 at $10 per review), v6 Base 69.8 percent at $1, with the launch post's named comparison Codex Astra 6.3 xhigh at 69.6 percent for $2.68; getting your own reviewer on the official board means contacting the team, and anyone else may run the bench and publish, though the team states it has limited means to verify such runs saw no answers.
-There is no HN thread on the bench itself as of 2026-12-26 (the Algolia story searches return zero), so the launch debate so far is the vendor's own channels and one independent engineer's post scoring his own review workflow 28 of 31 fixed serious bugs against Greptile's 9 on the same 18 changes.
+**Active.**
+Created 2026-12-22 and pushed 2026-12-23, the launch day of the v0.1 board (as of 2026-12-29).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=greptileai/validation-bench&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=greptileai/validation-bench&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=greptileai/validation-bench&type=date&legend=top-left" />
 </picture>
-
-The strongest published criticism comes from the bench's own data: the separately reported Claude 5.6-generation runs, excluded from headline comparisons because their October 2026 training cutoff overlaps the corpus, show Opus 5.6 xhigh at 82.5 percent recall for $2.29 per review, within 0.7 recall points of Apex at less than a quarter of the price, though at 63.3 percent precision against Apex's 81.5.
-The self-bias table is the fairest thing in it: measuring recall on bugs attributed to each reviewer's own source, every reviewer but Greptile scored higher on its own attributed bugs, and Greptile's Base tier scored 35.9 percent on bugs from its own runs against 71.8 percent on the rest.
 
 ## Strengths
 
@@ -74,6 +69,7 @@ Not as proof that Greptile v6 beats the alternatives, not for CI gating, and not
 
 - 2026-12-26 - Created from the daily-refresh entrant resolution (the code-review handoff), profiling Greptile's Validation Bench v0.1 with the vendor-conflict, team-run-board, and one-week-adoption cautions.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live, nothing moved since the 2026-12-26 creation (the repository still pushed 2026-12-23, the HN story search still zero).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -88,11 +84,10 @@ Not as proof that Greptile v6 beats the alternatives, not for CI gating, and not
 - https://www.greptile.com/blog/greptile-v6 - the v6 launch post: the 83.3/81.5 Apex headline, the $1 Base figure, the Codex comparison, and the bench's announcement (fetched 2026-12-26)
 - https://validationbench.com - the results site and launch post: PR selection, the bug-source table, scoring, the self-bias table, limitations, and the leaderboard protocol (fetched 2026-12-26)
 - https://github.com/greptileai/validation-bench - the repository: dataset, rubric, tasks, graders, harness (as of 2026-12-26)
-- https://api.github.com/repos/greptileai/validation-bench - 6 stars, 3 forks, Apache-2.0, created 2026-12-22, pushed 2026-12-23 as of 2026-12-26
+- https://api.github.com/repos/greptileai/validation-bench - Apache-2.0, created 2026-12-22, pushed 2026-12-23 as of 2026-12-26
 - https://raw.githubusercontent.com/greptileai/validation-bench/main/README.md - the corpus-at-a-glance table, repository layout, Harbor run instructions, and the four-findings exclusion note
 - https://raw.githubusercontent.com/greptileai/validation-bench/main/REVIEWERS.md - every reviewer configuration and the contamination disclosure for the hosted services
 - https://validationbench.com/validation-bench/results.mjs - the leaderboard data behind the site: 33 configurations with recall, precision, F1, and price per review (as of 2026-12-26)
 - https://raw.githubusercontent.com/greptileai/validation-bench/main/results/claude-5.6.md - the separately published Claude 5.6 results with the cutoff-overlap rationale and scoring detail
 - https://hub.harborframework.com/orgs/greptile/datasets/validation-bench/latest - the tasks on Harbor Hub: 168 tasks, version 1.0.1, published 2026-12-23
 - https://hn.algolia.com/api/v1/search_by_date?query=validation+bench+greptile&tags=story - the zero-footprint signal: no stories as of 2026-12-26
-- https://david.vornholt.online/posts/review-fix-versus-greptile - the independent skeptical read: one engineer's own workflow fixing 28 of 31 serious bugs against Greptile's 9 on the same 18 changes, 2026-12-25

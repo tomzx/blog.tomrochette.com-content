@@ -1,7 +1,7 @@
 ---
 title: MetaGPT
 created: 2026-09-27
-updated: 2026-12-27
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, multi-agent, python, software-engineering]
 readability: 3
@@ -24,18 +24,15 @@ The framework itself is free software; MGX is the hosted product.
 
 ## Status
 
-Dormant in everything but stars: the repo shows 70,796 stars, about 9k forks, and a last push of 2026-01-21, nearly nine months before this check (GitHub API, as of 2026-10-11).
+**Dormant.**
+Last pushed 2026-01-21 (GitHub API, as of 2026-10-11).
+Latest release v0.8.2, published 2025-03-09 (GitHub API, as of 2026-12-07).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=FoundationAgents/MetaGPT&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=FoundationAgents/MetaGPT&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=FoundationAgents/MetaGPT&type=date&legend=top-left" />
 </picture>
-
-The latest release is v0.8.2, published 2025-03-09, eighteen months old at writing, and it is still the newest entry of the releases list and the tag list (GitHub API, as of 2026-12-07), while the releases/latest endpoint answers v0.8.1 (2024-04-22), the reading behind this note's earlier "latest" bullets and the work list's release signal.
-The README news section stops at March 2025, when MGX topped Product Hunt, and nothing newer was added since.
-The FoundationAgents org is not dead: OpenManus, its open reproduction of Manus, holds 58,465 stars with a push on 2026-11-02, and smaller research repos (AOrchestra, ReCode, AutoEnv) keep landing.
-I read that pattern as the team building a next generation while leaving the framework that made them famous in maintenance.
 
 ## Strengths
 
@@ -84,6 +81,7 @@ My disagreeable claim: OpenManus, not MetaGPT, is the real continuation of this 
 - 2026-12-13 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the repository still dormant (last push 2026-01-21) with the releases list still at v0.8.2 (2025-03-09) against releases/latest answering v0.8.1, and mgx.dev still redirecting to atoms.dev, no factual drift..
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit re-read through gh api); the repository still dormant (last push 2026-01-21) with the releases list still at v0.8.2 against releases/latest answering v0.8.1, and mgx.dev still redirecting to atoms.dev, no factual drift.
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v0.8.2 (2025-03-09) still the published head with releases/latest still answering v0.8.1, the divergence as recorded.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -95,7 +93,7 @@ My disagreeable claim: OpenManus, not MetaGPT, is the real continuation of this 
 
 ## References
 
-- https://api.github.com/repos/FoundationAgents/MetaGPT - GitHub API (200): 70,637 stars, pushed 2026-01-21, MIT, Python, created 2023-06-30 (as of 2026-09-27)
+- https://api.github.com/repos/FoundationAgents/MetaGPT - GitHub API (200): pushed 2026-01-21, MIT, Python, created 2023-06-30 (as of 2026-09-27)
 - https://raw.githubusercontent.com/FoundationAgents/MetaGPT/main/README.md - roles, SOP pitch, MGX launch and Product Hunt news log (200)
 - https://github.com/FoundationAgents/MetaGPT/releases - releases API (200): v0.8.2 latest, published 2025-03-09
 - https://arxiv.org/abs/2308.00352 - the MetaGPT paper: authors, SOP thesis, submitted 2023-08-01 (200)

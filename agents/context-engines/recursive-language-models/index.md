@@ -1,9 +1,9 @@
 ---
 title: Recursive Language Models
 created: 2026-12-29
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engineering, inference-time-compute, long-context]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engineering, inference-time-compute, long-context, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers paying per-token to feed long contexts to models, deciding whether recursive inference beats stuffing or compressing the window.
@@ -24,11 +24,9 @@ The idea was proposed in an October 2025 blog post and expanded into a NeurIPS 2
 
 ## Status
 
-Active but early, and quiet for the last three weeks: the repository was created 2025-12-20, holds 5,849 stars as of 2026-12-29, was last pushed 2026-12-06 with v0.1.4 the newest release, and its docs are self-described work in progress.
-
-The paper reports RLMs processing inputs up to two orders of magnitude beyond the model's context window and beating vanilla frontier long-context calls at comparable cost, by a median across four long-context benchmarks of 26 percent against compaction, 130 percent against CodeAct with sub-calls, and 13 percent against Claude Code when rooted on GPT-5.
-
-**Every number in that row is the authors' own, and the reception record is Hacker News debate (135 points on the October 2025 idea thread, 161 points on the January 2026 library thread) rather than third-party replication or production adoption.**
+**Active.**
+Last pushed 2026-12-06, and quiet since (as of 2026-12-29).
+Latest release v0.1.4, published 2026-12-06.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=alexzhang13/rlm&type=date&theme=dark&legend=top-left" />
@@ -70,6 +68,7 @@ Not for latency-sensitive production paths, and not for teams that need third-pa
 
 - 2026-12-29 - Created.
 - 2026-12-30 - Added this Changes section, missing at creation, and re-verified every cited URL in the rotation (all intact; the repository still pushed 2026-12-06 with v0.1.4 the newest release and PyPI at 0.1.4).
+- 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner Status ruling, removing the star figure and the paper-results and reception prose, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -81,11 +80,9 @@ Not for latency-sensitive production paths, and not for teams that need third-pa
 ## References
 
 - https://github.com/alexzhang13/rlm - repository, README mechanism, REPL backends, install surface, and MIT license (fetched 2026-12-29)
-- https://arxiv.org/abs/2512.24601 - the NeurIPS 2026 paper: the two-orders-of-magnitude finding and the GPT-5 comparison medians (fetched 2026-12-29)
+- https://arxiv.org/abs/2512.24601 - the NeurIPS 2026 paper: the two-orders-of-magnitude finding (fetched 2026-12-29)
 - https://alexzhang13.github.io/blog/2025/rlm/ - the October 2025 proposal post and its early results framing (fetched 2026-12-29)
 - https://alexzhang13.github.io/rlm/ - the work-in-progress documentation: REPL environments and client usage (fetched 2026-12-29)
-- https://hn.algolia.com/api/v1/items/45596059 - the October 2025 idea thread at 135 points (fetched 2026-12-29)
-- https://hn.algolia.com/api/v1/items/46475395 - the January 2026 library thread at 161 points (fetched 2026-12-29)
 - https://api.github.com/repos/alexzhang13/rlm/releases/tags/v0.1.4 - the newest release object: speculative PTC support, 2026-12-06 (fetched 2026-12-29)
-- https://api.github.com/repos/alexzhang13/rlm - stars, fork count, created and pushed dates as of 2026-12-29 (fetched 2026-12-29)
+- https://api.github.com/repos/alexzhang13/rlm - pushed date as of 2026-12-29 (fetched 2026-12-29)
 - https://pypi.org/pypi/rlms/json - the published package: 0.1.4, "Recursive Language Models." (fetched 2026-12-29)

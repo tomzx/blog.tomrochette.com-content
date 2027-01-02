@@ -1,9 +1,9 @@
 ---
 title: "τ²-bench"
 created: 2026-11-18
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, benchmark, evaluation, tool-agents, voice]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, benchmark, evaluation, tool-agents, voice, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers building customer-facing tool-using agents who want a comparable benchmark for the whole conversation loop, including the voice case.
@@ -23,15 +23,16 @@ A live leaderboard sits at taubench.com, and the design is the paper's (arXiv 25
 
 ## Status
 
-Active and adopted: 2,473 stars, MIT, created 2025-06-09, pushed 2026-12-30 (the default branch's latest commits its 2026-12-30 leaderboard-submission batch: the eh1-0 and eh1-0-v41flash entries from a foreign-trade company across the standard, retail, and telecom boards, the rapidchat Viperclaw airline submission, PR 603, paper entries recomputed from released trajectories, PR 794, unscored models hidden on the Banking and Intake voice leaderboards, PR 975, and the Google gemini-live-duplex-1 voice-v2-banking submission, after the 2026-12-17 and 12-18 submissions (the OpenAI gpt-live-1.2 voice-v2 and voice-v2-entity leaderboard submissions, PR 921, and the Google gemini-live-1 voice-v2-entity submission with its S3 trajectories, PR 911) after 2026-12-15 and 12-16: a vite 7.3.8 bump closing GHSA-p4f5-76q4-ffq7, PR 892, and the Google gemini-live-1 voice-v2 and banking leaderboard submissions with their S3 trajectory links, PR 903, after the 2026-12-07 Atoms submission merges: the Atoms (smallest.ai) voice-v1 standard leaderboard submission, PR 810, and the atoms provider for smallest.ai's Atoms voice agent, PR 809, after 2026-12-04 with leaderboard tooling: a workflow reproducing a sample of a leaderboard submission, PR 814, a gated workflow uploading submission trajectories to S3, PR 815, and generic secret slots for the Reproduce Submission workflow, PR 823, after 2026-12-01 with community leaderboard submission merges: a Resia Fullplex submission, PR 816, a validated Apriel Voice submission, PR 812, verified Phonic multilingual trajectories, PR 811, a Hydra 1.1 custom voice submission, PR 786, a ServiceNow Apriel Live Realtime provider with evaluation support for the voice bench, and a provider for Smallest AI's Hydra speech-to-speech server, PR 761, after the 2026-11-21 voice-config resubmission and pipeline fix), as of 2026-12-31, on a release train that ran v0.2.0 (2025-10-06, the web leaderboard), v1.0.0 (2026-03-18, voice, banking_knowledge, self-named τ³), and v2.0.0 (2026-10-20, multilingual and voice).
+**Active.**
+Pushed 2026-12-30, with the default branch's latest commits its 2026-12-30 leaderboard-submission batch.
+PRs still landing, the latest #975 as of 2026-12-31.
+Latest release v2.0.0, published 2026-10-20.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sierra-research/tau2-bench&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=sierra-research/tau2-bench&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=sierra-research/tau2-bench&type=date&legend=top-left" />
 </picture>
-
-**The footprint is practitioner-grade: a 197-point Hacker News thread measured a prompt rewrite moving GPT-5-mini by 22 percent on the benchmark, and vendor score reports cite its voice leaderboards, so its numbers are quoted and argued with rather than ignored.**
 
 ## Strengths
 
@@ -76,6 +77,7 @@ Not for coding-agent evaluation, and never without the simulator and prompt-vari
 - 2026-12-19 - Refreshed the activity line: pushed moved to 2026-12-18 with the OpenAI gpt-live-1.2 voice-v2 and voice-v2-entity leaderboard submissions (PR 921) and the Google gemini-live-1 voice-v2-entity submission (PR 911); v2.0.0 still the newest release.
 - 2026-12-23 - Refreshed the activity line: pushed moved to 2026-12-22 on a side-branch push with the default branch unchanged since 12-18; v2.0.0 still the newest release.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live, nothing moved since the 2026-12-23 verification (the repository-level push still 2026-12-22 on a side-branch push, the default branch's latest commits still the 12-18 gpt-live-1.2 merges, PRs 921 and 911); v2.0.0 still the newest release.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -90,5 +92,5 @@ Not for coding-agent evaluation, and never without the simulator and prompt-vari
 - https://arxiv.org/abs/2506.07982 - the paper defining the dual-control evaluation
 - https://taubench.com - the live leaderboard
 - https://sierra.ai/blog/benchmarking-agents-in-collaborative-real-world-scenarios - the maker's announcement of the benchmark
-- https://api.github.com/repos/sierra-research/tau2-bench/releases - the release train from v0.2.0 (2025-10-06) to v2.0.0 (2026-10-20)
+- https://api.github.com/repos/sierra-research/tau2-bench/releases - the release line: v2.0.0 (2026-10-20) the newest release
 - https://hn.algolia.com/api/v1/search?query=tau2-bench&hitsPerPage=6 - the footprint: the 197-point prompt-sensitivity thread and the vendor voice-leaderboard reports

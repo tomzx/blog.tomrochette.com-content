@@ -1,7 +1,7 @@
 ---
 title: memU
 created: 2026-10-06
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, file-based, skills]
 readability: 3
@@ -26,38 +26,15 @@ Deployment is a free hosted service (API key from memu.so, cross-device) or a se
 
 ## Status
 
-**Quietly large: 14.5k stars, while its discussion footprint is nearly empty.**
+**Active.**
+Pushed 2026-12-31 (GitHub API, as of 2027-01-01), with PRs still landing, the latest #1004 and #1005 (2026-12-30).
+Latest release memu-cli-v0.11.1b1, published 2026-12-30, with PyPI's memu-cli still at 0.11.0.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=NevaMind-AI/memU&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=NevaMind-AI/memU&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=NevaMind-AI/memU&type=date&legend=top-left" />
 </picture>
-
-14,546 stars with the repository pushed 2026-12-31, created 2025-07-29, as of 2026-11-29 (GitHub API, push date re-checked 2027-01-01).
-The Hacker News record is two threads: an 11-point Show HN in January 2026 (4 comments) and a 4-point story in July 2026 (0 comments), so the 14.5k stars rest on trend cycles and word of mouth, not public scrutiny.
-Development is active, with the README's host matrix and skill-extraction flow revised against current releases.
-The same stars-ahead-of-discussion pattern this section has flagged on Supermemory, Cabinet, and Graphify.
-Two retrieval fixes landed on 2026-10-28 pending release: memory hits are returned self-contained, and host memory queries are capped at five hits.
-A further pending commit (2026-10-29) lets retrieval configure backend-specific score cutoffs.
-Pending work since the last verification (2026-10-30 through 11-04): an OpenRouter API-base fix for SDK embeddings (2026-10-30), a Codex adapter upgrade (2026-11-03) that adds CLI installation and hook removal to the dedicated memu-codex path, and a Claude adapter commit (2026-11-04) adding CLI-managed memory hooks.
-The pending work extended (November 5): memory query quality and retrieval diagnostics improved, the HTTPS proxy compatibility fallback restored with the ambient proxy chosen by endpoint scheme, and SQLite hydration preserving scope fields.
-The pending work extended again (November 9 and 10): an asynchronous memory hooks installer for pi, memory query quality and retrieval diagnostics work, a contribution task catalog added to the community docs, a SQLite fix isolating columns across scope models, and nameless recall files rejected before their commits are acknowledged.
-The pending work extended (November 13): Hermes Agent memory plugin hooks with an installer, recall metadata preserved when frontmatter ends in dashes, and a retrieval-skill ownership check before direct removal.
-The pending work extended (November 14): local memory commits made atomic under concurrent writers.
-The pending work extended (November 16): Codex retrievals write one JSON trace per retrieval, host retrieval artifacts are cleaned using installation ownership, and the Cola and generic host adapters were removed from the README's matrix.
-The license file moved from LICENSE to LICENSE.txt, which the GitHub detector stopped recognizing (it now reads NOASSERTION) while the text stays the standard Apache-2.0 the README still declares.
-The pending work extended (November 20 to 24, unreleased; v1.5.1 from March stays the latest tag): empty memory mirrors removed, legacy Claude macOS schedules inspected and removed, clearing memory now requiring explicit acknowledgement, URL matching sped up for batch resource commits, empty SDK embedding requests skipped, and CI routed to environment runners with merge checks.
-
-The pending work extended (November 26 to 27, v1.5.1 still the latest tag): shared settings migrate to TOML, query extraction becomes opt-in across hosts, unhashable block types are ignored in pi, Cursor, and WorkBuddy, patched certifi, filelock, and virtualenv versions are pinned, and process trees left by query extraction are cleaned up.
-
-The release train moved on December 9: v3.0.0-beta.0 (published 2026-12-09, flagged stable by GitHub, so the releases/latest endpoint now answers it) is the first release object since v1.5.1 (March) and the July v2.0.0-beta.0 prerelease: cloud-backed memory behind the existing CLI, the Cola host adapter back beside the matrix slot the November 16 pending commit removed it from, and the breaking one-event-name-per-action-and-outcome change with inline retrieve delivery (#621).
-
-The releases endpoint moved again on December 25: memu-cli-v0.10.0 and memu-cli-v0.11.0b4 (a prerelease) became the newest release objects, both created December 25 with backdated PyPI publication dates in their bodies (v0.10.0 naming August 5, v0.11.0b4 naming December 21), and the v3.0.0-beta.0 release object is gone from the endpoint (the tag remains, and releases/latest now answers memu-cli-v0.10.0): v0.10.0 fixes the silent event-drop reporting with distinct event names per action and outcome, and v0.11.0b4 highlights automatic memory across seven agents (Codex, Claude Code, Cursor, OpenClaw, Hermes, WorkBuddy, and pi); PyPI's latest is still 0.10.0 as of 2026-12-26.
-The pending work extended past it (December 9 to 10, unreleased): stale resource submissions prevented (#867), the embedding alias included in the default EmbeddingProfilesConfig (#870), a lightweight memory index with structured extraction rules (#862), and the Cursor, OpenClaw, and WorkBuddy adapters migrated to lifecycle hooks (#876 to #880). The pending work extended again (December 11 to 14, unreleased): batched embeddings honoring response indices (#871), Hermes retrieval moved onto the pre_llm_call hook with legacy pi instructions cleaned, a shared read mirror separated from per-run staging workspaces (#881), agentic memory lines starting with issue numbers or hashtags indexed (#889), and scheduled bridging retired on pi and hermes (#892). The pending work extended once more (December 15 to 16, unreleased): track-aware transcript dehydration for memory and skill tracks (#886), budgeted transcript windowing with coalesced session boundaries (#887), dynamic batching and streaming micro-commit (#888), compaction summaries skipped during memorization (#879), and the memorize CLI reusing the database selected by memorize prepare (#906). The pending work extended once more (December 16 to 18, unreleased, 20 commits past the tag): the SQLite store rejecting question marks in plain database paths (#908), dynamic batching with a streaming micro-commit on hosts (#888), embedding API key environment variable names resolved (#874), session cursors isolated per run with manual hook-output commits blocked, and the memorization, manual-commit, and batch-recovery docs (#940).
-
-The pending work extended once more (December 21, 21 commits past the tag): recall files matched by exact name on commit (#973). The pending work extended again (December 26 and 28, unreleased): pi local-recall failures caused by timestamps prevented (#982), the VitePress docs site built in CI and published to gh-pages with memu.pro linked from both navigation menus (#991, #990), and hosts able to configure and inspect endpoints before init (#995); 125 commits sit past the memu-cli-v0.10.0 tag as of 2026-12-28.
-memu-cli-v0.11.0 (December 30) is the final 0.11.0 release object, published after the December 29 pass read the train at memu-cli-v0.11.0b4, and PyPI's latest moved to 0.11.0 with it (re-verified 2026-12-30): the body's What's Changed unifies Hermes OS scheduling with self-session skipping (#619), skips OS-scheduled bridging sessions in Cursor (#622), gives the install report a verbatim welcome template (#600), and remediates dependency vulnerabilities (#634); 3 commits sit past the new tag (December 30: the 0.11.0 release-notes and upgrade-steps docs #1004, the PyPI draft staging fix #1005, and piped memu payloads read as UTF-8 #980).
 
 ## Strengths
 
@@ -135,6 +112,8 @@ Not for teams needing multi-user memory APIs, contractual hosting terms, or any 
 - 2026-12-30 - Volatile re-verification: recorded memu-cli-v0.11.0 (December 30, the final 0.11.0 object published after the December 29 pass read the train at memu-cli-v0.11.0b4, the lead moved) with PyPI's latest moving to 0.11.0: Hermes OS scheduling unified with self-session skipping (#619), Cursor bridging-session skips (#622), the install report's verbatim welcome template (#600), and dependency vulnerability remediation (#634); 3 commits sit past the new tag (the 0.11.0 release-notes docs #1004, the PyPI draft staging fix #1005, and piped payloads read as UTF-8 #980); the push date re-check refreshed to 2026-12-30.
 - 2027-01-01 - Volatile re-verification: recorded memu-cli-v0.11.1b1 (December 30, published after the December 30 pass recorded the 0.11.0 final, a beta cut past the final); the batch past the memu-cli-v0.11.0 tag is 3 commits (December 30: the 0.11.0 release notes on the docs site, the memu-cli draft staged before its PyPI publish, and piped payloads read as UTF-8 #980), with PyPI's memu-cli still at 0.11.0; the push date refreshed to 2026-12-31.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Memory Feature Matrix](../memory-feature-matrix/index.md) - the category comparison this note joins
@@ -144,12 +123,12 @@ Not for teams needing multi-user memory APIs, contractual hosting terms, or any 
 
 ## References
 
-- https://github.com/NevaMind-AI/memU - repository, 14,525 stars, push record, license file (Apache-2.0 text), as of 2026-10-11 <!-- preflight-license: unknown -->
+- https://github.com/NevaMind-AI/memU - repository, push record, license file (Apache-2.0 text) <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/NevaMind-AI/memU/main/README.md - the record/inject seams, skill-extraction flow, host support matrix with its own limitations, and the hosted-versus-self-host split
 - https://memu.pro - product surface: agent-driven memory, cross-agent memory, skill extraction, readable markdown
 - https://memu.pro/SKILL.md - the agent-facing install skill: memu-cli install path and the per-host adapter binaries
 - https://memu.so - the hosted API-key surface (free, cross-device)
-- https://pypi.org/pypi/memu-cli/json - memu-cli 0.10.0
+- https://pypi.org/pypi/memu-cli/json - the memu-cli package record, latest 0.11.0 as of 2026-12-30
 - https://hn.algolia.com/api/v1/items/46511540 - the January 2026 Show HN (11 points, 4 comments), the launch record
 - https://hn.algolia.com/api/v1/items/49070470 - the July 2026 story (4 points, 0 comments), the thin-discussion signal
 - https://github.com/NevaMind-AI/memU/releases/tag/v3.0.0-beta.0 - the v3.0.0-beta.0 release notes (2026-12-09): cloud-backed memory behind the CLI, the Cola host adapter, and the breaking one-event-name change (#621)

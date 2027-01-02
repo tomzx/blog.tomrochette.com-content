@@ -1,7 +1,7 @@
 ---
 title: MemoSync
 created: 2026-12-09
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, metamemory, workbench, audit, open-source]
 readability: 3
@@ -27,20 +27,15 @@ Releases ship through a verified in-app updater (checksum-checked, installed onl
 
 ## Status
 
-**Young, independent, and invisible outside its own listings.**
-450 stars as of 2026-12-09 (GitHub API), created 2026-09-05, pushed 2026-12-30, MIT, with releases at v0.45.0 (November 14), v0.46.0 (November 22), v0.47.0 (November 25), v0.48.0 (December 12), v0.49.0 (December 18), v0.50.0 (December 22), and v0.50.1 and v0.50.2 (both December 30).
+**Active.**
+Pushed 2026-12-30 (GitHub API).
+Latest releases v0.50.1 and v0.50.2, both published 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SLEEPYBQ/MemoSync&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=SLEEPYBQ/MemoSync&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=SLEEPYBQ/MemoSync&type=date&legend=top-left" />
 </picture>
-
-An exact-phrase Hacker News search returns no thread as of 2026-12-09, and I found no independent writeup, so the stars in three months rest on curated-list placements (five awesome-list badges on the README, including the Awesome-Agent-Memory list that surfaced this note) and the project's arXiv paper, "MemoSync: Co-Managing Developer-Agent Metamemory Across Contexts" (2611.24165), which formalizes the review-and-audit loop the app implements.
-v0.48.0 (December 12) adds the mobile companion preview: remote access is opt-in in Settings → Sharing & access with QR-code pairing and a revocable per-device token, the phone and host talk over the shared LAN's plain HTTP by design (for trusted networks only), and an approved phone browses the live project list and transcripts, sends and queues messages, stops running turns, and reviews pending approvals and memory cards; the release also adds Antigravity as an engine (run through your own account with the Antigravity CLI 1.5.27 or newer, custom API endpoints not supported), makes closed-choice questions such as execution approvals and Antigravity's interactive prompts accept only one of the provided options on desktop and mobile with an out-of-list reply rejected without settling the prompt, marks a chat parked on a memory review card as waiting for you, and gives the mobile project list All / Needs you / Unread filter tabs with live counts.
-
-v0.50.0 (December 22, published after the December 19 pass read the train at v0.49.0) signs both macOS builds with a Developer ID certificate and Apple's notarization service (stapled tickets in the DMG and the ZIP), and carries mobile-companion fixes: the iOS app launches on recent simulators through the scene lifecycle, AskUserQuestion approval rows show the question text, and wide windows show the project list beside the chat. Six commits sit past the tag.
-v0.50.1 and v0.50.2 (both December 30, published after the December 28 rotation read the train at v0.50.0, the lead moved) follow: v0.50.1 is the Apple silicon Codex cut (Approve for me in the native Codex composer survives a page reload that recreates the unsent draft, the first memory check uses the selected engine's launch settings, and the Apple silicon DMG and ZIP carry the signed and notarized app), and v0.50.2 improves Codex model discovery and refresh (the bundled Codex executable found in ChatGPT.app or Codex.app in either Applications folder, account models re-read when the Codex configuration or sign-in file changes, and the composer using the picker's model when preparing and sending); zero commits sit past the tag.
 
 ## Strengths
 
@@ -83,6 +78,8 @@ Not for anyone who wants memory invisible (Automatic mode or the capture plugins
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (the releases endpoint re-read through authenticated gh api with v0.50.0 still newest and no commit after 2026-12-22), no facts changed.
 - 2026-12-30 - Volatile re-verification: recorded v0.50.1 and v0.50.2 (both December 30, published after the December 28 pass read the train at v0.50.0, the lead moved): the Apple silicon Codex cut with Approve-for-me surviving a draft-recreating reload and the selected engine's launch settings used for the first memory check (v0.50.1), and Codex model discovery and refresh with the bundled executable found in ChatGPT.app or Codex.app and account models re-read on configuration changes (v0.50.2); zero commits past the tag; the push date refreshed to 2026-12-30.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [claude-mem](../claude-mem/index.md) - the automation-first capture plugin MemoSync's review gate answers
@@ -92,8 +89,8 @@ Not for anyone who wants memory invisible (Automatic mode or the capture plugins
 
 ## References
 
-- https://github.com/SLEEPYBQ/MemoSync - repository, MIT, 450 stars, created 2026-09-05, pushed 2026-11-30 (GitHub API, as of 2026-12-09), with the README's four-step metamemory loop, scopes, Memory Board, CLAUDE.md import, and Automatic mode
+- https://github.com/SLEEPYBQ/MemoSync - repository, MIT, created 2026-09-05, pushed 2026-12-30, with the README's four-step metamemory loop, scopes, Memory Board, CLAUDE.md import, and Automatic mode
 - https://memosync.cc/ - the product site: positioning and the see-decide-check description (fetched 2026-12-09)
 - https://arxiv.org/abs/2611.24165 - the paper "MemoSync: Co-Managing Developer-Agent Metamemory Across Contexts", the formalization behind the loop
-- https://api.github.com/repos/SLEEPYBQ/MemoSync/releases - the release train v0.45.0 through v0.47.0, v0.47.0 carrying the checksum-verified in-app updater
+- https://api.github.com/repos/SLEEPYBQ/MemoSync/releases - the release record: the checksum-verified in-app updater since v0.47.0, and v0.50.1 and v0.50.2 (both 2026-12-30)
 - https://hn.algolia.com/api/v1/search?query=%22memosync%22&tags=story - the footprint scan finding no thread (2026-12-09), the missing-coverage record

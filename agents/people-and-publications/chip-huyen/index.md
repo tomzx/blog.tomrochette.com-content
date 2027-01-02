@@ -1,7 +1,7 @@
 ---
 title: Chip Huyen
 created: 2026-08-29
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, ai-engineering, systems, llm]
 readability: 3
@@ -21,10 +21,8 @@ A personal site, blog, newsletter, and a pair of O'Reilly books by Chip Huyen, a
 
 ## Status
 
-Active and highly visible as of 2027-01-01.
-Her own site states "AI Engineering" was the most read book on the O'Reilly platform in 2025 and has been the most read since its release.
-Her site lists Chinese, French, Japanese, Korean, Polish, and Russian translations in progress, and the book repo lists published editions in thirteen languages, adding Vietnamese, Spanish, Italian, German, Portuguese, Thai, and both Chinese scripts, with Greek, Ukrainian, and Uzbek announced.
-Her prior book "Designing Machine Learning Systems" (2022) is an Amazon #1 bestseller in AI.
+**Active.**
+Her site and books page still carried the current book and translation picture as of 2027-01-01, the newest dated signal this note records.
 
 ## Strengths
 
@@ -76,6 +74,7 @@ Not for the practitioner who wants current, hands-on tool walkthroughs.
 - 2026-12-16 - Rotation re-verification, every cited URL re-fetched and live: the books page still carries both most-read claims and the same in-progress translation list, and the repo README still lists thirteen published translations with Greek, Ukrainian, and Uzbek announced; no claim moved.
 - 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live: the homepage still carries the most-read-in-2025 claim, the books page still carries the since-release claim with the same in-progress translation list, the repo README still lists thirteen published translations with Greek, Ukrainian, and Uzbek announced, and the Amazon listing served 200; no claim moved.
 - 2027-01-01 - Rotation re-verification, every cited URL re-fetched and live: the homepage and books page still carry both most-read claims and the same six-language in-progress translation list, the repo README still lists thirteen published translations with Greek, Ukrainian, and Uzbek announced, and the Amazon listing served 200; no claim moved.
+- 2027-01-02 - Reduced the Status section to the activity verdict per the owner Status ruling, removing the most-read and bestseller adoption claims and the translation-count detail.
 
 ## See also
 

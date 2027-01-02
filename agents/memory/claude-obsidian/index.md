@@ -1,7 +1,7 @@
 ---
 title: claude-obsidian
 created: 2026-10-28
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, pkm, obsidian, knowledge-graph, open-source]
 readability: 3
@@ -27,21 +27,15 @@ Everything stays local: no cloud database, no telemetry, and web research or any
 
 ## Status
 
-**Very large for a plugin, with a star rise that outruns any public record.**
-15,909 stars and 1,578 forks on a repository created 2026-04-07 and pushed 2026-12-24 on side branches (v3.1.1 released 2026-12-17 from the default branch, quiet since), MIT, stars as of 2026-10-28 (GitHub API, push date re-checked 2026-12-26).
+**Active.**
+Pushed 2026-12-24 on side branches, the default branch quiet since the v3.1.1 release (2026-12-17).
+Latest release v3.1.1, published 2026-12-17.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AgriciDaniel/claude-obsidian&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=AgriciDaniel/claude-obsidian&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=AgriciDaniel/claude-obsidian&type=date&legend=top-left" />
 </picture>
-
-The newest published release is v3.1.1 (2026-12-17), a patch release for one lint performance fix: lint no longer slows quadratically on one very long line of repeated list or quote markers (parsing is now linear with results unchanged), privately reported with a reproducer and a suggested fix by Siwen Jin, Jiahao Zeng, Yanwei Sun, and Zifeng Kang of BUPT.
-v3.1.0 (December 3) makes the vault harder to break and safer to share with AI: saves survive crashes and synced folders (WSL2, SMB, iCloud) with stale locks cleaned up safely and long-running vaults prunable instead of slowing down, note text is kept out of the model's instructions, hidden control characters are stripped, private network addresses are blocked for capture, and the ingest and lint workers can no longer run shell commands.
-It also brings Google Antigravity and ZCode into the setup script, has Gemini CLI share `~/.agents/skills/` with Codex, teaches BM25 search Arabic with links resolving across composed and decomposed Unicode file names (the search index rebuilds once on upgrade, schema 2 to 3), fixes Python 3.9 imports, and runs CI on Linux, macOS, and Windows; every fix prepared for 3.0.2 is included, so there is no 3.0.2.
-v3.0.1 (2026-10-21) restored the plugin name `claude-obsidian` after the same-day v3.0.0 had renamed it `agricidaniel-obsidian`, with the marketplace rename map migrating installs back; v2.2.0 shipped 2026-09-10.
-The README's own badges celebrate a GitHub-trending-repository-of-the-day placement, and the install surface links a paid marketing community, so the distribution story is trending pages and social channels.
-I found no Hacker News thread of its own and no independent writeup through 2026-10-28 searches, so 15.9k stars in six months ran entirely on the Obsidian PKM audience, the category's stars-ahead-of-discussion pattern at its largest ratio.
 
 ## Strengths
 
@@ -92,6 +86,7 @@ Not for product memory (no API to call), for agent-experience memory (it files s
 - 2026-12-23 - Volatile re-verification: no release after v3.1.1 and no commit past the tag (the pushed_at movement to 2026-12-23 sits outside the default branch, quiet since the December 17 release); the Status lead moved from the stale v3.1.0 to v3.1.1 with the release paragraph landed beside it (the 2026-12-18 record had left the lead and the paragraph unlanded); the push date refreshed to 2026-12-23.
 - 2026-12-26 - Volatile re-verification: no release after v3.1.1 and no commit past the tag (the pushed_at movement to 2026-12-24 sits outside the default branch, quiet since the December 17 release); no facts changed.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the repository, raw README, CHANGELOG, the install guide, and the HN search), no facts changed (no release after v3.1.1, the default branch quiet since the v3.1.1 release commit); the push date re-check refreshed to 2026-12-24.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -103,10 +98,10 @@ Not for product memory (no API to call), for agent-experience memory (it files s
 
 ## References
 
-- https://github.com/AgriciDaniel/claude-obsidian - repository, MIT, 15,909 stars, 1,578 forks, created 2026-04-07, pushed 2026-10-25, as of 2026-10-28 (GitHub API)
+- https://github.com/AgriciDaniel/claude-obsidian - repository, MIT, created 2026-04-07, pushed 2026-12-24 on side branches (GitHub API)
 - https://raw.githubusercontent.com/AgriciDaniel/claude-obsidian/main/README.md - the skills and agents, the transaction model, filing modes, the capture and support matrices, and install paths
-- https://raw.githubusercontent.com/AgriciDaniel/claude-obsidian/main/CHANGELOG.md - the v3.0.0 to v3.0.1 plugin-name rename and restore (2026-10-21) and the release record
+- https://raw.githubusercontent.com/AgriciDaniel/claude-obsidian/main/CHANGELOG.md - the release record, latest v3.1.1 (2026-12-17)
 - https://raw.githubusercontent.com/AgriciDaniel/claude-obsidian/main/docs/install-guide.md - the two-part structure (product package plus user-owned vault), requirements, and the WSL rule
-- https://api.github.com/repos/AgriciDaniel/claude-obsidian/releases - the release record (v3.0.1, v3.0.0, v2.2.0), verified through the GitHub API
+- https://api.github.com/repos/AgriciDaniel/claude-obsidian/releases - the release record, latest v3.1.1 (2026-12-17)
 - https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f - the LLM-wiki pattern the project names as its basis
 - https://hn.algolia.com/api/v1/search?query=%22claude-obsidian%22&tags=story - the footprint scan finding no thread of its own (2026-10-28), the missing-coverage record

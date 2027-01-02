@@ -1,9 +1,9 @@
 ---
 title: Athas
 created: 2026-12-04
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, open-source, code-editor]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, open-source, code-editor, llm=glm-5.3-flash]
 readability: 3
 audience_notes: >
   Engineers choosing a lightweight native editor that runs the coding-agent CLIs they already pay for.
@@ -30,11 +30,9 @@ The AGPL-3.0 license comes with a Contributor License and Feedback Agreement tha
 
 ## Status
 
-**Active on a fast train, with a native rewrite five weeks old and no independent coverage.**
-The repository was created 2025-06-21 and shows 3,313 stars and 274 forks as of 2026-12-04, with 97 releases of which 48 are stable, 57 contributors listed, and 14 open issues as of 2026-12-20.
-The latest stable is v0.22.0 (December 30, the tabs moving into the title bar so one editor group's tabs stand above the page like a browser's with the front tab opening into the content, Glass returning on macOS through Settings > Appearance with the desktop blurred behind the title bar, activity bar, and sidebar, bookmarks on lines, functions, classes, and files that follow the code and jump across files, GitHub, Source Control, Devices, and Accounts opening as full-page tabs, a History page listing active and archived sessions with filters for agent, project, and age, refresh buttons gone with GitHub, diffs, blame, memory, skills, integrations, and local models keeping themselves current, the sidebar movable to the right, and local models and agent CLIs managed from Integrations) above v0.21.3 (December 14, updates startable directly from the notification with the notes opening in the What's New tab, large screenshots prepared in the background on paste or drop with the original file untouched and only the attachment resized, and the command palette calling the AI switch by name through the Features: Disable AI and Enable AI commands) above v0.21.2 (December 13, pull request review in a Source Control diff viewer with split and unified views, patch search, and a filtered file list, change bars in the margin, and runs of unchanged lines that collapse and expand) above v0.21.1 (December 12, search across sessions and project files with a Sessions, Files, or All scope and archived conversations in the Sessions menu, a usage breakdown behind the composer's progress ring, and an integrations catalog of MCP servers, sandboxes, agents, and apps) above v0.21.0 (December 9, released as the native GPUI Athas with a Windows repair batch of background git and the helpers no longer opening console windows, Node.js discovery on Windows, and a fix for the crash on the launch after an unfinished one, plus editor work from wrappingIndent and merge-conflict lenses to splits editing one document, Cursor joining the startable agents, and a LiteLLM proxy as a provider of its own) above v0.20.0 (December 1, 2026) above v0.19.1 (November 26) and the rewrite release v0.19.0 (November 24), whose notes carry the details while the 0.19.1 and 0.20.0 entries between are title-only lines.
-The home page counts 87 integrations and 42,445 downloads as of 2026-12-20 (40,749 on 2026-12-15), both vendor counters.
-The footprint is the product's own pitch, three times over: one Hacker News thread at 17 points and 14 comments (2025-11-23) and two 0-point resubmissions of the same title four days later, plus a directory page and a release-notes mirror, with no third-party review found in this run's search.
+**Active.**
+Pushed December 28, 2026 (GitHub API, as of 2026-12-30), with 14 open issues as of 2026-12-20.
+Latest release v0.22.0, published December 30, 2026.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=athasdev/athas&type=date&theme=dark&legend=top-left" />
@@ -96,6 +94,7 @@ My disagreeable claim: a $20 tier sold on sync and $20 of marked-up credit is a 
 - 2026-12-23 - Volatile re-verification on the pushed signal: the repository pushed December 22, 2026 (AGPL-3.0, not archived), the release train unchanged at v0.21.3 (December 14).
 - 2026-12-30 - Rotation re-verification with every cited URL re-fetched live (all 200, one api.star-history.com chart URL answering 403 to the batched fetch while its light twin answered, so no dead source): the release train unchanged at v0.21.3 (December 14) the newest stable, the repository pushed December 28 (AGPL-3.0, not archived), and the pricing page re-read with the ladder restructured, recorded in Pricing and Price history: Plus (Solo) $10 joins between Free and Pro, Team Pro renames to Team, every paid tier reads Temporarily unavailable, and only Free is purchasable as of 2026-12-30; the docs, telemetry, agent-context, and enterprise pages and the HN thread all standing.
 - 2026-12-31 - Volatile re-verification on the released signal, the releases re-read catching the same-day publish after the repricing pass: recorded stable v0.22.0 (December 30, title-bar tabs, macOS Glass, bookmarks, GitHub and Source Control as full-page tabs, a unified History page, panels refreshing without buttons) as the new head above v0.21.3.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -106,11 +105,11 @@ My disagreeable claim: a $20 tier sold on sync and $20 of marked-up credit is a 
 
 ## References
 
-- https://github.com/athasdev/athas - repository and README: the Rust and GPUI pitch, the feature list (agents, Git, LSP, Vim, terminal, database viewers, collaboration, enterprise policy controls), install paths, and the AGPL-3.0 license with the Contributor License and Feedback Agreement; 3,313 stars and 274 forks as of 2026-12-04
-- https://api.github.com/repos/athasdev/athas - creation date 2025-06-21, push date 2026-12-03, AGPL-3.0, 14 open issues, 57 listed contributors, read 2026-12-04
+- https://github.com/athasdev/athas - repository and README: the Rust and GPUI pitch, the feature list (agents, Git, LSP, Vim, terminal, database viewers, collaboration, enterprise policy controls), install paths, and the AGPL-3.0 license with the Contributor License and Feedback Agreement
+- https://api.github.com/repos/athasdev/athas - creation date 2025-06-21, the AGPL-3.0 license field, and the open-issue count (GitHub API)
 - https://api.github.com/repos/athasdev/athas/releases/tags/v0.19.0 - the November 24, 2026 rewrite notes: Rust on GPUI, about 220 ms to first frame and roughly 120 MB on an M4 with a Rust workspace, agents in the workbench, read 2026-12-04
-- https://api.github.com/repos/athasdev/athas/releases?per_page=100 - v0.20.0 (2026-12-01) above v0.19.1 (2026-11-26) and v0.19.0 (2026-11-24), 93 releases with 44 stable, read 2026-12-04 and re-read 2026-12-15 at 97 releases with 48 stable
-- https://athas.dev - the home page: v0.20.0, the 3,313-star, 59-integration, and 38,899-download counters, the eight external agents, worktrees and multi-root workspaces, and the Ollama and own-keys composer choices, fetched 2026-12-04 and re-fetched 2026-12-15 reading v0.21.3, 87 integrations, and 40,749 downloads, re-fetched again 2026-12-20 reading v0.21.3, 87 integrations, and 42,445 downloads
+- https://api.github.com/repos/athasdev/athas/releases?per_page=100 - the GitHub releases list grounding the release record (read 2026-12-04, re-read 2026-12-15)
+- https://athas.dev - the home page: the eight external agents, worktrees and multi-root workspaces, and the Ollama and own-keys composer choices
 - https://athas.dev/pricing - the Free, Pro, and Team Pro tiers, the credit terms (hosted models at list price plus 10%), and the yearly billing note, fetched 2026-12-04
 - https://athas.dev/blog/athas-on-gpui - the November 20, 2026 engineering post by Mehmet Özgül: the Tauri-versus-GPUI measurements and the unsigned Windows installer note at the beta, fetched 2026-12-04
 - https://athas.dev/docs - the documentation index: the AI-and-agents, Git-worktree, remote-connection (SSH and WSL), collaboration, and enterprise-control sections, fetched 2026-12-04
@@ -122,7 +121,4 @@ My disagreeable claim: a $20 tier sold on sync and $20 of marked-up credit is a 
 - https://news.ycombinator.com/item?id=46021356 - the 17-point, 14-comment thread of 2025-11-23 with the present-tense and lighter-on-resources critiques, its counts read through the Firebase API on 2026-12-04
 - https://hn.algolia.com/api/v1/search?query=athas.dev&tags=story - the footprint search: six hits, one the product's own thread and the rest unrelated, fetched 2026-12-04
 - https://ai.dosa.dev/tools/athas - a directory page carrying a Plus plan at $10 that the official pricing page does not list, read 2026-12-04 through the run's web search
-- https://api.github.com/repos/athasdev/athas/releases/tags/v0.21.0 - the December 9, 2026 native GPUI release notes: the Windows repair batch, the editor batch, Cursor as a startable agent, and the LiteLLM proxy provider, read 2026-12-12
-- https://api.github.com/repos/athasdev/athas/releases/tags/v0.21.1 - the December 12, 2026 release notes: cross-scope search, the usage ring breakdown, and the integrations catalog, read 2026-12-12
-- https://api.github.com/repos/athasdev/athas/releases/tags/v0.21.2 - the December 13, 2026 release notes: the PR review diff viewer with split and unified views, margin change bars, and collapsible unchanged-line runs, read 2026-12-14
-- https://api.github.com/repos/athasdev/athas/releases/tags/v0.21.3 - the December 14, 2026 release notes: the in-app update action with the notes opening in the What's New tab, background screenshot preparation on paste or drop, and the command-palette AI switch, read 2026-12-15
+

@@ -1,7 +1,7 @@
 ---
 title: Memanto
 created: 2026-10-11
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, memory-agent, typed-memory, mcp, open-source]
 readability: 3
@@ -25,30 +25,16 @@ Made by Moorcheh AI, with the April 2026 paper (arXiv 2604.22085) behind the ret
 
 ## Status
 
-**Active, young, and vendor-led.**
-2,326 stars and 741 forks as of 2026-11-25, created 2026-03-23, pushed 2026-12-18 (v0.3.4 of December 10 the latest product release with PyPI in sync at 0.3.4, the integrations/vapi/v0.2.0 object beside it), Apache-2.0 since v0.3.2 (MIT before) (GitHub API, re-checked 2026-12-22).
+**Active.**
+Pushed 2026-12-18.
+Pull requests keep landing, the latest named #2166 (2026-12-10).
+Latest product release v0.3.4, published 2026-12-10 (PyPI in sync at 0.3.4), with the integrations/vapi/v0.2.0 object (December 17) beside it.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=moorcheh-ai/memanto&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=moorcheh-ai/memanto&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=moorcheh-ai/memanto&type=date&legend=top-left" />
 </picture>
-
-PyPI is at 0.2.32 with about 41 releases since spring, and npm is in sync at 0.2.32 under the scoped @moorcheh-ai/memanto package; v0.2.30 (October 23) made `memanto connect` set up the project's MCP server in Claude Code, Codex, Cursor, and GitHub Copilot with the memory tools pre-approved, and v0.2.31 (October 29) unified caller attribution around `--source` across the CLI, REST, and SDKs (a breaking change: `recall` and `answer` replace `--tool`), fixed `memanto connect` instruction and skill paths and frontmatter across agents, and fixed session-cache and OKF import edge cases.
-v0.2.32 (November 18) shipped the pending work as the release: Kimi Code became a supported coding agent across memanto connect, MCP setup, client attribution, and the Web UI (the README's connect table names fifteen coding CLIs, with the standalone kimicode wrapper riding beside it), Memanto custom tools shipped for Composio in the TypeScript SDK, memanto-mcp installs in Claude Desktop through an MCPB bundle, the eve integration was updated for eve 1.0, and OKF imports keep their original dates; it is a breaking release on recall defaults, without an explicit setting recall now returns up to 50 results (was 10) and drops matches scoring below 0.1 similarity (was unfiltered).
-v0.3.0 (November 20, PyPI and npm both in sync at 0.3.0) is the hosted turn: Memanto Cloud joins as a first-class backend with browser sign-in (`memanto login`, or an `mk_` key for CI), a one-command move of local memories up to the cloud (`memanto migrate to-cloud`, expired memories included on request), and `memanto use cloud | moorcheh | on-prem` replacing `memanto config backend`, with every tool following the selected backend through one shared client factory; the same release ships a desktop widget, an interactive `memanto connect`, per-project tags, per-tool writer attribution recorded by Cloud, and a catch-up at each new session, breaking session handling by replacing auto-renew and auto-recreate with one auto-activate switch that defaults off (with it off, sessions end at their six-hour expiry and long-running CrewAI and Pydantic AI apps need the switch on).
-v0.3.1 (November 24, PyPI in sync at 0.3.1 as of 2026-11-25) brings Memanto Cloud to `memanto serve`: the local REST server stores memories on a Memanto Cloud account with the local response formats, sessions stay local, there is no fallback to a Moorcheh key, a rejected key answers 502 so clients stop re-activating in a loop, and the CLI now defaults to `https://api.memanto.ai` (the endpoint answered 404 at the 2026-12-14 rotation check and no longer resolves as of 2026-12-22; the record is the v0.3.1 release's); <!-- preflight-allow: https://api.memanto.ai --> auto-activate no longer loses the active agent on installs upgraded from before v0.3.0.
-
-v0.3.2 (November 26) moves the LangGraph, Langfuse, and CrewAI integrations onto Memanto Cloud, with the Moorcheh local and on-prem keys kept as a fallback, and relicenses Memanto under Apache License 2.0.
-
-v0.3.3 (December 3) ships that batch as the release: the Python, TypeScript, and Go SDKs talk to Memanto Cloud directly, with no local `uvx memanto serve` process needed (an `mk_` key or `MEMANTO_API_KEY`, the Python client also following an active `memanto login`, and the Moorcheh and on-prem keys kept as local fallbacks; deleting an agent on Cloud requires `deleteMemories: true`), and `memanto-mcp` 0.1.6 and `claudecode-memanto` 0.1.3 follow, the MCP server listing the hosted `https://mcp.memanto.ai/mcp` endpoint in `server.json` with `delete_memories` on its delete-agent admin tool.
-v0.3.4 (December 10, PyPI in sync at 0.3.4) brings the Kimi Code, Hermes Agents, and Pydantic AI integrations onto Memanto Cloud: kimicode-memanto 0.1.1 works out of the box with `memanto login` or `MEMANTO_API_KEY` and ships the downloadable Kimi Code plugin bundle while keeping Moorcheh and on-prem for local setups, hermes-memanto 0.1.2 fixes plugin README packaging on install, and memanto-pydantic-ai v0.1.1 follows, with the three integration packages relicensed under Apache-2.0.
-The same day's commits add the hosted streamable-http remote to the MCP Registry `server.json` and a README and license cleanup (#2166), the license staying Apache-2.0. The README's `memanto connect` row names those thirteen targets as of 2026-12-05 (beside `connect multi`), where the November 18 read had counted fifteen, and its Coding agents row names fifteen, adding VS Code and Grok Build; PyPI reads 0.3.3 and npm 0.3.3 as of 2026-12-05. The README's headline now claims 38 integrations (the 2026-12-28 re-read), a broader count than the thirteen `memanto connect` targets the picker comment still names, so the connect-target record stands.
-The default branch moved on after it (December 1 and 2, since shipped as v0.3.3): the Python, TypeScript, and Go SDKs (#2162) and the MCP server, bumped to 0.1.6 (#2161), now target hosted Memanto.
-The Claude Code integration followed on 2026-10-27 (claudecode-memanto v0.1.2): it is MCP-first now, bundling memanto-mcp so the install registers the memanto MCP server in `.mcp.json` or `~/.claude.json` with the memory tools pre-approved, matching `memanto connect`'s `--project-dir` and `--agent-id` flags; the same days added an MCP Dockerfile and llms-install.md for registry listings and connect fixes verifying agent instruction and skill paths.
-The paper claims 89.8 percent on LongMemEval and 87.1 percent on LoCoMo through Moorcheh's Information Theoretic Search engine, with datasets and a harness published on Hugging Face.
-The Hacker News record is modest: a 14-point thread in June 2026 (11 comments) and a 3-point Mem0-migration story in September.
-**The fork-to-star ratio (about one fork per three stars as of 2026-10-11) is far above every peer in this category, which makes the raw engagement numbers harder to read than the star count suggests.**
 
 ## Strengths
 
@@ -68,7 +54,7 @@ The Hacker News record is modest: a 14-point thread in June 2026 (11 comments) a
 
 Local mode is free under the Apache-2.0 license (Docker plus Ollama, no account).
 The Moorcheh Cloud backend has a free key tier with 100,000 operations per the docs.
-No paid tier is published in the fetched surfaces, as of 2026-10-11.
+No paid tier is published, as of 2026-10-11.
 
 ## Compared to
 
@@ -109,6 +95,8 @@ My disagreeable claim: the management layer, not the store, is where memory prod
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (the repository, raw README, docs, the arXiv paper, PyPI, the HN search, and the chart endpoints; mcp.memanto.ai answering 401 unauthenticated is its auth gate, already recorded, and api.memanto.ai is still gone with its preflight-allow marker standing), PyPI re-verified in sync at 0.3.4 with no release after integrations/vapi/v0.2.0, and the README's headline re-read at its new 38-integrations claim beside the unchanged thirteen connect targets; no facts changed.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the repository, raw README, docs, the arXiv paper, PyPI, the HN search, and the chart endpoints), with the dead-source readings standing (api.memanto.ai still gone with its preflight-allow marker, mcp.memanto.ai 401 unauthenticated as its auth gate); no facts changed (no release after integrations/vapi/v0.2.0, the repository quiet since 2026-12-18); the push date re-check refreshed to 2026-12-18.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Memory Feature Matrix](../memory-feature-matrix/index.md) - the category comparison this note joins
@@ -119,11 +107,9 @@ My disagreeable claim: the management layer, not the store, is where memory prod
 
 ## References
 
-- https://github.com/moorcheh-ai/memanto - repository, MIT, 2,311 stars, 734 forks, created 2026-03-23, pushed 2026-10-09, verified through the GitHub API as of 2026-10-11
+- https://github.com/moorcheh-ai/memanto - repository, license history (MIT until v0.3.2), created 2026-03-23, activity
 - https://raw.githubusercontent.com/moorcheh-ai/memanto/main/README.md - the memory-agent model, the six behaviors, 13 memory types, OKF export, the migrate command, local mode, and the benchmark caveat
 - https://docs.memanto.ai - the two backends (Moorcheh Cloud free key, on-prem Docker plus Ollama), install paths, and SDK references
 - https://arxiv.org/abs/2604.22085 - the paper (April 2026): typed semantic memory, information-theoretic retrieval, and the 89.8/87.1 claims
-- https://pypi.org/pypi/memanto/json - memanto 0.2.31 (2026-10-29), about 44 releases (re-verified 2026-11-07)
-- https://github.com/moorcheh-ai/memanto/releases/tag/v0.3.1 - `memanto serve` on Memanto Cloud, the default API address, and the auto-activate fix (2026-11-24)
-- https://hn.algolia.com/api/v1/search?query=memanto&tags=story - the discussion record (14-point June 2026 thread, 3-point September migration story)
+- https://pypi.org/pypi/memanto/json - the PyPI registry, in sync at 0.3.4 (re-verified 2026-12-28)
 - https://github.com/TeleAI-UAGI/Awesome-Agent-Memory - the entrant source that surfaced it, as of 2026-10-11

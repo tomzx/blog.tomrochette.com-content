@@ -1,7 +1,7 @@
 ---
 title: Emdash
 created: 2026-08-24
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=glm-5.3-flash, orchestration, git-worktrees, open-source, desktop-app]
 readability: 3
@@ -24,36 +24,15 @@ State is local-first in SQLite, and the team kept a reserve pool of worktrees so
 
 ## Status
 
-Active and fast-moving.
-As of 2026-10-15 the repo shows about 6.0k stars (5,988) and 631 forks; the site claims over 1M downloads.
-Main has not stopped for Classic: 464 commits past v1.2.13 (2026-11-19) through 2026-12-01, the newest a failed-create recovery with Retry and Dismiss for tasks and a fix for truncated references in the HTML preview (GitHub API, as of 2026-12-01).
-
-As of 2026-12-10 Emdash's release line stands at v1.2.19 (2026-12-10, no release notes beyond the publish trailer), per the GitHub releases feed.
-As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit ? (side branches) with v1.2.19 (2026-12-10) still the newest stable and the canary line at v1.2.20-canary.113 (2026-12-20), per the GitHub API and releases feed.
-As of 2026-12-22 the newest stable is v1.2.22 (2026-12-21), the canary line riding, per the GitHub releases feed.
-
-As of 2026-12-29 the newest stable is v1.2.31 (2026-12-29, the workspace server at 0.1.35 carrying the host-side updates for stdio stream-close shutdown on protocol 13.8.0), the canary line riding at v1.2.31-canary.125 the same day, past the v1.2.22 recorded here with v1.2.30 (2026-12-28) beside the head, per the GitHub releases feed.
-As of 2026-12-31 the newest stable reads v1.2.35 (2026-12-30) past v1.2.33 (2026-12-30) recorded here, with the repository pushed 2026-12-31 (repo-level) (GitHub releases feed).
+**Active.**
+Pushed 2026-12-31 (repo-level, GitHub API, as of 2026-12-31).
+Latest release v1.2.35, published 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=generalaction/emdash&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=generalaction/emdash&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=generalaction/emdash&type=date&legend=top-left" />
 </picture>
-
-The v1.2.13 release shipped 2026-11-19 with an empty body, after v1.2.12 the same day (Emdash 2.0 waitlist signups routed through emdash.com with named failure reasons, and Emdash v0 imports made reliable in one transaction), after v1.2.11 (2026-11-06), after v1.2.10 (2026-10-30), v1.2.9 (2026-10-23), v1.2.8 (2026-10-10), and v1.2.7 (2026-09-27), six days after v1.2.6 (2026-09-21), which itself followed v1.2.5 (2026-09-18) by three days; v1.2.5 added multiple accounts per integration and custom agent executable selection.
-v1.2.14 (2026-12-03) shows subagents as their own chats, adds the IBM Bob agent and a per-project branch prefix, and moves Emdash to Electron 45, which requires macOS 13 or later (GitHub releases feed, as of 2026-12-05).
-SSH machines need a newer workspace server, which the app's Machines settings install, a step that restarts that server and stops plain terminals and mid-reply chats while agents running in tmux keep running; v1.2.15-canary.103 (2026-12-03) and v1.2.16-canary.104 (2026-12-05) sit above it as prereleases.
-As of 2026-11-27 the repository titles itself Emdash Classic (README title and description, homepage emdash.com/classic), and that page says the open-source app stays available and keeps getting fixes while new development has moved to Emdash 2.0, a cloud product for whole teams in early access behind a waitlist.
-The open-source line's head is v1.2.14 since 2026-12-03, which shipped the IBM Bob provider that main had carried unreleased since 2026-11-23.
-Its February 2026 Show HN reached 206 points with 71 comments.
-Founders Arne and Raban described the business model as a possible bundled agent subscription plus enterprise, funded by YC W26; cloud workspaces and enterprise tiers are contact-sales today.
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v1.2.25 (2026-12-25) the Classic line head past v1.2.24 (2026-12-24) (GitHub API).
-As of 2026-12-26 the Classic line head reads v1.2.26 (2026-12-26) (GitHub API).
-As of 2026-12-27 the newest stable is v1.2.28 (2026-12-27) past v1.2.27 (2026-12-26), the canary line riding (GitHub releases feed).
-As of 2026-12-28 the newest stable is v1.2.29 (2026-12-28) past v1.2.28 (2026-12-27) (GitHub releases feed).
-As of 2026-12-30 the newest stable is v1.2.33 (2026-12-30) past v1.2.32 (2026-12-29), the canary line riding (GitHub releases feed).
 
 ## Strengths
 
@@ -119,6 +98,7 @@ My disagreeable claim: Emdash's SSH support matters more than any feature matrix
 - 2026-12-28 - Volatile refresh: recorded v1.2.29 (2026-12-28) as the stable head (GitHub releases feed).
 - 2026-12-29 - Volatile refresh: recorded v1.2.31 (2026-12-29) as the newest stable with the canary line riding.
 - 2026-12-31 - Recorded the newest stable at v1.2.35 (2026-12-30) (GitHub releases feed).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -130,10 +110,10 @@ My disagreeable claim: Emdash's SSH support matters more than any feature matrix
 
 ## References
 
-- https://emdash.com/ - features, 25+ agent support, downloads claim, YC W26
+- https://emdash.com/ - features, 25+ agent support, YC W26
 - https://github.com/generalaction/emdash - README, Apache-2.0 license, installers, privacy model
 - https://emdash.com/cloud - cloud workspaces positioning (the path lands on the home page's early-access section as of 2026-12-07)
 - https://news.ycombinator.com/item?id=47140322 - founders' launch thread: design, business model, skepticism
 - https://blog.cloudflare.com/emdash-wordpress/ - the unrelated Cloudflare EmDash name collision
-- https://emdash.com/classic - the Emdash Classic page: fixes continue, new development moved to Emdash 2.0 in early access, fetched 2026-11-27
-- https://github.com/generalaction/emdash - the README retitled Emdash Classic and the IBM Bob provider commit of 2026-11-23, fetched 2026-11-27
+- https://emdash.com/classic - the Emdash Classic page: fixes continue, new development moved to Emdash 2.0 in early access
+- https://github.com/generalaction/emdash - the README retitled Emdash Classic and the IBM Bob provider commit of 2026-11-23

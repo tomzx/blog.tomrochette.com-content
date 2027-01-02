@@ -1,7 +1,7 @@
 ---
 title: PrivateGPT
 created: 2026-09-27
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, self-hosting, api-first, rag]
 readability: 3
@@ -25,19 +25,15 @@ Commercially, Zylon builds the enterprise platform on top: an on-premise, air-ga
 
 ## Status
 
-Alive again after a long quiet stretch: 57,577 stars and 7,619 forks as of 2026-10-14, created 2023-05-02, main last committed on 2026-12-14 with later pushes landing off it through 2026-12-31, 73 open issues and pull requests (4 of them issues) as of 2027-01-01.
+**Active.**
+Main last committed 2026-12-14 with later pushes landing off it through 2026-12-31, with 73 open issues and pull requests (4 of them issues) as of 2027-01-01.
+Latest release v1.0.1, published 2026-06-18.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=zylon-ai/private-gpt&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=zylon-ai/private-gpt&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=zylon-ai/private-gpt&type=date&legend=top-left" />
 </picture>
-
-The project went viral in May 2023 with a 520-point Hacker News thread as the original offline document chat.
-**Then came the fork gap: the v1.0.0 release notes state the release merges two years of work from a private fork, which is a direct admission that the public repo lagged while Zylon built commercially.**
-v1.0.0 shipped 2026-06-03 with a breaking API change, v1.0.1 followed on 2026-06-18, and no release has shipped since, though main is active.
-Seventy-three open issues and pull requests on a project this size is unusually low, which I read as issue hygiene rather than an absence of bugs.
-The same notes say Zylon closed its private fork and now develops against the open repository, which is the commitment to watch.
 
 ## Strengths
 
@@ -91,6 +87,7 @@ The disagreeable claim I will defend: the star count is a museum of the 2023 dem
 - 2026-12-23 - Refreshed the open issue count (main still last committed 2026-12-14 with the pushes still landing off it, v1.0.1 still the latest release).
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the docs site, zylon.ai still carrying the on-premise regulated-industries positioning and the Zylon in a Box banner, the launch thread via Algolia), v1.0.1 (2026-06-18) confirmed still the latest release, main still last committed 2026-12-14 with the pushes still landing off it, and the Status line moved to 66 open issues and pull requests (3 of them issues) as of 2026-12-29 with the commentary count re-matched.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the Fern docs site, which now renders readable content to scripted fetchers behind the /llms.txt index after the script-shell reads through 2026-12-29, zylon.ai still carrying the on-premise regulated-industries positioning and the Zylon in a Box banner, the launch thread via Algolia), v1.0.1 (2026-06-18) confirmed still the latest release, main still last committed 2026-12-14 with the pushes landing off it through 2026-12-31, and the Status line moved to 73 open issues and pull requests (4 of them issues) as of 2027-01-01 with the commentary count re-matched.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -102,8 +99,8 @@ The disagreeable claim I will defend: the star count is a museum of the 2023 dem
 ## References
 
 - https://github.com/zylon-ai/private-gpt - README: architecture, Claude API compatibility, Zylon relationship, history
-- https://api.github.com/repos/zylon-ai/private-gpt - stars, forks, issues, license, and dates as of 2026-12-20
-- https://api.github.com/repos/zylon-ai/private-gpt/releases?per_page=4 - v1.0.0 notes (two-year private-fork merge, breaking change, Zylon developing in the open) and v1.0.1
+- https://api.github.com/repos/zylon-ai/private-gpt - issues, license, and dates as of 2026-12-20
+- https://api.github.com/repos/zylon-ai/private-gpt/releases?per_page=4 - v1.0.1 (2026-06-18) the latest release, after v1.0.0's two-year private-fork merge
 - https://docs.privategpt.dev/ - the API-first positioning and the Claude API compatibility table
-- https://www.zylon.ai/ - the company, on-premise positioning (now fronting the Zylon in a Box plug-and-play server banner), and lineage claims, fetched 2026-09-27, 2026-11-29, 2026-12-11, 2026-12-20, and 2026-12-29
+- https://www.zylon.ai/ - the company, on-premise positioning (now fronting the Zylon in a Box plug-and-play server banner), and lineage claims, re-read 2026-12-29
 - https://news.ycombinator.com/item?id=36024503 - the 2023 viral thread (520 points), the critical source on the local-quality gap, fetched via the Algolia items API

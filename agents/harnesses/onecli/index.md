@@ -1,7 +1,7 @@
 ---
 title: OneCLI
 created: 2026-08-30
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, security, sandboxing, teams]
 readability: 3
@@ -24,18 +24,15 @@ The Launch HN title calls it an "OSS sandboxed agent harness for teams", and tha
 
 ## Status
 
-Very active: v3.6.1 shipped December 31, 2026 (isolating the pinned undici fetch from concurrent requests, gateway activity counting bytes moving under TLS, and relayed writes flushed with stuck pipes closed), hours after v3.6.0 shipped December 31, 2026 (chat apps over MCP with approvals that do not hang and live requests, several accounts of one app connectable, Bitwarden access tokens, and clearer approvals), two days after v3.5.1 shipped December 23, 2026 (a fix cut stamping the actual ChatGPT account id into the Codex auth stub, #578), two days after v3.5.0 shipped December 21, 2026 (agent sign-up, secret manager keys, Claude key failover, and git and gh through the gateway, #700), six days after v3.4.0 shipped December 13, 2026, dropping the recent sign-in check, refusing BETTER_AUTH_SECRETS, upgrading old databases through 3.1.0 and from before the migration history, signing in with AUTH_SECRET alone, refreshing expiring GitHub user tokens, and upgrading better-auth to 1.7.30 to clear its four advisories (#681, #683, #685, #688), one day after v3.3.1 shipped December 12, 2026, revoking unclaimed sign-ins, scoping machine cursors, finishing the devices rollout, and updating dependencies (#678), one day after v3.3.0 shipped December 11, 2026, removing the devices and machines surfaces, the vault Access page, and access requests (#675), one day after v3.2.0 shipped December 10, 2026 (agent sessions and services replacing agents and items, with identities and post-quantum TLS, #670), two days after v3.1.0 shipped December 4, 2026 (vault images, auth.md for agents, and request details in Activity), two days after v3.0.0 shipped December 2, 2026, a major that replaces workspaces and per-agent grants with vaults (API keys, LLM keys, and connected apps in a vault that every agent on it shares under per-item permissions of Always allow, Needs approval, or Never, with organization-wide block, approval, and rate-limit rules, a documented `/v2` API, and Apache-2.0 only with no CLA; it breaks old credentials, so the upgrade guide asks for a restored database snapshot first), after v2.20.0 shipped November 9, 2026 with a Settings modal, DM threads, Slack reactions, smooth chat streaming, and browser dialogs, after v2.19.0 shipped November 5, 2026 with context sizing, Approve similar, explicit refusals, read-only home restarts, and faster wakes, after v2.18.0 shipped November 3, 2026 with Bitbucket Cloud, schedule checks, agents sending files and posting into threads, and Codex logins, after v2.17.0 shipped October 31, 2026 with PostgreSQL through the gateway, new Zendesk and HeyReach integrations, and readable approval cards, hours after v2.16.0 shipped October 22, 2026 with agent-managed webhooks, owner alerts when a channel reply fails, and image previews in chat, a day after v2.15.0 added a GitHub skill library, browser steps, private preview links, custom connections, and a multi-replica runner, following v2.14.0 on October 14 with missing-OAuth-permission warnings, Drive "Shared with me", and Slack on Kubernetes, hours after v2.13.0 the same day (send now, live replies, workspace timezone, a desktop browser surface, and shared connections), following v2.12.0 on October 9 with a tunnel lane for browsers, Runs, and Network tabs in the Activity view, one day after the v2.11 series (v2.11.0 added a Helm chart for Kubernetes self-hosting, agent webhooks, and evals with run history, with two same-day publish-pipeline patches), one day after v2.10.0 (a Pylon integration, setup-guide links on every connect surface, and a two-image agent sandbox), one day after the v2.8.0/v2.9.0 pair (v2.8.0 added Google Drive folder permissions, Navan and Timeless apps, grouped Slack approvals, OAuth refresh hardening, and an egress guard; v2.9.0 added the Circleback integration, Navan paste cleaning, and agent API-docs hints), following v2.7.0 on October 3 and a v2.3-2.4 series five months ago, with v2.5.0 on September 3 and v2.6.0 five days after it.
-3,571 stars and 253 forks as of 2026-10-15, on a repository created March 8, 2026.
+**Active.**
+Pushed 2026-12-31 (GitHub API), with 124 open issues and pull requests as of 2026-12-18.
+Latest release v3.6.1, published 2026-12-31.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=onecli/onecli&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=onecli/onecli&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=onecli/onecli&type=date&legend=top-left" />
 </picture>
-
-Three Hacker News threads of record: 161 points for the vault (March 12), 110 for the credential gateway (July 23), and 88 for the YC launch (August 19).
-YC S26, founded by Jonathan Fishner (CEO) and Guy Ben Aharon (CTO); the company page showed no city on 2026-12-01.
-In its vault era it was adopted by NanoClaw, per the NanoClaw note in this section.
 
 ## Strengths
 
@@ -114,6 +111,7 @@ I think the prompt-based permission systems across every other harness in this s
 - 2026-12-25 - Recorded the v3.5.1 release (published December 23, a fix cut stamping the actual ChatGPT account id into the Codex auth stub, #578), with the repository pushed 2026-12-24 (GitHub API) and the releases reference annotation swept to v3.5.1, against the GitHub releases API.
 - 2026-12-29 - Rotation re-verification, re-fetching every cited reference (all live; the three HN threads re-read at 88, 161, and 110 points): v3.5.1 (published December 23) still the newest release with the repository pushed 2026-12-24 (GitHub API), and the pricing ladder re-read unchanged on the live page (Free $0 with 5,000 credits, Developer $20 with 50,000, Pro $90 with 250,000), against the GitHub API and the fetched pages.
 - 2027-01-01 - Recorded the v3.6.0 release (published December 31: chat apps over MCP with approvals that do not hang and live requests, several accounts of one app connected, Bitwarden access tokens, and clearer approvals) and the v3.6.1 release (published December 31: the pinned undici fetch isolated from concurrent requests, gateway activity counting TLS bytes, and relayed writes flushed with stuck pipes closed), sweeping the Status head from v3.5.1, with the repository pushed 2026-12-31 (GitHub API), against the GitHub releases API.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -125,7 +123,7 @@ I think the prompt-based permission systems across every other harness in this s
 
 ## References
 
-- https://github.com/onecli/onecli - repository state, license, stars, and v2 pivot story as of 2026-10-11
+- https://github.com/onecli/onecli - repository state, license, and the v2 pivot story as of 2026-10-11
 - https://github.com/onecli/onecli/releases - release cadence through v3.6.1 on December 31, 2026 (verified via the GitHub API, re-checked 2027-01-01)
 - https://onecli.sh - product positioning, gateway model, and free tier as of 2026-09-22
 - https://onecli.sh/pricing - the request-credit ladder (Free $0/5,000, Developer $20/50,000, Pro $90/250,000, Enterprise custom, seats and blocked requests free) as of 2026-12-18 for Pro, replacing the seats-and-BYOC ladder recorded through 2026-11-14

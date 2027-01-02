@@ -1,7 +1,7 @@
 ---
 title: Zep
 created: 2026-08-24
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, agent-memory, knowledge-graphs]
 readability: 3
@@ -23,21 +23,15 @@ A Memory MCP Server and plugins for Claude Code, Codex, and Cursor push Zep memo
 
 ## Status
 
-**Active, enterprise-focused, post-open-core.**
-Graphiti shows about 31.8k stars as of 2026-10-16 (1,061 commits as of 2026-11-14); its Show HN drew 142 points.
-
-The default branch's 2026-11-17 movement is the zep-ingest JSONL line-split fix, shipped as zep-ingest-v0.4.1 the same day (Go and certifi updated to distrust the eMudhra intermediates, and a PydanticAI banking Agent Skills example added); no release and no default-branch commit followed it as of 2026-12-05 (GitHub API), the pushed_at movement to 2026-12-04 being side branches.
+**Active.**
+Pushed 2026-12-04 (GitHub API), with Graphiti active beside it (pushed 2026-11-20).
+Latest release zep-ingest-v0.4.1, published 2026-11-17.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=getzep/zep&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=getzep/zep&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=getzep/zep&type=date&legend=top-left" />
 </picture>
-
-Zep Community Edition, the self-hostable open-core server, was discontinued in April 2025, with the company saying the two-product split starved the OSS side; on 2026-11-04 the legacy Community Edition code and its README section were removed from the repository outright, so the self-hostable server no longer exists even as code.
-The repository's remaining surface is examples and integrations: the same days added Agent Skills benchmark harnesses, Agent Skills examples for LangGraph, Google ADK, the Claude Agent SDK, Mastra, the OpenAI Codex SDK, Eve, and PydanticAI, a Context Lake description with the supported harness list, a model-example move to Luna 6, and the removal of the zep-mcp-server example and the Discord links.
-The site lists Samsung, Zscaler, Quorum, and HoneyBook among customers, and an S&P Global Market Intelligence report (April 2026) covers its temporal context graph.
-I found no announced venture funding, which is itself a signal: it is bootstrapped or undisclosed, unusual among memory startups.
 
 ## Strengths
 
@@ -97,6 +91,8 @@ Not for solo builders or small budgets, and my disagreeable claim is that Mem0's
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live, no facts changed (the repository still pushed 2026-12-04 with zep-ingest-v0.4.1 (2026-11-17) still the newest release object, and the pricing ladder re-read on the fetched text with the monthly Flex figures standing: Flex $125 with 50,000 credits then $25 per 10,000, Flex Plus $375 with 200,000 then $75 per 40,000, Enterprise custom, and Agent Skills free until January 4, 2027).
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (the repository, Graphiti, the site and pricing page, both blog posts, the arXiv paper), the repository still pushed 2026-12-04 with zep-ingest-v0.4.1 (2026-11-17) still the newest release object, and the pricing ladder re-read unchanged on the fetched text (Flex $125 and Flex Plus $375 monthly, the 10,000/50,000/200,000 credit quotas, the $25 and $75 overage rates, free credits without rollover); recorded the page's copy move: Agent Skills listed as included on both self-serve plans with rate limits and the free-until-January-4 notice gone, paid-plan credit rollover (30 and 60 days) now stated.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Mem0](../mem0/index.md) - the adoption leader it benchmarks against
@@ -106,8 +102,8 @@ Not for solo builders or small budgets, and my disagreeable claim is that Mem0's
 
 ## References
 
-- https://www.getzep.com/ - product claims, retrieval latency, customer list, deployment models
-- https://github.com/getzep/graphiti - engine architecture, stars as of 2026-10-16 (commits as of 2026-10-16), self-host requirements
+- https://www.getzep.com/ - product claims, retrieval latency, deployment models
+- https://github.com/getzep/graphiti - engine architecture, self-host requirements
 - https://github.com/getzep/zep - Community Edition deprecation and current repo role
 - https://arxiv.org/abs/2501.13956 - the Zep paper (temporal knowledge graph for agent memory)
 - https://www.getzep.com/pricing - plans and credit metering as of 2026-10-16, re-verified unchanged (Flex $104 annual / $125 monthly, overage $25 per 10,000 credits)

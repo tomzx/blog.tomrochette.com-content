@@ -1,7 +1,7 @@
 ---
 title: Cognee
 created: 2026-08-26
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -23,40 +23,14 @@ Cognee Cloud runs the same engine managed, on gpt-oss-120b, OpenAI's open-weight
 ## Status
 
 **Active and fast-moving.**
-About 32.4k GitHub stars as of 2026-10-16, repository pushed 2026-12-28, and v1.6.21 (December 28) the latest stable release with PyPI in sync at 1.6.21 (re-verified 2026-12-29).
-
-v1.6.13 (December 13, PyPI in sync at 1.6.13 as of 2026-12-14) is the largest cut in the line's recent history, 23 features, 87 fixes, and 26 improvements in one release: code-graph labels and metadata for repositories (SDK-793), per-call max_routed_datasets with routing to the three best datasets (SDK-2089), two new enola API routes plus an enola serve keep-alive, and the pull-request run #5341 through #7157; the cognee-mcp 0.5.13 pin that read as its one pending commit on December 15 shipped inside v1.6.14 the next day.
-v1.6.12 (December 4) is the storage and integration-reliability release: first-class Azure Blob Storage for files and objects, tighter rules on which database types may live on object stores, safer Postgres graph upgrades (the default graph conversion is skipped when no database exists), more reliable Slack and Asana connectors, and migration and integration fixes, with BEAM and LoCoMo reports added under evals/ on December 3 and cognee-mcp pinned and locked at 1.6.12 (mcp v0.5.12) on December 4.
-The default branch moved on after the v1.6.11 release (November 27 to 28, before v1.6.12): the Hermes plugin at 1.4.4 with its runtime venv imports isolated from the host, the MCP package bumped to 0.5.10, and the MCP release workflow set to run on dev as well.
-The README now carries a BEAM benchmark table with self-run scores: 0.79 at 100K tokens under fixed hybrid retrieval and 0.67 as an exploratory result at 10M tokens with question-type routing, each with stated methodology, limits, and an acknowledged reproduction gap for the distributed 10M ingestion, which moves the project from comparisons-only to published self-run numbers.
-The same README fronts a Postgres path that runs the whole memory layer on one Postgres instance as a demo feature (the production version is a licensed product).
+Pushed 2026-12-30 on side branches (GitHub API), with PRs still landing through the v1.6.21 release, the latest #7475.
+Latest release v1.6.21, published 2026-12-28.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=topoteretes/cognee&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=topoteretes/cognee&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=topoteretes/cognee&type=date&legend=top-left" />
 </picture>
-
-v1.6.0 is the keyless-first release: many flows now run with no LLM key, pipelines stamp runs at start and recover after crashes, a cognee-mcp client/server package lands for integrations, and the default Docker image drops GLiNER, a breaking change self-hosters must patch around.
-v1.6.1 (September 24) adds Google Drive and Gmail ingestion with the Google connectors bundled into the SDK, chunked graph-visualization streaming for large subgraphs, and a GLiNER installer that defers the CPU Torch download to first use, and it promotes dlt to a core dependency, which breaks source installs that manage dependencies manually.
-v1.6.2 (September 29) makes embedding failures explicit instead of silently truncating, sizes chunks by each model's token limit, adds Slack conversation import and sync, and moves skills storage to a new .agents/skills location.
-v1.6.3 (October 7) sharpens temporal search (windows now include their boundary dates and rank date matches more accurately), returns matching rows in natural-language search payloads, tightens ingestion validation, and lands four breaking changes: the dlt dependency pinned below 1.31, the temporal_cognify option removed, nested agents refused, and parent-setting dropped from public sign-ups.
-v1.6.5 (October 16) speeds trace processing by persisting traces in fewer, larger writes, stores function and class docstrings as graph documents linked to code symbols, adds a memify API, and accepts base64 embedding inputs.
-v1.6.6rc1 (October 23, pre-release) added Obsidian, Asana, and OneNote connectors with hardened Drive and Asana sync, and carried breaking changes self-hosters should read before the stable cut: dataset deletes now purge associated search and conversation history, and the run_info metadata no longer embeds the ingested data items.
-v1.6.6 (October 29), the stable cut, centers on contradiction handling: a durable fact conflict-resolution API that records and applies chosen resolutions across sessions, conflict review enabled by default so conflicting facts surface for review instead of slipping through, choices retired correctly on edits, deletes, and rebuilds, vectors copied between stores without re-embedding, and atomic or in-place Redis list and context deletions with permission and KMS errors surfaced instead of ignored.
-v1.6.7 (November 6) hardens the ingestion edge and search correctness: raw database connection strings and server file paths over HTTP are refused by default (breaking, with `ACCEPT_LOCAL_FILE_PATH` now also gating s3:// inputs), ingestion that carries Cognee's own credentials is refused, typed and scoped queries return correct LLM-safe results, feeling-lucky picks ignore disabled data types, query scoring batches and parallelizes across PGVector, Turso, and LanceDB, and DLT column writes record graph anchors so table rows reference back into the graph.
-v1.6.8 (November 12) is the integrations line: a Slack connector plus a @cognee Slack app that can answer and remember directly from Slack, a RabbitMQ-based embedding worker for background embedding generation, hardened Google-family connectors (Drive, Gmail, Calendar) with legacy-format and retry handling, and safer file locking with more correct audit-ledger writes.
-v1.6.9 (November 18) is the connector line: a Slack connector rework that removes the old Slack history-import pathway (breaking for custom wiring), new Dropbox, Vercel, Telegram, and Evernote connectors, Asana improvements, a packaged hermes-agent integration for capture, recall, and runtime workflows (the Hermes work that had moved to cognee-integrations/), and embedding and chunking reliability fixes; v1.6.10 (November 18) tightens Postgres per-dataset connection pools (breaking defaults for deployments relying on large short-lived write spikes), records nested follow-up LLM calls with caller metadata for observability, hardens document chunking against incorrect reuse, and widens CI sharding.
-
-v1.6.11 (November 26) is the retrieval and connector release: a Granola connector in the SDK, BROAD retrieval moved off the async event loop with a 512 MB in-memory store, local embeddings defaulting to pplx-embed-v1-0.6b with re-embedding configurable, UTF-8, UTF-16, and UTF-32 handling with BOMs and PII scanning for XML and YAML files, and pipeline sharding and worker-process changes for heavy ingestion.
-The company is part of the Berkeley Xcelerator and claims 5M+ SDK runs per month (vendor figure).
-The community discussion footprint is thin for the star count: its two Show HN threads drew 9 and 6 points, so third-party scrutiny lags the repository's popularity.
-
-The default branch ran on after v1.6.17 (87 commits past the tag as of 2026-12-22, from four on December 19): the RES-28 docstring campaign strengthening the public API's docstrings across validation, agents, conflicts, migration export, and the report module, with the migration sources reaching Letta's export and the forget-note wording narrowed.
-v1.6.18 (December 22, published after the December 22 volatile pass read the train at v1.6.17 with those 87 commits past the tag) ships the recorded default-branch batch on a clean compare (zero commits past the new tag): 3 features, 14 fixes, and 60 improvements, led by choosing a repository branch through codegraph_config (SDK-2207) and enola answers naming which file content an answer was computed from.
-
-v1.6.19 (December 24, published after the December 23 pass read the train at v1.6.18) ships 7 features, 31 fixes, and 4 improvements on a clean compare (zero commits past the new tag as of 2026-12-26), led by the remember flow's forward distillation mode (#6951, #6980, and #7387 among the named pulls); PyPI in sync at 1.6.19.
-v1.6.20 and v1.6.21 (both December 28, published after the December 27 pass read the train at v1.6.19, PyPI in sync at 1.6.21 as of 2026-12-29) follow: v1.6.20 sends the documents of one add request in a single request with 17 fixes beside it (the Type0-font PDF fixture that pypdf 6.21.4 could not read dropped, #7427 through #7438), and v1.6.21 answers a query on a dataset with no chunks the way search does (COG-7711) and removes the issue greeting bot (#7474, #7475); zero commits past the new tag as of 2026-12-29.
 
 ## Strengths
 
@@ -143,6 +117,7 @@ Not for solo coding-agent work, where plain files win, or for anyone without the
 - 2026-12-29 - Volatile re-verification: recorded v1.6.20 and v1.6.21 (both December 28, published after the December 27 pass read the train at v1.6.19, the lead moved, PyPI in sync at 1.6.21): the one-request document send with 17 fixes (#7427 through #7438) and the no-chunk dataset query answer with the greeting bot's removal (#7474, #7475); zero commits past the new tag; the push date refreshed to 2026-12-28.
 - 2026-12-30 - Volatile re-verification: no commit past the v1.6.21 tag (the pushed_at movement to 2026-12-30 sits on side branches, as on December 27) with PyPI re-verified in sync at 1.6.21; no facts changed.
 - 2026-12-22 - Volatile re-verification: no release after v1.6.17; the batch extended from 4 to 87 commits past the tag (December 19-to-22: the RES-28 docstring campaign strengthening the public API's docstrings across validation, agents, conflicts, migration export, and the report module); the push date refreshed to 2026-12-21.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -153,11 +128,11 @@ Not for solo coding-agent work, where plain files win, or for anyone without the
 
 ## References
 
-- https://github.com/topoteretes/cognee - source, Apache-2.0, about 32.0k stars, as of 2026-10-11
+- https://github.com/topoteretes/cognee - source, Apache-2.0
 - https://github.com/topoteretes/cognee/releases/tag/v1.6.3 - the v1.6.3 release notes: temporal-search boundaries, ingestion validation, and the four breaking changes
-- https://www.cognee.ai/ - v1 announcement, integration list, Berkeley Xcelerator, 5M+ SDK runs claim
+- https://www.cognee.ai/ - v1 announcement and integration list
 - https://www.cognee.ai/pricing - cloud tiers, per-token rate, workspace fee, gpt-oss-120b default, Enterprise bi-temporal memory listing, re-verified unchanged 2026-10-29 (the $1.00 Standard rate held since the 2026-09-09 cut)
 - https://docs.cognee.ai/ - architecture, multi-user mode, SDK and integration surfaces
-- https://pypi.org/pypi/cognee/json - v1.6.7 released November 6, 2026, in sync with the GitHub tag (re-verified 2026-11-07)
+- https://pypi.org/pypi/cognee/json - PyPI in sync with the GitHub tags, latest 1.6.21
 - https://news.ycombinator.com/item?id=44169594 - Show HN, June 2025, the 9-point thread
 - https://news.ycombinator.com/item?id=43031915 - Show HN, February 2025, the 6-point thread

@@ -1,7 +1,7 @@
 ---
 title: Agent Flow
 created: 2026-12-05
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, session-analytics, live-observation, visualization, coding-agents, open-source]
 readability: 3
@@ -24,21 +24,16 @@ The author built it while developing Antics, an AI-driven game creation platform
 
 ## Status
 
-**Active through November, shipping again in December: created 2026-03-21, at v0.9.7 on 2026-12-16, with main's newest commit the release day.**
-1,834 stars (the dated baseline), 225 forks, 6 open issues, and 10 contributors, re-read 2026-12-30.
-The npm package counts 13 versions since 2026-03-27, and the VS Code Marketplace lists 4,553 installs as of 2026-12-30 (3 ratings as of 2026-12-05).
-v0.9.6 fixes a collapse in the graph: parallel calls to the same tool were matched by agent and tool name and merged into one node, so several `Read` calls starting together showed only the first file, until tool call events began carrying the call's id.
-v0.9.7 (2026-12-16) gives sessions that only reach Agent Flow through hooks their own tab, ending on SessionEnd and staying listed when the panel reopens, with the transcript found later taking the tab over and the standalone `npx agent-flow-app` build the same behavior.
+**Active.**
+Pushed 2026-12-16, the v0.9.7 release day and main's newest commit, as of 2026-12-30.
+6 open issues and 12 open pull requests as of 2026-12-30.
+Latest release v0.9.7, published 2026-12-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=patoles/agent-flow&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=patoles/agent-flow&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=patoles/agent-flow&type=date&legend=top-left" />
 </picture>
-
-Its Show HN of 2026-03-30 reached 9 points and 3 comments, all praise (an easy VS Code install, readable Japanese text, a long-wanted view of agents), and a resubmission on 2026-04-21 drew 1 point.
-Both were submitted by the account daco, whom the commenters address as the tool's author, so the thread is not independent coverage.
-The one Hacker News search I ran surfaced those two stories and nothing else.
 
 ## Strengths
 
@@ -80,6 +75,8 @@ Not for anyone who needs a cost report, a cross-session record, or a tool that n
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.9.7 (read from the per_page=100 releases feed) and no default-branch commit after it, the pushed date unchanged at 2026-12-16; forks 227 to 225, the issues-only count unchanged at 6.
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.9.7 (read from the per_page=100 releases feed) and the pushed date unchanged at 2026-12-16; forks 225 to 226, the issues-only count unchanged at 6 with the repos endpoint reading 18, and the Marketplace listing refreshed 4,353 to 4,508 installs.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.9.7 (read from the per_page=100 releases feed) and no default-branch commit after 2026-12-16, the pushed date unchanged; forks 226 to 225, the issues-only count unchanged at 6 with the repos endpoint reading 18 (12 open pull requests per the count ruling), and the Marketplace listing refreshed 4,508 to 4,553 installs.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note joins
@@ -89,14 +86,13 @@ Not for anyone who needs a cost report, a cross-session record, or a tool that n
 
 ## References
 
-- https://api.github.com/repos/patoles/agent-flow - 1,834 stars, 226 forks, Apache-2.0, created 2026-03-21, pushed 2026-11-20 (stars the dated baseline, counts re-read 2026-12-09)
+- https://api.github.com/repos/patoles/agent-flow - Apache-2.0, created 2026-03-21, pushed 2026-12-16 (re-read 2026-12-30)
 - https://api.github.com/repos/patoles/agent-flow/readme - the runtime detection, the hook server, the Codex rollout tailing, the canvas and panels, the JSONL input, the Antics origin, and the privacy and telemetry section
 - https://api.github.com/repos/patoles/agent-flow/license - the Apache License 2.0 text
-- https://api.github.com/repos/patoles/agent-flow/releases/latest - v0.9.6, published 2026-11-20, and the parallel-call fix
-- https://api.github.com/repos/patoles/agent-flow/commits - main's newest commit dated 2026-11-20
-- https://api.github.com/search/issues?q=repo:patoles/agent-flow+type:issue+state:open - 6 open issues as of 2026-12-22
-- https://api.github.com/repos/patoles/agent-flow/contributors?per_page=100&anon=1 - 10 contributors
-- https://registry.npmjs.org/agent-flow-app - 0.9.6 as the latest of 13 versions, first published 2026-03-27, Apache-2.0
-- https://marketplace.visualstudio.com/items?itemName=simon-p.agent-flow - the VS Code extension by Simon P, 4,353 installs as of 2026-12-13
+- https://api.github.com/repos/patoles/agent-flow/releases/latest - v0.9.7, published 2026-12-16, and the v0.9.6 parallel-call fix behind it
+- https://api.github.com/repos/patoles/agent-flow/commits - main's newest commit dated 2026-12-16
+- https://api.github.com/search/issues?q=repo:patoles/agent-flow+type:issue+state:open - 6 open issues as of 2026-12-30 (the repos endpoint's 18 including 12 open pull requests)
+- https://registry.npmjs.org/agent-flow-app - the `agent-flow-app` npm package, Apache-2.0
+- https://marketplace.visualstudio.com/items?itemName=simon-p.agent-flow - the VS Code extension by Simon P
 - https://hn.algolia.com/api/v1/items/47569708 - the Show HN of 2026-03-30, 9 points, 3 comments, all praise
 - https://hn.algolia.com/api/v1/items/47843677 - the resubmission of 2026-04-21, 1 point

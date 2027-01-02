@@ -1,9 +1,9 @@
 ---
 title: "FrontierHarness Eval"
 created: 2026-09-05
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation, benchmark, coding-agents]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, llm=deepseek-v4.1-flash, evaluation, benchmark, coding-agents]
 readability: 3
 audience_notes: >
   Engineers choosing between coding-agent harnesses who want independent cost and quality numbers instead of vendor benchmarks.
@@ -22,11 +22,10 @@ The README's v1.1 full-results table reads far flatter than the v1.0 headline: a
 
 ## Status
 
-New and gaining traction: the repository was created 2026-08-31, pushed 2026-12-18 at repository level on a side-branch push with the default branch still 2026-11-20, and the launch drew an 82-point Hacker News thread with substantive methodological discussion.
-**The benchmark is vendor-run: Runta sells an execution layer for AI agents and announced a $20M seed led by a16z, so the neutrality that makes the numbers useful is asserted, not structural.**
-The repository carries no license as of 2026-11-21 (no LICENSE file in the rewritten tree), which limits reuse of the task definitions themselves.
-On 2026-11-17 the author replaced the repository's v1.0 content (tasks, results, metadata, assets, the npx CLI, the re-run skill, and their scripts and tests) with the v1.1 evaluation, merged 2026-11-20 (PR 40), so the only public artifacts today are the v1.1 Harbor files named above and the v1.0 study survives in the launch article, the HN thread, and the site's archived leaderboard.
-The live board has moved past the launch snapshot: as of 2026-11-21 the site's metadata describes 21 harnesses, 5 models, and 62 tasks while the repository advertises 22 published configurations, the harness-by-model matrix expansion the launch article promised, and the held-constant-model design above describes v1.0, not the current board.
+**Active.**
+Pushed 2026-12-18 at the repository level, a side-branch push with the default branch still 2026-11-20.
+PRs landed through the v1.1 rewrite merge (PR 40, 2026-11-20).
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=frontier-harness-eval/eval&type=date&theme=dark&legend=top-left" />
@@ -83,6 +82,7 @@ My disagreeable claim: quote the 17.5x figure as a v1.0 anecdote, because the pu
 - 2026-12-19 - Corrected the push reading: the repository-level 2026-12-18 move is a side-branch push with the default branch still at 2026-11-20, no release, and the license still absent.
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the site still advertising 21 harnesses, 5 models, and 62 tasks, the repository's default branch still at its 2026-11-20 merge with the v1.1 full-results table re-confirmed from $0.937 for Codex CLI to $1.63 for Antigravity CLI, both arXiv studies, the launch article, the 82-point launch thread, and the publisher page), the repository unchanged and still unlicensed.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live (the site still advertising 5 models and 62 tasks, the repository's default branch still at its 2026-11-20 merge with the v1.1 full-results table re-confirmed at $0.937 to $1.63 and 61.1 to 55.0 percent, the 82-point launch thread re-confirmed, both arXiv studies, the launch article, and the publisher page), the repository unchanged and still unlicensed.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -99,4 +99,4 @@ My disagreeable claim: quote the 17.5x figure as a v1.0 anecdote, because the pu
 - https://arxiv.org/abs/2609.40303 - the MLE minimal-harness study (Brilliantov, Hernandez-Cano, and Abbe, submitted 2026-09-30), fetched 2026-10-06
 - https://runta.com/blog/introducing-frontierharness-eval/ - the launch article and evaluation design
 - https://hn.algolia.com/api/v1/items/49538490 - the 82-point launch thread and its methodological criticism
-- https://runta.com - the publisher and its funding context
+- https://runta.com - the publisher behind the benchmark's vendor-run caveat

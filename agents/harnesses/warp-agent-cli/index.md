@@ -1,7 +1,7 @@
 ---
 title: Warp Agent CLI
 created: 2026-08-30
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, terminal, model-routing, llm=glm-5.4]
 readability: 3
@@ -25,21 +25,15 @@ Warp's Rust codebase is public under AGPL-3.0 at [warpdotdev/warp](https://githu
 
 ## Status
 
-Active and freshly launched: announced August 4, 2026, with docs last updated November 30, 2026.
-The launch thread reached 111 points on Hacker News (item 49171766).
-Vendor traction is real: the terminal repository counts about 65.5k stars as of 2026-10-15, and Anthropic published a Warp engineering story on August 26, 2026.
+**Active.**
+The terminal repository hosting the CLI was pushed 2026-12-31 (GitHub API, as of 2027-01-01); the CLI itself ships no separate GitHub releases.
+A CLI-named fix (#16077) landed in the vendor changelog's 2026-12-10 section, and the newest changelog release is v0.2026.12.16.08.18, published 2026-12-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=warpdotdev/warp&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=warpdotdev/warp&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=warpdotdev/warp&type=date&legend=top-left" />
 </picture>
-
-The CLI itself ships as a managed binary with no separate public repository.
-Its release notes ride the terminal's changelog at docs.warp.dev rather than GitHub: the CLI-named entries ran from August 13 to September 16, 2026 (an inline `/usage` command showing plan, credit usage, and billing links on August 19, validated file-backed custom inference endpoints shared with the terminal on September 2), with one more landing since, the 2026.12.10 section's fix for a crash at the end of Warp Agent CLI runs when the run's terminal window had already closed (#16077), while the terminal train itself reached v0.2026.12.16.08.18 on December 16, 2026 (the changelog section dated December 17: reduced memory use restoring command history in existing conversations, reduced redundant repository downloads when loading Factory skills from prepared environments, the cloud agent setup guide and loading tips mentioning the Jira integration, and fixes for cloud agent setup commands failing in PowerShell, native agents missing structured MCP tool results, and agent follow-ups repeating command output after a conversation is restored) and the GitHub releases feed stops at its June 2026 tags (the default branch pushed 2026-12-30, GitHub API, as of 2026-12-30).
-Warp has also opened a Factories line: factories-as-code cloud software factories (factory.yaml defining repos, agents, models, and approval gates) with evals, benchmarks, and self-improvement loops, now in early access with published pricing (pay-as-you-go factory usage at a 20% markup with no subscription, factory credits inside the Build, Max, and Business tiers) and up to $10,000 in free usage for select teams as of 2026-09-22; on 2026-12-01 the page still asked for early-access requests but no longer carried the markup or the free-usage figures, offering a call with a Factories specialist and free credits to teams of ten or more instead.
-The line has one field report: WarpBench (September 2, 2026), a 30-task internal benchmark built by replaying Warp's own past factory runs, tested Opus 5, GPT-5 Sol, Gemini 3.7, Grok 4.6, and GLM 5.3 Flash on the Warp Agent harness and cut Warp's internal factory cost per completed PR from about $80 to about $30, with merge rate flat and internal task-compliance scores up from 69% to 87%, before a broader run promoted GPT-5.6 Sol to default implementation agent.
-The benchmark run itself cost $2,130.57, and the $80-to-$30 figure is unreplicated vendor self-report, which third-party coverage flags as still needing outside proof.
 
 ## Strengths
 
@@ -114,6 +108,7 @@ I think the CLI exists to follow developers who fled Warp's AI-heavy terminal fo
 - 2026-12-27 - Re-read the changelog's plain-text feed: the newest section still 2026.12.17 (v0.2026.12.16.08.18) with no newer section since the 2026-12-25 read, and the terminal repository pushed 2026-12-26 (GitHub API), against docs.warp.dev/_llms-txt/changelog.txt and the GitHub API.
 - 2026-12-30 - Re-read the changelog's plain-text feed: the newest section still 2026.12.17 (v0.2026.12.16.08.18) with no newer section since the 2026-12-27 read, and the terminal repository pushed 2026-12-30 (GitHub API), against docs.warp.dev/_llms-txt/changelog.txt and the GitHub API.
 - 2027-01-01 - Re-read the changelog's plain-text feed: the newest section still 2026.12.17 (v0.2026.12.16.08.18) with no CLI-named entry past the recorded train, and the terminal repository pushed 2026-12-31 (GitHub API), against docs.warp.dev/_llms-txt/changelog.txt and the GitHub API.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -129,10 +124,6 @@ I think the CLI exists to follow developers who fled Warp's AI-heavy terminal fo
 - https://www.warp.dev/pricing - tiers, credits, and enterprise features, re-checked 2026-12-12
 - https://docs.warp.dev/agents/cli - CLI overview and documentation structure
 - https://docs.warp.dev/agents/cli/quickstart.md - install methods, account requirement, self-update behavior
-- https://docs.warp.dev/_llms-txt/changelog.txt - Warp release notes by year, the llms.txt changelog the CLI's entries ride: Warp Agent CLI items from August 13 to September 16, 2026, the 2026.12.10 section's crash fix for Warp Agent CLI runs (#16077), and the terminal train through v0.2026.12.16.08.18 (the section dated December 17, 2026), read 2026-12-01, re-read unchanged 2026-12-03 and 2026-12-12, the CLI-named crash entry recorded 2026-12-23, and re-read 2026-12-29 and 2026-12-30
+- https://docs.warp.dev/_llms-txt/changelog.txt - Warp release notes by year, the llms.txt changelog the CLI's entries ride: the terminal train through v0.2026.12.16.08.18 (the section dated December 17, 2026) with the 2026.12.10 section's CLI-named crash fix (#16077)
 - https://github.com/warpdotdev/warp - codebase state, AGPL-3.0 license, stars as of 2026-10-11
-- https://claude.com/blog/how-warp-builds-self-improving-agents-on-claude - Anthropic's account of Warp's agent engineering
 - https://news.ycombinator.com/item?id=49171766 - launch thread, 111 points, community reception
-- https://www.warp.dev/factories - the Factories product line: factory.yaml, evals and self-improvement, early access pricing
-- https://www.warp.dev/factories/benchmarks/warpbench - the WarpBench field report: the 30-task replay benchmark, the model mix, the $80-to-$30 cost-per-PR result, and the GPT-5.6 Sol follow-up (fetched 2026-10-21)
-- https://runtimewire.com/article/warp-factory-benchmarks-test-coding-agents-historical-tasks - third-party coverage flagging the WarpBench cost claim as vendor-reported and still needing outside proof (fetched 2026-10-21)

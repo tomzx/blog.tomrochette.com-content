@@ -1,9 +1,9 @@
 ---
 title: SlopCodeBench
 created: 2026-11-22
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, benchmark, evaluation, coding-agents, iterative-development, code-quality]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, benchmark, evaluation, coding-agents, iterative-development, code-quality, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers choosing a benchmark for coding agents who care about what the code looks like after the first working version, not just whether one exists.
@@ -25,10 +25,10 @@ The provenance is academic: ten authors led by Gabriel Orlanski with Aws Albargh
 
 ## Status
 
-Active, young, with adoption beyond its makers.
-The repository was created 2025-12-17, pushed 2026-12-24 (the default branch's latest commits, 2026-12-24: a Vertex AI provider for the Claude Code agent, PR 50, and skipped tests excluded from apply_collection_inventory counts, PR 54, after the 2026-11-19 dashboard checkpoint fix), and holds 324 stars and 57 forks as of 2026-11-22, on a release train of v0.2 (2026-01-24) and v0.3 (2026-04-21), with the website's v1.0 label sitting ahead of the published releases.
-The paper's runs put 15 coding agents through the benchmark: no agent fully solves any problem end-to-end, the best agent passes 14.8% of checkpoints, structural erosion rises in 77% of trajectories and verbosity in 75.5%, and agent code reads 2.3x more verbose and 2.0x more eroded than 473 open-source Python repositories.
-**The footprint is practitioner-grade and independent of the makers: HumanLayer runs the benchmark against every new frontier model and publishes the runs (a 405-point Hacker News thread on Opus 5 and a 309-point thread on the 10/2026 board), and the AI That Works podcast covered it three times, including #81 with the creator.**
+**Active.**
+Pushed 2026-12-24, with the default branch's latest commits a Vertex AI provider for the Claude Code agent (PR 50) and a skipped-test exclusion fix (PR 54).
+PRs still landing, the latest #54 on 2026-12-24.
+Latest release v0.3, published 2026-04-21.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SprocketLab/slop-code-bench&type=date&theme=dark&legend=top-left" />
@@ -77,6 +77,7 @@ My disagreeable claim: single-shot pass-rate leaderboards systematically oversta
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live except the two repository API URLs, which answered 403 to the batch fetcher and were re-read through the authenticated API (the 2026-12-17 ruling), the repository re-confirmed unchanged (pushed 2026-11-19, v0.3 still the newest release), the problems sibling's default branch re-confirmed quiet since 2026-10-07, the Harbor registration still at version 4.0.0, and both HN threads re-confirmed at 405 and 309 points.
 - 2026-12-25 - Refreshed the activity line: the default branch moved 2026-12-24 with the Vertex AI provider for the Claude Code agent (PR 50) and the skipped-test exclusion from collection-inventory counts (PR 54); v0.3 still the newest release.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed unchanged (pushed 2026-12-24, v0.3 still the newest release), the npm registry and the leaderboard site re-confirmed, and the problems sibling's quiet-since-October streak recorded as ended (seven outside pull requests merged 2026-12-26 and 12-30), rewriting the Cautions line that claimed the default branch quiet.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the adoption commentary, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -87,13 +88,12 @@ My disagreeable claim: single-shot pass-rate leaderboards systematically oversta
 
 ## References
 
-- https://github.com/SprocketLab/slop-code-bench - repository: README, install, agent configs, the scb-problems and Harbor-dataset split (fetched 2026-11-22, re-verified 2026-12-01)
-- https://api.github.com/repos/SprocketLab/slop-code-bench - stars, forks, dates, and the MIT license as of 2026-11-22
+- https://github.com/SprocketLab/slop-code-bench - repository: README, install, agent configs, the scb-problems and Harbor-dataset split (fetched 2026-11-22)
+- https://api.github.com/repos/SprocketLab/slop-code-bench - dates and the MIT license (as of 2026-11-22)
 - https://arxiv.org/abs/2603.24755 - the paper: 36 problems, 196 checkpoints, the 15-agent runs, the 14.8% best pass rate, the 2.3x verbosity and 2.0x erosion comparisons against 473 human repositories
 - https://gabeorlanski.github.io/posts/slop-code-bench/ - the launch post: design philosophy, both metric definitions, the initial 18-problem release, and the v0.1 exploratory-probe framing
 - https://www.scbench.ai - the live leaderboard and the site's own v1.0 label (36 problems, 196 checkpoints, 22 models, fetched 2026-11-22)
 - https://api.github.com/repos/gabeorlanski/scb-problems - the problems sibling: Apache-2.0 (fetched 2026-11-22; re-verified 2026-12-31 through the authenticated API, which answers 403 to the shared unauthenticated limit: the default branch's quiet-since-2026-10-07 streak ended with seven outside pull requests merged 2026-12-26 and 12-30, repository-level pushed 2026-12-30)
-- https://api.github.com/repos/SprocketLab/slop-code-bench/releases - the release train: v0.2 (2026-01-24) and v0.3 (2026-04-21, new cursor_cli, pi, openhands agents)
-- https://hn.algolia.com/api/v1/search?query=slop-code-bench&hitsPerPage=8 - the adoption footprint: the 405-point Opus 5 thread (2026-07-27) and the 309-point 10/2026 board thread (2026-10-15)
+- https://api.github.com/repos/SprocketLab/slop-code-bench/releases - the release line: v0.3 (2026-04-21)
+- https://hn.algolia.com/api/v1/search?query=slop-code-bench&hitsPerPage=8 - the HumanLayer adoption evidence behind the caution: the 405-point Opus 5 thread (2026-07-27) and the 309-point board thread (2026-10-15)
 - https://hub.harborframework.com/datasets/gabeorlanski/slopcodebench/latest - the Harbor dataset registration: version 4.0.0, 36 multi-step tasks converted from scb-problems (the registry.harborframework.com path fetched as a page shell on 2026-11-22 now redirects here; details fetched 2026-11-24)
-- https://github.com/ai-that-works/ai-that-works - the AI That Works show repo: episodes #68 (2026-08-04), #79 (2026-10-27), and #81 (2026-11-17) with the creator (README fetched 2026-11-22)

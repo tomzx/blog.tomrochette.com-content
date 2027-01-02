@@ -1,7 +1,7 @@
 ---
 title: Microsoft Agent Governance Toolkit
 created: 2026-09-27
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-governance, policy-enforcement, zero-trust, compliance, microsoft, llm=glm-5.4]
 readability: 3
@@ -23,17 +23,16 @@ It is published under the Microsoft organization, but the team states an intent 
 
 ## Status
 
-Active, wide, and fast-moving: 6,425 stars and 1,133 forks as of 2026-10-18, with 222 open issues and pull requests (78 issues and 144 pull requests by the search API) as of 2026-12-29 (221 with 78 issues and 143 pull requests on 2026-12-27) and the default branch's latest commit on 2026-12-23 (the hono dependency bumps, #4781 and #4780, after the dotnet fix screening the embedded IPv4 in NAT64 translations in WebhookApprover, #4618, after the vite development-dependency bump, #4760, beside the 2026-12-16 SQL-validator test covering newline-separated EXEC xp_cmdshell and sp_* denials, #4524, after the 2026-12-15 dependency chores bumping fastapi, uvicorn, ModelContextProtocol from 2.4.0 to 2.4.1, and @octokit/webhooks, #4755, #4753, #4743, and #4742, after the 2026-12-14 commits the agent-sre fix not reporting a skipped string rollback as rolled_back, #4606, a non-blocking Windows test job, #3896, and stable per-control anchors in the compliance docs, #3895, after the 2026-12-12 docs pass aligning community and support references with GitHub Discussions, #4718, after the 2026-12-10 secure MCP server DID discovery and verification feature, #4529, the Agent Mesh message-signer fix rejecting a sub-second nonce ttl, #4713, and the agent-sandbox fix refusing the ACA session when the egress policy cannot be applied, #4563), created 2026-03-02, latest release v4.1.0 on 2026-06-09.
+**Active.**
+The default branch's latest commit landed 2026-12-23.
+78 open issues and 144 open pull requests as of 2026-12-29.
+Latest release v4.1.0, published 2026-06-09.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/agent-governance-toolkit&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=microsoft/agent-governance-toolkit&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=microsoft/agent-governance-toolkit&type=date&legend=top-left" />
 </picture>
-
-**The community footprint is thin relative to the star count: the Hacker News submissions I found top out at 6 points, and the most substantive third-party writeup is a security critique rather than a tutorial.**
-That critique (April 26, 2026) found a caller-controlled `X-Agent-ID` header flowing into audit, policy, and rate-limit consumers with no verification, six exported security primitives with zero production callers, and an in-memory audit log that breaks its own integrity check on overflow.
-The project has since shipped several breaking refactors, but I could not confirm from primary sources that the specific wiring gaps are closed, so treat the critique as a pre-adoption checklist rather than a resolved incident.
 
 ## Strengths
 
@@ -85,6 +84,7 @@ Deployment guides cover Azure, AWS, GCP, and Docker Compose.
 - 2026-12-23 - Volatile refresh: the default branch moved to the 2026-12-23 hono dependency bumps (#4781 and #4780); the counters refreshed by type (74 open issues, 136 open pull requests as of 2026-12-23).
 - 2026-12-27 - Volatile refresh: the counters refreshed by type (78 open issues, 143 open pull requests as of 2026-12-27) with the default branch holding at the 2026-12-23 hono bumps and the 2026-12-26 repository push landing off main.
 - 2026-12-29 - Volatile refresh: the counters refreshed by type (78 open issues, 144 open pull requests as of 2026-12-29) with the default branch holding at the 2026-12-23 dependency bumps and the repository pushed off it.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -97,7 +97,7 @@ Deployment guides cover Azure, AWS, GCP, and Docker Compose.
 ## References
 
 - https://github.com/microsoft/agent-governance-toolkit - README: packages, quickstart, specs, preview notice, security boundaries
-- https://api.github.com/repos/microsoft/agent-governance-toolkit - stars, forks, issues, push date as of 2026-10-11
+- https://api.github.com/repos/microsoft/agent-governance-toolkit - the default branch's push date (2026-12-23) and the open issue and pull request counts (as of 2026-12-29)
 - https://opensource.microsoft.com/blog/2026/04/02/introducing-the-agent-governance-toolkit-open-source-runtime-security-for-ai-agents/ - launch post: seven packages, OWASP mapping, foundation intent
 - https://www.flyingpenguin.com/authentication-bypass-in-microsoft-agent-governance-toolkit-at-573f989/ - critical security review of identity wiring and audit durability
 - https://api.github.com/repos/microsoft/agent-governance-toolkit/releases - v4.1.0, 2026-06-09

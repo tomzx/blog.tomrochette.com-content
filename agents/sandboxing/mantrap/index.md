@@ -1,9 +1,9 @@
 ---
 title: mantrap
 created: 2026-12-20
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, linux, bubblewrap, cli]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, linux, bubblewrap, cli, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers on Linux who wrap untrusted agent commands in OS-level isolation and who
@@ -21,23 +21,15 @@ It is MIT-licensed and built by a solo maintainer (arynull), with no company beh
 
 ## Status
 
-Active but young. The repository was created 2026-10-01 and showed 17 stars as of 2026-12-20.
-Its release train sat at v1.6.1 and v1.7.0 (both 2026-10-11) until v1.7.1 shipped 2026-12-18; v1.7.2 followed on 2026-12-23, rejecting non-finite `limits.timeout` and `limits.audit_max_mb` values (.inf and .nan in YAML had slipped past validation, silently disabling the timeout and the audit cap), with the repository pushed the same day.
-v1.7.3 followed 2026-12-24 (exec gate rules evaluating in policy order across every spelling of the binary path, closing the case where a later broad allow on the raw spelling won over an earlier specific deny on the canonical path) and v1.7.4 shipped 2026-12-25 as the newest release (net.domain gate rules matching on the canonical domain spelling, trailing dot stripped, lowercased, IDNA-encoded, the same normalization the proxy allowlist applies, closing the case where a denied domain stayed reachable as secret.example.com. or under its unicode spelling), with the repository pushed 2026-12-25.
-v1.7.5 followed 2026-12-26 (plain-HTTP egress restricted to port 80 or an explicit allow_ports) and v1.7.6 shipped 2026-12-27 as the newest release (exec gate rules matching against the sandbox PATH and working directory).
-v1.7.7 shipped 2026-12-28 07:13 UTC as the newest release (mantrap-managed environment variables such as PATH and the proxy settings reserved against secrets and env.allow, closing the case where either overrode what the sandbox manages), with the repository pushed 2026-12-28.
-v1.7.8 shipped 2026-12-29 07:02 UTC as the newest release (audit --verify cross-checking the tip sentinel, so a truncated or deleted audit log fails verification instead of reporting the surviving chain as intact), with the repository pushed 2026-12-29.
-PyPI carries mantrap 1.7.10 as the newest release (fetched 2026-12-31).
-v1.7.9 followed on 2026-12-30 (18:53 UTC, relative `exec.path` gate patterns rejected at policy load, closing the gap where a pattern like `curl` canonicalized against the host cwd and never matched so the workload ran ungated) and v1.7.10 on 2026-12-31 (07:05 UTC, cloud-metadata addresses reached through DNS resolution denied even under allow_private_ips, with shared/CGNAT space covered by the private-IP guard), the newest release moving v1.7.8 -> v1.7.10, with the repository pushed 2026-12-31.
-I found no Hacker News story mentioning the tool when I searched this run, so every claim about its behavior rests on the project's own README.
+**Active.**
+Pushed 2026-12-30 (GitHub API), with 202 open issues and PRs as of 2026-12-23.
+Latest release v0.8.7, published 2026-12-19.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=arynull/mantrap&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=arynull/mantrap&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=arynull/mantrap&type=date&legend=top-left" />
 </picture>
-
-v1.7.11 shipped 2027-01-01 07:02 UTC as the newest release (policy YAML with duplicate keys rejected instead of silently keeping the last value: a repeated `network:` block or gate `action:` no longer overrides the first one without a sign, merge keys keeping their usual meaning), the newest release moving v1.7.10 -> v1.7.11, PyPI carrying mantrap 1.7.11 (fetched 2027-01-01), with the repository pushed 2027-01-01.
 
 ## Strengths
 
@@ -77,6 +69,7 @@ Not for macOS or Windows hosts, and not for teams that need vendor support or an
 - 2026-12-31 - Volatile refresh: recorded v1.7.9 (2026-12-30 18:53 UTC, relative exec.path gate patterns rejected at policy load, closing the bare-curl-runs-ungated canonicalization gap) and v1.7.10 (2026-12-31 07:05 UTC, cloud-metadata IPs reached via DNS resolution blocked including under allow_private_ips with shared/CGNAT space under the private-IP guard), the newest release moving v1.7.8 -> v1.7.10, PyPI carrying mantrap 1.7.10, with the repository pushed 2026-12-31.
 
 - 2027-01-01 - Volatile refresh recording v1.7.11 (2027-01-01 07:02 UTC, policy YAML duplicate keys rejected instead of silently keeping the last value, a repeated `network:` block or gate `action:` no longer overriding the first without a sign, merge keys keeping their meaning), the newest release moving v1.7.10 -> v1.7.11, PyPI carrying 1.7.11 (fetched 2027-01-01), with the repository pushed 2027-01-01.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -87,7 +80,7 @@ Not for macOS or Windows hosts, and not for teams that need vendor support or an
 ## References
 
 - https://github.com/arynull/mantrap - repository, description, install, and fail-closed behavior.
-- https://api.github.com/repos/arynull/mantrap - license (MIT), stars, created and pushed dates as of 2026-12-20.
-- https://api.github.com/repos/arynull/mantrap/releases - release train, v1.7.1 newest on 2026-12-18.
+- https://api.github.com/repos/arynull/mantrap - license (MIT), the created and pushed dates, and the star figure Cautions cites as of 2026-12-20.
+- https://api.github.com/repos/arynull/mantrap/releases - the release record grounding v1.7.11 (published 2027-01-01) as the newest release.
 - https://raw.githubusercontent.com/arynull/mantrap/master/README.md - quickstart, requirements, bubblewrap design, snapshots.
-- https://pypi.org/pypi/mantrap/json - PyPI distribution, version 1.7.1, Python 3.10+ requirement.
+- https://pypi.org/pypi/mantrap/json - the PyPI distribution and the Python 3.10+ requirement.

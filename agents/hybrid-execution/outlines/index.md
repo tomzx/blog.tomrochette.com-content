@@ -1,9 +1,9 @@
 ---
 title: Outlines
 created: 2026-08-24
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, structured-outputs, constrained-decoding, open-source, llm=glm-5.3-flash]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.4, structured-outputs, constrained-decoding, open-source, llm=glm-5.3-flash, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers running open-weight models locally or behind their own serving stack who need guaranteed structured output.
@@ -24,17 +24,16 @@ It began at Normal Computing (Brandon Willard and Remi Louf) and is maintained b
 
 ## Status
 
-**Active, with an asterisk on where its own engine still runs.**
-The repository shows about 15.9k stars and 1,325 commits as of 2026-10-15, and the docs claim adoption by the major serving frameworks and by companies from Amazon to Shopify (self-reported where not public).
+**Active.**
+Pushed 2026-12-01 on branch activity.
+Changes still landing, the latest #2106 (2026-11-25).
+Latest release 1.3.3.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=dottxt-ai/outlines&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=dottxt-ai/outlines&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=dottxt-ai/outlines&type=date&legend=top-left" />
 </picture>
-
-But vLLM's current structured-outputs docs name xgrammar and guidance as its backends, and vLLM removed the old `guided_*` request fields in v0.12.0, so the engine-level default no longer runs Outlines' compiler there.
-XGrammar's November 2024 benchmarks (competitor-run) measured existing solutions, Outlines included, at up to 3.5x slower mask generation on JSON schemas and more than 10x slower on context-free grammars.
 
 ## Strengths
 
@@ -82,6 +81,7 @@ Not for teams that only ever call OpenAI or Anthropic and never serve their own 
 - 2026-12-16 - Rotation re-verification: all seven references re-fetched and live, repository unchanged (pushed 2026-12-01, the main-branch head still the 2026-11-25 Tool-call Index link, #2106, and 1.3.3 still the latest release), the docs' backends API reference re-confirmed naming outlines_core, llguidance, and xgrammar, the vLLM docs re-confirmed (xgrammar and guidance the named backends, the guided_ removal note intact), and the XGrammar repository active (pushed 2026-12-11, v0.2.9 the latest release); nothing else changed.
 - 2026-12-23 - Rotation re-verification: all seven references re-fetched and live, repository unchanged (pushed 2026-12-01, so the main-branch head stays the 2026-11-25 Tool-call Index link, #2106, and 1.3.3 still the latest release), the docs' backends API reference re-confirmed naming outlines_core, llguidance, and xgrammar, the vLLM docs re-confirmed (xgrammar and guidance the named backends, the guided_ removal note intact, Outlines still named only for Rust-style regex compatibility), and the XGrammar repository active (pushed 2026-12-17, v0.2.9 the latest release); nothing else changed.
 - 2026-12-29 - Rotation re-verification: all seven references re-fetched and live, repository unchanged (pushed 2026-12-01, the main-branch head still the 2026-11-25 Tool-call Index link, #2106, and 1.3.3 still the latest release), the docs' backends API reference re-confirmed naming outlines_core, llguidance, and xgrammar, the vLLM docs re-confirmed (xgrammar and guidance the named backends, the guided_-field to structured_outputs migration mapping intact), and the XGrammar repository unchanged (pushed 2026-12-17, v0.2.9 the latest release); nothing else changed.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -91,10 +91,10 @@ Not for teams that only ever call OpenAI or Anthropic and never serve their own 
 
 ## References
 
-- https://github.com/dottxt-ai/outlines - repo: stars, license, output types, integrations, .txt stewardship (as of 2026-10-15; re-fetched 2026-12-02 with the pushed date at 2026-12-01 on branch activity (the default branch head still the 2026-11-25 README commit linking the live Tool-call Index, #2106), and no release past 1.3.3; re-fetched 2026-12-23, the pushed date and release list unchanged; re-fetched 2026-12-29, unchanged)
-- https://dottxt-ai.github.io/outlines/latest/ - docs: features, pluggable backends, Normal Computing origin, Dottxt API (fetched 200, 2026-10-17; re-fetched 2026-12-10, the backends API reference read at api_reference/backends/ naming outlines_core, llguidance, and xgrammar; re-fetched 2026-12-23, the same three backends still named; re-fetched 2026-12-29, the same three backends still named)
+- https://github.com/dottxt-ai/outlines - repo: license, output types, integrations, .txt stewardship, pushed 2026-12-01 with 1.3.3 the latest release (re-fetched 2026-12-29)
+- https://dottxt-ai.github.io/outlines/latest/ - docs: features, the pluggable backends (outlines_core, llguidance, xgrammar), the Normal Computing origin, and the Dottxt API (re-fetched 2026-12-29)
 - https://arxiv.org/abs/2307.09702 - the 2023 paper introducing the FSM-vocabulary index behind guided generation (fetched 200, 2026-10-17; re-fetched 2026-12-10)
-- https://docs.vllm.ai/en/latest/features/structured_outputs.html - vLLM backends (xgrammar, guidance) and removal of guided_* fields in v0.12.0 (fetched 200, 2026-10-17; re-fetched 2026-11-11, now landing directly on the extensionless path, 200, and re-fetched 2026-12-10 with xgrammar and guidance still the named backends and the removal warning intact; re-fetched 2026-12-23, the same backends named and the removal note intact; re-fetched 2026-12-29, the backend naming and the guided_-field migration mapping re-confirmed)
+- https://docs.vllm.ai/en/latest/features/structured_outputs.html - the vLLM backends (xgrammar, guidance) and the guided_* field removal in v0.12.0, grounding the Cautions no-longer-the-frontier line (re-fetched 2026-12-29)
 - https://blog.mlc.ai/2024/11/22/achieving-efficient-flexible-portable-structured-generation-with-xgrammar - competitor benchmarks vs Outlines and engine integration history (fetched 200, 2026-10-17; re-fetched 2026-12-10)
-- https://github.com/mlc-ai/xgrammar - adoption timeline and XGrammar-2 release in May 2026 (fetched 200, 2026-10-17; repository re-checked 2026-11-11; re-checked 2026-12-23, pushed 2026-12-17 with v0.2.9 the latest release)
+- https://github.com/mlc-ai/xgrammar - the adoption timeline and the XGrammar-2 release in May 2026 (re-checked 2026-12-23, pushed 2026-12-17 with v0.2.9 the latest release)
 - https://simonwillison.net/2024/Aug/6/openai-structured-outputs/ - independent context on constrained-output failure modes (looping until max_tokens) (fetched 200, 2026-10-17; re-fetched 2026-12-10)

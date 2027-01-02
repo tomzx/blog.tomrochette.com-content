@@ -1,7 +1,7 @@
 ---
 title: Supermemory
 created: 2026-10-04
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, context-engine, open-source]
 readability: 3
@@ -24,33 +24,15 @@ The company describes itself as a research lab; the repository began under found
 
 ## Status
 
-**Active and large, with adoption that outruns its discussion footprint.**
-About 31.2k stars as of 2026-10-09 (GitHub API), with the repository pushed 2027-01-01, the default branch's movement since the November 2 fixes dependency maintenance (vite, vitest, Python SDK security advisories patched with a 1.0.11 release, mintlify), a ChatGPT MCP fix saving to the default space when an account has no spaces, the Pipecat voice-agent integration migrated to the v5 namespace API (November 13), and docs commits linking the repository's Convex component (November 16) and syncing the docs with those changes (November 18), created 2024-02-27, MIT, as of 2026-11-19 (GitHub API).
-
-The default branch moved on (December 8 to 17, unreleased, server-v0.0.9 still the latest release): the December 6-to-8 batch recorded in Changes plus namespace create-and-rename docs with a clearer MCP error, an MCP re-sign-in asked when the user left the token's organization, the openai-python streaming fix shipped in 1.2.1 capturing only the primary streamed choice, and @supermemory/tools supporting OpenAI SDK 5, 6, and 7, plus the December 12-to-13 additions (livekit profile requests skipped in query mode, the billing docs noting top-ups are for paid plans only, and CI run on Peak with its deploy jobs).
-The default branch moved on again (December 15 to 16, unreleased, server-v0.0.9 still the latest release): v3 and v4 routes blocked for new organizations (#2006), the claude-memory skill's rename and str_replace aligned with Anthropic docs and rename destinations failing closed when a lookup is inconclusive, 404ing docs pages redirected (#2010), and @supermemory/tools shipping 3.3.1 and 3.3.2 with OpenAI parse, stream, and runTools calls running through memory (#2013).
+**Active.**
+Pushed 2027-01-01 (GitHub API), with PRs still landing, the latest #2071 (2027-01-01).
+Latest release server-v0.0.9, published 2026-10-12.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=supermemoryai/supermemory&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=supermemoryai/supermemory&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=supermemoryai/supermemory&type=date&legend=top-left" />
 </picture>
-
-The npm SDK pulled 970,825 downloads in the trailing month (2026-11-07 to 2026-12-07, as of 2026-12-07, up from 590,683 for 2026-10-09 to 2026-11-08) and the SDK lines moved to a 5.x major in one day: npm at 5.0.2 and PyPI at 5.0.0 (uploaded 2026-10-06, after three release candidates), up from 3.62.0, and the self-host server line published server-v0.0.9 on 2026-10-12.
-Main-branch fixes since (2026-10-28 to 11-02, pending release) enforce agent and task read permissions in memory-core, expose the dreaming status over MCP, require finite transport timeouts in the Python SDK, patch the Next.js RCE and MCP SDK advisories, unblock production deploys, and point the hosted MCP at the v5 namespace graph feed for memory-graph reads.
-The hosted platform claims 1T+ tokens processed per month and tens of millions of end users (vendor figures).
-The community record is thin for the star count: its largest Hacker News story threads sit at 5 points or fewer, and the README's three first-place benchmark claims have not been independently replicated in any source I could verify, though a competing project's preliminary run (below) tested it and published a worse-than-claimed number.
-The homepage now cites one independent academic benchmark: SWE-ContextBench (arXiv 2602.08316, February 2026), whose paper reports Supermemory best overall of four memory-retrieval frameworks on 99 related coding tasks (55.95 percent fail-to-pass, 30.30 percent resolution), a coding-agent context-reuse result rather than a replication of the three memory claims.
-The README also fronts a Supermemory Filesystem (SMFS) product line beside the API (the vendor claims 3.0x fewer tokens on Claude across its own xAFS benchmark), and the plugin list has grown to Claude Code, Cursor, Codex, OpenCode, OpenClaw, Hermes, and Muse Code.
-The default branch moved again (November 20 to 24, no release after server-v0.0.9): prompt caches kept across turns in every tools wrapper (3.2.0), in voice pipelines with recall capped at 1.5 seconds, and in the OpenAI Python SDK integration, a memory-graph fetch helper and endpoint prop (0.3.0), and docs pointing at Settings for the DPA and SOC 2 report.
-
-The default branch moved again (December 4 to 5, no release after server-v0.0.9): a v5 API line takes the docs and SDKs (v5 README examples, a hand-written v5 llms.txt flagging the integrations still on v3 or v4, the bundled skill moved to v5 with warnings on legacy API pages, and the Cartesia, LiveKit, and OpenAI Python packages moved to the v5 API), the Agent Framework and Pipecat integrations accept a namespace, and the MCP server refuses OAuth tokens whose grant was revoked and finds document passages alongside memories.
-The default branch moved again (December 1 to 2, no release after server-v0.0.9): 404ing docs URLs redirected (#1945), the PostHog MCP and Node SDK upgraded in the MCP server (#1942), and `add_memory` marked as a non-destructive save in the MCP server (#1949).
-
-The pending December 5-to-8 batch (unreleased, no release after server-v0.0.9): namespace accepted in Agent Framework and Pipecat with namespace docs for Eve and Hermes, the MCP server refusing OAuth tokens whose grant was revoked (#1955), tool-call analytics limited to tool calls with the failure reason recorded (#1917), the MCP grant check keeping its API connection (#1960), out-of-credits refusals made final and cheap to repeat (#1966), docs noting two-factor authentication is on every plan (#1957), and SMFS docs for supermemory-bash 0.1.0 with eve's containerTagPrefix removed in 0.3.0 (#1961, #1963, #1967).
-
-The pending batch extended again (December 19 to 27, no release after server-v0.0.9, 109 commits past the tag): the December 17-to-18 additions already recorded (v5 searchMode and limit with continuation and metadata filtering in search_memory #1993, the MCP server preserving 429 and Retry-After during authentication #2020, claude-memory renames onto a still-processing destination covered with inconclusive rename lookups failing closed, and the docs synced through December 18 #2008) beside the December 21 additions (search_memory accepting several namespaces in one call #2011, and the memory-graph package's published types resolving under NodeNext through .js import extensions #1898), the December 23 addition (per-organization rate limits by plan documented #2035), and the December 25-to-27 additions (@supermemory/tools installing beside AI SDK 5 and 7 on npm 10 and 11 #2052, the AI SDK page linking Vercel's persistence guide #1982, the Python agent-framework integration keeping the prompt cache with recall capped at 3 seconds and the reply saved, and prior assistant replies kept in memory uploads #2007).
-## Strengths the docs marking v3 and v4 unmaintained with the banner dropped (#2040), and a VoltAgent docs typo (#2058).
 
 ## Strengths
 
@@ -130,6 +112,8 @@ My disagreeable claim: Supermemory's local binary is strategically more interest
 - 2026-12-31 - Volatile re-verification: no release after server-v0.0.9; the pending batch extended from 112 to 117 commits past the tag (December 30-to-31: the MCP server searching every space with both namespace spellings #2063, forget_memory naming the latest memory ID #2048, and the v4/v5 logging docs #2065); the push date refreshed to 2026-12-31.
 - 2027-01-01 - Volatile re-verification: no release after server-v0.0.9; the pending batch extended from 117 to 118 commits past the tag (January 1: the namespace metadata key limit documented #2071); the push date refreshed to 2027-01-01.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Memory Feature Matrix](../memory-feature-matrix/index.md) - the category comparison this note joins
@@ -140,12 +124,11 @@ My disagreeable claim: Supermemory's local binary is strategically more interest
 
 ## References
 
-- https://github.com/supermemoryai/supermemory - repository, MIT license, 31.2k stars and activity as of 2026-10-09 (the Dhravya/supermemory URL redirects here)
+- https://github.com/supermemoryai/supermemory - repository, MIT license, activity (the Dhravya/supermemory URL redirects here)
 - https://raw.githubusercontent.com/supermemoryai/supermemory/main/README.md - engine architecture, local mode, benchmark claims, MemoryBench, plugin and MCP surfaces
 - https://supermemory.ai/pricing - the four hosted plans, the Enterprise custom tier, the startup program, and SM-token metering rates, re-verified unchanged 2026-10-18
-- https://supermemory.ai - platform claims (1T+ tokens per month, 187ms median recall) and the benchmark figure positioning
-- https://api.npmjs.org/downloads/point/2026-11-07:2026-12-07/supermemory - 970,825 trailing-month SDK downloads (2026-11-07 to 2026-12-07), fetched 2026-12-07; 510,440 for 2026-09-10 to 2026-10-09 at the creation read
-- https://pypi.org/pypi/supermemory/json - Python SDK 5.0.0 (2026-10-06), the record of the 3.62-to-5.0 jump
+- https://supermemory.ai - the product site: platform positioning and the research-lab self-description
+- https://pypi.org/pypi/supermemory/json - the Python SDK record (5.0.0, 2026-10-06)
 - https://news.ycombinator.com/item?id=48995181 - the CodeAlmanac thread carrying the one independent LoCoMo datapoint (Supermemory 47.6 percent at a 2k budget)
 - https://arxiv.org/abs/2602.08316 - SWE-ContextBench: the independent four-framework comparison where Supermemory performs best overall (55.95 fail-to-pass, 30.30 resolution)
 - https://hn.algolia.com/api/v1/search?query=supermemory&tags=story - the footprint scan grounding the thin-HN observation (top tool-related thread 5 points, 2024)

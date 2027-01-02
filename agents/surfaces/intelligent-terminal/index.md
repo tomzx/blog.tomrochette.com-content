@@ -1,9 +1,9 @@
 ---
 title: Intelligent Terminal
 created: 2026-12-05
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, terminal, windows, acp, agent-hosts]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, terminal, windows, acp, agent-hosts, llm=glm-5.3-flash]
 readability: 3
 audience_notes: >
   Windows developers who live in Windows Terminal or PowerShell and want a coding agent beside the shell.
@@ -23,10 +23,9 @@ It needs Windows 10 2004 (19041) or later and installs from the Microsoft Store,
 
 ## Status
 
-**Intelligent Terminal is active, Microsoft-backed, and still experimental: 2,313 stars and 189 forks as of 2026-12-05, nine releases in seven months, and a modest 29-point launch thread.**
-Created 2026-05-18, pushed January 1, 2027, and 130 open issues and pull requests by the repository endpoint as of 2027-01-01, with at least 100 contributors (the API's page cap) as of 2026-12-05.
-Ten releases run from v0.1.0 (May 29, 2026) through v0.2.2572 (September 14) to v0.3.3491 (December 17), a patch bringing five usability improvements (copy that keeps scrolling while the drag holds at the Agent pane's top or bottom edge, the whole command readable in chat before choosing Run or Insert when a suggestion card overflows, a delegated task's full prompt previewed in chat before its tab opens, right-click menus on tabs in the collapsed sidebar, and first-run setup defaulting to restoring the window layout and content), one performance fix (the sidebar history refreshing once per tab switch instead of 41 times with 40 tabs open), four bug fixes (the crash when reordering vertical tabs, duplicate tabs from opening the same session twice in quick succession, Claude plugin notifications claiming Waiting for input when Claude needs no response, and the wta.exe dialog blocking a Windows restart), and missing Settings translations filled for 66 languages, above v0.3.3301 (December 1), a patch that makes agent warnings, errors, and status indicators more reliable and fixes tool calls, copying, and window restoration.
-On Hacker News the launch thread of 2026-06-02 read 29 points and 17 descendants, and submissions of a Phoronix report and a BleepingComputer hands-on read 2 and 1 point, all as of 2026-12-05.
+**Active.**
+Created 2026-05-18 and pushed January 1, 2027, with 130 open issues and pull requests by the repository endpoint as of 2027-01-01.
+Latest release v0.3.3491, published 2026-12-17.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/intelligent-terminal&type=date&theme=dark&legend=top-left" />
@@ -78,6 +77,7 @@ Not for anyone outside Windows, or anyone who needs a non-experimental release l
 - 2026-12-23 - Volatile re-verification on the pushed signal: the repository pushed December 23, 2026 (MIT, not archived), the release train unchanged at v0.3.3491 (December 17).
 - 2026-12-30 - Rotation re-verification with every cited URL re-fetched live (all 200): the README re-read with the ACP agent hosting, the Copilot CLI default, BYOM, and the Windows 10 2004 (19041) or later requirement standing, the release train unchanged at v0.3.3491 (December 17), and the repository pushed December 30, 2026 (MIT, not archived).
 - 2027-01-01 - Volatile re-verification on the pushed signal: the repository pushed January 1, 2027 (MIT, not archived), the release train unchanged at v0.3.3491 (December 17), and the open-issue count re-read at 130 by the repository endpoint.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -91,12 +91,9 @@ Not for anyone outside Windows, or anyone who needs a non-experimental release l
 
 - https://raw.githubusercontent.com/microsoft/intelligent-terminal/HEAD/README.md - the README: the Windows requirement, the ACP agent detection and Copilot default, the agent pane and sidebar features, the `/config` endpoint, and the Data and Privacy section, read 2026-12-05
 - https://github.com/microsoft/intelligent-terminal/blob/main/LICENSE - the MIT license text (Copyright (c) Microsoft Corporation), read through the repository's license endpoint on 2026-12-05
-- https://api.github.com/repos/microsoft/intelligent-terminal - stars, forks, creation and push dates, the MIT license field, 154 open issues, and the nine releases, read 2026-12-05, with open issues re-read at 166 on 2026-12-15
-- https://github.com/microsoft/intelligent-terminal/releases/tag/v0.3.3301 - the December 1, 2026 release notes (reliable agent warnings, the Antigravity tool-call fix, window restoration)
-- https://github.com/microsoft/intelligent-terminal/releases/tag/v0.3.3491 - the December 17, 2026 release notes: the edge-drag copy scrolling, whole-command review, delegated-task prompt preview, collapsed-sidebar tab menus, restore-layout default, the 41-to-1 sidebar refresh cut, the four bug fixes, and the Settings translations for 66 languages, read 2026-12-18
+- https://api.github.com/repos/microsoft/intelligent-terminal - creation and push dates, the MIT license field, and open issues and pull requests, read 2026-12-05, re-read at 130 on 2027-01-01
+- https://github.com/microsoft/intelligent-terminal/releases/tag/v0.3.3491 - the December 17, 2026 release notes, the current latest release (read 2026-12-18)
 - https://devblogs.microsoft.com/commandline/announcing-intelligent-terminal-version-0-1/ - the June 2, 2026 announcement by Hamza Usmani: an open-source experimental fork of Windows Terminal with native agent integration
-- https://hn.algolia.com/api/v1/search?query=%22intelligent%20terminal%22&hitsPerPage=8 - the quoted search, 29 hits led by the launch thread, with the Phoronix and BleepingComputer submissions, fetched 2026-12-05
-- https://hacker-news.firebaseio.com/v0/item/48373231.json - the launch thread: 29 points and 17 descendants, submitted 2026-06-02
 - https://apps.microsoft.com/detail/9NMQC2SSJX24 - the Microsoft Store listing the README recommends as the install path
 - https://github.com/microsoft/terminal - the upstream Windows Terminal repository the fork builds on
 - https://agentclientprotocol.com - the protocol's site

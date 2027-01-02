@@ -1,7 +1,7 @@
 ---
 title: Agent Laboratory
 created: 2026-10-11
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, paper-generation, human-in-the-loop, open-source]
 readability: 3
@@ -23,8 +23,8 @@ AgentRxiv (arXiv 2503.18102, March 2025) extends it with a preprint server where
 
 ## Status
 
-Dormant as a repository, foundational as a measurement: 5,900 stars, MIT, last pushed 2025-08-20, as of 2026-10-11.
-The HN footprint is nearly absent, a 4-point and a 1-point submission with zero comments from January 2025, while the GitHub community is the second largest in this category.
+**Dormant.**
+Last pushed 2025-08-20 (as of 2026-10-11).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SamuelSchmidgall/AgentLaboratory&type=date&theme=dark&legend=top-left" />
@@ -74,6 +74,8 @@ Not for anyone choosing a maintained tool today: the repository has been dormant
 - 2026-12-27 - Rotation re-verification: all cited references re-fetched and live, status unchanged (last push still 2025-08-20, not archived, re-read through the batched repository-state pass); a liveness pass, with the recorded figures standing.
 - 2027-01-01 - Rotation re-verification: all cited references re-fetched and live, status unchanged (last push still 2025-08-20, not archived, re-read through the batched repository-state pass, the two zero-comment Hacker News submissions still the whole footprint); a liveness pass, with the recorded figures standing.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Sakana AI Scientist](../sakana-ai-scientist/index.md) - the fully-autonomous contemporary whose milestone fine print these scores contextualize
@@ -83,9 +85,8 @@ Not for anyone choosing a maintained tool today: the repository has been dormant
 
 ## References
 
-- https://github.com/SamuelSchmidgall/AgentLaboratory - repository, MIT license, 5,900 stars, last push 2025-08-20 (as of 2026-10-11); re-fetched 2026-11-18 and 2026-12-03 unchanged (fetched 200 via the API, 2026-11-18 and 2026-12-03, 2026-12-11)
-- https://raw.githubusercontent.com/SamuelSchmidgall/AgentLaboratory/main/README.md - the human-assist positioning, phase structure, and the March 2025 AgentRxiv announcement (fetched 200, 2026-10-11, 2026-11-18 and 2026-12-03, 2026-12-11)
-- https://arxiv.org/abs/2501.04227 - the paper: authors, three stages, human feedback at each phase (fetched 200 via the arXiv API and page, 2026-10-11, 2026-11-18 and 2026-12-03, 2026-12-11)
-- https://agentlaboratory.github.io/ - mle-solver REPLACE/EDIT mechanics, MLE-Bench medal comparison, PhD-reviewer scores against the 5.9 accepted average, co-pilot gains, per-backend costs (fetched 200, 2026-10-11, 2026-11-18 and 2026-12-03, 2026-12-11)
-- https://agentrxiv.github.io/ - the AgentRxiv results: 70.2 to 78.2 percent on MATH-500, the no-access plateau, parallel-run gains, per-paper cost (fetched 200, 2026-10-11, 2026-11-18 and 2026-12-03, 2026-12-11)
-- https://hn.algolia.com/api/v1/search?query=AgentLaboratory - the thin Hacker News footprint (fetched 200, 2026-10-11, 2026-11-18 and 2026-12-03, 2026-12-11)
+- https://github.com/SamuelSchmidgall/AgentLaboratory - repository, MIT license, last push 2025-08-20 (as of 2026-10-11)
+- https://raw.githubusercontent.com/SamuelSchmidgall/AgentLaboratory/main/README.md - the human-assist positioning, phase structure, and the March 2025 AgentRxiv announcement (fetched 200, 2026-10-11)
+- https://arxiv.org/abs/2501.04227 - the paper: authors, three stages, human feedback at each phase (fetched 200 via the arXiv API and page, 2026-10-11)
+- https://agentlaboratory.github.io/ - mle-solver REPLACE/EDIT mechanics, MLE-Bench medal comparison, PhD-reviewer scores against the 5.9 accepted average, co-pilot gains, per-backend costs (fetched 200, 2026-10-11)
+- https://agentrxiv.github.io/ - the AgentRxiv results: 70.2 to 78.2 percent on MATH-500, the no-access plateau, parallel-run gains, per-paper cost (fetched 200, 2026-10-11)

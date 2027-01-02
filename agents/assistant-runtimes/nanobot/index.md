@@ -1,7 +1,7 @@
 ---
 title: Nanobot
 created: 2026-08-30
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, python, self-hosted, open-source]
 readability: 3
@@ -23,18 +23,15 @@ Started by Xubin Ren as a personal project, now under the HKUDS lab banner (the 
 
 ## Status
 
-One of the fastest adoption curves in the category: 48,998 stars and 8,633 forks as of 2026-10-14, created 2026-02-01, 442 open issues and pull requests (222 of them issues) with the last push on 2027-01-01 as of 2027-01-01.
+**Active.**
+Pushed 2027-01-01, with 442 open issues and pull requests (222 of them issues) as of 2027-01-01.
+Latest release v0.5.1, published 2026-12-14.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HKUDS/nanobot&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=HKUDS/nanobot&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=HKUDS/nanobot&type=date&legend=top-left" />
 </picture>
-
-Twenty-one PyPI releases since February 2026, with v0.3.0 on 2026-07-25 followed by a seven-week quiet stretch that v0.3.5 ended on 2026-09-15, and v0.4.0 shipping 2026-10-28 on GitHub and PyPI the same day (durable SQLite conversation history and browser transcripts with imports of existing conversations, one opt-in Preview update flow with explicit confirmation before install and restart, workbench upgrades from prompt-history navigation to remote instances, and Mermaid diagram viewing in the terminal), and v0.4.1 following on 2026-11-06 on GitHub and PyPI the same day (TLS certificate verification, sandboxed shell execution, and workspace-permission fixes for queued inputs, idle maintenance no longer blocking active work or update checks, retry and recovery improvements with native provider state preserved through compaction, and a file-context graph with file previews and local Markdown links), and v0.4.2 following on 2026-11-21 on GitHub and PyPI the same day (a unified Apps catalog for tools, skills, and chat platforms with per-message reasoning effort, Dream memory able to organize detailed knowledge in a Markdown wiki with a short summary kept in context, SSH connection to gateways that advertise a public WebSocket URL, and collapsed turns showing the latest activity), the release that retired the standalone OpenAI-compatible API server (`nanobot serve`, its `/v1` endpoints, and the `nanobot-api` Compose service) with no drop-in replacement, and v0.5.0 following on 2026-12-07 on GitHub and PyPI the same day (a Chats list that shows whether a reply is in progress or waiting to be read and keeps saved chats in step across devices on one gateway, edit-and-resend of an earlier message that rewrites history from that message onward without undoing file changes, new setups starting on restricted workspace access instead of Full Access, on-demand discovery of MCP server tools and of skills under `.agents/skills/`, and a chat-list request the release notes measure at 3,123 ms falling to 42 ms cold across 1,063 stored conversations), with tool integrations that call `edit_file` told to switch to `apply_patch`, and the launch HN thread drew 257 points.
-v0.5.1 followed on 2026-12-14, GitHub and PyPI the same day (a long-conversation economy patch: stable prompt content reused between tool calls and less data written at recovery checkpoints, the token counter carrying the `cl100k_base` vocabulary for offline use, reconnecting to a chat restoring in-progress replies, streaming code showing line numbers as it arrives, a mobile layout handling narrow screens and rotation more consistently, an idle TUI avoiding unnecessary redraws, and MCP staying connected when a tool returns invalid output).
-**PyPI still classifies it Alpha through v0.5.1, and the seven weeks without a release while the repo pushed daily is the fact I would weight against the star count.**
-The README's maintainers table now lists a second name, Yongru Cheng beside Xubin Ren, which helps the bus factor on paper more than in the release record.
 
 ## Strengths
 
@@ -95,6 +92,7 @@ Not for production assistants unattended on the open internet, or anyone who nee
 - 2026-12-29 - Refreshed the open issue count and the last push date (v0.5.1 still the latest release).
 - 2026-12-30 - Refreshed the open issue count and the last push date (v0.5.1 still the latest release).
 - 2027-01-01 - Refreshed the open issue count and the last push date (v0.5.1 still the latest release).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -105,10 +103,9 @@ Not for production assistants unattended on the open internet, or anyone who nee
 
 ## References
 
-- https://github.com/HKUDS/nanobot - repository, features, license, adoption numbers
+- https://github.com/HKUDS/nanobot - repository, features, and license
 - https://raw.githubusercontent.com/HKUDS/nanobot/HEAD/README.md - surfaces, install paths, and the maintainers table (the OpenClaw positioning left the README)
 - https://pypi.org/project/nanobot-ai/ - the Alpha classification, release cadence, and maintainer record (re-checked 2026-12-17 via the registry API, v0.5.1 the newest upload, twenty-one releases listed)
-- https://api.github.com/repos/HKUDS/nanobot/releases/tags/v0.5.0 - the v0.5.0 release notes (2026-12-07: the Chats list, edit-and-resend, restricted access as the setup default, MCP and skill discovery, the chat-list benchmark, and the `apply_patch` upgrade note)
 - https://news.ycombinator.com/item?id=46897737 - the 257-point launch thread whose title carried the OpenClaw positioning, including the security critique
 - https://github.com/openclaw/openclaw - the comparison baseline
 - https://github.com/zeroclaw-labs/zeroclaw - the comparison data

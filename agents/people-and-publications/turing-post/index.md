@@ -1,7 +1,7 @@
 ---
 title: Turing Post
 created: 2026-12-24
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, llm-research, education, newsletter]
 readability: 3
@@ -20,10 +20,8 @@ Recurring series cover the model layer (AI 101 explainers, a History of LLMs ser
 
 ## Status
 
-Active as of 2026-12-31.
-The newest piece is "Your Ultimate Guide to RSI in 2026 and 2027" (2026-12-30, per the homepage listing), ahead of the 43-contributor 2027 predictions piece (2026-12-30) and the 24-models-of-December recap (2026-12-27), and the Substack feed shows five weekly digests between November 25 and December 22, 2026, with deep dives interleaved (the KV-cache guide on 2026-12-20, a JEPA state survey in the 2026-12-22 digest, the Willison interview on 2026-11-19).
-December's output sits squarely in this section's subject: the harness guide recaps 2026 agent harnesses and looks to 2027, the JEPA pieces trace roughly 440 papers, and the Lauren Tan analysis tests her claim that programming languages belong in the agent harness.
-A note on surfaces: www.turingpost.com/feed answers a Cloudflare wall, so the Substack-native feed is the reliable machine-readable feed.
+**Active.**
+The newest piece is "Your Ultimate Guide to RSI in 2026 and 2027", published 2026-12-30.
 
 ## Strengths
 
@@ -33,14 +31,14 @@ A note on surfaces: www.turingpost.com/feed answers a Cloudflare wall, so the Su
 
 ## Cautions
 
-- Independent critical coverage is thin: HN searches this run surfaced only small 2023-2024 stories that mention the site in passing, so there is no community footprint to check the editorial line against.
+- Independent critical coverage is thin: HN searches surfaced only small 2023-2024 stories that mention the site in passing, so there is no community footprint to check the editorial line against.
 - The weekly digest reads 150+ newsletters by its own description, so it is a synthesis layer; treat its framing as one more secondary source, not a primary signal.
-- Pricing is opaque to a static fetch: the site advertises a premium tier and sponsorships, but no prices were readable this run.
+- Pricing is opaque: the site advertises a premium tier and sponsorships, but no prices were readable.
 
 ## Pricing
 
 Free weekly digest and deep dives, with a premium tier and sponsorship revenue advertised on the site.
-Exact prices were not readable to a static fetch this run, so none are stated here.
+Exact prices were not readable, so none are stated here.
 
 ## Compared to
 
@@ -65,6 +63,7 @@ Not for tool-release coverage or hands-on workflows; the register is synthesis, 
 
 - 2026-12-24 - Created from the alternbits/awesome-ai-newsletters wiring run's handoff, admitted on weekly cadence (five digests November 25 to December 22, 2026) and a cleared citation bar.
 - 2026-12-31 - Newest piece moved to "Your Ultimate Guide to RSI in 2026 and 2027" (2026-12-30); the harness guide dropped to fifth on the homepage listing behind the 2027 predictions piece and the December-models recap.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -78,7 +77,7 @@ Not for tool-release coverage or hands-on workflows; the register is synthesis, 
 - https://www.turingpost.com/ - the homepage, grounding the newest piece, its date, and the site's positioning
 - https://www.turingpost.com/about - the about page grounding the 2022 founding, the 115,000+ subscriber claim as of 2026-12-24, and the editorial rules
 - https://www.turingpost.com/authors - the authors page grounding Ksenia Se's role and the team structure
-- https://turingpost.substack.com/feed - the RSS feed grounding the weekly cadence and the December 2026 output
+- https://turingpost.substack.com/feed - the RSS feed grounding the weekly cadence
 - https://turingpost.substack.com/about - the legacy Substack about page grounding the move to turingpost.com and the series structure
 - https://turingpost.substack.com/subscribe - the subscribe page grounding the over-95,000-reader figure and Ksenia Se's byline
 - https://www.turingpost.com/p/state-of-ai-agent-harnesses-2026 - the harness guide (2026-12-23)

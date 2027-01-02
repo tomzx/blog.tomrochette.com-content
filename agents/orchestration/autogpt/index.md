@@ -1,7 +1,7 @@
 ---
 title: AutoGPT
 created: 2026-09-27
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-platform, workflows, source-available]
 readability: 3
@@ -24,32 +24,15 @@ It positions itself as "AI agents that finish the work", with file-aware agents,
 
 ## Status
 
-Active and shipping: the repo shows 187,580 stars, was pushed 2026-12-18 on the default branch with the repository timestamp at 2026-12-20 (side branches; GitHub API, as of 2026-12-20), and carries the platform beta at v0.12.0 (2026-11-19, a breaking change dropping the frontend's `TRUST_X_FORWARDED_FOR` read in favor of the `TRUSTED_PROXIES` list for sign-in IP logging, IP blocks, and per-visitor store search) after v0.11.3 (2026-11-15, several privately reported security fixes, advisories to follow once the fixes reach production), v0.11.2 (2026-11-11), v0.11.1 (2026-11-06), v0.11.0 (2026-11-04), v0.9.0 (2026-10-23), and v0.8.4 (2026-10-14) (GitHub API, releases, as of 2026-11-21).
-The platform beta moved to v0.12.1 on 2026-11-26 (Continue with Google or Microsoft connects email, files, and calendar at sign-in so Otto can use them from the first session), per the GitHub releases feed as of 2026-11-27.
-The platform beta moved to v0.12.2 on 2026-12-02 (Otto drives the desktop browser through a fixed action set, mobile chat actions and expert management, choosing where a chat runs from the composer, and a Local PC companion that installs with one command and needs no Python), per the GitHub releases feed as of 2026-12-03.
-The platform beta moved to v0.12.3 on 2026-12-09 (more model and block options, GLM 5.4, MiniMax M4, DeepSeek V4 Pro, Command A+, and MiniMax M3.1 Flash among them, with the AI Text Generator reading images and PDF files), per the GitHub releases feed as of 2026-12-10.
-The platform beta moved to v0.12.4 on 2026-12-16, per the GitHub releases feed as of 2026-12-17.
-
-As of 2026-12-22 the platform beta stands at v0.12.6 (2026-12-21) past v0.12.5 the same day, per the GitHub releases feed.
-The platform beta moved to v0.12.9 on 2026-12-23 past v0.12.7 (2026-12-22) and v0.12.8 (2026-12-23), per the GitHub releases feed.
-As of 2026-12-31 the beta head reads autogpt-platform-beta-v0.12.30 (2026-12-31) past v0.12.29 (2026-12-30), with the repository pushed 2026-12-31 (repo-level) (GitHub releases feed).
+**Active.**
+Pushed 2026-12-31 (repo-level, as of 2026-12-31).
+Latest release autogpt-platform-beta-v0.12.30, published 2026-12-31.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Significant-Gravitas/AutoGPT&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Significant-Gravitas/AutoGPT&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Significant-Gravitas/AutoGPT&type=date&legend=top-left" />
 </picture>
-
-The platform releases on a cadence: beta v0.8.3 published 2026-10-08, v0.8.2 on 2026-09-30 (AutoPilot action gating modes: Ask First, Auto, and Unsupervised), v0.8.1 on 2026-09-24, v0.8.0 on 2026-09-19, v0.7.4 on 2026-09-04, v0.7.3 on 2026-08-28.
-The repo was created 2023-03-16 and the launch thread pulled 153 points with 174 comments in April 2023, at the peak of the autonomous-agent craze.
-License is dual: the platform folder is Polyform Shield (source-available, not OSI open source), everything outside is MIT.
-A Team plan is marked "coming soon", which tells you the company is still mid-pivot from phenomenon to business.
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with autogpt-platform-beta-v0.12.20 (2026-12-25) the platform beta head past v0.12.19 (GitHub API).
-As of 2026-12-26 the beta head reads autogpt-platform-beta-v0.12.24 (2026-12-26) past v0.12.23 (2026-12-25) (GitHub API).
-As of 2026-12-27 the beta head reads autogpt-platform-beta-v0.12.26 (2026-12-27) past v0.12.25 and v0.12.24 (both 2026-12-26) (GitHub releases feed).
-As of 2026-12-28 the beta head reads autogpt-platform-beta-v0.12.27 (2026-12-28) past v0.12.26 (2026-12-27) (GitHub releases feed).
-As of 2026-12-30 the beta head reads autogpt-platform-beta-v0.12.29 (2026-12-30) past v0.12.28 (2026-12-29) (GitHub releases feed).
 
 ## Strengths
 
@@ -115,6 +98,7 @@ My disagreeable claim: the 187k stars are a liability now, because they attract 
 - 2026-12-26 - Volatile refresh: recorded autogpt-platform-beta-v0.12.24 (2026-12-26) as the platform beta head past v0.12.23 (2026-12-25) (GitHub API).
 - 2026-12-28 - Volatile refresh: recorded autogpt-platform-beta-v0.12.27 (2026-12-28) as the platform beta head (GitHub releases feed).
 - 2026-12-31 - Recorded the platform beta head moving to v0.12.30 (2026-12-31) (GitHub releases feed).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -128,7 +112,7 @@ My disagreeable claim: the 187k stars are a liability now, because they attract 
 - https://api.github.com/repos/Significant-Gravitas/AutoGPT - GitHub API (200): 187,582 stars, pushed 2026-09-27, Python, created 2023-03-16 (as of 2026-09-27)
 - https://raw.githubusercontent.com/Significant-Gravitas/AutoGPT/master/README.md - four surfaces (AutoPilot, Agents, Marketplace, Build), platform pitch (200)
 - https://raw.githubusercontent.com/Significant-Gravitas/AutoGPT/master/LICENSE - Polyform Shield for autogpt_platform, MIT for the rest (200) <!-- preflight-license: unknown -->
-- https://github.com/Significant-Gravitas/AutoGPT/releases - releases (200): platform beta v0.11.0 published 2026-11-04
+- https://github.com/Significant-Gravitas/AutoGPT/releases - platform beta releases (200): autogpt-platform-beta-v0.12.30 published 2026-12-31
 - https://agpt.co/pricing - Pro $42.50 and Max $272.00 per month billed annually, Team coming soon (200, 2026-09-27)
 - https://docs.agpt.co - AutoGPT Platform documentation (200)
 - https://agpt.co/blog/introducing-the-autogpt-platform - the platform introduction post the LICENSE points to (200)

@@ -1,9 +1,9 @@
 ---
 title: Tracekit
 created: 2026-10-21
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, receipts, audit, open-source, llm=glm-5.4]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, receipts, audit, open-source, llm=glm-5.4, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers whose agents act on systems that matter and who need a record of what the agent did that survives the agent editing its own logs, with a gate that stops the worst calls before they run.
@@ -25,17 +25,16 @@ The project is ten weeks old at this read (repository created 2026-09-26) from C
 
 ## Status
 
-Active and very young: 138 stars and 9 forks as of 2026-10-28, with 109 open issues and pull requests (87 issues and 22 pull requests by the search API) as of 2027-01-01 (115 with 86 issues and 29 pull requests on 2026-12-27) and the default branch's newest commit on 2026-12-30 (the PR-comment rule keeping an author's summary as it is only when its first line is the proof's own lead, #1470, after the 2026-12-11 postmortem account of a run that ended without finishing, after the workspace-head recording extended to Codex, Cursor, Gemini CLI, OpenCode, Kilo Code, and Copilot CLI, the yamlmini boolean reading, #1433, plain words replacing jargon in the run review's cross-check, reasoning, and unchecked-lines views, #1279, the graded proof card for a pull request that the reviewer's CI verifies on its own, #1355, and the 2026-12-04 TypeScript verify about six times faster on large bundles, #1298), created 2026-09-26, with v1.8.2 (2026-12-03, PyPI in step) the latest release after v1.8.1 (2026-11-28) and v1.8.0 (2026-11-27) and notice, cost, proof, and experimental OpenClaw work landing on the default branch after them.
+**Active.**
+The default branch's newest commit landed 2026-12-30.
+109 open issues and pull requests (87 issues and 22 pull requests) as of 2027-01-01.
+Latest release v1.8.2, published 2026-12-03.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Cygnux-Labs/Tracekit&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Cygnux-Labs/Tracekit&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Cygnux-Labs/Tracekit&type=date&legend=top-left" />
 </picture>
-
-**The README's own boundary table is the critical read: a verified run proves the record is intact, not that every action was captured, and the log catches tail truncation and re-signing with a stolen key only when a witness holds a copy of the head, but the witness and the monitor are both experimental and no public witness is running yet.**
-The proof numbers (1,191 of 1,191 harmful calls stopped across 11 classes with one false alarm in 1,066 as read 2026-12-03, up from 699 of 699 at the first read, 0.91 milliseconds added per call at p99, 8 of 8 tamper attacks caught with a witness) are all self-reported, and the project's own paper concedes the sharper number: on calls written blind to the rules, the policy packs stopped or held only 211 of 420, so the paper itself calls the rules a tripwire and the signer's isolation the real boundary.
-A Hacker News search re-run 2026-12-03 returns no threads about this project; the hits are an unrelated 2011 JavaScript stack-trace library and a different repository with the same name, so the community footprint is the repository alone.
 
 ## Strengths
 
@@ -88,6 +87,7 @@ Not for anyone who needs an independently reviewed gate today, and not for debug
 - 2026-12-22 - Full rotation re-verification: every cited URL re-fetched and live (the repository, releases, and PyPI APIs read through the authenticated API, the docs wiki, the arXiv paper, the awesome-ai-governance source, and the HN search still returning only the name-colliding JavaScript library); v1.8.2 (2026-12-03) still the latest release with tracekit-ai verified in step at 1.8.2 on PyPI and the default branch's newest commit holding at 2026-12-11, the README proof figures re-read unchanged (1,191 of 1,191 harmful calls stopped with one false alarm in 1,066, 8 of 8 tamper attacks caught with a witness), the placement table's same-user dev-mode row and the witnesses wiki's experimental status confirmed; the counters refreshed (86 open issues and 21 open pull requests as of 2026-12-22); no drift beyond the counters.
 - 2026-12-27 - Full rotation re-verification: every cited URL re-fetched and live (the repository, releases, and PyPI APIs read through the authenticated API, the README's proof figures and placement table re-read, the witnesses wiki still experimental with its Rekor anchor off unless TRACEKIT_ENABLE_REKOR=1, the arXiv paper, and the HN search returning only the name-colliding JavaScript library and the same-named 2026 cost tool); v1.8.2 (2026-12-03) still the latest release with tracekit-ai verified in step at 1.8.2 on PyPI and the default branch's newest commit holding at 2026-12-11, the README proof figures re-read unchanged (1,191 of 1,191 harmful calls stopped with one false alarm in 1,066); the counters refreshed by type (86 open issues and 29 open pull requests as of 2026-12-27); no drift beyond the counters.
 - 2027-01-01 - Volatile refresh: the default branch moved to the PR-comment rule keeping an author's summary only when its first line is the proof's own lead (#1470); the counters refreshed by type (87 open issues and 22 open pull requests as of 2027-01-01).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -99,10 +99,9 @@ Not for anyone who needs an independently reviewed gate today, and not for debug
 ## References
 
 - https://github.com/Cygnux-Labs/Tracekit - README: design, signer-placement table, boundary table, standards, proof tables
-- https://api.github.com/repos/Cygnux-Labs/Tracekit - stars, forks, issues, creation and push dates as of 2026-10-21
-- https://api.github.com/repos/Cygnux-Labs/Tracekit/releases - v1.5.0 (2026-10-28) and the release train
+- https://api.github.com/repos/Cygnux-Labs/Tracekit - the open issue and pull request counts and the push date
+- https://api.github.com/repos/Cygnux-Labs/Tracekit/releases - v1.8.2 (2026-12-03) and the release train
 - https://pypi.org/pypi/tracekit-ai/json - tracekit-ai 1.8.2, the SDK package in step with the v1.8.2 release
 - https://arxiv.org/abs/2609.35659 - the project's own paper: the design, the 21 experiments, and the blind-pool tripwire concession
 - https://github.com/Cygnux-Labs/Tracekit/wiki/Witnesses - checkpoint mechanics, the per-witness trust model, and the experimental status
 - https://github.com/agentrust-io/awesome-ai-governance - the listing that surfaced it (Agent Action Records, added 2026-10-19)
-- https://hn.algolia.com/api/v1/search?query=tracekit&tags=story - the zero-thread footprint check and the name collisions

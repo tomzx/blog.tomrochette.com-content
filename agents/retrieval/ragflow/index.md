@@ -1,9 +1,9 @@
 ---
 title: RAGFlow
 created: 2026-10-06
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, rag, document-parsing, agents, llm=glm-5.4]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, retrieval, rag, document-parsing, agents, llm=glm-5.4, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers choosing a RAG engine or a knowledge base their agents can query with citations.
@@ -23,16 +23,15 @@ Made by InfiniFlow, with v1.0.0-rc1 (2026-09-29) rewriting the service layer in 
 
 ## Status
 
-Very active and very large: 92,158 stars and 10,979 forks as of 2026-10-13, pushed 2027-01-01 with the default branch's latest commit the deepdoc unused-debug-printout removal, #24686, dated 2027-01-01, and 676 open issues on the repository-API metric that read 665 on 2026-12-31, 962 on 2026-12-30, 1,228 on 2026-12-29, 1,258 on 2026-12-28, 1,276 on 2026-12-27, and 1,257 on 2026-12-26 (GitHub API, as of 2027-01-01, up 11 from 665 on 2026-12-31), with 4.3M Docker pulls (ragflow-stats badge, re-read 2027-01-01, unchanged, up from the 4.2M first read 2026-12-08 and the 4.1M of 2026-11-29).
+**Active.**
+Pushed 2027-01-01 with the default branch's latest commit the deepdoc unused-debug-printout removal, #24686, and 676 open issues on the repository-API metric (GitHub API, as of 2027-01-01).
+Latest release v1.1.0, published 2026-12-07.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=infiniflow/ragflow&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=infiniflow/ragflow&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=infiniflow/ragflow&type=date&legend=top-left" />
 </picture>
-
-The latest release is v1.1.0 (2026-12-07), whose notes list a redesigned interface, MiniMax M3.1-Flash, MiniMax M4, Unlimited-OCR-2, and PaddleOCR-VL-1.8 model support, 12 more model providers and 3 more web search providers, a standalone single-process deployment mode, and 716 pull requests, following v1.0.0 (2026-11-06), the general-availability cut of the comprehensive Go rewrite per its own release notes, following v1.0.0-rc3 (2026-10-30), the third and final release candidate, which introduced a decision model for evidence-sufficiency judgment inside the agentic tool loop plus a Categorize agent component and kept the rc2 schema compatible for direct upgrades; the one-way migration warning still applies to upgrades from the pre-1.0 v0.27.2 line, and the repository description now reads "an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure" (re-verified word-for-word 2026-11-13; GitHub API).
-The discussion footprint is front-loaded: a 230-point launch thread in April 2024 with 53 comments, 294 comment mentions on Hacker News since the start of 2025 (as of 2026-10-06), and only 2 of those in 2026 itself, a quieting worth weighing against the star count.
 
 ## Strengths
 
@@ -117,6 +116,7 @@ My disagreeable claim: what RAGFlow actually sells is trust, and the star count 
 - 2026-12-30 - Refreshed the repository activity (pushed 2026-12-30 with the default branch's latest commit the ingestion compile-error boundary fix, #23830, 962 open issues on the series' repository-API metric, down from 1,228 on 2026-12-29, a one-day drop of 266); v1.1.0 remains the latest tagged release and the Docker-pulls badge re-read still at 4.3M.
 - 2026-12-31 - Refreshed the repository activity (pushed 2026-12-31 with the default branch's latest commit the chunk-and-setting-page PageFrame unification, #24612, 665 open issues on the series' repository-API metric, down from 962 on 2026-12-30, a one-day drop of 297); v1.1.0 remains the latest tagged release and the Docker-pulls badge re-read still at 4.3M.
 - 2027-01-01 - Refreshed the repository activity (pushed 2027-01-01 with the default branch's latest commit the deepdoc unused-debug-printout removal, #24686, 676 open issues on the series' repository-API metric, up 11 from 665 on 2026-12-31); v1.1.0 remains the latest tagged release and the Docker-pulls badge re-read still at 4.3M.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -127,17 +127,14 @@ My disagreeable claim: what RAGFlow actually sells is trust, and the star count 
 
 ## References
 
-- https://api.github.com/repos/infiniflow/ragflow - 92,158 stars and 10,979 forks (as of 2026-10-13), Apache-2.0, Go, created 2023-12-12, pushed 2027-01-01 with the default branch's latest commit the deepdoc unused-debug-printout removal, #24686, dated 2027-01-01, 676 open issues, description repositioned to "an agent-native database" (GitHub API, as of 2027-01-01)
+- https://api.github.com/repos/infiniflow/ragflow - Apache-2.0, Go, created 2023-12-12, pushed 2027-01-01 with the default branch's latest commit the deepdoc unused-debug-printout removal, #24686, dated 2027-01-01, 676 open issues (GitHub API, as of 2027-01-01)
 - https://raw.githubusercontent.com/infiniflow/ragflow/main/README.md - DeepDoc, template-based chunking, knowledge compilation, agentic retrieval modes, Go-native architecture, deployment requirements (keyword claims re-verified present 2026-12-08)
 - https://raw.githubusercontent.com/infiniflow/ragflow/main/docs/release_notes.md - the v1.0.0-rc1 Go rewrite, NATS and Kvrocks migration, irreversible v0.27.2 upgrade, known issues, with a v1.1.0 section added (re-verified 2026-12-08)
-- https://api.github.com/repos/infiniflow/ragflow/releases/latest - v1.1.0 published 2026-12-07, read 2026-12-08 in the batched repository state pass with its notes fetched through the GitHub API (a redesigned interface, four more models, 15 more providers, a single-process mode, 716 pull requests listed); before it v1.0.0 published 2026-11-06, the general-availability cut of the Go rewrite (fetched 2026-11-07, still latest on re-fetches 2026-11-12, 2026-11-17, 2026-11-29, 2026-12-23, and 2026-12-31; rc3 of 2026-10-30 was the third and final release candidate, bringing the evidence-sufficiency decision model, the Categorize component, the Agentic chat mode from rc2, and rc1 data compatibility)
+- https://api.github.com/repos/infiniflow/ragflow/releases/latest - v1.1.0 published 2026-12-07, the latest tagged release (read 2026-12-08 through the GitHub API)
 - https://ragflow.io/ - the pricing section: Free $0, Starter $29 (from $59), Pro $129 (from $259), Enterprise custom with BYOC and on-premises deployment (re-verified unchanged 2026-12-08; the tiers read from the page's pricing section, the $59 and $259 originals marked line-through)
 - https://ragflow.io/docs/ - official docs root, HTTP 200 on 2026-10-16 and 2026-12-08 (server-rendered; the /docs/dev/ path meta-refreshes here)
 - https://zeropath.com/blog/ragflow-rce-unpatched-vulnerability - the April 2026 post-auth RCE disclosure (GHSA-vw46-rrp3-c99v, Shodan-exposed instances), the critical source (re-verified live and unchanged 2026-10-16)
-- https://api.github.com/advisories/GHSA-vw46-rrp3-c99v - 404 on 2026-10-06, 2026-10-16, 2026-10-22, 2026-11-17, and 2026-12-08 (the last through the authenticated API, the anonymous call answering the morning's quota 403): the advisory was never published to GitHub's global database <!-- preflight-allow: https://api.github.com/advisories/GHSA-vw46-rrp3-c99v -->
-- https://api.github.com/repos/infiniflow/ragflow/security-advisories - the repository's published advisory list: eight advisories as of 2026-11-01, re-counted unchanged 2026-12-08 through the authenticated API, including CVE-2026-28797 (SSTI RCE, v0.24.0, 2026-04-01), CVE-2026-24770 (Zip Slip RCE, 0.23.1, 2026-01-27), and CVE-2026-45312 (prompt-generator SSTI, critical, 2026-05-09) with no patched version listed, plus the GHSA-c6q8-23rp-32cv private-agent access bypass (high, 2026-10-05) (fetched 2026-10-22, 2026-10-24, 2026-10-26, 2026-10-31, 2026-11-01, and 2026-11-03, re-verified unchanged 2026-11-13, 2026-11-17, and 2026-11-29)
-- https://hn.algolia.com/api/v1/items/39896923 - the 230-point launch thread, 2024-04-01
-- https://hn.algolia.com/api/v1/search?query=ragflow&tags=story - the story-footprint scan behind the launch-thread claims
-- https://hn.algolia.com/api/v1/search?query=ragflow&tags=comment - the comment-footprint scans behind the 294-since-2025 and 2-in-2026 claims
-- https://raw.githubusercontent.com/infiniflow/ragflow-stats/main/badges/docker-pulls.json - 4.3M Docker pulls (re-read unchanged 2027-01-01 and 2026-12-31, after the 4.3M read 2026-12-29, up from the 4.2M re-verified 2026-12-23 and 2026-12-17, unchanged since the 4.2M first read 2026-12-08, up from the 4.1M of 2026-11-29 and the 3.9M recorded 2026-10-16)
+- https://api.github.com/advisories/GHSA-vw46-rrp3-c99v - 404 on every re-check through 2026-12-08: the advisory was never published to GitHub's global database <!-- preflight-allow: https://api.github.com/advisories/GHSA-vw46-rrp3-c99v -->
+- https://api.github.com/repos/infiniflow/ragflow/security-advisories - the repository's published advisory list: eight advisories as of 2026-11-01, re-counted unchanged 2026-12-08 through the authenticated API, including CVE-2026-28797 (SSTI RCE, v0.24.0, 2026-04-01), CVE-2026-24770 (Zip Slip RCE, 0.23.1, 2026-01-27), and CVE-2026-45312 (prompt-generator SSTI, critical, 2026-05-09) with no patched version listed, plus the GHSA-c6q8-23rp-32cv private-agent access bypass (high, 2026-10-05) (re-verified unchanged 2026-11-29)
+- https://raw.githubusercontent.com/infiniflow/ragflow-stats/main/badges/docker-pulls.json - the Docker-pulls badge, 4.3M (re-read 2027-01-01)
 - https://cloud.ragflow.io/ - the cloud app, HTTP 200 on 2026-10-16 and 2026-12-08 (a client-rendered JS shell; tiers read from the marketing page instead)

@@ -1,7 +1,7 @@
 ---
 title: Container Use
 created: 2026-10-12
-updated: 2027-01-01
+updated: 2027-01-02
 readability: 3
 audience_notes: >
   Engineers running several coding agents against one repository who want each agent
@@ -25,19 +25,15 @@ Built by Dagger, the containers-as-CI company; its README has carried an Archive
 
 ## Status
 
-Star-heavy and development-light: 4.1k stars and about 36 contributors as of 2026-10-12, created 2025-05-23, pushed 2026-12-07 (the default branch's newest commits are the four documentation changes of 2026-12-03 that add the archive notice; the newest code change stays the August 2026 path-traversal fix), Apache-2.0.
+**Dead.**
+Pushed 2026-12-07, the default branch's newest commits the 2026-12-03 archive notice, and the GitHub archived flag reads set as of 2026-12-19.
+Latest release v0.4.2, published 2025-08-19.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=dagger/container-use&type=date&theme=dark&legend=top-left" />
-  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=dagger/container-use&type=date&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=dagger/container-use&type=date&theme=dark&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=dagger/container-use&type=date&legend=top-left" />
 </picture>
-
-The Show HN launch on 2025-06-05 drew 82 points, the category's mid-sized launch.
-The release train stopped at v0.4.2 on 2025-08-19, and no release has followed in the nearly sixteen months since.
-2026 brought three commit days: one in February, one in June, and an August 11-12 burst of seven commits that shipped a path-traversal fix for the environment export path (issue #337); repository pushes since then were branch activity only through 2026-11-14, until 2026-12-03, when four documentation commits by Dagger's founder Solomon Hykes (the `shykes` account) landed on the default branch: an archive notice in the README and on the website, the website link dropped from the README, and an expired Discord invite replaced in the issue template.
-As of 2026-12-19 the GitHub archived flag reads set, settling the README's notice in GitHub's own metadata; container-use.com and every documentation path under it answered 301 to https://dagger.io as of 2026-12-10, and the README's documentation link points at the repository's `docs/` directory.
-**The project is archived: the README now says it is no longer maintained, that Dagger lacks the bandwidth and is focusing on Dagger itself as the build and test environment for agents, and that forks are welcome, so the slowed-project reading of the 2026 commits is settled as an abandonment rather than a pause; the GitHub archived flag was still unset as of 2026-12-14 and reads set as of 2026-12-19, and container-use.com now redirects to dagger.io.**
 
 ## Strengths
 
@@ -87,6 +83,8 @@ Not for untrusted-code isolation (the kernel is shared and no egress policy exis
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and alive (the repository with its Archived badge standing, the README through its raw copy, the five docs pages through theirs); the archived reading stands with no push past 2026-12-07 and v0.4.2 still the newest release.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and alive (the repository with its Archived badge standing and the archived flag still set, the README raw copy still carrying the badge and the no-longer-maintained notice, the five docs pages through their raw copies, the release record still ending at v0.4.2 (2025-08-19), the 82-point launch thread); no commit on the default branch past the 2026-12-03 archive notice, so the archived reading stands.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Sandboxing Feature Matrix](../sandboxing-feature-matrix/index.md) - the category comparison this note joins
@@ -97,7 +95,7 @@ Not for untrusted-code isolation (the kernel is shared and no egress policy exis
 
 ## References
 
-- https://github.com/dagger/container-use - repository, 4.1k stars, contributor count, dates, license, README mechanism, as of 2026-10-12, and the README's Archived badge and archive notice since 2026-12-03
+- https://github.com/dagger/container-use - repository, dates, license, README mechanism, and the README's Archived badge and archive notice since 2026-12-03
 - https://raw.githubusercontent.com/dagger/container-use/main/README.md - the README text read on 2026-12-04: the Archived badge and the no-longer-maintained notice naming Dagger's bandwidth and welcoming forks
 - https://raw.githubusercontent.com/dagger/container-use/main/docs/introduction.mdx - documentation introduction: MCP server, Dagger containers plus git worktrees, environment model (repository copy; container-use.com redirects to dagger.io as of 2026-12-14)
 - https://raw.githubusercontent.com/dagger/container-use/main/docs/quickstart.mdx - Docker and Git requirements, install paths, the MCP wiring (repository copy; container-use.com redirects to dagger.io as of 2026-12-14)
@@ -105,4 +103,3 @@ Not for untrusted-code isolation (the kernel is shared and no egress policy exis
 - https://raw.githubusercontent.com/dagger/container-use/main/docs/environment-configuration.mdx - default environment config, agent adaptations, the import workflow (repository copy; container-use.com redirects to dagger.io as of 2026-12-14)
 - https://raw.githubusercontent.com/dagger/container-use/main/docs/agent-integrations.mdx - the documented agent-client coverage (repository copy; container-use.com redirects to dagger.io as of 2026-12-14)
 - https://api.github.com/repos/dagger/container-use/releases - the release record ending at v0.4.2 (2025-08-19)
-- https://hn.algolia.com/api/v1/items/44193933 - the 82-point Show HN launch of 2025-06-05

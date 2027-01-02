@@ -1,7 +1,7 @@
 ---
 title: ChatDev
 created: 2026-10-28
-updated: 2026-12-27
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, multi-agent, python, openbmb]
 readability: 3
@@ -20,9 +20,9 @@ It needs Python 3.12+, Node 18+, and your own model keys, runs from `make dev` o
 
 ## Status
 
-Active on the new platform: 34,603 stars on a repository created 2023-08-28, main pushed 2026-10-30 with the 2026-11-06 repository push landing on side branches, the classic product maintained on a `chatdev1.0` branch since the 2.0 release (GitHub API, as of 2026-11-08).
-Releases are tag-only, v2.2.0 the newest tag with no GitHub release objects.
-**The star-to-scrutiny gap is the caution: a 24-point Show HN in 2023 and a 2-point thread for the 2.0 launch are the whole HN record, so 34.6k stars ride the 2023 wave rather than any public debate, the same uncorroborated-stars band as Hive, Ruflo, Yao, and ClawTeam.**
+**Active.**
+Main pushed 2026-10-30, the repository 2026-11-06 on side branches (GitHub API, as of 2026-12-27).
+Latest release is the v2.2.0 tag (2026-03-23), tag-only with no GitHub release objects.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=OpenBMB/ChatDev&type=date&theme=dark&legend=top-left" />
@@ -66,6 +66,7 @@ Not for teams wanting a maintained software-company pipeline, because that produ
 - 2026-12-13 - Re-verified in rotation: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the repository quiet since 2026-11-06 with v2.2.0 (2026-03-23) still the latest release, no factual drift..
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit re-read through gh api); the repository quiet since 2026-11-06 with v2.2.0 still the newest tag, no factual drift.
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v2.2.0 (2026-03-23) still the latest release, pushed 2026-11-06 unchanged.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -76,9 +77,9 @@ Not for teams wanting a maintained software-company pipeline, because that produ
 
 ## References
 
-- https://github.com/OpenBMB/ChatDev - repository, the 2.0 announcement, license, and the star count (as of 2026-10-28).
+- https://github.com/OpenBMB/ChatDev - repository, the 2.0 announcement, and license.
 - https://arxiv.org/abs/2307.07924 - the ChatDev paper (ACL 2024) grounding the chat-chain lineage.
 - https://raw.githubusercontent.com/OpenBMB/ChatDev/main/docs/user_guide/en/index.md - the DevAll backend user guide grounding the workflow-engine description.
 - https://pypi.org/project/chatdev/ - the Python SDK, 0.1.0, released 2026-03-21.
-- https://hn.algolia.com/api/v1/search?query=ChatDev&tags=story - the 24-point 2023 Show HN and the 2-point 2.0 thread grounding the scrutiny-gap caution.
+- https://hn.algolia.com/api/v1/search?query=ChatDev&tags=story - the 24-point 2023 Show HN and the 2-point 2.0 thread, the thin HN record behind the adoption caution.
 - https://edforson.substack.com/p/paper-review-chatdev - the critical paper review grounding the sandbox and failed-run cautions.

@@ -1,9 +1,9 @@
 ---
 title: agent-qa
 created: 2026-10-27
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, qa, testing, e2e, mobile]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, llm=deepseek-v4.1-flash, evaluation-review, qa, testing, e2e, mobile]
 readability: 3
 audience_notes: >
   Engineers whose coding agents ship features faster than anyone writes acceptance tests, and who want the app itself judged on actual browsers and devices before merge.
@@ -24,10 +24,10 @@ Made by vostride, the project of founder Pranshu Chittora, licensed Apache-2.0 s
 
 ## Status
 
-Young and moving fast: 896 stars, 23 forks, and 6 open issues and PRs as of 2026-10-27, repository created 2026-05-07, with v0.3.16 (2026-12-28, improved web observation: a richer observation tree, a session reference table, and a reworked observation pass, PRs 49, 50, 51, and 53) after v0.3.15 (2026-12-07, suite retries keeping every attempt: a test's result keeps each earlier attempt with its own video kept or dropped per attempt, the runs database upgraded in place to schema version 3 with per-attempt member results in the dashboard, and retry events carrying the attempt they end) after v0.3.14 (2026-12-05, the recording config rewritten: the dashboard's recording section replaced by a Video setting of always, on-failure, or never, set per test and per suite through `use.video` beside `use.retries`, a test file's removed `meta` block refused with the line to write, and the v3 control core retrying a suite as a whole on its own count) after v0.3.13 (2026-12-02, a new ctrl layer on a base core, Windows shell lines leaving the command token unquoted, and minimatch and ws lifted past their high advisories) after v0.3.12 (2026-11-24, new init improvements, next-steps commands, and CI fixes) after v0.3.11 (2026-11-23, improved logging for insight and debugging) after v0.3.10 (2026-11-19, UI translation support and an improved init experience) after v0.3.9 (2026-11-14, a live auth mounting fix and test runner experience improvements) after v0.3.8 (2026-11-14, an Appium v4 beta 7 startup fix) after v0.3.7 (2026-11-14, npm skipped a 0.3.6 publish) after v0.3.5 (2026-11-11, Sentry error reporting integrated) after v0.3.4 (2026-11-10, a new init experience plus a new MCP and skills structure) after v0.3.3 (2026-11-07, clean refusals and exit codes) after v0.3.2 released 2026-11-07, v0.3.1 and v0.3.0 (both 2026-11-06, the 0.3.0 line introducing a remote runner and first-party plugin support), after v0.2.6 (2026-11-03), v0.2.5 (2026-11-01), v0.2.4 (2026-10-31), and v0.2.3 (2026-10-24, three releases that day, the first after the npm train had sat on 0.1.21 since June), and the npm package publishing through GitHub Actions OIDC under SLSA provenance, 3,616 downloads over 2026-09-27 to 2026-10-27.
-The default branch moved again on 2026-12-28 with the Apache-2.0 relicensing and the v0.3.16 release-preparation commits, after the 2026-12-24 CI and test batch (both macOS suites consolidated onto one Apple silicon runner, a broken-matrix Mac test batch, and the Appium HTTP and WebdriverIO HTML dependency lifts) after the 2026-12-23 evidence-masking batch (a read's echoed and carried lines, operation evidence, a target refusal's text, and dialog names all masked whole before being cut or framed) after the 2026-12-16 observation-reporting batch (a read's echo masked by every redactor the session holds, a shot's clip and bound taken in whole pixels with not-reported where the adapter does not know what the page saw, and a step's verified observation recorded with the judgment it belongs to), after the 2026-12-13 and 12-14 moves that read a password input's value and printed it like any input's, ending the field's special handling on the owner's decision.
-The 50-point launch thread (2026-05-19) is the main independent discussion, and the README sets its own bar: "Early stage. Expect bugs."
-The headline benchmark claims are self-published: 116/116 on AndroidWorld and 99.6% completion on AppControlBench, run on gpt-6-sol with memory and self-improvement off, every task's run published with steps, screenshots, and video, and the site discloses that agent-qa is not an entry on the official AppControlBench leaderboard and that models, judges, and OS versions differ between compared columns.
+**Active.**
+Pushed 2026-12-28.
+6 open issues and PRs as of 2026-10-27, with release PRs still landing through the v0.3.16 batch.
+Latest release 0.3.16, published 2026-12-28 (npm).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=vostride/agent-qa&type=date&theme=dark&legend=top-left" />
@@ -87,6 +87,7 @@ Not for anyone wanting a proven adoption base or benchmark numbers someone else 
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the repository, the release notes, the vostride site, docs, CI guide, both benchmark pages re-confirmed at 116/116 and 99.6 percent, the license, the npm registry still 0.3.15, and the launch thread still 50 points), v0.3.15 still the newest release, the default branch's 12-23 and 12-24 commits recorded as an evidence-masking batch then a CI and test batch, and the trailing-month download figure refreshed from 6,229 to 5,427 (window 2026-11-25 to 2026-12-25).
 - 2026-12-25 - Corrected the Pricing sourcing: the product page no longer carries the explicit no-paid-tier, no-hosted-lock-in, no-seat-fee wording recorded through 2026-12-19 (it still publishes no pricing page and still tells teams to bring their own model), so Pricing now reads from what the page shows today.
 - 2026-12-29 - Recorded the relicensing: a 2026-12-28 commit added an Apache-2.0 LICENSE at the root (what GitHub now detects) while LICENSE.md still carries FSL-1.1-ALv2 with its future-license grant, retiring the fair-source caution's terms and the OSI-approval fragment of the bottom line; v0.3.16 (2026-12-28, improved web observation and a session reference table) recorded as the newest release with npm tracking it, and the trailing-month download figure refreshed from 5,427 to 5,896 (window 2026-11-29 to 2026-12-29).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -97,7 +98,7 @@ Not for anyone wanting a proven adoption base or benchmark numbers someone else 
 
 ## References
 
-- https://github.com/vostride/agent-qa - repository, README claims, install, license badge, counts as of 2026-10-27
+- https://github.com/vostride/agent-qa - repository, README claims, install, license badge, and the 6 open issues and PRs as of 2026-10-27
 - https://github.com/vostride/agent-qa/releases/tag/v0.3.14 - v0.3.14 (2026-12-05): the recording config change (PR 46), the control core (PR 45), and suite retry (PR 47); the `meta` block refusal is commit 5ca88d5
 - https://vostride.com/agent-qa - the bring-your-own-model statement, benchmark summaries, and the benchmark links; the explicit no-paid-tier wording last seen 2026-12-19 is no longer on the page (read 2026-12-25)
 - https://vostride.com/docs/agent-qa - the docs hub: plain-English tests, memidex, self-improvement, MCP server, skills

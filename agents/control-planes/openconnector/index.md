@@ -1,9 +1,9 @@
 ---
 title: OpenConnector
 created: 2026-12-01
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, agent-governance, auth-gateway, mcp, integration, access-control]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, agent-governance, auth-gateway, mcp, integration, access-control, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers deciding where agent access to SaaS tools should be brokered, who know what OAuth, a scoped token, and an MCP tool call are.
@@ -22,10 +22,10 @@ The repository was created 2026-06-29 and carries 36 releases as of 2026-12-01, 
 
 ## Status
 
-Active and fast-moving: 6,324 stars and 632 forks as of 2026-12-01, at least 100 contributors, 3 open issues and pull requests (3 issues and no open pull requests by the search API) as of 2027-01-01 (12 with 2 issues and 10 open pull requests on 2026-12-29, 2 issues and no open pull requests on 2026-12-28, the 2026-12-27 queue of 4 issues and 13 open pull requests merged or closed, after 2 issues and 10 open pull requests on 2026-12-20, after 4 with 2 pull requests on 2026-12-18, after 3 on 2026-12-17, after 4 on 2026-12-15 and 5 on 2026-12-14), and the default branch's newest commits on 2027-01-01 (the ScreenshotRun, WatchCron, and SnapshotArchive provider additions, #1305, #1306, and #1307, beside the mail fixes listing single-part attachments and verifying per-message read-state changes, #1302 and #1303, the proxy fix reporting invalid provider JSON as a provider error, #1304, and the elevenlabs docs clarification, #1301, after the 2026-12-29 Slack fix letting list_channels follow Slack's cursor, #1260, beside the provider-test prune and the star-history chore, after the SEC EDGAR, Flatkey, and proxy.monster provider additions, #1250, #1247, and #1241, beside the pinecone fix keeping the stored API key on pinecone.io index hosts, #1251, and the shared abort detection for provider request timeouts, #1249, after the 2026-12-27 star-history chore beside the Ainestra Cloud async multimodal studio provider addition, #1227, and the minimax fix reporting an empty balance as insufficient_credit, #1225, after the 2026-12-23 worker fix keeping the boot invocation alive until the app promise settles, #1191, and the web fix choosing read and write permissions when connecting, #1189, after the 2026-12-22 semver 5.7.3 ReDoS bump, the custom-MCP optional per-service protocolVersion for modern MCP servers, #1175, and the Olist Tiny and Nuvemshop provider additions with Appcircle HTTP errors preserved, #1177, after the 2026-12-19 streaming perf work: multipart/form-data URL uploads streamed, #1163, and redirects unified with Zoho and LinkedIn streams and S3 and R2 create support, after the 2026-12-18 Stripe, Perplexity, and OpenAI fixes forwarding abort signals and preserving non-JSON error bodies, #1143, #1142, and #1141, after the 2026-12-17 Kling 4.5 Preview and draft-to-video action, #1140, and the redundant provider tests and unused exports pruned, #1139, after the Quo provider gaining conversation and call listings with voicemail and recording metadata, #1131, Mattermost individual post reads and attachment downloads, #1130, Nextcloud file IDs and creation times exposed in DAV results, #1128, Todoist task moves routed through the move endpoint, #1126, and LinkFox, TikHub, and Tongdaxin error clarifications, #1133, after the 2026-12-15 A7s Analytics, RuAPI, bf16.ai, and Kunavo provider additions and Meituan Business AI Hub tools, #1121, #1120, #1107, #1113, and #1111, beside a Granola MCP XML fix tolerating bare ampersands, #1117, after the 2026-12-14 read-only Nextcloud access over WebDAV and OCS, #1095, and Fusion API Doubao TTS with API-key error refinements, #1106, after the 2026-12-13 SerpWiz provider addition (#1090) and the scheme-less-Convex, Unipile-scheme, and Workable-subdomain fixes (#1093, #1092, #1091), after the 2026-12-12 Atlara provider addition, #1086, and the 2026-12-11 Meshy provider addition, #1079), with the release train moving to v1.13.0 (2026-12-23, multiple services connectable in one session with a per-grant permission choice, shared grants and reusable OAuth clients landing behind migrations 0025-0027, and the breaking provider migrations TwitterAPI.io to Blipbird with ten actions left without a direct replacement, HeyGen v3, and the AIsa X API, beside JSON request limits defaulting to 1 MiB) after v1.12.1 (2026-12-17, provider additions and fixes with no governance-surface change, after v1.12.0 (2026-12-15)).
-v1.12.0 (2026-12-15) adds 48 providers, brings read-only resources from custom MCP servers to `/mcp`, lets an embedding application choose which providers to bundle in a Cloudflare Worker, and retires fourteen v1.11.0 action IDs, the release note asking token grants and the workflows calling them to be updated (Figma project actions among them, replaced by folder-scoped calls) and naming Figma, Doubao Speech, and Fusion API's Nano Banana models as surfaces to update before upgrading.
-v1.11.0 (2026-11-27) added private providers for embedding applications and scoped tokens that keep each tenant's connections, files, and run history separate, the release that made the multi-tenant governance story explicit.
-The community footprint is thin for the star count: one Hacker News story, a 2-point self-submitted post of 2026-08-07 framing it as an open-source alternative to Pipedream and Composio, and no independent coverage I could find.
+**Active.**
+The default branch's newest commits landed 2027-01-01.
+3 open issues and no open pull requests as of 2027-01-01.
+Latest release v1.13.0, published 2026-12-23.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=oomol-lab/open-connector&type=date&theme=dark&legend=top-left" />
@@ -76,6 +76,7 @@ Not for teams that need an OSI-approved license, a policy engine over arbitrary 
 - 2026-12-27 - Volatile refresh: v1.13.0 (2026-12-23) carries the governance-surface work: shared grants and reusable OAuth clients behind migrations 0025-0027, a per-grant permission choice when connecting multiple services in one session, and the breaking provider migrations (TwitterAPI.io to Blipbird with ten actions without a direct replacement, HeyGen v3, and the AIsa X API) beside JSON request limits defaulting to 1 MiB; the default branch moved to the 2026-12-27 Ainestra Cloud provider addition (#1227) and the minimax empty-balance fix (#1225); the counters refreshed by type (4 open issues, 13 open pull requests as of 2026-12-27).
 - 2026-12-29 - Volatile refresh: the default branch moved to the 2026-12-29 commits (the Slack list_channels cursor fix, #1260, beside the provider-test prune and the star-history chore); the counters refreshed by type (2 open issues, 10 open pull requests as of 2026-12-29).
 - 2027-01-01 - Volatile refresh: the default branch moved to the ScreenshotRun, WatchCron, and SnapshotArchive provider additions (#1305 through #1307); the counters refreshed by type (3 open issues, no open pull requests as of 2027-01-01).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -91,7 +92,7 @@ Not for teams that need an OSI-approved license, a policy engine over arbitrary 
 - https://raw.githubusercontent.com/oomol-lab/open-connector/main/docs/scopes.md - the scope model: immutable token scopes, per-scope connections, and store-level isolation
 - https://raw.githubusercontent.com/oomol-lab/open-connector/main/docs/runtime-api.md - the access surfaces (MCP at /mcp, the /v1 HTTP runtime API, OpenAPI)
 - https://raw.githubusercontent.com/oomol-lab/open-connector/main/docs/credentials.md - what the runtime stores (connections, OAuth state, runtime tokens, run logs) in SQLite, PostgreSQL, or D1
-- https://api.github.com/repos/oomol-lab/open-connector - stars, forks, open issues, creation and push dates as of 2026-12-01
-- https://api.github.com/repos/oomol-lab/open-connector/commits - default branch newest commit date as of 2026-12-03
-- https://api.github.com/repos/oomol-lab/open-connector/releases - release metadata, v1.11.0 (2026-11-27) with the private-provider and scoped-token notes
-- https://hn.algolia.com/api/v1/search?query=openconnector&tags=story - the community-footprint check as of 2026-12-01 (one 2-point self-submitted story)
+- https://api.github.com/repos/oomol-lab/open-connector - the open issue and pull request counts and the creation date
+- https://api.github.com/repos/oomol-lab/open-connector/commits - the default branch's newest commit date (2027-01-01)
+- https://api.github.com/repos/oomol-lab/open-connector/releases - release metadata, v1.13.0 (2026-12-23) the latest
+- https://hn.algolia.com/api/v1/search?query=openconnector&tags=story - the community-footprint check (one 2-point self-submitted story of 2026-08-07)

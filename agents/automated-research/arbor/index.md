@@ -1,7 +1,7 @@
 ---
 title: Arbor
 created: 2026-10-12
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, hypothesis-tree, held-out-validation, multi-agent, open-source]
 readability: 3
@@ -23,16 +23,15 @@ The README's worked example: a six-cycle run moved a dev speedup from 1.01x to 7
 
 ## Status
 
-Active-adjacent and early: 1,106 stars, created 2026-05-31, last pushed 2026-11-03 (a three-change batch preserving tool exchanges during compaction, skipping empty Claude replies in conversation history, and merging a September 19 external contribution adding Serply as an optional Google Scholar search backend), with the release train paused at v0.1.4 since 2026-07-12, as of 2026-11-05.
+**Dormant.**
+Last pushed 2026-11-03 (as of 2026-11-05).
+Latest release v0.1.4, published 2026-07-12.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=RUC-NLPIR/Arbor&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=RUC-NLPIR/Arbor&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=RUC-NLPIR/Arbor&type=date&legend=top-left" />
 </picture>
-
-The 2.5x benchmark claim drew VentureBeat coverage on June 18, 2026, and the article sat behind a bot checkpoint when this run tried to fetch it, so the claim stands on the repository's own announcement.
-The rest of the community footprint is absent: this run's searches found no relevant Hacker News thread.
 
 ## Strengths
 
@@ -75,6 +74,8 @@ Not for anyone needing a maintained release train or independent benchmark evide
 - 2026-12-20 - Rotation re-verification: all six references re-fetched, five live, the release train still paused at v0.1.4 (PyPI 0.1.4) with the November 3 batch still the default-branch tip, and the VentureBeat coverage still rate-limited (429 to both the fetch helper and a browser-user-agent curl, the wall re-confirmed 2026-12-20).
 - 2026-12-28 - Rotation re-verification: five of six references re-fetched and live (PyPI still 0.1.4), the release train still paused at v0.1.4 with the November 3 batch still the default-branch tip, and the VentureBeat coverage still rate-limited (429 to both the fetch helper and a browser-user-agent curl, the wall re-confirmed 2026-12-28).
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [CORAL](../coral/index.md) - the worktree-and-grader cousin with the isolation guarantee
@@ -84,9 +85,9 @@ Not for anyone needing a maintained release train or independent benchmark evide
 
 ## References
 
-- https://github.com/RUC-NLPIR/Arbor - repository, Apache-2.0, 1,106 stars, last push 2026-09-08 (as of 2026-10-28)
-- https://raw.githubusercontent.com/RUC-NLPIR/Arbor/main/README.md - coordinator and executor split, worktree isolation, the held-out merge gate, and the six-task results (fetched 200, 2026-10-28, 2026-12-28)
-- https://arxiv.org/abs/2606.11926 - the paper "Toward Generalist Autonomous Research via Hypothesis-Tree Refinement": the HTR mechanism and authors (fetched 200, 2026-10-28, 2026-12-28)
-- https://pypi.org/pypi/arbor-agent/json - package version 0.1.4 (fetched 200, 2026-10-28, 2026-12-28)
-- https://RUC-NLPIR.github.io/Arbor/ - project page and documentation (fetched 200, 2026-10-28, 2026-12-28)
-- https://venturebeat.com/orchestration/new-ai-optimization-framework-beats-claude-code-and-codex-by-2-5x-on-the-same-compute-budget/ - the June 18 2026 coverage of the 2.5x claim (behind a bot checkpoint on 2026-10-28 and rate-limited to automated fetchers on the 2026-10-29 retry, 429 again to the fetch helper and a browser-user-agent curl on 2026-12-28, the wall standing)
+- https://github.com/RUC-NLPIR/Arbor - repository, Apache-2.0, 1,106 stars (as of 2026-10-28)
+- https://raw.githubusercontent.com/RUC-NLPIR/Arbor/main/README.md - coordinator and executor split, worktree isolation, the held-out merge gate, and the six-task results (fetched 200, 2026-12-28)
+- https://arxiv.org/abs/2606.11926 - the paper "Toward Generalist Autonomous Research via Hypothesis-Tree Refinement": the HTR mechanism and authors (fetched 200, 2026-12-28)
+- https://pypi.org/pypi/arbor-agent/json - package version 0.1.4 (fetched 200, 2026-12-28)
+- https://RUC-NLPIR.github.io/Arbor/ - project page and documentation (fetched 200, 2026-12-28)
+- https://venturebeat.com/orchestration/new-ai-optimization-framework-beats-claude-code-and-codex-by-2-5x-on-the-same-compute-budget/ - the June 18, 2026 coverage of the 2.5x benchmark claim, fetch-walled to automated clients as of 2026-12-28

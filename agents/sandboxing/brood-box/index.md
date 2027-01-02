@@ -1,7 +1,7 @@
 ---
 title: Brood Box
 created: 2026-10-12
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, isolation, kvm, open-source]
 readability: 3
@@ -25,20 +25,15 @@ Built by Stacklok, the supply-chain security company behind ToolHive and Minder;
 
 ## Status
 
-Small and steady: 78 stars, 8 contributors including its dependency bot, as of 2026-10-16, created 2026-02-13, pushed 2026-12-29 on branch activity (main's newest commit the 2026-12-26 CONTRIBUTING.md DCO addition, with v0.0.28 of 2026-12-19 the newest release), Apache-2.0.
+**Active.**
+Pushed 2026-12-29 (branch activity, the default branch's newest commit the 2026-12-26 CONTRIBUTING.md DCO addition #289).
+Latest release v0.0.28, published 2026-12-19.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=stacklok/brood-box&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=stacklok/brood-box&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=stacklok/brood-box&type=date&legend=top-left" />
 </picture>
-
-The release train ran from v0.0.18 (2026-05-04) through v0.0.25 (2026-09-14), roughly monthly, with commits resuming 2026-10-13 after a month quiet (dependency bumps and, on 2026-10-16, a contributor PR adding `.claude.json` to Claude Code's retained credential paths), and the dependency-bump train continuing through 2026-10-21.
-v0.0.26 followed on 2026-12-04, 81 days after v0.0.25: a dependency-bump cut that carries the day's merge burst (ToolHive to v0.76.0, go-microvm to v0.0.46, go-task to v3.55.0, and the OpenTelemetry Go modules to v1.48.0) together with the October `.claude.json` persistence change, so the train resumed without a feature release.
-v0.0.27 followed on 2026-12-10, six days after v0.0.26: the same dependency-cut pattern (base image vulnerabilities fixed and Go dependencies updated), and the release notes credit the change to a first-time outside contributor, the project's first community-authored release change.
-v0.0.28 followed on 2026-12-19, nine days after v0.0.27, the same dependency-cut pattern (golang.org/x/crypto to v0.62.0, ToolHive to v0.81.0, and toolhive-core to v0.0.67, with the ToolHive pair grouped in Renovate and a golangci-lint-action bump beside them), with the repository pushed 2026-12-19.
-I found no Hacker News thread for the project (the Algolia query for "brood box" returns zero stories), so the 78 stars arrived without any launch moment.
-**A vendor-owned project with six months of monthly releases is the reliable kind of small, but the footprint is too thin for community security review, the boundary is self-described, and no audit exists.**
 
 ## Strengths
 
@@ -92,6 +87,8 @@ Not for Windows or Intel Macs, for parallel multi-agent fleets (the job Brig doe
 - 2026-12-27 - Volatile refresh: main's one commit past the 2026-12-22 renovate bump a 2026-12-26 CONTRIBUTING.md addition recording the standard DCO policy (#289), a docs-only push, v0.0.28 still the newest release, with the repository pushed 2026-12-26.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and alive (the repository and raw README with the experimental badge and the opt-in --review workspace modes re-confirmed, the release records re-read through the authenticated API after the unauthenticated fetch path answered 403, still ending at v0.0.28 (2026-12-19), the ToolHive repository, the Algolia query still returning zero stories); the repository-level push moved to 2026-12-29 with no default-branch commit past the 2026-12-26 CONTRIBUTING.md addition, so the push reads as branch activity, and v0.0.28 remains the newest release.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Sandboxing Feature Matrix](../sandboxing-feature-matrix/index.md) - the category comparison this note joins
@@ -101,7 +98,7 @@ Not for Windows or Intel Macs, for parallel multi-agent fleets (the job Brig doe
 
 ## References
 
-- https://github.com/stacklok/brood-box - repository, README (mechanism, workspace modes, egress firewall, security model), 78 stars, dates, license, as of 2026-10-16
+- https://github.com/stacklok/brood-box - repository, README (mechanism, workspace modes, egress firewall, security model), dates, license
 - https://api.github.com/repos/stacklok/brood-box/releases - the v0.0.18 through v0.0.28 release train, re-read 2026-12-31 through the authenticated API after the unauthenticated fetch path answered 403
 - https://github.com/stacklok/brood-box/releases/tag/v0.0.26 - the v0.0.26 release record of 2026-12-04 (dependency bumps and the .claude.json persistence change)
 - https://github.com/stacklok/toolhive - the ToolHive MCP platform the VM proxy integrates, Stacklok's other product

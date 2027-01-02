@@ -1,7 +1,7 @@
 ---
 title: FutureHouse Robin
 created: 2026-10-06
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, futurehouse, biology, drug-discovery, multi-agent]
 readability: 3
@@ -23,19 +23,14 @@ Humans write the protocols, run every physical experiment, and review the ranked
 
 ## Status
 
-Published in Nature on May 19, 2026 (volume 655, pages 497 to 505, open access), first announced May 20, 2025, with concept to submission taking 2.5 months, as of 2026-10-06.
-The demo: pointed at dry age-related macular degeneration, Robin proposed enhancing RPE phagocytosis, and its rounds of candidates identified ripasudil, an approved glaucoma drug never before proposed for the disease, plus KL001, a circadian modulator, both confirmed in vitro and revalidated in primary human RPE stem cells from a donor over 60.
-Nature reports about 268,000 accesses and 117 citations in the five months since publication, as of 2026-10-06.
-The repository carries the loop and example trajectories: 733 stars, 123 forks, Apache-2.0, last push 2026-04-21, as of 2026-10-11.
+**Dormant.**
+Repository quiet since its last push 2026-04-21, as of 2026-12-29; the Nature paper (published 2026-05-19) is the project's most recent major activity.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Future-House/robin&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Future-House/robin&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Future-House/robin&type=date&legend=top-left" />
 </picture>
-
-A paper-configured workflow run costs about US$11 of API calls (45 Crow and 30 Falcon calls), and Robin read 551 papers in 30 minutes against an estimated 294 human hours.
-**The announcement drew substantial forum attention that faded fast: a 151-point, 20-comment thread on the arXiv preprint and an 18-point, 4-comment thread on the writeup in the same week (as of 2026-11-11), while the repository has been quiet since April 2026, so the loop lives in academia's attention rather than as a maintained developer tool.**
 
 ## Strengths
 
@@ -82,6 +77,7 @@ Not for anyone expecting autonomous laboratories; the loop plans and analyzes, a
 - 2026-12-14 - Rotation re-verification: status unchanged (last push still 2026-04-21, Apache-2.0 still detected, the repository not archived, and the 151-point preprint and 18-point writeup threads still the announcement footprint in the re-fetched HN search); every cited URL re-fetched and live, with the paper's volume and page range re-confirmed through Crossref's record (655, 497 to 505).
 - 2026-12-22 - Rotation re-verification: status unchanged (last push still 2026-04-21, Apache-2.0 still detected, the repository not archived, and the 151-point preprint and 18-point writeup threads still the announcement footprint in the re-fetched HN search); every cited URL re-fetched and live.
 - 2026-12-29 - Rotation re-verification: status unchanged (last push still 2026-04-21); every cited URL re-fetched, the Nature paper page answering 503 to two clients this run, the wall recorded on its line.
+- 2027-01-02 - Reduced the Status section to the activity verdict and the last push per the owner Status ruling, removing the star figure, the Nature access and citation counts, and the forum-trend lines, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -94,7 +90,6 @@ Not for anyone expecting autonomous laboratories; the loop plans and analyzes, a
 
 - https://www.nature.com/articles/s41586-026-10652-y - the peer-reviewed paper: architecture, ripasudil and KL001 results, ablations, the Deep Research control, and the BixBench scores (fetched 200, 2026-10-06; the 2026-12-29 rotation re-fetch answered 503 to the checker and a solo browser-UA client, the wall recorded)
 - https://www.futurehouse.org/research/demonstrating-end-to-end-scientific-discovery-with-robin-a-multi-agent-system - the announcement: agent roster, the 2.5-month build, and the humans-execute-the-experiments disclosure (fetched 200, 2026-10-06)
-- https://github.com/Future-House/robin - repository license, stars, forks, and last push date for the status line (fetched via GitHub API, 2026-10-06)
+- https://github.com/Future-House/robin - repository license and last push date for the status line (fetched via GitHub API, 2026-10-06)
 - https://www.futurehouse.org/about - org structure: nonprofit, philanthropic funding, the Edison Scientific spinout, and the Kosmos 80-percent self-estimate (fetched 200, 2026-10-06)
 - https://www.asimov.press/p/futurehouse - the independent profile (posted 2025-03-19): the founders on evaluation limits, in the sentence about not knowing how good the models are until they are in the lab, and on engineering, not AI, being the hard part (fetched 200, 2026-10-06 and 2026-12-07, the body read through the site's post API on the second date)
-- https://hn.algolia.com/api/v1/search?query=Robin%20multi-agent&tags=story&hitsPerPage=10 - the announcement footprint: the 151-point, 20-comment preprint thread and the 18-point, 4-comment writeup thread, both May 20, 2025 (fetched 200, 2026-11-11; re-grounded after the earlier query=FutureHouse URL stopped matching)

@@ -1,7 +1,7 @@
 ---
 title: Nanocoder
 created: 2026-10-08
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, local-first, community-governance]
 readability: 3
@@ -24,19 +24,15 @@ It is made by the Nano Collective, a self-described home for privacy-first, loca
 
 ## Status
 
-**Active and healthy for its size, with a footprint that is easy to miss.**
-The repository shows 2,519 stars and 361 forks, was created July 30, 2025, and was pushed on 2027-01-01 (GitHub API, as of 2027-01-01).
+**Active.**
+Pushed 2027-01-01 (GitHub API, as of 2027-01-01), with PRs still landing, the latest #2437 (as of 2026-11-29).
+Latest release v1.33.0, published 2026-12-29.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Nano-Collective/nanocoder&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Nano-Collective/nanocoder&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Nano-Collective/nanocoder&type=date&legend=top-left" />
 </picture>
-
-Releases run monthly on the v1.x line: v1.29.0 (July 26, 2026), v1.30.0 (August 26), v1.31.0 (September 26, which added Anthropic prompt caching, auto titles, retry caps, and `.nanocoderignore`), and v1.32.0 (November 4, which taught the ACP agent to honor the `mcpServers` an editor sends on session new, load, and resume with session-scoped stdio and HTTP servers that never touch your own MCP configuration, moved ACP extension requests onto the `_` prefix ACP reserves for custom methods, and reported `mcpCapabilities` from `initialize`), and v1.33.0 (December 29, 2026, breaking the monthly cadence: ACP sessions firing the `session-start`, `user-prompt-submit`, and `session-end` lifecycle hooks the TUI and `run`/`--plain` already fire, each editor chat its own session with a `user-prompt-submit` hook exiting non-zero blocking the prompt before any model call, `_nanocoder/models/list` letting an ACP client show the provider and model choice before a session opens, `session/new` starting on a provider and model given in `_meta["nanocoder/startWith"]`, and trusted ACP clients appending provider presets).
-The npm package did 13,784 downloads in npm's trailing-month window (November 5 to December 4) as of 2026-12-05 (read through a dated-range query).
-The Hacker News footprint is near zero: a 1-point Show HN in August 2025 and a 1-point thread for the VS Code sidebar in July 2026, so its growth is word-of-mouth and search, not launch-thread gravity.
-Main after v1.32.0 carried no newer tagged release as of 2026-11-27, and its November 26 titles read: a grounded, verified `/review` with a deep tier and a headless CLI (#2417), and auto-compacted and malformed-retry model calls recorded in `/usage` and `/stats` (#2391).
 
 ## Strengths
 
@@ -95,6 +91,7 @@ My disagreeable claim: governance is currently Nanocoder's only hard moat, and a
 - 2026-12-27 - Refreshed the pushed date to 2026-12-27 (GitHub API), with v1.32.0 (published November 4) still the newest release on the feed.
 - 2026-12-30 - Recorded the v1.33.0 release (published December 29, breaking the monthly cadence: ACP sessions firing the `session-start`, `user-prompt-submit`, and `session-end` lifecycle hooks the TUI and `run`/`--plain` already fire, each editor chat its own session with a `user-prompt-submit` hook exiting non-zero blocking the prompt before any model call, `_nanocoder/models/list` letting an ACP client show the provider and model choice before a session opens, `session/new` starting on a provider and model given in `_meta["nanocoder/startWith"]`, and trusted ACP clients appending provider presets), sweeping the Status release sentence from v1.32.0 and the pushed date to 2026-12-30 (GitHub API); repaired the Changes ordering this recording found (the 2026-12-27 bullet sat above the 2026-12-23 and 2026-12-25 bullets, with a stray blank line splitting the section) per the 2026-11-22 ordering-repair ruling, against the GitHub releases API.
 - 2027-01-01 - Refreshed the pushed date to 2027-01-01 (GitHub API), with v1.33.0 (published December 29) still the newest release, against the GitHub API.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -105,16 +102,16 @@ My disagreeable claim: governance is currently Nanocoder's only hard moat, and a
 
 ## References
 
-- https://github.com/Nano-Collective/nanocoder - repository scale (2,508 stars, 355 forks), created 2025-07-30, pushed 2026-12-01, an MIT LICENSE.md whose default-branch path history runs back to 2025-10-14 while GitHub's detector reports NOASSERTION (verified via the GitHub API 2026-12-01) <!-- preflight-license: unknown -->
+- https://github.com/Nano-Collective/nanocoder - the MIT LICENSE.md whose default-branch path history runs back to 2025-10-14 while GitHub's detector reports NOASSERTION (verified via the GitHub API 2026-12-01) <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/Nano-Collective/nanocoder/main/README.md - positioning, install paths, CLI flags, screen modes, and the review command
 - https://raw.githubusercontent.com/Nano-Collective/nanocoder/main/docs/features/index.md - AGENTS.md via /init, the skills model, lifecycle hooks, and MCP servers
 - https://raw.githubusercontent.com/Nano-Collective/nanocoder/main/docs/features/skills.md - the skills bundle format carrying cron (`schedule.cron`) and `file.changed` event subscriptions through the per-project daemon (repointed 2026-11-14 from the removed docs/features/scheduler.md)
 - https://raw.githubusercontent.com/Nano-Collective/nanocoder/main/docs/features/acp.md - the ACP server mode for editor hosting
 - https://raw.githubusercontent.com/Nano-Collective/nanocoder/main/docs/features/vscode-extension.md - the native VS Code sidebar extension over ACP
 - https://raw.githubusercontent.com/Nano-Collective/nanocoder/main/docs/configuration/providers/ollama.md - the local-engine provider documentation pattern (seven local engines listed in the providers index)
-- https://registry.npmjs.org/@nanocollective%2Fnanocoder - latest build 1.33.0 published 2026-12-29 and the MIT license declaration (verified via the registry API, 2026-11-20, re-read 2026-12-30 at latest 1.33.0)
+- https://registry.npmjs.org/@nanocollective%2Fnanocoder - latest build 1.33.0 published 2026-12-29 and the MIT license declaration (verified via the registry API)
 - https://api.npmjs.org/downloads/point/2026-11-05:2026-12-04/@nanocollective/nanocoder - 13,784 downloads, window November 5 to December 4, as of 2026-12-05 (dated-range query)
-- https://github.com/Nano-Collective/nanocoder/releases - v1.29.0 through v1.32.0 with publication dates (verified via the GitHub API, re-checked 2026-11-20)
+- https://github.com/Nano-Collective/nanocoder/releases - the v1.x release history with publication dates (verified via the GitHub API)
 - https://nanocollective.org - the collective's principles, project family, and contributor counts; the sponsorship program now lives on /sponsor and lists sponsors automatically via Open Collective (re-read 2026-12-11, replacing the named-sponsor listing)
 - https://hn.algolia.com/api/v1/search?query=nanocoder&tags=story - the near-zero HN footprint (1-point threads of 2025-08-08 and 2026-07-31), cited as the adoption signal
 - https://docs.nanocollective.org/nanocoder/docs - the docs hub (client-rendered shell on direct fetch; content taken from the repository docs)

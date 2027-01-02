@@ -1,9 +1,9 @@
 ---
 title: Operon
 created: 2026-10-08
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, obsidian, markdown, local-first, gpl, multi-agent]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, obsidian, markdown, local-first, gpl, multi-agent, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers who live in Obsidian and want agent work tracked in the same vault as their notes, under a write contract safer than raw file edits.
@@ -24,30 +24,16 @@ The hasanyilmaz identity maintains it in ten interface languages.
 
 ## Status
 
-Active and shipping steadily.
-As of 2026-12-29: 255 stars (as of 2026-10-14), 35 forks, 39 open issues and pull requests (32 issues and 7 pull requests by the search API), created 2026-05-19, pushed 2026-12-24, latest release 4.11.3 on 2026-12-24 with main level with the tag, 598 npm downloads over the trailing month to 2026-12-28 for `@stratejya/operon-cli`, GPL-3.0 on both plugin and CLI.
-4.9.0 (2026-11-26) added automation rules built in Settings under Tasks, where a scope and triggers choose the tasks and combined actions set dates, manage reminders, update dependencies, or change recurrence, run on demand or set to auto and active, with previews and a confirmation threshold; saved table, calendar, kanban, and filter presets open from the Command Palette beside running saved rules, a URI Finder copies a vault-specific command link for an external launcher, kanban columns and swimlanes group by all six auto property types, the Task Router files inline tasks under a keyword heading, and filters accept phrases such as next Tuesday.
-4.10.0 (2026-12-04) shipped the work main had carried since 4.9.0: a sidebar Mini Calendar with an Info bar of totals and colored dots for overdue, today's, and future tasks, a Compact mode showing one week and its open tasks, separate daily and weekly click actions, Saturday as a week start, Auto properties edited with matching pickers in the Task and Property Editors, date-time values with a space separator read as Obsidian 1.16 reads them, and the Task Editor freeze with Style Manager fixed.
-4.10.1 (2026-12-11) made the Status Dock remember where you move it and restore that position when Obsidian reopens, with the drag handle's Home key returning it to the default.
-4.11.0 (2026-12-16) shipped the W049 block the previous pass had read as merged with its tag not yet cut, led by the release notes' Move file to automation action (matching File Tasks moved to a folder the rule names, with a confirmation asked before moving more than five), beside the Notify snapshot fix where local time matched UTC, the task index recovering after a temporary sync delay without an Obsidian restart, and the + button converting checkboxes in the Lightbox's Show Source view, with the release notes reporting 5,331 of 5,331 local regression tests passing. 4.11.1 (2026-12-21) made Pinned usable as the first Automatic-sorting rule in Kanban presets (pinned tasks shown first or last across the board or in individual pipeline columns, with the other rules sorting tasks within each group), explained the Cycle task state setting in all 12 languages (when the cycle skips Cancelled and how tasks return to the first open status), and polished the Task and Property Editors; main sits level with the tag.
-4.0.0 "Unity" (2026-10-14) brought Obsidian's six highlight colors into task views and editors, Vault Properties in the desktop Task Editor and tables for both file and inline tasks, and inline-task templates with a default-template setting; 4.0.1 landed the same day with calendar time-rounding and custom-key fixes and the removal of the 100-character filename truncation on inline-to-file conversion, after 3.12.0 on 2026-10-06.
-4.1.0 (2026-10-20) added a shared desktop lightbox for web pages, media, and editable Markdown, Bases, and Operon tables, nested previews that keep the prior views and drafts alive, optional source chips naming the file and inline line behind a task, and vault-local ICS calendars as read-only external sources beside URL subscriptions.
-4.2.0 (2026-10-23) made the Task Editor a shared desktop workspace holding native Markdown and task fields at one working level (nested levels stay visible underneath), with left/right placement settings, separate file and inline source-opening preferences, and per-result open behaviors in Task Finder.
-4.3.0 (2026-10-26) added a draggable desktop Status Dock (tracking, break controls, ongoing calendar tasks, the next upcoming task, and duplicate-ID warnings in one dock) and separate after-creation opening preferences for file and inline tasks, moved Excalidraw text-to-task conversion into the side toolbar, and fixed cross-window lightboxes, kanban drag flicker, and startup performance.
-4.4.0 (2026-10-30) added Overdue and Today task lists to the Status Dock, a Task Occurrence Date filter, sort option, and Table column for finding missed recurring tasks, kanban presets that group columns and swimlanes by independent properties including custom vault fields, and a last-session time-tracking card, while large boards began rendering only nearby cells and board layout became preset-specific with floating resize controls.
-4.5.0 (2026-11-05) added Korean as a downloadable interface language, Status Dock sections with independent enable and reorder controls, pinned and recently modified task lists in the Dock, per-session history cards with duration editing, and a task pool in Kanban with shared search, favorites, and pinning.
-4.6.0 (2026-11-08) added opt-in File Task display titles, so a task shows a readable title independent of its filename across task views, search, and the Canvas, Excalidraw, and Kanban task pools, with kebab-case and snake_case filename formats for new File Tasks and keep, ask, or rename-automatically policies for later title edits (existing files never renamed by the setting), and carried title support plus settings-aware task creation into the Runtime and Developer API, so integrations can read, preview, and create titled tasks and discover the vault's task settings instead of guessing them.
-4.7.0 (2026-11-12) opened the Property Editor for regular Markdown notes from the Lightbox (edit properties in file order with Operon's pickers, autosave preserving unrelated edits and reporting conflicts), added an optional Time Tracker dial to the Status Dock with a shared FlowTime target and TrackTime/FlowTime switching from the dock timer, grouped the Lightbox behaviors under a new Settings section, and fixed stale-context errors between consecutive Runtime writes by letting each write's pending index updates finish before success is reported.
-4.8.0 (2026-11-18) added embedded filter dates (a `dateCompleted:`-style line under a saved filter's `filterId` overrides that field's condition per embedding note, the saved filter itself unchanged), a Start and stop timer command in the palette that records unassigned FlowTime or TrackTime sessions, a mini calendar sidebar with continuous weeks and desktop click behaviors opening the source file or the editors in a Lightbox, a shared section layout for the Task and Property Editors, and a settings-refresh fix that preserves section names.
+**Active.**
+Pushed 2026-12-24 (GitHub API, as of 2026-12-29).
+39 open issues and pull requests (32 issues and 7 pull requests by the search API) as of 2026-12-29.
+Latest release 4.11.3, published 2026-12-24.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=hasanyilmaz/operon&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=hasanyilmaz/operon&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=hasanyilmaz/operon&type=date&legend=top-left" />
 </picture>
-
-**The community footprint is the weak signal: an HN search for Operon and Obsidian returns zero hits and this run's searches found no independent coverage, so the 250 stars rest on the project's own growth curve.**
-macOS is supported, native Linux and Windows 11 are public beta, WSL is unsupported, and the Runtime lives inside a running Obsidian process, so nothing works headless.
 
 ## Strengths
 
@@ -61,7 +47,7 @@ macOS is supported, native Linux and Windows 11 are public beta, WSL is unsuppor
 - GPL-3.0 on both plugin and CLI, which triggers the corporate policy reviews this category's MIT members do not.
 - No headless mode: the runtime requires a running Obsidian, so a server-side agent fleet cannot touch the tracker while the human is away.
 - One maintainer identity carries a 133-guide API surface, a bus-factor concentration It's a Plan shares and the repo-local tools do not.
-- The zero-coverage signal above: nothing independent corroborates the adoption numbers yet.
+- Nothing independent corroborates the adoption numbers yet.
 
 ## Pricing
 
@@ -104,6 +90,7 @@ My disagreeable claim: receipted, previewed writes are a bigger agent-safety adv
 - 2026-12-22 - Recorded 4.11.1 (2026-12-21: Pinned as the first Automatic-sorting rule in Kanban presets across the board and individual pipeline columns, the Cycle task state setting explained in all 12 languages, and Task and Property Editor polish) with main level with the tag; refreshed counts (28 open issues and pull requests, 21 issues and 7 pull requests by the search API, pushed 2026-12-21, 663 npm downloads over the trailing month to 2026-12-21); 4.11.1 now the newest release.
 - 2026-12-26 - Recorded 4.11.2 (2026-12-23: a task added from a Kanban cell without expanding the column or swimlane, and task editing kept open while the optional full index check runs) and 4.11.3 (2026-12-24: a verified scan reused to finish index recovery in the background even when matching notes arrive during the last check, with index diagnostics explaining missing index files, read timeouts, and note-index differences and one notification on the final check) with main sitting level with 4.11.3; refreshed counts (35 forks, 36 open issues and pull requests, 29 issues and 7 pull requests by the search API, pushed 2026-12-24, 613 npm downloads over the trailing month to 2026-12-25 for @stratejya/operon-cli); 4.11.3 now the newest release.
 - 2026-12-29 - Rotation re-verification with every cited URL re-fetched live (repository, API, README, the agent-runtime overview with operon.cc answering solo after a 403 inside the batch, the CLI repository, the releases list with 4.11.3 still newest and main level, the 4.4.0 notes, and the npm downloads window): nothing material changed with pushed still 2026-12-24; counts refreshed (39 open issues and pull requests, 32 issues and 7 pull requests by the search API, 598 npm downloads over the trailing month to 2026-12-28); 4.11.3 still the newest release.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -115,10 +102,8 @@ My disagreeable claim: receipted, previewed writes are a bigger agent-safety adv
 ## References
 
 - https://github.com/hasanyilmaz/operon - repository: README, surfaces, agent runtime introduction, topics (fetched 2026-10-08)
-- https://api.github.com/repos/hasanyilmaz/operon - stars, forks, dates, license as of 2026-12-29
-- https://raw.githubusercontent.com/hasanyilmaz/operon/main/README.md - inline and file tasks, operonId, the CLI and JSONL sessions, the 133 guides
+- https://api.github.com/repos/hasanyilmaz/operon - repository dates, license as of 2026-12-29
+- https://raw.githubusercontent.com/hasanyilmaz/operon/main/README.md - inline and file tasks, operonId, the CLI and JSONL sessions
 - https://operon.cc/docs/docs-118-operon-agent-runtime-overview/ - the sealed preview-and-apply mutation gateway, receipts, Property Catalog, platform support
-- https://api.npmjs.org/downloads/point/2026-11-29:2026-12-28/@stratejya/operon-cli - 598 downloads over the trailing month to 2026-12-28 (read 613 to 2026-12-25 the run before)
 - https://api.github.com/repos/hasanyilmaz/operon-cli - the official CLI repository, GPL-3.0
-- https://api.github.com/repos/hasanyilmaz/operon/releases - 4.11.3 (2026-12-24, the background index recovery and the index diagnostics) and 4.11.2 (2026-12-23, add without expanding) and 4.11.1 (2026-12-21) and 4.11.0 (2026-12-16, the Move-file automation and the index-recovery fixes) and the release train, re-fetched 2026-12-29
-- https://api.github.com/repos/hasanyilmaz/operon/releases/tags/4.4.0 - the 4.4.0 notes: the Status Dock task lists, the occurrence-date filter, the kanban presets, and the rendering and layout changes
+- https://api.github.com/repos/hasanyilmaz/operon/releases - 4.11.3 (2026-12-24), the newest release

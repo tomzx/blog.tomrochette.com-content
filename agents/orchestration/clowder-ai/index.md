@@ -1,9 +1,9 @@
 ---
 title: Clowder AI
 created: 2026-12-05
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-teams, desktop-app, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, agent-teams, desktop-app, open-source]
 readability: 3
 audience_notes: >
   Engineers who already run two or three coding-agent CLIs under separate subscriptions and want them reviewed by one another instead of by themselves.
@@ -25,20 +25,9 @@ It ships as Windows and macOS installers or from source (Node.js 20+, pnpm 9+, R
 
 ## Status
 
-Active on the default branch: pushed 2026-12-05, 405 open issues, 4,154 stars, 957 forks, and 37 watchers as of 2026-12-05 (GitHub API).
-The release line runs v0.9.1 (2026-05-01) to v0.14.1 (2026-10-31) in roughly monthly steps and has not moved since, although the v0.14.1 notes say daily synchronization now lands on the `next` branch and maintainers promote a checked candidate to `main` for release.
-As of 2026-12-11 the repository was last pushed 2026-12-11 and the release line still tops at v0.14.1 (GitHub API).
-  As of 2026-12-15 the default branch was pushed 2026-12-07 (the repository-level pushed timestamp moved to 2026-12-15 on a side branch) and the release line still tops at v0.14.1 (GitHub API).
-The contributor list shows 633 commits from 43 accounts, the top two holding 64 percent (GitHub API, as of 2026-12-05).
-The independent record is thin: Hacker News carries no story naming the repository, its one Clowder story being a 2-point post that links clowder.sh, an unrelated status board for Claude sessions, and the only third-party page I found is a catalog review on Software Mirrors that restates the README with a pros-and-cons list and no test.
-I found no hands-on write-up, no benchmark, and no hosted tier.
-
-As of 2026-12-19 the repository was last pushed 2026-12-17 (GitHub API) with v0.14.1 (2026-10-31) still the release line top.
-As of 2026-12-23 the repository was last pushed 2026-12-21 with the default branch head still 2026-12-07 and the release line still topping at v0.14.1 (GitHub API).
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with the release line topping at v2.1.1 (2026-12-25), the line having renumbered from the v0.14.x line to v2.x between the 2026-12-23 verification and this read (v2.1.0 published 2026-12-24) (GitHub API).
-As of 2026-12-26 the stable head stands at v2.1.1 with a v2.1.2-beta prerelease line riding past it (three beta cuts on 2026-12-26) (GitHub API).
-As of 2026-12-30 the stable head reads v2.1.3 (2026-12-29), with v2.1.4-beta.1 through v2.1.4-beta.4 (2026-12-29 and 2026-12-30) prereleases past it (GitHub releases feed).
-As of 2027-01-01 the beta line rides to v2.1.4-beta.13 (2027-01-01) with v2.1.3 (2026-12-29) still the stable head, and the default branch pushed 2027-01-01 (GitHub API).
+**Active.**
+Pushed 2027-01-01 (GitHub API), with 405 open issues as of 2026-12-05.
+Latest release v2.1.3, published 2026-12-29.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=zts212653/clowder-ai&type=date&theme=dark&legend=top-left" />
@@ -86,6 +75,7 @@ Not for anyone who needs a current release of the daily work, a Linux installer,
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release line still quiet at v0.14.1 (2026-10-31), the default branch last committing 2026-12-07 with the repository-level pushed timestamp moved to 2026-12-15 on a side branch.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the push readings restated (repository pushed 2026-12-21, default branch head 2026-12-07, daily work on `next`) with v0.14.1 (2026-10-31) still the release top.
 - 2026-12-25 - Volatile refresh: recorded the release line renumbering from v0.14.1 to v2.x with v2.1.1 (2026-12-25) the top and the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -97,7 +87,7 @@ Not for anyone who needs a current release of the daily work, a Linux installer,
 
 ## References
 
-- https://api.github.com/repos/zts212653/clowder-ai - repository metadata: created 2026-03-12, default branch main, MIT, pushed 2026-12-05, 4,154 stars, 957 forks, 37 watchers, 405 open issues, as of 2026-12-05
+- https://api.github.com/repos/zts212653/clowder-ai - repository metadata: created 2026-03-12, default branch main, MIT, 405 open issues (as of 2026-12-05); pushed 2027-01-01
 - https://raw.githubusercontent.com/zts212653/clowder-ai/main/README.md - the platform pitch, the capability table, the four shipped CLIs, the install paths, and the Cat Cafe origin
 - https://raw.githubusercontent.com/zts212653/clowder-ai/main/LICENSE - the MIT terms, Copyright (c) 2026 Clowder AI Contributors
 - https://raw.githubusercontent.com/zts212653/clowder-ai/main/TRADEMARKS.md - the name, logos, and cat characters reserved as brand assets outside the MIT grant
@@ -106,10 +96,9 @@ Not for anyone who needs a current release of the daily work, a Linux installer,
 - https://raw.githubusercontent.com/zts212653/clowder-ai/main/SECURITY.md - the private vulnerability reporting address and the 48-hour acknowledgment
 - https://zts212653.github.io/clowder-ai/ - the project site: six agent CLIs, 60-plus built-in skills, the enforced no-self-review line, and the five-tuple handoff
 - https://zts212653.github.io/clowder-ai/docs.html - the documentation index the README links
-- https://api.github.com/repos/zts212653/clowder-ai/releases?per_page=10 - the release list, v0.14.1 (2026-10-31) back to v0.9.1 (2026-05-01)
+- https://api.github.com/repos/zts212653/clowder-ai/releases?per_page=10 - the release list; v2.1.3 (2026-12-29) the stable head
 - https://api.github.com/repos/zts212653/clowder-ai/releases/tags/v0.14.1 - the note that daily work lands on `next`, and the unsigned macOS packaging and the Windows shutdown limit
 - https://api.github.com/repos/zts212653/clowder-ai/releases/tags/v0.14.0 - the Plugin Manager, the local-session handoff, in-chat review of proposed revisions, and ACP agents declared by plugins
-- https://api.github.com/repos/zts212653/clowder-ai/contributors?per_page=100&anon=1 - 633 commits from 43 accounts with the top two at 64 percent, as of 2026-12-05
 - https://hn.algolia.com/api/v1/search?query=clowder%20ai&hitsPerPage=20 - no story naming the repository; the 2-point clowder.sh story of 2026-11-14, as of 2026-12-05
 - https://clowder.sh - the unrelated namesake, a status board for Claude sessions
 - https://www.software-mirrors.com/products/clowder-ai - the catalog review of v0.14.1 with its pros and cons, the only third-party page found

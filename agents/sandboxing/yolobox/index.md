@@ -1,9 +1,9 @@
 ---
 title: Yolobox
 created: 2026-10-09
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, containers, docker, isolation, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, containers, docker, isolation, open-source, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers who want to run coding agents in full-permission yolo mode inside a container instead of approving every command, and want the boundary stated plainly.
@@ -24,17 +24,15 @@ MIT, solo author (Finbarr), docs at yolobox.dev.
 
 ## Status
 
-Young and shipping hard: 649 stars as of 2026-10-13, pushed 2026-11-28, created 2026-01-09, with seventy-three releases on the train and v0.19.14 (2026-11-28) the latest.
-The newest fixes polish the edges the wrapper itself owns: v0.19.12 fixed concurrent rootless Podman boxes losing access to their shared home, cache, and output volumes on SELinux hosts (persistent volumes now carry a shared SELinux label), and v0.19.13 switched the bundled OpenCode CLI and `yolobox update-agents opencode` to OpenCode v2 (`@opencode/cli`, with the updater removing the old `opencode-ai` package first).
-v0.19.14 adds `--instructions FILE` for passing extra Markdown instructions to a fresh Claude or Codex session, home-volume backup and restore with `--home-volume` selecting a restored home, `--scratch --reuse-login` for reusing an unexpired Claude or Codex box login without copying its refresh token, and an opt-in read-only GitLab proxy for one project with `glab` bundled in the base image, and it turns Codex's built-in analytics off by default.
+**Active.**
+Pushed 2026-11-28 (GitHub API), with 1 open issue by the search API as of 2026-12-25 (4 counting pull requests by the repository API).
+Latest release v0.19.14, published 2026-11-28.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=finbarr/yolobox&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=finbarr/yolobox&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=finbarr/yolobox&type=date&legend=top-left" />
 </picture>
-The Show HN of 2026-01-12, submitted by the author, drew 122 points, and the replies compare it with Apple's container framework and point to neighbors rather than finding holes.
-**A release every few days since January with no 1.0 and no audit says the tool works and the boundary is exactly as strong as your container runtime, which the project says itself.**
 
 ## Strengths
 
@@ -82,6 +80,7 @@ Not for hostile code, by its own docs, and not on hosts where Docker is unavaila
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and alive (repository, the docs site, the Security Model page, the 122-point launch thread, the release record and the v0.19.9 through v0.19.11 release notes, v0.19.14 still newest); no release or push since the 2026-11-28 record, so the reading stands.
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and alive (repository, the docs site, the Security Model page, the 122-point launch thread, the release record and the v0.19.9 through v0.19.11 release notes through the authenticated API path, the api.github.com URLs having answered the unauthenticated rate limit); no release or push since the 2026-11-28 record, v0.19.14 still the newest release on the seventy-three-release train, and 1 open issue by the search API as of 2026-12-25 (the repository API's 4 counting pull requests), so the reading stands.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and alive (the repository, yolobox.dev and its security page, the release records, and the two HN item records); the GitHub API citations re-checked through the authenticated API (v0.19.14 of 2026-11-28 still the newest release, pushed 2026-11-28), with the recorded reading unchanged.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -96,8 +95,8 @@ Not for hostile code, by its own docs, and not on hosts where Docker is unavaila
 - https://github.com/finbarr/yolobox - repository, README, agent shortcuts, install
 - https://yolobox.dev - the docs site and the problem-and-solution framing
 - https://yolobox.dev/security - the Security Model page: trust boundary, protects and does-not-protect lists, trust-expanding flags
-- https://hn.algolia.com/api/v1/items/46592344 - the 122-point Show HN launch
-- https://api.github.com/repos/finbarr/yolobox/releases - the release train, seventy-three releases from v0.1.0 (2026-01-11) to v0.19.14 (2026-11-28, fetched 2026-11-29)
+- https://hn.algolia.com/api/v1/items/46592344 - the 122-point Show HN launch, re-read at each rotation as the footprint record
+- https://api.github.com/repos/finbarr/yolobox/releases - the release train, seventy-three releases from v0.1.0 (2026-01-11) to v0.19.14 (2026-11-28), grounding the newest-release fact and the near-daily-train caution
 - https://api.github.com/repos/finbarr/yolobox/releases/tags/v0.19.9 - the v0.19.9 release note: the first-launch OpenCode startup fix
 - https://api.github.com/repos/finbarr/yolobox/releases/tags/v0.19.10 - the v0.19.10 release note: image pull and build progress off the ACP stdout stream
 - https://api.github.com/repos/finbarr/yolobox/releases/tags/v0.19.11 - the v0.19.11 release note: reset and uninstall volume cleanup on the Apple container runtime

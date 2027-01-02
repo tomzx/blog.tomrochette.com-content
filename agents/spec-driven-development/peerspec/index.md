@@ -1,9 +1,9 @@
 ---
 title: PeerSpec
 created: 2026-12-29
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, spec-review, desktop-app, collaboration]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, spec-review, desktop-app, collaboration, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers who review specifications with teammates and coding agents before handing a plan to a coding harness.
@@ -21,9 +21,9 @@ It is built by a solo developer (the stefan-foo GitHub account) and dogfooded: t
 
 ## Status
 
-Active and brand new: repository created 2026-12-19, 2 stars as of 2026-12-29, pushed 2026-12-29, with desktop releases at 0.0.2 (Windows x64, unsigned installer) and 0.0.1 (macOS 14+ on Apple silicon), the Android companion at 0.1.1, and Linux served by build-from-source instructions rather than an installer (as of 2026-12-29).
-The docs carry eleven feature guides with per-area validation commands, and the download page labels the desktop build a prerelease with published SHA-256 checksums.
-The independent footprint is empty: a title-exact Hacker News search returns no stories at all as of 2026-12-29, so there is no community signal to weigh yet.
+**Active.**
+Pushed 2026-12-29.
+Latest desktop release 0.0.2, with the Android companion at 0.1.1 (as of 2026-12-29).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=stefan-foo/peer-spec&type=date&theme=dark&legend=top-left" />
@@ -65,6 +65,7 @@ Not for solo work inside one editor, for anyone who needs a signed installer, or
 
 - 2026-12-29 - Created.
 - 2027-01-01 - Rotation re-verification of every cited source (all alive: the repository, the LICENSE's Commons Clause terms unchanged, the README's project-access defaults and untrusted-project rule, the feature guides' index, the v0.0.2 release atom, the product and download pages still listing desktop 0.0.2, macOS 0.0.1, and Android 0.1.1, and the light-theme chart URL live on solo retry after the batched check's 403); the repository stays at its 2026-12-29 push with no new release, and still no Hacker News story.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

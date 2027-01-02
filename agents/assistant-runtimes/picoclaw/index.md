@@ -1,7 +1,7 @@
 ---
 title: PicoClaw
 created: 2026-08-27
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, assistant-runtimes, personal-assistants, golang, edge, risc-v, open-source, llm=glm-5.4]
 readability: 3
@@ -22,19 +22,15 @@ It reached 20k stars in 17 days from a February 2026 start.
 
 ## Status
 
-Active on side branches, pre-1.0, and explicit about both.
-30,020 stars and 4,449 forks as of 2026-10-14 since creation on 2026-02-04, 31 open issues and pull requests (21 of them issues) as of 2027-01-01, v0.3.1 still the latest release (2026-07-03) after the v0.2.x line through May, with main's last commit on 2026-08-19 while the repo-level pushed-at carries side-branch pushes through 2026-12-31.
+**Active.**
+Side-branch pushes through 2026-12-31 (the default branch quiet since 2026-08-19), with 31 open issues and pull requests (21 of them issues) as of 2027-01-01.
+Latest release v0.3.1, published 2026-07-03.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sipeed/picoclaw&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=sipeed/picoclaw&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=sipeed/picoclaw&type=date&legend=top-left" />
 </picture>
-
-**The README carries two unusual banners: a do-not-deploy-to-production-before-v1.0 warning, and a scam notice that no official PicoClaw cryptocurrency exists and picoclaw.io is the only official domain, both signs of attention arriving faster than governance.**
-The official domain's TLS certificate, expired on 2026-09-10 and still broken as of 2026-09-27, was renewed by 2026-09-29 (valid through 2027-04-14), so picoclaw.io serves normally again and docs.picoclaw.io is no longer the only working entry point.
-The naming ladder extended below it in earlier reads (SmolClaw microvm, FemtoClaw for ESP32 and Raspberry Pi Pico), which told you the size race had become a meme; neither name is on the README, the site, or the docs as of 2026-12-13.
-**The liveness signal has moved off main: the default branch has not committed since 2026-08-19, the release line has been quiet since v0.3.1 in July, and side-branch pushes carry what activity remains, so treat the repo-level pushed date as a weak signal here.**
 
 ## Strengths
 
@@ -89,6 +85,7 @@ My disagreeable claim: the size race is now the category's main axis of progress
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched live (repo, README, and releases APIs, picoclaw.io with its certificate validity through 2027-04-14 re-read off the live handshake, docs.picoclaw.io, the Show HN thread via Algolia at 11 points, the NanoBot inspiration repo), v0.3.1 (2026-07-03) confirmed still the latest release, both README banners (the production warning and the no-crypto scam notice with picoclaw.io the only official domain) intact, the default branch still quiet since 2026-08-19 with the repo-level pushed-at unchanged at 2026-11-26, and the naming ladder still absent, with the issue count refreshed (36 open issues and pull requests, 25 of them issues).
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live (repo, picoclaw.io, docs.picoclaw.io, the Show HN thread via Algolia, the NanoBot inspiration repo) with the releases/latest endpoint and the raw README re-read off the API, v0.3.1 (2026-07-03) confirmed still the latest release, both README banners (the production warning and the no-crypto scam notice with picoclaw.io the only official domain) intact, the default branch still quiet since 2026-08-19 with the repo-level pushed-at unchanged at 2026-11-26, and the naming ladder still absent, with the issue count refreshed (37 open issues and pull requests, 25 of them issues).
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (repo and releases/latest APIs, the raw README, picoclaw.io with its certificate valid through 2027-04-14 re-read off the live handshake, docs.picoclaw.io, the Show HN thread, the NanoBot inspiration repo), v0.3.1 (2026-07-03) confirmed still the latest release, both README banners (the production warning and the no-crypto scam notice with picoclaw.io the only official domain) intact, the naming ladder still absent, the default branch still quiet since 2026-08-19, and the repo-level pushed-at moved to 2026-12-31 with the side-branch pushes resuming, with the issue count refreshed (31 open issues and pull requests, 21 of them issues).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -100,8 +97,8 @@ My disagreeable claim: the size race is now the category's main axis of progress
 ## References
 
 - https://github.com/sipeed/picoclaw - README: footprint, architectures, security banners, release news
-- https://api.github.com/repos/sipeed/picoclaw - stars, forks, issues as of 2026-12-26
-- https://picoclaw.io - official site (the only official domain per the scam notice); its TLS certificate expired 2026-09-10, was renewed by 2026-09-29 with validity through 2027-04-14, and the site serves normally
+- https://api.github.com/repos/sipeed/picoclaw - issues as of 2026-12-26
+- https://picoclaw.io - official site (the only official domain per the scam notice), serving normally
 - https://docs.picoclaw.io/ - official documentation
 - https://news.ycombinator.com/item?id=46955793 - the launch-era Show HN (11 points)
-- https://github.com/HKUDS/nanobot - the stated inspiration (48,437 stars)
+- https://github.com/HKUDS/nanobot - the stated inspiration

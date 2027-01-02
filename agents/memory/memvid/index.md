@@ -1,7 +1,7 @@
 ---
 title: Memvid
 created: 2026-10-08
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, file-format, single-file, rust]
 readability: 3
@@ -24,19 +24,15 @@ The marketing site now sells an enterprise "knowledge layer" engagement around t
 
 ## Status
 
-**Large stars, young rewrite, paused shipping.**
-16,583 stars with the repository pushed 2026-07-14, created 2025-05-27, as of 2026-10-24 (GitHub API), over three months without a push.
+**Dormant.**
+Pushed 2026-07-14 (GitHub API, as of 2026-10-24), untouched through the 2027-01-01 re-verification.
+No release since npm memvid-cli and PyPI memvid-sdk 2.0.160, published 2026-05-27.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=memvid/memvid&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=memvid/memvid&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=memvid/memvid&type=date&legend=top-left" />
 </picture>
-
-The registry trains last moved before the quiet stretch: npm memvid-cli at 2.0.160 (May 27, 2026) and PyPI memvid-sdk 2.0.160.
-The history matters: the v1 approach (text as QR codes in MP4 frames) went viral with a 61-point Show HN in May 2025 and a 9-point follow-up, and the README now marks v1 deprecated, pointing QR references to a deprecation page.
-The Awesome-Agent-Memory list carries Memvid in its Archival section as disputed, citing a technical critique raised in GitHub issues that was later deleted from the live tracker and preserved in the Internet Archive.
-The benchmark claims (+35 percent over the field on LoCoMo, sub-5ms P50 search) are the vendor's own, with no independent run I could find.
 
 ## Strengths
 
@@ -87,6 +83,8 @@ Not for teams needing a maintained dependency today, multi-user memory, or any c
 - 2026-12-29 - Rotation re-verification: every reachable cited URL re-fetched live, no facts changed (the repository still pushed 2026-07-14 with v2.0.140 still the newest tagged release, npm and PyPI both re-read frozen at 2.0.160, the archived dispute page intact, and the source list still carrying Memvid as disputed); www.memvid.com now serves 402 to plain and browser-UA fetches alike, the site-wide wall kind of the 2026-11-13 ruling with the citation standing.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live, no facts changed (the repository still pushed 2026-07-14 with v2.0.140 still the newest tagged release, npm and PyPI both re-read frozen at 2.0.160, the archived dispute page intact, and www.memvid.com still serving 402 to both fetch kinds with the citation standing).
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Memory Feature Matrix](../memory-feature-matrix/index.md) - the category comparison this note joins
@@ -96,7 +94,7 @@ Not for teams needing a maintained dependency today, multi-user memory, or any c
 
 ## References
 
-- https://github.com/memvid/memvid - repository, 16,583 stars, activity, Apache-2.0, as of 2026-10-10
+- https://github.com/memvid/memvid - repository, activity, Apache-2.0
 - https://raw.githubusercontent.com/memvid/memvid/master/README.md - the Smart Frames architecture, file layout, SDK table, feature flags, and the v1 deprecation notice
 - https://www.memvid.com - the enterprise positioning, MCP mention, and the <5ms and +35 percent claims, as of 2026-10-08
 - https://news.ycombinator.com/item?id=44125598 - the v1 viral Show HN (61 points, 23 comments, 2025-05-29)

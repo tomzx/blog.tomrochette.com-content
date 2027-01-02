@@ -1,7 +1,7 @@
 ---
 title: Delta
 created: 2026-10-04
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, agentic-development-environments, version-control, code-review, multiplayer, llm=glm-5.4]
 readability: 3
@@ -24,11 +24,9 @@ Zed disabled pull requests on Delta's own repository at launch and reports build
 
 ## Status
 
-**Active and early: public beta since 2026-09-16, free during beta, closed source.**
-The DeltaDB announcement (2026-06-11) drew a 529-point Hacker News thread, and the public-beta announcement (2026-09-16, "Replace PRs with Delta") drew 154 points with 102 comments as of 2026-10-04, a comment count that signals argument rather than drive-by attention.
-Shipping cadence is visible on the Delta blog: a harness-eval piece on 2026-09-24 and a planning-in-Delta piece on 2026-10-01, then three more in the first week of October, Escaping the tyranny of worktrees (October 6, arguing parallel agent work has outgrown Git worktrees), The Diff: September 2026 (October 7, more provider options and orchestrating threads with threads), and Please Stop Sending Me Google Docs (October 8), then a DeltaDB engineering deep-dive (October 15, Conrad Irwin, built on a 22-minute talk: the diamond-types-based CRDT design, the fragment index, structural sharing, and per-character authorship down to which agent or prompt wrote it), then Claude Code is now multiplayer (October 27, the CLI beta that shares a Claude Code conversation and its unfinished changes as a joinable thread) and a second DeltaDB deep-dive (October 29, Antonio Scandurra, on streaming every human and agent edit into one causal graph on Rust and Cloudflare Durable Objects), then a November run of five posts: The Diff: October 2026 (November 5), Building a thread UI on hard mode (November 9), Bring your Conductor conversations into Delta (November 10, importing threads from the orchestration tool Conductor), Cloud Runners are now in Delta (November 11, a thread-level Cloud choice that runs the agent on a Zed-hosted Linux sandbox built on E2B in three sizes with a repo's .agents/setup run before the first turn, your own keys and GitHub identity, up to six runners at once, included free on every Zed plan except Student while Delta-specific plans are developed), and Claude Agent is now in Delta (November 12, the first external agent in the app, reached through an ACP v2 adapter over Anthropic's Claude Agent SDK with subscription or Console sign-in, loading skills, commands, memory, and configured MCP servers like Claude Code, local-only for this release with cloud runners to follow, and ACP v2 itself still in Draft with a Preview and Stable path and a Codex adapter named next), then Remote control that actually works (November 17, Personal Runners, a runner menu beside This Machine and Cloud that points a turn at your own machine, with `delta runner serve` for desktop-less servers and VMs, so the agent runs on your laptop or build box while you watch and steer from another device), then Introducing Agent Blame (December 3, Agent Blame in Delta Desktop, on the web, and through the Claude Code plugin, jumping from a line of code to the spot in the conversation where the agent wrote it so you or your agent can ask why) and The Diff: November 2026 (December 4, threads on Claude Agent, the most requested feature, work continuing on Cloud or Personal Runners, and syntax highlighting for about 70 more languages and file formats), then Pull Requests: The Good Parts (December 8, Richard Feldman, the team's own review-and-merge flow without a pull request: @-mentions in the thread, reviewers asking the agent directly, agent-resolved conflicts read with both sides' conversations in view, and merging into main in the thread once automated checks pass, with agents carrying status reports and CI babysitting).
-DeltaDB itself has no public release; the open-source release thread commenters ask about has not shipped, and the October 15 post announces none.
-The beta requires signing in and accepting beta terms, and the product is the founder-led bet of one vendor whose editor is the adjacent product.
+**Active.**
+In public beta since September 16, 2026; the blog's latest post on record is the December 8, 2026 Pull Requests: The Good Parts.
+No releases; DeltaDB itself has no public release.
 
 ## Strengths
 
@@ -48,7 +46,7 @@ The beta requires signing in and accepting beta terms, and the product is the fo
 ## Pricing
 
 Free during the public beta, with paid plans promised for individuals and teams and a stated permanent free version.
-The published ladder shares accounts and credits with Zed: Personal at $0/month (bring your own keys or external agents) and Pro at $10/month ($5 of tokens included, Zed-hosted models, usage-based beyond), as of 2026-10-16 (re-verified, unchanged).
+The published ladder shares accounts and credits with Zed: Personal at $0/month (bring your own keys or external agents) and Pro at $10/month ($5 of tokens included, Zed-hosted models, usage-based beyond), as of 2026-10-16.
 
 ## Price history
 
@@ -83,6 +81,7 @@ The disagreeable claim I will defend: the durable idea here is not replacing Git
 - 2026-12-17 - Rotation re-verification, all cited URLs re-fetched live: the pricing ladder (Personal $0, Pro $10 with $5 of tokens) re-read unchanged, the core-concepts and data-storage docs re-read with the email-only deletion and Delete Locally caveats intact, the blog index still ending at the December 8 Pull Requests: The Good Parts post, and the beta thread still reading 154 points; DeltaDB still has no public release.
 - 2026-12-22 - Rotation re-verification, every cited URL re-fetched live: the pricing ladder re-read unchanged (Personal $0, Pro $10 with $5 of tokens included), the blog index still headed by the December 8 Pull Requests post, and the homepage still pitching the agents' code forge from the creators of Zed.
 - 2026-12-28 - Rotation re-verification, every cited URL re-fetched live: the pricing ladder re-read unchanged (Personal $0, Pro $10 with $5 of tokens included), the blog index still headed by the December 8 Pull Requests: The Good Parts post, the homepage still pitching the agents' code forge from the creators of Zed, the core-concepts and data-storage docs re-read with the email-only deletion and Delete Locally caveats intact, and the beta thread still reading 154 points.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -98,13 +97,9 @@ The disagreeable claim I will defend: the durable idea here is not replacing Git
 - https://zed.dev/blog/introducing-deltadb - the 2026-06-11 DeltaDB announcement: deltas with stable identities, message-and-edit pairing, CRDT worktrees
 - https://delta.dev/docs/concepts/core-concepts - threads, projects, and Delta worktrees, and the Git-compatibility guarantee
 - https://delta.dev/docs/privacy-and-security/data-storage - what is stored server-side, the Cloudflare backend, email-only deletion, and what Delete Locally does not remove
-- https://delta.dev/pricing - Personal $0 and Pro $10/month, accounts and credits shared with Zed, re-verified 2026-11-22, re-verified 2026-12-28
-- https://delta.dev/blog - the blog index dating the October and November posts: Escaping the tyranny of worktrees (October 6), The Diff: September 2026 (October 7), Please Stop Sending Me Google Docs (October 8), DeltaDB: The Future of Version Control (October 15), Claude Code is now multiplayer (October 27), Building fine-grained version control for agents with Rust and Durable Objects (October 29), The Diff: October 2026 (November 5), Building a thread UI on hard mode (November 9), Bring your Conductor conversations into Delta (November 10), Cloud Runners are now in Delta (November 11), Claude Agent is now in Delta (November 12), and Remote control that actually works (November 17), Introducing Agent Blame (December 3), The Diff: November 2026 (December 4), and Pull Requests: The Good Parts (December 8), re-fetched 2026-12-11
-- https://delta.dev/blog/remote-control - the November 17, 2026 post: Personal Runners, turns that run on your own machines via the runner menu or `delta runner serve --name` for servers and VMs, machine switching between turns, fetched 2026-11-22
-- https://delta.dev/blog/agent-blame - the December 3, 2026 Agent Blame announcement (available in Delta Desktop, on the web, and through the Claude Code plugin)
-- https://delta.dev/blog/the-diff-2026-11 - The Diff: November 2026 (December 4, 2026), the Claude Agent threads highlight
+- https://delta.dev/pricing - Personal $0 and Pro $10/month, accounts and credits shared with Zed, re-verified 2026-12-28
+- https://delta.dev/blog - the blog index, grounding the post dates and the latest post on record (the December 8, 2026 Pull Requests: The Good Parts post), re-fetched 2026-12-11
 - https://delta.dev/blog/pull-requests-the-good-parts - the December 8, 2026 post: the team's review-and-merge flow without a pull request, agent-resolved conflicts, automated checks before an in-thread merge, fetched 2026-12-11
-- https://delta.dev/blog/cloud-runners - the November 11, 2026 post: thread-level Cloud choice on Zed-hosted Linux sandboxes built on E2B, three sizes, .agents/setup before the first turn with a one-day cache, your own keys with redaction, GitHub authorization as yourself, up to six runners, included free on every Zed plan except Student while Delta-specific plans are developed, fetched 2026-11-13
-- https://delta.dev/blog/claude-agent-in-delta - the November 12, 2026 post: Claude Agent as Delta's first external agent through an ACP v2 adapter over the Claude Agent SDK (open sourced at agentclientprotocol/claude-agent-acp), subscription or Console sign-in, skills, commands, memory, and MCP passthrough, local-only for this release, with ACP v2 in Draft bound for Preview and Stable and a Codex adapter next, fetched 2026-11-13
+- https://delta.dev/blog/cloud-runners - the November 11, 2026 post: thread-level Cloud choice on Zed-hosted Linux sandboxes built on E2B, three sizes, .agents/setup before the first turn, your own keys, up to six runners, included free on every Zed plan except Student while Delta-specific plans are developed, fetched 2026-11-13
 - https://delta.dev/blog/future-of-version-control - the October 15, 2026 DeltaDB deep-dive: the diamond-types-based CRDT scheme, the fragment index, structural sharing, Git interop, and per-character authorship, with no release announced
 - https://news.ycombinator.com/item?id=49727245 - the beta thread (154 points, 102 comments as of 2026-10-04): the merge-gating, privacy-upload, and why-not-a-PR criticisms, plus positive beta-user reports

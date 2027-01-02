@@ -1,9 +1,9 @@
 ---
 title: Alook
 created: 2026-12-01
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, multi-agent, collaboration, orchestration]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, multi-agent, collaboration, orchestration]
 readability: 3
 audience_notes: >
   Assumes you already run a local coding CLI such as Claude Code or Codex and know what a Slack-style workspace is.
@@ -20,41 +20,15 @@ It is built by the Alook Team, which also runs the hosted service at alook.ai.
 
 ## Status
 
-Active and releasing daily: created 2026-04-03, 1,548 stars and 221 forks as of 2026-12-01, 280 tags, and a release train at v0.1.78 (2026-12-01) after v0.1.73 to v0.1.77 landed between 2026-11-27 and 2026-11-29 (GitHub API).
-As of 2026-12-14 the line stands at v0.1.95 (2026-12-14), per the GitHub releases feed.
-  As of 2026-12-15 the line stands at v0.1.96 (2026-12-15), per the GitHub releases feed.
-As of 2026-12-16 the line stands at v0.1.98 (2026-12-16), per the GitHub releases feed.
-As of 2026-12-17 the line stands at v0.1.101 (2026-12-17) past v0.1.99 and v0.1.100 (both 2026-12-16), per the GitHub releases feed.
-As of 2026-12-13 the line stands at v0.1.94 (2026-12-13, web bug fixes: the mobile long-press context menu and popup items activating on first tap), per the GitHub releases feed.
-The npm package `@alook/app` carries 200 versions and drew 4,463 downloads in the trailing month as of 2026-12-01 (npm registry and downloads API).
-Eight contributors, with the top two accounting for nearly all commits (about 1,481 and 1,012 of roughly 2,650) and dependabot third (GitHub API).
-No Hacker News story mentions alook.ai (Algolia search, as of 2026-12-01); the independent record is one third-party hands-on review (Open-Launch, 2026-11-11), and the rest is the vendor's own blog, a vendor dev.to account, directories, and social posts.
-
-As of 2026-12-10 Alook's release line stands at v0.1.90 (2026-12-10), per the GitHub releases feed.
-As of 2026-12-12 the line stands at v0.1.92 (2026-12-11, bug fixes: a stale page-host cron trigger cleared and R2 attachment downloads hardened), per the GitHub releases feed.
-As of 2026-12-19 the line stands at v0.1.104 (2026-12-18) past v0.1.102 and v0.1.103 (both 2026-12-18), per the GitHub releases feed.
-As of 2026-12-20 the line stands at v0.1.107 (2026-12-19), having run past the v0.1.104 last recorded here, with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
-As of 2026-12-22 the latest release is v0.1.110 (2026-12-21), per the GitHub releases feed.
-As of 2026-12-23 the line stands at v0.1.113 (2026-12-22) past v0.1.110 through v0.1.112, per the GitHub releases feed.
-
-As of 2026-12-29 the line stands at v26.12.2804 (2026-12-28) past v26.12.2802 (2026-12-28), the versioning having renumbered from the 0.1.x semver line, which ran past the v0.1.113 recorded here through v0.1.127 (2026-12-27) with a daemon-v0.1.x line riding it, per the GitHub releases feed.
-As of 2026-12-31 the train head reads v26.12.3002 (2026-12-30) past v26.12.2903 (2026-12-29), with the repository pushed 2026-12-31 (repo-level) (GitHub releases feed).
+**Active.**
+Pushed 2026-12-31 (GitHub API, as of 2026-12-31).
+Latest release v26.12.3002, published 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=alookai/alook&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=alookai/alook&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=alookai/alook&type=date&legend=top-left" />
 </picture>
-
-As of 2026-12-03 the daily train has run on to v0.1.81 (2026-12-02, bug fixes for iOS Safari's safe-shell chrome color and the seq parameter's parsing) after v0.1.79 and v0.1.80 (both 2026-12-01, iOS associated domains preserved and approval profiles added to the message resource graph), per the GitHub API.
-As of 2026-12-05 the daily train has run on to v0.1.82 and v0.1.83 (both 2026-12-04, web fixes for selection quotes, markdown blockquotes, and the mobile safe shell, with v0.1.83 adding a unified floating status card for following bots), per the GitHub API.
-As of 2026-12-07 the latest release is v0.1.84 (2026-12-06, bug fixes: the daemon discovers the headless browser DevTools port from DevToolsActivePort and keeps a followed channel's typing active while a bot runs).
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.1.119 (2026-12-25) the train head past v0.1.118 (2026-12-24), the train having run past the v0.1.84 last recorded here (GitHub API).
-As of 2026-12-26 the train head reads v0.1.123 (2026-12-25) past v0.1.121, both cuts published the same day (GitHub API).
-As of 2026-12-27 the train head reads v0.1.126 (2026-12-27) past v0.1.125 and v0.1.124 (both 2026-12-26), with daemon-v0.1.126 riding the daemon line the same day (GitHub releases feed).
-As of 2026-12-28 the train head reads v0.1.127 (2026-12-27) past v0.1.126 (GitHub releases feed).
-As of 2026-12-30 the train head reads v26.12.2903 (2026-12-29), the numbering having renumbered from the v0.1.x line last recorded here at v0.1.127 (2026-12-27), with v26.12.2901 through v26.12.2903 all cut on 2026-12-29 and daemon-v26.12.2903 riding the daemon line the same day (GitHub releases feed).
 
 ## Strengths
 
@@ -118,6 +92,7 @@ Not for anyone who needs isolation, cloud execution, or review tooling, and not 
 - 2026-12-28 - Volatile refresh: recorded v0.1.127 (2026-12-27) as the train head (GitHub releases feed).
 - 2026-12-29 - Volatile refresh: recorded the renumber to calendar versioning: the line moved from v0.1.127 (2026-12-27) to v26.12.2804 (2026-12-28) with the daemon train riding both readings.
 - 2026-12-31 - Recorded the train head moving to v26.12.3002 (2026-12-30) (GitHub releases feed).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -128,12 +103,9 @@ Not for anyone who needs isolation, cloud execution, or review tooling, and not 
 
 ## References
 
-- https://api.github.com/repos/alookai/alook - repository, license, counts, and dates (as of 2026-12-01)
+- https://api.github.com/repos/alookai/alook - repository, license, and dates (as of 2026-12-01)
 - https://raw.githubusercontent.com/alookai/alook/HEAD/README.md - the room model, the supported runtimes, and the monorepo layout
-- https://api.github.com/repos/alookai/alook/releases?per_page=6 - the release cadence
-- https://api.github.com/repos/alookai/alook/contributors?per_page=100 - the eight-contributor record
-- https://registry.npmjs.org/@alook/app - the version train
-- https://api.npmjs.org/downloads/point/last-month/@alook/app - the 4,463-download trailing month
+- https://api.github.com/repos/alookai/alook/releases?per_page=6 - the release feed grounding the latest-release claim (v26.12.3002, 2026-12-30)
 - https://alook.ai/pricing - the Free, Studio ($20 a month), and House ($40 a month) plans and the bot and machine allowance rules (rendered 2026-12-03)
 - https://alook.ai/blog/alook-vs-grok-bot - the vendor's own framing against Grok Bot
 - https://alook.ai/blog/introducing-alook - the launch post

@@ -1,7 +1,7 @@
 ---
 title: Trae
 created: 2026-08-24
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, surfaces, ai-editors, bytedance, llm=glm-5.4]
 readability: 3
@@ -23,9 +23,8 @@ Enterprise sales run through BytePlus, ByteDance's enterprise arm.
 ## Status
 
 **Active.**
-Launched January 2025, shipping continuously since, with a free tier plus a three-run paid ladder after the September 2026 repricing and enterprise availability via BytePlus, as of 2026-10-11 (re-verified, unchanged).
-The open-source sidecar went quiet: trae-agent's last commit landed February 5, 2026, with no tagged release ever published, as of 2026-10-19 (12,143 stars).
-The July 2025 telemetry analysis thread kept it in the discussion, not always favorably.
+Launched January 2025 and shipping continuously since, with the product and pricing page live at the 2026-12-29 rotation re-verification.
+The trae-agent sidecar is dormant, its last commit February 5, 2026, with no tagged release ever published.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=bytedance/trae-agent&type=date&theme=dark&legend=top-left" />
@@ -49,7 +48,7 @@ The July 2025 telemetry analysis thread kept it in the discussion, not always fa
 
 ## Pricing
 
-Free: limited usage with limited autocomplete, Auto mode only; the 5,000-autocompletions-a-month and 2-concurrent-cloud-tasks figures, absent from the 2026-12-07 and 2026-12-11 fetches, are back in the page's Compare Plans table on the 2026-12-16 re-fetch.
+Free: limited usage with limited autocomplete, Auto mode only, with the 5,000-autocompletions-a-month and 2-concurrent-cloud-tasks figures back in the page's Compare Plans table (verified 2026-12-29).
 Pro $20/month ($20 usage, unlimited autocomplete, 10 tasks), Pro+ $60/month ($60 usage, 15 tasks), Ultra $200/month ($200 usage, 20 tasks, model early access), as of 2026-10-11 (re-verified, unchanged).
 A September 2026 repricing roughly doubled every paid tier and dropped the $3 Lite tier; as of 2026-09-16 the ladder was Lite $3 ($5 usage), Pro $10 ($20 usage, 10 tasks), Pro+ $30, Ultra $100.
 Annual billing prices the same three paid tiers at $16.67, $50, and $166.67 a month (about $200, $600, and $2,000 a year), read 2026-12-17.
@@ -91,6 +90,7 @@ Not for proprietary or regulated codebases, full stop.
 - 2026-12-17 - Rotation re-verification, all cited URLs re-fetched live: the pricing page re-fetched with the Compare Plans table present and the free tier's 5,000-completion figure back in the page data (rendered without the comma this fetch) beside the unchanged $20/$60/$200 ladder, and annual billing exposed at $16.67, $50, and $166.67 a month for Pro, Pro+, and Ultra, the trae-agent repository still stalled at its February 5, 2026 push with no tagged release ever published, and both HN threads live (954 points and 85 points).
 - 2026-12-22 - Rotation re-verification, cited URLs re-fetched live: the pricing page re-read with the monthly ladder unchanged (Free Auto-mode-only with limited usage and limited autocomplete, Pro $20 with 10 concurrent cloud tasks, Pro+ $60 with 15, Ultra $200 with 20 and model early access), and the dormant trae-agent record standing with no commit since February 5, 2026.
 - 2026-12-29 - Rotation re-verification, cited URLs re-fetched live: the pricing page re-read with the monthly ladder unchanged (Free Auto mode only with limited usage and limited autocomplete, Pro $20 with $20 usage and 10 concurrent cloud tasks, Pro+ $60 with 15, Ultra $200 with 20 and model early access) and the Compare Plans table present with the 5,000-completions and 2-cloud-task free-tier figures back in it, and the dormant trae-agent record standing with no commit since February 5, 2026 and no tagged release ever published.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star figure and the re-verification trails, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -100,8 +100,8 @@ Not for proprietary or regulated codebases, full stop.
 
 ## References
 
-- https://www.trae.ai/ - product and download entry point, re-fetched 2026-11-15, re-fetched again 2026-11-21 (the page now also surfaces TRAE Web)
-- https://www.trae.ai/pricing - tiers, usage dollars, cloud task concurrency, as of 2026-10-11, re-verified 2026-11-15 unchanged, re-verified again 2026-11-21 unchanged, re-verified once more 2026-12-11 unchanged, re-fetched 2026-12-16 with the Compare Plans table back (Autocompletion 5,000/month on Free, 2 concurrent cloud tasks, the $20/$60/$200 usage ladder unchanged)
-- https://github.com/bytedance/trae-agent - the MIT-licensed agent framework, last commit February 5, 2026, 12,143 stars as of 2026-10-16, re-fetched 2026-11-15 (still stalled, no tagged release), re-fetched again 2026-11-21 unchanged, re-fetched once more 2026-12-11 (still stalled)
-- https://news.ycombinator.com/item?id=44703164 - the independent performance and telemetry analysis, re-fetched 2026-11-21 (954 points), re-fetched again 2026-12-11 (954 points)
-- https://news.ycombinator.com/item?id=42811502 - the January 2025 launch thread, re-fetched 2026-11-21 (85 points), re-fetched again 2026-12-11 (85 points)
+- https://www.trae.ai/ - product and download entry point, the page also surfacing TRAE Web, re-fetched 2026-11-21
+- https://www.trae.ai/pricing - tiers, usage dollars, cloud task concurrency, as of 2026-10-11, re-verified 2026-12-29 unchanged with the Compare Plans table back (Autocompletion 5,000/month on Free, 2 concurrent cloud tasks, the $20/$60/$200 usage ladder unchanged)
+- https://github.com/bytedance/trae-agent - the MIT-licensed agent framework, last commit February 5, 2026, no tagged release ever published, still stalled at the 2026-12-11 re-fetch
+- https://news.ycombinator.com/item?id=44703164 - the independent performance and telemetry analysis (954 points, re-fetched 2026-12-11)
+- https://news.ycombinator.com/item?id=42811502 - the January 2025 launch thread (85 points, re-fetched 2026-12-11)

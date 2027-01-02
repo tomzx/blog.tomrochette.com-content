@@ -1,9 +1,9 @@
 ---
 title: arifOS
 created: 2026-10-16
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, governance-kernel, mcp, open-source, llm=glm-5.4]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, governance-kernel, mcp, open-source, llm=glm-5.4, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers who want a deterministic judge between an agent's proposal and its execution, and who will read a self-audit before trusting a governance kernel.
@@ -25,18 +25,16 @@ The maintainer positions it as the layer between "agent wants to act" and "actio
 
 ## Status
 
-Active and early: 54 stars and 9 forks as of 2026-10-18, with 33 open issues and pull requests (9 issues and 24 pull requests by the search API) as of 2027-01-01 (24 with 9 issues and 15 pull requests on 2026-12-29, 26 with 8 issues and 18 pull requests on 2026-12-27), the default branch's newest commits the 2026-12-31 merges (the README/state re-stamp close-out approved through F13, #1193, beside the OSV-confirmed cross-spawn, fast-uri, and hono dependency overrides, #1190, the .ua analyzer cache drop, #1192, and the provisional-unwitnessed resources fix, #1187) behind the 2026-12-29 boundary merges (#1174 and #1173, the EX-ARIFOS-002-001 exception expiry extended to 2027-01-21) behind the 2026-12-15 webencodings dependency bump (#1101) behind the VAULT999 reader probing the real vault homes and failing closed (#1148) and the CI hygiene gates (a tracked-but-ignored gate with an expiry ledger and class-B ratchet, #1149, per-repository class_a_extra declarations, #1150, and 24 published non-source files untracked, #1147), with the 2026-12-17 through 2026-12-31 repository pushes landing off main, after the 2026-12-14 push landing federation zen (VISION_ORGAN declared a federated capability package with placement declaration, an evidence bridge, and a red-capable gate, #1142) beside the constitutional reality closure on vault999, phoenix, and hibernation (#1141) and the FI-009 verify fixes (/999/verify over the full population, a memory warrant, and HIB verdict carry), after the 2026-12-13 push closing the F6 authority-binding floor's issuance side (durable storage, consent enforcement, and a verify endpoint, #1086), beside the CI core-tests baseline ratchet (#1085) and the F1-F13 reality-integrity fixes (#1084), after the 2026-12-12 push landing the README's 9-tool wire count (the canonical 8 verbs plus the declared coordination tool, re-checked 2026-12-13 in the README's own line) beside the #1071 audit-zen merge and a uv 0.7.22 lock regeneration, after the 2026-12-11 tools_sot.yaml regeneration landing arif_init challenge mode and the 2026-12-09 single public tool list, 8 canonical tools plus the arif_report ancillary, behind a CI parity gate, created 2025-11-17, with the public kernel endpoint answering healthy when I checked on 2026-10-16.
+**Active.**
+The default branch's newest commits are the 2026-12-31 merges, the latest #1193.
+9 open issues and 24 open pull requests as of 2027-01-01 by the search API.
+Latest release 1!2026.12.8 on PyPI, dated 2026-12-08 by its calendar version.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ariffazil/arifOS&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ariffazil/arifOS&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ariffazil/arifOS&type=date&legend=top-left" />
 </picture>
-
-**The most striking artifact is the README's own verified-state block, machine-stamped by the project's probe scripts and reading like an adversarial audit the project ran on itself: the current self-measurement (re-fetched 2026-12-20 with the block still stamped @2026-12-13T01:33:26Z at release arifos-44b4dc3 with the same conclusions as the 2026-11-22T23:43Z reading of 2026-12-07, clearing the @2026-11-21T06:06:38Z stamp the 2026-12-10 read held) reads the kernel degraded with 12 of 13 floors measured pass and no floor named failing, vault999 stale, and the deployed build's drift flag reading aligned (source, build, and deployment on one commit), against the pinned independent audit of 2026-10-11 still reading 2 pass, 4 fail (F2, F11, F12, F13), and 7 unmeasured, and the block itself warns that these are two different witness objects, with verified actor identity, receipt fidelity on the invocation-telemetry surface, and independent reconstruction all still failing in the audit line.**
-That same block admits an earlier 13-of-13 floors reading was a false pass caused by a threshold defect, and states plainly that there are no customers, no pilots, no independent benchmark, no external security audit, and zero revenue.
-**The 2026-11-29 README section that measured the one link the floors do not cover and found it near zero (6,735 governed events, only 20 carrying a consequence measurement, 183,763 receipts carrying 52,576 consequence payloads, none a governance event, the README's own governance-theatre verdict) was reworked off the README by the 2026-12-09 commit, its figures last read in full 2026-12-07; the successor is a 2026-12-08 Consequence inheritance section where arif_judge records counterfactual pairs with a derived decision_effect taxonomy on a hash-chained ledger, and it concedes the loop stays BUILT_UNPROVEN until one sealed pair carries two resolvable receipts and an independent outcome witness; a restructure landed by the 2026-12-11 re-fetch (the branch policy names a 2026-12-10 housekeeping run and a pre-zen-20261210 tag) and the Consequence inheritance section is gone from the README, its figures keeping their 2026-12-07 full read, with the README's standing What is not yet proven section re-read 2026-12-14 carrying the same concessions compacted under an Unmeasured is not pass line with their sources pointed at CURRENT_VERIFIED_STATE.md and CLAIM_REGISTRY.yaml (no external verifier bound, unsigned actor binding, receipt fidelity HOLD persisted as ok:true, one event omitted from organ counters), beside an Honest state badge row in the README header.**
-A Hacker News search returns no threads about arifOS, so an eleven-month-old kernel has zero community footprint, and the awesome-ai-governance directory listing (added 2026-10-16) is the only third-party surface I found.
 
 ## Strengths
 
@@ -96,6 +94,7 @@ Not for anyone who needs verified actor identity, measured floors, or a communit
 - 2026-12-27 - Volatile refresh: the counters refreshed by type (8 open issues, 18 open pull requests as of 2026-12-27) with the default branch holding at the 2026-12-15 dependency bump, the repository pushed off it, and the generated self-measurement block re-read still stamped @2026-12-13T01:33:26Z with its conclusions unchanged.
 - 2026-12-29 - Volatile refresh: the default branch moved to the 2026-12-29 boundary merges (#1174 and #1173, the EX-ARIFOS-002-001 exception expiry extended to 2027-01-21); the counters refreshed by type (9 open issues, 15 open pull requests as of 2026-12-29).
 - 2027-01-01 - Volatile refresh: the default branch moved to the 2026-12-31 merges (the F13-approved README/state re-stamp close-out, #1193, beside the OSV-confirmed cross-spawn, fast-uri, and hono dependency overrides, #1190); the counters refreshed by type (9 open issues, 24 open pull requests as of 2027-01-01).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -108,7 +107,7 @@ Not for anyone who needs verified actor identity, measured floors, or a communit
 
 - https://github.com/ariffazil/arifOS - README: floors, verdicts, federation roles, verified-state block, A2A card, CI gates
 - https://github.com/ariffazil/A-FORGE - the sibling executor: per-action-class budgets, HMAC-signed requests, receipt per run, never self-authorizes
-- https://pypi.org/pypi/arifos/json - the calendar-versioned PyPI package, 1!2026.10.17
+- https://pypi.org/pypi/arifos/json - the calendar-versioned PyPI package, most recently 1!2026.12.8
 - https://arifos.arif-fazil.com/ - the kernel's documentation and deployment surface
 - https://arifos.arif-fazil.com/health - the live endpoint answering healthy as of 2026-10-16
 - https://github.com/agentrust-io/awesome-ai-governance - the directory listing that surfaced both repositories (PR #148, 2026-10-16)

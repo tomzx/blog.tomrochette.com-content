@@ -1,9 +1,9 @@
 ---
 title: "Mirror"
 created: 2026-10-21
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.4, cli, coding-agent, reflection, open-weights, byok]
+tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.4, llm=glm-5.3-flash, cli, coding-agent, reflection, open-weights, byok]
 readability: 3
 audience_notes: >
   Engineers shortlisting a terminal coding agent, especially ones who want a vendor harness whose default model they can also download and serve themselves.
@@ -24,16 +24,15 @@ The code is Apache-2.0 at `reflection-oss/mirror`, and much of the product surfa
 
 ## Status
 
-Early beta and moving: `reflection-oss/mirror` was created on 2026-10-12, stood at 196 stars and 13 forks as of 2026-10-21, and was last pushed on 2026-12-03 (GitHub API, as of 2026-12-20).
-The version line is still 0.1.x: one tagged release on GitHub (`mirror-agent-v0.1.8`, 2026-10-19) and the PyPI package `reflection-mirror` at 0.1.4 since 2026-12-03 (0.1.3 on 2026-11-24, 0.1.2 on 2026-11-17, 0.1.1 shipped 2026-10-22, 0.1.0 on 2026-10-16), with Reflection's own docs stating that commands and behavior may change between releases and that the extension API is in early beta.
+**Active.**
+Created 2026-10-12 and last pushed 2026-12-03 (GitHub API, as of 2026-12-20).
+Latest release: the GitHub tag mirror-agent-v0.1.8 (published 2026-10-19), with the PyPI package reflection-mirror at 0.1.4 since 2026-12-03.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=reflection-oss/mirror&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=reflection-oss/mirror&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=reflection-oss/mirror&type=date&legend=top-left" />
 </picture>
-
-**The community footprint so far belongs to the model, not the harness:** Reflection's Beam launch post drew 556 points on Hacker News on 2026-10-05, while searches for the harness itself return no thread, which I read as distribution through the model release rather than developers picking up a new terminal agent on its own merits.
 
 ## Strengths
 
@@ -55,7 +54,7 @@ The version line is still 0.1.x: one tagged release on GitHub (`mirror-agent-v0.
 ## Pricing
 
 The harness is free and open source under Apache-2.0.
-Usage is metered: the default path bills through Reflection's API, which publishes no price list on reflection.ai or in the developer docs as of 2026-10-21, while OpenRouter lists Beam 1.0 at $0.125/$0.40 per million tokens with cache reads at $0.015 as of 2026-12-30, down from the $0.30/$1.00 October 21 baseline that held through the 2026-12-13 read after the November 21 dip.
+Usage is metered: the default path bills through Reflection's API, which publishes no price list on reflection.ai or in the developer docs as of 2026-10-21, while OpenRouter lists Beam 1.0 at $0.125/$0.40 per million tokens with cache reads at $0.015 as of 2026-12-30.
 The OpenAI, Anthropic, ChatGPT plan, and generic OpenAI-compatible paths bill through those vendors at their own rates, and a local or self-hosted endpoint costs only your hardware.
 Web search and page reading need a separate web-provider API key (You.com by default, with Tavily and Firecrawl selectable through `/web-provider`), priced by that provider rather than by Reflection.
 
@@ -98,6 +97,7 @@ Not for teams that need a mature, independently benchmarked agent, native Window
 - 2026-12-20 - Rotation re-verification, re-fetching every cited reference (all live; the two star-history variants 403 in the batch and 200 on retry): the repository state re-read unchanged (last pushed 2026-12-03, mirror-agent-v0.1.8 still the only tag), the PyPI package still 0.1.4, and the OpenRouter Beam listing repriced to $0.125/$0.40 (cache reads $0.015) from the $0.30/$1.00 that held through the 2026-12-13 read, with the matching Price history row, against the GitHub API, PyPI, and the OpenRouter model list.
 - 2026-12-26 - Rotation re-verification, re-fetching every cited reference (all live): the repository state re-read unchanged (last pushed 2026-12-03, mirror-agent-v0.1.8 still the only tag), PyPI still 0.1.4, the OpenRouter Beam listing re-read unchanged at $0.125/$0.40 with $0.015 cache reads, and the quickstart's platform floor (macOS 14 on Apple Silicon, glibc 2.28 or later on Linux) and You.com web-provider default re-read at their documented places; the OpenRouter reference annotation swept from its stale 2026-12-03 stamp, against the GitHub API, PyPI, and the OpenRouter model list.
 - 2026-12-30 - Rotation re-verification, re-fetching every cited reference (all live): the repository state re-read unchanged (last pushed 2026-12-03, mirror-agent-v0.1.8 still the only tag), PyPI still 0.1.4, and the OpenRouter Beam listing re-read unchanged at $0.125/$0.40 with the $0.015 cache read carried under the models list's `input_cache_read` key, against the GitHub API, PyPI, and the OpenRouter model list.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -118,7 +118,6 @@ Not for teams that need a mature, independently benchmarked agent, native Window
 - https://developers.reflection.ai/mirror-cli-reference - every slash command, shortcut, launch option, `mirror exec`, and `mirror acp`
 - https://developers.reflection.ai/coding-agents-quickstart - install path, platform requirements, the Firecrawl web search key, and the Reflection provider settings
 - https://github.com/reflection-oss/mirror - repository, Apache-2.0 license, and the Rust agent plus Python CLI build layout
-- https://pypi.org/project/reflection-mirror/ - package version 0.1.4 (published 2026-12-03) after 0.1.3 on 2026-11-24, 0.1.2 on 2026-11-17, 0.1.1 on 2026-10-22, and 0.1.0 on 2026-10-16, Python 3.12 or later (re-read through the registry API 2026-12-09, the rendered page serving a JS challenge to the plain fetcher)
+- https://pypi.org/project/reflection-mirror/ - package version 0.1.4 (published 2026-12-03), Python 3.12 or later
 - https://reflection.ai/blog/beam-is-available - Beam's Apache 2.0 weights release and the Mirror CLI section of the announcement, published 2026-10-16
-- https://news.ycombinator.com/item?id=49969183 - the 556-point Beam launch thread, cited as the model-side footprint while the harness itself has no thread
-- https://openrouter.ai/api/v1/models - the live Beam 1.0 per-token price and cache-read rate, as of 2026-12-26 ($0.125/$0.40, cache reads $0.015, unchanged since the 2026-12-20 repricing)
+- https://openrouter.ai/api/v1/models - the live Beam 1.0 per-token price and cache-read rate ($0.125/$0.40, cache reads $0.015), as of 2026-12-30

@@ -1,7 +1,7 @@
 ---
 title: 1Code
 created: 2026-10-06
-updated: 2026-12-27
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, desktop, worktrees, dormant]
 readability: 3
@@ -20,17 +20,16 @@ The feature list also carried BYOK model selection, MCP servers and a plugin mar
 
 ## Status
 
-Dead by archive: the owner archived the repository on 2026-07-07 and it is now read-only, with 5,575 stars, 606 forks, and 45 open issues and pull requests, its last push and its last release (v0.0.84) both on 2026-03-06 (GitHub API and repository page, as of 2026-10-31).
+**Dead.**
+Last push 2026-03-06 (GitHub API and repository page, as of 2026-10-31).
+45 open issues and pull requests remain open (as of 2026-10-31).
+Last release v0.0.84, published 2026-03-06.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=21st-dev/1code&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=21st-dev/1code&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=21st-dev/1code&type=date&legend=top-left" />
 </picture>
-
-The launch Show HN drew 75 points and 49 comments on 2026-01-15, and the thread's sharpest exchange was about price: commenters called the $20/month hosted web tier expensive for "a web interface and a sandbox", and the founders answered that the paid tier was about signal, not monetization.
-**The product domain used to redirect to the GitHub repository, and as of 2026-11-13 it serves 503 errors instead, so the hosted surface this note's pricing discussed is gone from the public web entirely, and the archive banner ("archived by the owner on Jul 7, 2026. It is now read-only.") turned the dormancy I first recorded into a formal death notice.**
-I read the record as an archived open-source client rather than a pivot: no successor product is announced, and the team's other properties continued separately.
 
 ## Strengths
 
@@ -79,6 +78,7 @@ Not for adoption; if the idea appeals, evaluate Emdash or the maintained closed 
 - 2026-12-12 - Re-verified in rotation: every cited URL re-fetched live except 1code.dev, 503 again on the day (kept per the server-trouble ruling); the archive declaration stands (repo API re-read through gh api, 2026-12-12).
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched live except 1code.dev, 503 again on the day (the same server-trouble condition recorded 2026-12-12, kept on purpose); the archive declaration stands (repo API re-read through gh api, 2026-12-20).
 - 2026-12-27 - Re-verified in rotation: every cited URL re-fetched live except 1code.dev, 503 again this run (kept per the server-trouble ruling); the archived-and-dead record stands (repo API re-read through `gh api`).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -89,8 +89,8 @@ Not for adoption; if the idea appeals, evaluate Emdash or the maintained closed 
 
 ## References
 
-- https://github.com/21st-dev/1code - repository, feature list, license, stars, and the March 2026 last push (GitHub API, as of 2026-10-06)
+- https://github.com/21st-dev/1code - repository, feature list, license, and the March 2026 last push (GitHub API, as of 2026-10-06)
 - https://news.ycombinator.com/item?id=46637723 - the 75-point launch thread and the $20/month pricing critique
 - https://1code.dev - the product domain, which redirected to the GitHub repository when fetched 2026-10-06 and served 503 errors on the 2026-11-13 re-fetch
 - https://github.com/21st-dev/1code/releases - release history stopping at v0.0.84 (2026-03-06)
-- https://api.github.com/repos/21st-dev/1code - the API record of stars, forks, and the 2026-03-06 push date (as of 2026-10-06)
+- https://api.github.com/repos/21st-dev/1code - the API record of the 2026-03-06 push date (as of 2026-10-06)

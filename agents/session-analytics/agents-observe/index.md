@@ -1,9 +1,9 @@
 ---
 title: agents-observe
 created: 2026-09-16
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, claude-code]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, claude-code, llm=glm-5.4]
 readability: 3
 audience_notes: >
   Engineers running Claude Code or Codex agent teams who want to watch what their agents are doing while it happens, not after.
@@ -23,16 +23,16 @@ Made by simple10, an independent developer, under MIT.
 
 ## Status
 
-Young and active: 694 stars (the dated baseline), 89 forks, 11 open issues and pull requests on the repos endpoint with the issues-only search reading 6 beside five open pull requests, created 2026-03-26, pushed 2026-09-04, latest release v0.9.12 on 2026-07-22, as of 2026-12-25.
+**Dormant.**
+No push since 2026-09-04, as of 2026-12-31.
+6 open issues and 5 open pull requests as of 2026-12-31.
+Latest release v0.9.12, published 2026-07-22.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=simple10/agents-observe&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=simple10/agents-observe&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=simple10/agents-observe&type=date&legend=top-left" />
 </picture>
-
-Launched on Hacker News on 2026-04-01 with 77 points.
-**A single-maintainer project that found a real gap (live multi-agent visibility) and a real audience, but it is pre-1.0 with months between releases.**
 
 ## Strengths
 
@@ -83,6 +83,7 @@ Not for multi-harness archive analytics, code provenance, or anyone unwilling to
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live (56 across the rotation slice; the README's plugin install command, port 4981, v0.9.7 token and cost breakdowns, Codex manual path, and Docker, Node.js, and bash prerequisites re-read as stated, and the launch thread's 77 points standing); no release after v0.9.12 and no push after 2026-09-04; forks unchanged at 89, open issues unchanged at 6 through the issues-only search with the repos endpoint reading 11 beside five open pull requests.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (53 across the rotation slice; the README's plugin install command, port 4981, v0.9.7 token and cost breakdowns, Codex manual path, and Docker, Node.js, and bash prerequisites re-read as stated, and the launch thread's 77 points standing); no release after v0.9.12 and no push after 2026-09-04; forks unchanged at 89, open issues unchanged at 6 through the issues-only search with the repos endpoint reading 11 beside five open pull requests.
 - 2027-01-01 - The Cautions and Compared-to agentsview figures moved from 75 to the current 79 listed session sources (owed by the 2026-12-30 recount sweep).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -93,7 +94,7 @@ Not for multi-harness archive analytics, code provenance, or anyone unwilling to
 
 ## References
 
-- https://github.com/simple10/agents-observe - repository, description, MIT license, stars and forks as of 2026-09-27
+- https://github.com/simple10/agents-observe - repository, description, and MIT license
 - https://raw.githubusercontent.com/simple10/agents-observe/main/README.md - architecture, plugin install, prerequisites, skills, token and cost breakdowns
 - https://github.com/simple10/agents-observe/releases - v0.9.12 release date
 - https://news.ycombinator.com/item?id=47602986 - the launch thread, 77 points on 2026-04-01

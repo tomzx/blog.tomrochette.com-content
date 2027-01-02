@@ -1,9 +1,9 @@
 ---
 title: Tessl
 created: 2026-08-27
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, spec-driven-development, platform, venture-backed]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, spec-driven-development, platform, venture-backed, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers deciding whether spec-driven development is something you buy as a platform rather than adopt as files in a repo.
@@ -22,10 +22,9 @@ Its public-code surface is deliberately thin, and none of it is open source by l
 
 ## Status
 
-Funded and building, quiet on GitHub.
-The Series A announcement (November 2024) declared $125M for the platform; the founding announcement (October 2024) frames Podjarny's pivot from Snyk's security mission to AI-native development.
-**The strongest third-party signal is Birgitta Böckeler's October 2025 analysis on Martin Fowler's site, which names Tessl one of the three SDD pillars alongside Kiro and Spec Kit (the 128-point thread), notes it was then the least mature of the three, and credits it as the only one of the three explicitly aspiring to spec-anchored specs and exploring spec-as-source.**
-The CLI has not been pushed since 2026-03-05, which is consistent with a web-first roadmap and worth re-checking before adopting (re-confirmed unchanged, now at 70 stars, on 2026-10-17).
+**Active.**
+Building since the Skills on Tessl launch in January 2026; its public CLI repository has had no push since 2026-03-05.
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tesslio/cli&type=date&theme=dark&legend=top-left" />
@@ -88,6 +87,7 @@ The disagreeable claim I will defend: Tessl will either prove specs are buyable 
 - 2026-12-20 - Rotation re-verification of every cited source (all alive, the Fowler analysis answering 200 to the scripted checker this run): the pricing page re-read showing Free at $0 with 1,000 monthly credits and Team at $100 per month unchanged, the Series A and Skills posts alive, the Series A thread re-read at 24 points through the Firebase API, the LICENSE.md still all rights reserved under Tessl's Terms of Service, the tessl.io root still leading with the software-factory and agent-context control-plane framing, and the CLI still quiet with no push since 2026-03-05; no facts changed.
 - 2026-12-27 - Rotation re-verification of every cited source (all alive): the pricing page re-read still showing Free at $0 with 1,000 monthly credits and Team at $100 per month with the same credit model, and the CLI still quiet with no push since 2026-03-05; no facts changed.
 - 2026-12-30 - Rotation re-verification of every cited source (all alive): the pricing page re-read still showing Free at $0 per month with 1,000 monthly credits and Team at $100 per month with the same credit model, and the CLI still quiet with no push since 2026-03-05; no facts changed.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

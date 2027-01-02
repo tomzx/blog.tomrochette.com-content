@@ -1,7 +1,7 @@
 ---
 title: Gemini CLI
 created: 2026-08-22
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, google, developer-tools]
 readability: 3
@@ -22,21 +22,15 @@ It authenticated three ways: **Google OAuth (the famous free tier of 60 requests
 
 ## Status
 
-**Superseded for consumers, alive for enterprises.**
-On May 19, 2026, Google announced it was unifying terminal agent work into Google Antigravity, whose Antigravity CLI (written in Go, multi-agent, sharing a harness with the Antigravity 2.0 desktop app) carries over skills, hooks, subagents, and extensions.
-On June 18, 2026, Gemini CLI and the Gemini Code Assist IDE extensions stopped serving requests for Google AI Pro and Ultra subscribers and free individual users.
-Enterprise Code Assist Standard/Enterprise licenses and paid API keys keep working, and the repository is still active: about 107.4k stars as of 2026-10-20, about 6,687 commits as of 2026-12-23, nightly and preview release channels with v0.74.1 (December 17, 2026, a patch cut cherry-picked onto v0.74.0), after v0.74.0 (December 15, 2026, a changelog-rollup cut whose visible fixes add a time limit to web search and stop retries on abort and ship the bundled CLI on a clean multi-stage Node 22 runtime), after v0.73.0 (December 8, 2026, a changelog-rollup cut whose visible fixes quote the IDE CLI command path on Windows for cmd.exe, normalize hook command names with leading environment variable assignments, inspect shell wrapper variants for command substitution and policy checks, cover all extension content in install and update consent, and enforce origin consistency with the endpoint origin displayed in the MCP OAuth flow) the latest tagged release after v0.72.1 (December 7, 2026, a cherry-pick patch cut onto the v0.72.0 release branch) and v0.72.0 (December 2, 2026), a fix cut handling nested .gitignore negations under `dir/**` patterns and expanding Windows home-relative paths with tilde and backslash, after v0.71.1 (November 24, 2026), a patch cherry-picking the a2a-server bearer-token authentication and request-input validation fix onto the release branch, after v0.71.0 (also November 24, 2026), a changelog-rollup cut whose one visible fix parses PowerShell commands asynchronously so the UI spinner stops freezing, after v0.70.0 (November 19, 2026), a changelog-rollup cut whose visible fixes preserve Unicode prompts and strip ANSI fragments in session previews, keep the selected worktree across authentication restarts, preserve interrupted placeholders after empty model responses to tool turns, apply `${VAR:-default}` defaults when the variable is set but empty, scale undici body timeouts when a request exceeds the 300-second default, report accurate output token limits in the models list, restore workspace directories only after resumeChat succeeds, skip system MCP servers with insecure command permissions, disclose canonical link paths with consent defaulting to no, detect a local git clone from the CLI path instead of the working directory, and keep ASK_USER for shell commands with unresolved expansions, after v0.69.0 (November 19, 2026), a changelog-rollup cut whose visible fixes stop silent multi-minute loading hangs on network failures, cap multi-hour quota retries with ACP clients notified, add a /stats heatmap subcommand for daily token usage, standalone theme.json custom themes, and an overridable API headers timeout (model.requestTimeoutMs), after v0.68.0 (November 10, 2026).
-Google's own enterprise documentation now opens with a banner saying Gemini CLI is not optimized for the latest Gemini models and pointing to Antigravity CLI, so even the enterprise path is being steered to the successor (docs updated October 16, 2026).
-Third-party harnesses drive the Antigravity CLI as an agent backend, among them Codeg, whose v0.50.2 release notes let you install the Antigravity CLI from inside Codeg, with Nimbalyst, Athas, and bb recorded in the [Antigravity](../../surfaces/antigravity/index.md) note.
-The November 25 security-minded fixes on main, held with no newer stable release as of 2026-11-27 (MCP OAuth enforcing origin consistency and showing the endpoint origin #30454, shell wrapper variants inspected for command substitution and policy checks #30451, and all extension content covered by install and update consent #30441), shipped in v0.73.0, whose visible fixes quote exactly them.
+**Superseded.**
+Active: pushed 2026-12-28 (GitHub API), with enterprises on Code Assist licenses and paid API keys still served after the June 18, 2026 consumer cutoff.
+Latest release v0.74.1, published December 17, 2026.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=google-gemini/gemini-cli&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=google-gemini/gemini-cli&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=google-gemini/gemini-cli&type=date&legend=top-left" />
 </picture>
-
-The README still advertises the free tier, which is stale for individuals; treat the README as the enterprise path's documentation.
 
 ## Strengths
 
@@ -95,6 +89,7 @@ Not for individuals, whatever the 2025 blog posts (several of which I believed a
 - 2026-12-18 - Recorded the v0.74.1 stable (published December 17, a patch cut cherry-picked onto v0.74.0) beside the 0.75 preview line and the nightly train (v0.76.0-nightly.20261217 on December 17, v0.76.0-nightly.20261218 on December 18), against the GitHub releases API.
 - 2026-12-25 - Refreshed the push date to 2026-12-24 (GitHub API), with v0.74.1 (published December 17) still the newest release.
 - 2026-12-28 - Refreshed the push date to 2026-12-28 (GitHub API), with v0.74.1 (published December 17) still the newest release.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -105,10 +100,9 @@ Not for individuals, whatever the 2025 blog posts (several of which I believed a
 
 ## References
 
-- https://github.com/google-gemini/gemini-cli - repository, README free-tier claims, release channels, as of 2026-10-20
-- https://api.github.com/repos/google-gemini/gemini-cli/releases - the v0.71.0 and v0.71.1 tagged releases (both published November 24, 2026), v0.72.0 (published December 2, 2026), v0.72.1 (published December 7, 2026), and v0.73.0 (published December 8, 2026), and v0.74.0 (published December 15, 2026), and v0.74.1 (published December 17, 2026), fetched 2026-12-09, re-read 2026-12-23 through the authenticated API (v0.74.1 the newest stable, the v0.75.0-preview.0 and v0.75.0-preview.1 prereleases of December 15 and 17 and the nightly train through v0.76.0-nightly.20261218 above it prerelease-flagged)
-- https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/ - the May 19, 2026 transition and June 18, 2026 consumer cutoff (re-fetched 2026-10-20)
+- https://github.com/google-gemini/gemini-cli - repository, README, release channels
+- https://api.github.com/repos/google-gemini/gemini-cli/releases - the releases feed: v0.74.1 the newest stable (published December 17, 2026)
+- https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/ - the May 19, 2026 transition and June 18, 2026 consumer cutoff
 - https://blog.google/technology/developers/introducing-gemini-cli-open-source-ai-agent/ - the June 25, 2025 launch announcement
-- https://developers.google.com/gemini-code-assist/docs/gemini-cli - current enterprise documentation and quota model, carrying the "not optimized for the latest Gemini models" banner (re-fetched 2026-10-20)
+- https://developers.google.com/gemini-code-assist/docs/gemini-cli - current enterprise documentation and quota model
 - https://news.ycombinator.com/item?id=44376919 - launch-day discussion, enthusiasm and failures side by side
-- https://api.github.com/repos/spacering-net/codeg/releases/tags/v0.50.2 - Codeg's v0.50.2 release notes: the Antigravity CLI installable from inside Codeg (fetched 2026-12-05, re-read 2026-12-12 through the authenticated API)

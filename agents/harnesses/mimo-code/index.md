@@ -1,7 +1,7 @@
 ---
 title: MiMo Code
 created: 2026-09-27
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, open-source, xiaomi, long-horizon]
 readability: 3
@@ -23,18 +23,16 @@ Provider access follows the OpenCode approach: any of 75+ providers through the 
 
 ## Status
 
-**Active and pre-1.0.**
-The repository was created 2026-06-10 and lists about 13.7k stars and 1.4k forks under MIT as of 2026-10-15, with 1,512 commits as of 2026-12-13 and a push on 2026-12-27 (GitHub API, re-checked 2026-12-27).
+**Active.**
+Created 2026-06-10, pushed 2026-12-29 (GitHub API).
+The tracker carries roughly 800 open issues and 284 open pull requests, many auto-filed and low-signal.
+Latest release v0.1.18, published 2026-11-27.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=XiaomiMiMo/MiMo-Code&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=XiaomiMiMo/MiMo-Code&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=XiaomiMiMo/MiMo-Code&type=date&legend=top-left" />
 </picture>
-
-The newest release is v0.1.18 (published 2026-11-27), which discovers skills dynamically so additions and edits reach new and running sessions without a restart and `/` commands stop waiting for MCP servers to connect, splits media reading out of `read` into `read_image`, `read_audio`, and `read_video` tools labeled by media type in the TUI, and fixes repeated `--model` flags, plugin installation behind proxies or symlinked caches, dropped credentials when `auth.json` carries non-string metadata, and split reasoning blocks on stateless OpenAI Responses requests, after v0.1.17 (published 2026-11-13), which removes a batch of outdated model-specific policies: context and output limits and reasoning levels now come from models.dev and your config instead of model-name heuristics, temperature and top_p are no longer sent by default, `/variants` reasoning levels can be enabled by name in config with subagents inheriting the parent session's level, and GPT models no longer auto-switch to a Codex-style prompt and toolset (opt back in with `MIMOCODE_CODEX_MODE=true`), with built-in web search now opt-in via `MIMOCODE_ENABLE_EXA=1` (or a search MCP), simultaneous Xiaomi API key and Token Plan key sign-in, Chinese substring memory recall, and fixes for quota-exhausted retries and compaction-failure residue, after v0.1.16 (published 2026-10-26), which retires the legacy Compose stack (the `compose` agent, its built-in workflow, and the whole `compose:*` skill set) in favor of the `/compose-next` pipeline on the build agent, makes MCP tools lazy-load instead of dumping the catalog up front, turns the npm package into a thin launcher with the native installer as the recommended path, removes the experimental Orchestrator mode, and puts Claude session imports and the agent-CLI skills behind opt-in environment flags, keeping the project on its 0.1.x line.
-The launch drew a 557-point Hacker News thread with 315 comments on 2026-06-11, and the tracker carries roughly 800 open issues plus 284 open pull requests, many auto-filed and low-signal.
-Main after v0.1.18 carried no newer tagged release as of 2026-11-29: its one later commit is a test-isolation change (#2879), and of the November 21 to 27 titles the previous check read as unreleased, #2859, #2862, #2863, and #2870 shipped in v0.1.18 while the Copilot-like and Gemini signature replay (#2873) is not named in its notes. Those titles read: an opt-in brief view in the global session list (#2859), standard form elicitation with call association and elicitation records in MCP (#2862), always-direct tools counted in MCP server status and reminders (#2863), compaction summaries requested directly in the reply (#2870), and Copilot-like and Gemini signatures replayed on OpenAI-compatible chat (#2873).
 
 ## Strengths
 
@@ -110,6 +108,7 @@ My disagreeable claim: the co-evolution story is mostly packaging, since the mat
 - 2026-12-25 - Refreshed the push date to 2026-12-25 (GitHub API), with v0.1.18 (published 2026-11-27) still the newest release.
 - 2026-12-28 - Refreshed the push date to 2026-12-28 (GitHub API), with v0.1.18 (published 2026-11-27) still the newest release, against the GitHub API.
 - 2027-01-01 - Refreshed the push date to 2026-12-29 (GitHub API), with v0.1.18 (published 2026-11-27) still the newest release, against the GitHub API.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -123,16 +122,15 @@ My disagreeable claim: the co-evolution story is mostly packaging, since the mat
 
 - https://mimo.xiaomi.com/mimocode/start - official docs: surfaces, agents, skills, MCP, and the memory layer
 - https://github.com/XiaomiMiMo/MiMo-Code - repository, MIT license, OpenCode fork relationship, and feature README
-- https://api.github.com/repos/XiaomiMiMo/MiMo-Code - 13,629 stars, 1,428 forks, MIT, created 2026-06-10, pushed 2026-11-30, as of 2026-11-22; re-read through the authenticated API 2026-12-11 (pushed 2026-12-10); re-read 2026-12-15 (pushed 2026-12-15, v0.1.18 still the newest release); re-read through the authenticated API 2026-12-17 (pushed 2026-12-16, v0.1.18 still the newest release); re-read 2026-12-30 (pushed 2026-12-30, v0.1.18 still the newest release)
-- https://api.github.com/repos/XiaomiMiMo/MiMo-Code/releases/latest - returns v0.1.14 (published 2026-09-23), published a day after v0.1.15 (2026-09-22), as of 2026-10-04; the same call returned v0.1.15 on re-check 2026-10-24, v0.1.16 (published 2026-10-26) on re-check 2026-11-11, v0.1.17 (published 2026-11-13) on re-check 2026-11-14, and v0.1.17 again on re-check 2026-11-20, with the unauthenticated fetch answering the rate-limit 403 on 2026-12-11 and the authenticated re-read returning v0.1.18 still newest; re-read through the authenticated API 2026-12-17 (v0.1.18 still newest)
+- https://api.github.com/repos/XiaomiMiMo/MiMo-Code - MIT, created 2026-06-10 (GitHub API)
+- https://api.github.com/repos/XiaomiMiMo/MiMo-Code/releases/latest - returns v0.1.18 (published 2026-11-27) as the newest release (GitHub API)
 - https://mimo.xiaomi.com/blog/mimo-code-long-horizon - the design write-up: checkpoints, four-layer memory, `/goal`, Max Mode, and the vendor benchmarks
-- https://mimo.mi.com/docs/en-US/tokenplan/Token%20Plan/subscription - individual Token Plan tiers, Credits, discounts, and the V2.5 retirement (completed, IDs invalid), re-verified 2026-10-11 and 2026-11-20
+- https://mimo.mi.com/docs/en-US/tokenplan/Token%20Plan/subscription - individual Token Plan tiers, Credits, discounts, and the V2.5 retirement (completed, IDs invalid)
 - https://mimo.mi.com/docs/en-US/price/pay-as-you-go - international and domestic per-token prices
 - https://mimo.mi.com/docs/en-US/tokenplan/integration/mimo-code - MiMo Code configuration and Token Plan support
 - https://mimo.xiaomi.com/mimocode/skills - skill discovery, including the `.claude`, `.agents`, `.codex`, and `.opencode` compatibility roots
 - https://www.ssdnodes.com/learn/mimo-code-ai-coding-agent - independent coverage: the fork-credit issue, the vendor-benchmark caveat, and the pre-1.0 caution
-- https://thenewstack.io/coding-agent-endurance-gap/ - the endurance-gap framing and the self-reported-benchmark caveat; the site serves this article a 403 under plain fetches while the alternate fetcher reads it in full, so the citation stands with the working path recorded (re-checked 2026-11-20)
-- https://hn.algolia.com/api/v1/items/48490826 - the 2026-06-11 launch thread, 557 points and 315 comments
+- https://thenewstack.io/coding-agent-endurance-gap/ - the endurance-gap framing and the self-reported-benchmark caveat
 - https://github.com/XiaomiMiMo/MiMo-Code/issues/2142 - the open Token Plan credit-multiplier complaint behind the pricing caution
 - https://github.com/XiaomiMiMo/MiMo-Code/issues/1150 - the config-docs OpenCode-names issue, closed since the 2026-11-20 re-check (open when cited)
 - https://raw.githubusercontent.com/XiaomiMiMo/MiMo-Code/main/USE_RESTRICTIONS.md - the use-restrictions addendum paired with the MIT license

@@ -1,7 +1,7 @@
 ---
 title: Sakana AI Scientist
 created: 2026-10-11
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, sakana-ai, paper-generation, open-source]
 readability: 3
@@ -23,23 +23,16 @@ Versions 1 and 2 are open code on your own GPUs and API keys (OpenAI by default,
 
 ## Status
 
-Dormant no longer, still foundational as influence: v2 at 7,294 stars and v1 at 14,692 (both as of 2026-10-11) each landed their first commits since 2025-12-19 on December 9, 2026, the chktex shell-injection fix merged as v2 pull request #139 and backported to v1 as pull request #258.
-The lineage's write-up crossed the journal tier on March 26, 2026: Nature published the methodology paper covering the v1 vision and the v2 peer-review experiment, by the Sakana AI, UBC, and Oxford team.
-The family continued on October 11, 2026 with AI-Scientist-v3, The Agentic Scientist: Apache-2.0, the family's first standard license, it orchestrates coding agents through Docker-isolated phases from a task.md to a written paper, with 545 stars as of 2026-10-28, created 2026-10-11, last pushed 2026-12-28 (the December 27-28 fix wave landing after the December 24 wave, with v1 and v2 still at their December 9 chktex merges).
-v3's November 16-20 wave, 61 commits with no release yet, added two agent skills (`setup-task` scaffolds a task from a problem, benchmark, or repository, and `run-campaign` launches and monitors one, for Claude Code, Codex, and other skill-aware agents), native runs of harness-evaluated GPU tasks for hosts where Docker cannot reach the GPUs or the task needs Triton or torch.compile, a replay check that rejects non-deterministic evaluators before investigation and resumes failed drafts, writing-style rules shared across the paper prompts, and a review-model swap of the retired o4-mini for gpt-5.6-terra, as of 2026-11-24.
-v3's December 9 wave, 26 commits with no release yet, hardened the same loop: host-trusted sandbox deliverables (declarations, promotion through AGENTIC_RESULTS_V1, and contract `evaluators.deliverables` in final-eval validation and manifests), sandbox hardening (cumulative byte budgets, streaming copy, internal path guards, overlap checks, and failure cleanup), secret redaction expanded to HTTP auth headers, cookies, and OAuth tokens with refreshed credentials preserved across stages, external-review workspace-alias fixes, and redacted failure diagnostics, with pull requests #14, #18, #19, #20, and #21 merged, as of 2026-12-10.
-v3's December 24 wave, seven commits with no release yet, pins bibtexparser below version 2 for scholarly compatibility, seeds a validated runtime baseline in agent-run investigation mode with the no-winner outcomes covered by tests, hardens the agent-run incumbent and manifest validation, and adds a scholarly build-time Docker smoke check.
-v3's December 27-28 wave, sixteen commits with no release yet, treats partial selection schemas as a mismatch with the nullable expectations annotated, rewinds last_idea_id and skips empty interrupted archives, makes watermark managed blocks idempotent, and checks citation-notes keys, pull requests #26 to #32 merged.
+**Active.**
+The lineage woke on 2026-12-09 (v1 and v2's first commits since 2025-12-19) and v3 was last pushed 2026-12-28.
+Pull requests still merging: v3's #26 to #32 landed through 2026-12-28, with v1's #258 and v2's #139 the first merges there since 2025-12-19.
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SakanaAI/AI-Scientist-v3,SakanaAI/AI-Scientist-v2,SakanaAI/AI-Scientist&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=SakanaAI/AI-Scientist-v3,SakanaAI/AI-Scientist-v2,SakanaAI/AI-Scientist&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=SakanaAI/AI-Scientist-v3,SakanaAI/AI-Scientist-v2,SakanaAI/AI-Scientist&type=date&legend=top-left" />
 </picture>
-
-The lineage anchors the category: AutoResearchClaw measures its headline 54.7 percent improvement against AI Scientist v2, and the Agon paper counts AI Scientist v2's prompt surface (about 110 roles and 302.4 KiB) in its cross-system comparison.
-The March 12, 2025 first-publication experiment: three v2 manuscripts went through double-blind review at ICLR 2025's ICBINB workshop with the organizers' cooperation, one averaged 6.33 (scores of 6, 7, 6), above the workshop's acceptance threshold, and all three were withdrawn before publication per a protocol agreed in advance.
-**The v2 forum footprint stayed small: the first-publication story drew two to three points across several Hacker News posts, the October 16 and 18, 2026 v3 threads sit at 2 and 1 points with zero comments, and v1's 2024 launch still holds the family's only large thread at 203 points and 132 comments, as of 2026-10-28.**
 
 ## Strengths
 
@@ -85,6 +78,7 @@ Not for anyone choosing a maintained tool today: v1 and v2 are dormant under a c
 - 2026-12-17 - Rotation re-verification: every cited URL re-fetched and live; v3 still ends at the December 10 test fix, v1 and v2 at the December 9 chktex merges, and the v3 README's loop description re-read unchanged.
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live, with v1 and v2 still ending at the December 9 chktex merges; recorded v3's December 24 wave (seven commits, no release: the bibtexparser<2 pin for scholarly compatibility, the agent-run baseline seeding and no-winner tests, the incumbent and manifest validation hardening, and the scholarly build-time Docker smoke check), the push date moved to December 24.
 - 2026-12-30 - Volatile re-verification: recorded v3's December 27-28 wave (sixteen commits, no release: partial selection schemas treated as a mismatch, interrupted attempts rewound with empty archives skipped, watermark managed blocks made idempotent, and citation-notes keys checked, pull requests #26 to #32), the push date moved to December 28, with v1 and v2 still at the December 9 chktex merges.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -95,18 +89,13 @@ Not for anyone choosing a maintained tool today: v1 and v2 are dormant under a c
 
 ## References
 
-- https://github.com/SakanaAI/AI-Scientist-v2 - the v2 repository, stars, license status, and last push date (as of 2026-10-28)
+- https://github.com/SakanaAI/AI-Scientist-v2 - the v2 repository, license status, and push date (as of 2026-10-28)
 - https://raw.githubusercontent.com/SakanaAI/AI-Scientist-v2/main/README.md - the v1-versus-v2 comparison, tree-search description, and code-execution caution (fetched 200, 2026-10-28)
 - https://arxiv.org/abs/2504.08066 - the v2 paper: authors, the ICLR workshop experiment, and the tree-search method (fetched 200, 2026-10-28)
 - https://sakana.ai/ai-scientist-first-publication/ - the first-publication experiment: review scores, withdrawal protocol, human curation, and internal reviews (fetched 200, 2026-10-28)
-- https://api.github.com/repos/SakanaAI/AI-Scientist - the v1 repository's star count and push date for the status line (as of 2026-10-28)
-- https://hn.algolia.com/api/v1/search?query=AI%20Scientist%20Sakana&tags=story - the v1 203-point launch thread, v2's thin discussion footprint, and the two zero-comment v3 threads of October 16 and 18, 2026 (fetched 200, 2026-10-28)
+- https://api.github.com/repos/SakanaAI/AI-Scientist - the v1 repository's push date behind the Status lineage-wake line (as of 2026-10-28)
+- https://hn.algolia.com/api/v1/search?query=AI%20Scientist%20Sakana&tags=story - the footprint scan behind the launch-thread-attention caution (fetched 200, 2026-10-28)
 - https://sakana.ai/ai-scientist-nature/ - the March 26, 2026 Nature publication of the v1/v2 methodology paper (fetched 200, 2026-10-28)
-- https://api.github.com/repos/SakanaAI/AI-Scientist-v3 - the v3 repository: created 2026-10-11, last pushed 2026-11-20 at the 2026-11-24 re-fetch, Apache-2.0, 545 stars (fetched 200, 2026-10-28 and 2026-11-24)
-- https://github.com/SakanaAI/AI-Scientist-v3/pull/7 - the November 16, 2026 merge adding the setup-task and run-campaign agent skills (fetched 200, 2026-11-24)
-- https://github.com/SakanaAI/AI-Scientist-v3/pull/8 - the November 16, 2026 merge adding native runs of harness-evaluated GPU tasks (fetched 200, 2026-11-24)
-- https://github.com/SakanaAI/AI-Scientist-v3/pull/9 - the November 17, 2026 merge adding the evaluator replay check and the failed-draft resume (fetched 200, 2026-11-24)
-- https://github.com/SakanaAI/AI-Scientist-v3/pull/10 - the November 20, 2026 merge adding the shared writing-style rules to the paper prompts (fetched 200, 2026-11-24)
-- https://github.com/SakanaAI/AI-Scientist-v3/commit/795c490831c7722b5e14fe21287a983f6ee71c22 - the November 20, 2026 review-model swap from the retired o4-mini to gpt-5.6-terra, landed as commit 795c4908 (the pull request #11 it names answers 404 as of 2026-12-01, so the reference points at the commit; fetched 200, 2026-12-01)
+- https://api.github.com/repos/SakanaAI/AI-Scientist-v3 - the v3 repository: created 2026-10-11, Apache-2.0 (fetched 200, 2026-10-28 and 2026-11-24)
 - https://raw.githubusercontent.com/SakanaAI/AI-Scientist-v3/main/README.md - the v3 loop: task.md in, agent phases, rubric evaluation, sealed final evaluation, Docker default, and the full-permission security note, plus the agent-skills install section added since (fetched 200, 2026-10-28 and 2026-11-24)
 - https://arxiv.org/abs/2610.18933 - the v3 paper, The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery (fetched 200, 2026-10-28)

@@ -1,7 +1,7 @@
 ---
 title: Autohand Code CLI
 created: 2026-10-27
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, typescript, bun, byok, local-models]
 readability: 3
@@ -26,18 +26,15 @@ Auto mode works a task on its own branch in a separate worktree, commits checkpo
 
 ## Status
 
-**Active, prerelease, and almost without an independent footprint.**
-The repository was created December 12, 2025 and shows 211 stars and 37 forks as of 2026-10-27 (GitHub API), with 3,250 commits as of 2026-10-27 and a push on 2026-12-29 (GitHub API, as of 2026-12-30); GitHub releases reached v0.9.12 (published November 20, 2026), which settled the full-screen terminal (transcript rows holding their place mid-turn instead of jumping, drag-select with highlighted copy, click-to-expand tool results, chat history inset two columns from the window edge with the composer and status line staying full width, and resumes replaying each turn once instead of reprinting tool narration), renamed turn outcomes (an Esc-stopped turn reads interrupted rather than failed in the footer, tool rows, stop hooks via `HOOK_TURN_OUTCOME=interrupted`, and RPC and ACP as cancelled, and a delivered answer with an unresolved Moa checkpoint review reads needs review instead of failed), rebuilt `/agents` as a session command center grouping sessions by project with filter tabs and a details pane, added experimental background lanes (ask for a new lane, listed under the composer, behind `autohand experiments enable cli_lanes`), a `/memories` settings screen with a `agent.useMemories` switch over stored memories, mouse-selectable `/usage` charts naming the skills used, full-screen output for `/permissions`, `/memory`, and `/discovery`, closest-tool hints when a script calls a tool that does not exist, and a status line following `/model` changes, after v0.9.11 (published November 12, 2026), which made delegated agents' request limits configurable through `agent.subagentMaxIterations` (30 requests by default, an exhausted agent returning its partial findings with an explicit completion status), let ACP clients answer follow-up questions through form elicitation, kept per-agent model, reasoning, and research-only scope through Code Mode while forwarding image evidence to the model, continued a required completion review with disclosed session evidence when a large workspace diff exceeds its capture budget, and added Keenable as a `/search` provider, after v0.9.10 (published November 4, 2026), which paints the composer before background MCP connections and repository snapshots finish so startup reads instant, reconnects MCP servers in the background when a saved session resumes, adds Ctrl+S steering of queued input for terminals that cannot distinguish Ctrl+Enter, a browsable `/` slash-command menu, opt-in adaptive skills that load complete pinned instructions when a task needs them with visible loading receipts, translation of supported Claude Code permission rules on import with a dry-run preview, and unattended turns exiting with status 77 at the first missing tool approval, after the first stable v0.9.9 tag (published October 27, 2026, adding Ctrl+Enter steering of queued messages into the running conversation, identity-retaining streamed tool-call continuations, and replies that stay visible while reviews, todos, steering, and peer updates continue), and the npm package `autohand-cli` sits at latest 0.9.16 (published December 22, 2026).
-v0.9.13 (published December 2, 2026) settled the three v0.9.13-alpha prereleases (November 23 and 26) into a stable release whose notes and merge titles read: local peer messaging turned on by default, `/sessions` and `/session` output in full-screen mode, a paired phone shown under the header with `/devices` to view or unpair it, stateful workflows modeled as explicit state machines with guarded transitions, and the model taught to reach other sessions. The stable cut also adds a mouse wheel that scrolls the full-screen conversation, results that open where they are, a turn that shows it has started, paired phones, and more languages, and v0.9.14 (published December 5, 2026) honors Desktop sign-in for hosted chat and sends a paired phone this computer's projects, with v0.9.15 (published December 15, 2026) binding trace uploads to the selected account and preserving the calling surface, and v0.9.16 (published December 22, 2026) adding multi-agent coordination from one terminal with each agent's changes reviewed in its own workspace, a conversation selection turned into a new task, and idle reflection (Dream) on by default after ten minutes of inactivity, sending project context including recent diffs to the configured model and saving suggestions in project memory with possible model-credit use (disable with `autohand --no-dream` or `/dream off`).
+**Active.**
+Pushed 2026-12-29 (GitHub API, as of 2026-12-30).
+Latest release v0.9.16, published December 22, 2026, also npm latest.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=autohandai/code-cli&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=autohandai/code-cli&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=autohandai/code-cli&type=date&legend=top-left" />
 </picture>
-
-The v0.9.9 changelog shipped persistent goals (`/goal`, `/goals`, `--goal`) default-on and redefined `-c` to mean `--continue` as a breaking change, with `--auto-commit` taking over the old behavior.
-Every Hacker News trace is the vendor's own: an "Intent Weaving" post at 22 points in October 2025, a Fantail small-model Show HN and the repo itself at 1 to 2 points, and no third-party coverage found as of 2026-10-27, which I read as the missing-signal signal for a ten-month-old tool.
 
 ## Strengths
 
@@ -59,7 +56,7 @@ Every Hacker News trace is the vendor's own: an "Intent Weaving" post at 22 poin
 ## Pricing
 
 The CLI is free and open source, and BYOK or local usage never consumes credits on any plan.
-Hosted plans as of 2026-10-27 (re-verified unchanged on 2026-11-06 except the Free monthly cap, which dropped from the baseline's 100 to 50): Free $0 (Fantail only, 15 credits per rolling 5-hour window, now 50 per month), Lite $6/month, Pro $20/month, Pro+ $59/month, Max $200/month, Team $59/seat/month, and Enterprise $119/seat/month; every hosted model costs one credit per successful response regardless of tier, paid annual runs 10 percent off, and cloud sandboxes start at Pro (4 concurrent) and cap at Max (10).
+Hosted plans as of 2026-10-27, with the Free monthly cap at 50 since 2026-11-06 (down from the baseline's 100): Free $0 (Fantail only, 15 credits per rolling 5-hour window), Lite $6/month, Pro $20/month, Pro+ $59/month, Max $200/month, Team $59/seat/month, and Enterprise $119/seat/month; every hosted model costs one credit per successful response regardless of tier, paid annual runs 10 percent off, and cloud sandboxes start at Pro (4 concurrent) and cap at Max (10).
 
 ## Price history
 
@@ -99,6 +96,7 @@ Not for organizations needing an unmodified Apache-2.0 story, and not for anyone
 - 2026-12-22 - Recorded the v0.9.16 release (published December 22): multi-agent coordination from one terminal with each agent's changes reviewed in its own workspace, a conversation selection turned into a new task, and idle reflection (Dream) on by default after ten minutes of inactivity, sending project context including recent diffs to the configured model and saving suggestions in project memory with possible model-credit use (`autohand --no-dream` or `/dream off` to disable); the npm latest dist-tag re-read this run at 0.9.16 with the default branch pushed 2026-12-22 (GitHub API), against the GitHub releases API and npm's dist-tags endpoint.
 - 2026-12-26 - Rotation re-verification, re-fetching every cited reference (all live; the two api.github.com reads answered 403 to the plain fetcher and were re-read through the authenticated API): the repository pushed 2026-12-22 and the release head v0.9.16 with npm latest 0.9.16 matching Status, the pricing ladder's Free, Lite $6, and Pro $20 headline re-read unchanged, and the commercial license's ARR clause re-read on COMMERCIAL.md; the three stale Reference annotations (pushed date, release head, npm latest) and the Status push line swept to the 2026-12-26 reads, against the npm registry, the pricing page, and the authenticated API.
 - 2026-12-30 - Rotation re-verification, re-fetching every cited reference (all live; the two api.github.com reads answered 403 to the plain fetcher and were re-read through the authenticated API): the repository pushed 2026-12-29 and v0.9.16 (published December 22) still the release head, with the Status push line and the repository annotation swept to the 2026-12-30 reads, against the authenticated API.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the push date, and the last release per the owner's Status ruling, removing the star, fork, and release-train narrative and the HN-footprint prose, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -110,8 +108,8 @@ Not for organizations needing an unmodified Apache-2.0 story, and not for anyone
 ## References
 
 - https://github.com/autohandai/code-cli - repository and README: feature surface, installer behaviors including the PATH `agent` takeover, provider table, skills and tools (fetched 2026-10-27)
-- https://api.github.com/repos/autohandai/code-cli - created 2025-12-12, 211 stars, 37 forks, Apache-2.0, pushed 2026-12-29 (GitHub API, re-checked 2026-12-30 through the authenticated API after the plain fetcher answered the rate-limit 403)
-- https://api.github.com/repos/autohandai/code-cli/releases?per_page=3 - v0.9.16 published 2026-12-22 after v0.9.15 on 2026-12-15, v0.9.14 on 2026-12-05, and the first stable v0.9.9 on 2026-10-27 (GitHub API, re-checked 2026-12-26)
+- https://api.github.com/repos/autohandai/code-cli - created 2025-12-12, Apache-2.0, pushed 2026-12-29 (GitHub API, re-checked 2026-12-30 through the authenticated API)
+- https://api.github.com/repos/autohandai/code-cli/releases?per_page=3 - v0.9.16 published 2026-12-22, the newest release (GitHub API, re-checked 2026-12-26)
 - https://registry.npmjs.org/autohand-cli - npm distribution: latest 0.9.16, package created 2025-12-17 (registry API, as of 2026-12-26)
 - https://www.autohand.ai/code/ - product surface, hosted model roster, surfaces, testimonials, and the SOC 2 claim (fetched 2026-10-27)
 - https://autohand.ai/code/pricing/ - the plan ladder, credit mechanics, BYOK exemption, and cloud-sandbox tiers, re-verified 2026-11-06

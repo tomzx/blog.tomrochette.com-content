@@ -1,7 +1,7 @@
 ---
 title: "Clawk"
 created: 2026-09-05
-updated: 2026-12-30
+updated: 2027-01-02
 readability: 3
 audience_notes: >
   Engineers who let coding agents run commands and want the isolation story, especially on macOS workstations.
@@ -20,22 +20,15 @@ There is no Dockerfile or devcontainer: the first boot builds a rootfs from any 
 
 ## Status
 
-Launched July 2026 with real traction and currently paused in a pre-1.0 state: 1,030 stars and 41 forks, last push 2026-08-13 at v0.4.0, with the README carrying its own "pre-1.0, expect breaking changes" banner.
+**Dormant.**
+Last push 2026-08-13, 139 days quiet as of 2026-12-30.
+Latest release v0.4.0, published 2026-08-13.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=clawkwork/clawk&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=clawkwork/clawk&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=clawkwork/clawk&type=date&legend=top-left" />
 </picture>
-
-**The 226-point Show HN thread is the strongest community signal in the Sandboxing category's tail, and the discussion plus the README agree on the limits rather than hiding them.**
-Eighty-six days without a push after a fast launch cadence is worth watching, but it is not yet a stall at these timescales as of 2026-11-07.
-At one hundred one days without a push as of 2026-11-22 the reading holds at stalled, with the pre-1.0 banner and the security model unchanged.
-At one hundred eighteen days without a push as of 2026-12-09 the stalled reading holds, with the pre-1.0 banner and the security model unchanged.
-At one hundred twenty days without a push as of 2026-12-11 the stalled reading holds, with the pre-1.0 banner and the security model unchanged.
-At one hundred twenty-five days without a push as of 2026-12-16 the stalled reading holds, with the pre-1.0 banner and the security model unchanged.
-At one hundred thirty-one days without a push as of 2026-12-22 the stalled reading holds, with the pre-1.0 banner and the security model unchanged.
-At one hundred thirty-five days without a push as of 2026-12-26 the stalled reading holds, with the pre-1.0 banner and the security model unchanged.
 
 ## Strengths
 
@@ -97,6 +90,8 @@ Not for Linux-primary teams (yet), and not for anyone threat-modeling a determin
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched and alive (the repository page, the release record still ending at v0.4.0 (2026-08-13), the README's security-model and compared-to sections with the pre-1.0 banner unchanged, the 226-point launch thread); the push date holds at 2026-08-13 and the quiet window extends to one hundred thirty-five days as of 2026-12-26.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and alive (the repository page, the release record still ending at v0.4.0 (2026-08-13), the README's security-model and compared-to sections with the pre-1.0 banner unchanged, the 226-point launch thread); the push date holds at 2026-08-13 and the quiet window extends to one hundred thirty-nine days as of 2026-12-30.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Sandboxing Feature Matrix](../sandboxing-feature-matrix/index.md) - where the disposable-VM column sits among the isolation layers
@@ -108,6 +103,5 @@ Not for Linux-primary teams (yet), and not for anyone threat-modeling a determin
 
 - https://github.com/clawkwork/clawk - repository, security model and its limits, install, platforms
 - https://github.com/clawkwork/clawk/releases - the v0.2.0 through v0.4.0 release history
-- https://hn.algolia.com/api/v1/items/48892859 - the 226-point Show HN launch thread
 - https://github.com/clawkwork/clawk#security-model-and-its-limits - the stated limits grounding the cautions
 - https://github.com/clawkwork/clawk#compared-to - the project's own comparison grounding Compared to

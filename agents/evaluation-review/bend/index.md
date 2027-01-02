@@ -1,9 +1,9 @@
 ---
 title: Bend
 created: 2026-12-14
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, programming-language, proof-checking, ai-code, verification]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=deepseek-v4.1-flash, programming-language, proof-checking, ai-code, verification]
 readability: 3
 audience_notes: >
   Engineers whose coding agents write code nobody fully reads, who want the compiler rather than a reviewer to block the mistakes.
@@ -24,16 +24,15 @@ Install is a curl-piped script from bend-lang.com, and the license is Apache-2.0
 
 ## Status
 
-Young in this form and heavily starred: 26,325 stars and 860 forks as of 2026-12-14, the repository created 2023-08-29, pushed 2026-12-18 (the default branch's latest commits, 2026-12-18: a constant array built once in C so `Array.clone` no longer treats it as a bare operand, PR 2428, after 2026-12-16: the segment bank leaving arm64's x9 to a pad so a page-sized frame builds, PR 2426, after 2026-12-15: `Window.paste` and `Window.copy` reading and writing the clipboard's text, PRs 2422 and 2423, `IO.zone` naming the computer's time zone, PR 2421, and a fix keeping Command-key presses from getting lost), with v2.0.41 released 2026-12-10 and no archive or deprecation notice.
-The Bend 2 launch drew a 616-point Hacker News thread (2026-09-17, posted by nicolas-siplis), one of the largest footprints of anything in this category.
+**Active.**
+Pushed 2026-12-18, with PRs still landing, the latest #2428.
+Latest release 2.0.41, published 2026-12-10.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=bendlang/bend&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=bendlang/bend&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=bendlang/bend&type=date&legend=top-left" />
 </picture>
-
-**The community reception carries performance skepticism: the thread's early top comment challenges the claim of compile times outperforming LLVM alongside runtimes outperforming C, and the speed numbers on both axes are the project's own benchmark charts, not third-party measurements.**
 
 ## Strengths
 
@@ -72,6 +71,7 @@ Not for teams whose agents write in existing languages, and not yet for anyone w
 - 2026-12-19 - Refreshed the activity line: pushed moved to 2026-12-18 with the constant-array C build fix (PR 2428) after the arm64 segment-bank pad fix (PR 2426, 2026-12-16); v2.0.41 still the newest release.
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live, all claims re-confirmed unchanged (pushed still 2026-12-18, v2.0.41 still the newest release, the launch thread still 616 points, the site still shipping the AGENTS.md snippet and the curl-pipe install, and the README's Isabelle, Agda, Lean, and Rocq checker comparisons intact).
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live, all claims re-confirmed unchanged (pushed still 2026-12-18, v2.0.41 still the newest release, the launch thread still 616 points, and the site still shipping the AGENTS.md snippet and the curl-pipe install).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -82,7 +82,7 @@ Not for teams whose agents write in existing languages, and not yet for anyone w
 
 ## References
 
-- https://github.com/bendlang/bend - repository and README: the laws-and-proofs mechanics, the checker and runtime targets, Apache-2.0, counts as of 2026-12-14
+- https://github.com/bendlang/bend - repository and README: the laws-and-proofs mechanics, the checker and runtime targets, Apache-2.0
 - https://bend-lang.com - the site: install, the AGENTS.md snippet for coding agents, and the laws-and-proofs pitch
 - https://github.com/bendlang/bend/releases/tag/v2.0.41 - the newest release (2026-12-10)
 - https://news.ycombinator.com/item?id=49746163 - the 616-point launch thread (2026-09-17) and its performance skepticism, including the pointers to HigherOrderCO/Bend1 and Victor Taelin

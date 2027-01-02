@@ -1,9 +1,9 @@
 ---
 title: Memex
 created: 2026-09-20
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, search, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, llm=deepseek-v4.1-flash, session-analytics, search, open-source]
 readability: 3
 audience_notes: >
   Engineers with months of accumulated coding-agent sessions who want terminal search with semantic matching and one action to resume the original session.
@@ -25,19 +25,15 @@ Made by an independent developer, MIT-licensed, with no cloud service in the def
 
 ## Status
 
-Active and quietly growing: created 2026-01-01, 259 stars (the dated baseline), 45 forks, 2 open issues on the repos endpoint (the issues-only search reading 1 beside one open pull request), pushed 2026-12-25, re-read 2026-12-26.
+**Active.**
+Pushed 2026-12-30, with 2 open issues and 2 open pull requests as of 2026-12-30.
+Latest release v0.43.5, published 2026-12-25.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nicosuave/memex&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=nicosuave/memex&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=nicosuave/memex&type=date&legend=top-left" />
 </picture>
-
-Releases ship in bursts: v0.25.0 (2026-10-02) added the Hermes and KiloCode CLI engines (fifteen to seventeen harnesses), then v0.26.0, v0.26.1, and v0.27.0 all landed 2026-10-03 (OpenAI-compatible remote embeddings plus the full fastembed catalog, Homebrew tap updates, and conversation-search relevance improvements), v0.27.1 followed on 2026-10-04 without release notes, v0.27.2 and v0.28.0 landed 2026-10-12 (Homebrew as the update source for Homebrew installs, remembered phrases prioritized in search results, relevance ranking shared across the search interfaces, and OpenCode v1 session indexing when the v2 projection is empty), and v0.29.0 landed 2026-10-14 (the Kimi Code CLI engine, seventeen to eighteen harnesses, Homebrew core formula installs, multiple Claude profile support with deduplicated agent transcripts, and an Antigravity WAL-store read fix), v0.29.1 followed on 2026-10-16, and v0.30.0 landed 2026-10-20 without release notes (one change: the index refreshes before session reads, independent of the scan TTL), and v0.31.0 landed 2026-10-22, also without release notes, adding the Goose SQLite store as the nineteenth engine in the support table, and v0.31.1 followed on 2026-10-24, again without notes, with the compare view showing a fix wave (ten code-review findings across resume, search, usage, and ingest, Hermes turn overlap and Kimi incremental retry drift, client source filters and stale reader caches and Qt search ranking, and a stray .DS_Store wedging segment collection), one more unreleased fix merged 2026-10-28 (CPU embeddings kept off CoreML and read-triggered refreshes bounded), then v0.32.0 landed 2026-11-02, released without notes and carrying the wave from its commit messages: secret redaction at index time and on egress for built-in credential formats, child-session search hits rolled up to their root conversation, the most specific query window shown in search snippets, Claude Code and Codex injected context indexed as system text with side conversations kept, Copilot-written user messages indexed as context, unparseable transcripts isolated instead of failing the whole refresh, and Codex and pi fork reparsing, and v0.33.0 followed on 2026-11-06 (a repeatable `--session-id` flag), then v0.33.1 landed 2026-11-09 (Codex rollouts compressed to .jsonl.zst indexed) and v0.34.0 landed 2026-11-10, both without notes and described by their commits: search ranking improved across machines, transcript copies, and wordy queries, fixed overhead removed from federation, indexing, and session lists, a desktop startup project-loading crash fixed, and opt-in dreaming added, which consolidates cited dreams from agent history, then v0.34.1 landed 2026-11-21 (resume from deleted workspaces and TUI filters fixed, again without notes), v0.35.0 landed 2026-11-29 without notes, and v0.36.0 landed 2026-11-30 (ChatGPT and Claude.ai conversations synced from a signed-in Chrome profile on macOS or Linux through `memex browser-history setup` and a bundled extension, `memex why` tracing a commit or a range of file lines back to the recorded command, session, and preceding prompt, and lexical ranking improved for alternate wordings with matching passages surfaced in long tool results), and v0.37.0 landed 2026-12-03 (`memex sql` querying the local index with DuckDB 2.0.0 or 2.0.1, `memex index trigrams` speeding supported substring queries, search filters over several record roles at once, and Claude Code subagent transcripts filed under their session's project), with v0.38.0 and v0.39.0 landing 2026-12-12, both without notes and described by their commits (join filters pushed down into the session catalog in `memex sql` queries, and federated SQL querying multiple Memex indexes over other machines' SSH), as of 2026-12-12.
-v0.40.0 (2026-12-17, published 02:08 UTC, released without notes and described by its commits) ships the two fixes the previous pass recorded unreleased (tool_result image blocks replaced with a placeholder instead of indexing base64, #311, and release-specific bottle checksums kept out of the Homebrew patch context, #313) beside human prompts distinguished from agent tasks and injected context (#314), similarly sized index segments compacted with concurrent appends preserved (#316), and Antigravity ACP session discovery with profile paths and resume behavior configured (#315).
-v0.41.0 (2026-12-19, published 15:51 UTC after the morning pass, released without notes and described by its commits) ships the four fixes the previous pass recorded unreleased (#321 through #324) beside OpenClaw SQLite session indexing and Kiro V2 and V3 transcript reads riding the support table's existing OpenClaw and Kiro CLI rows (#326), with cold transcript archives under `~/.openclaw/agents` now read and `KIRO_SESSIONS_DIR` honored for copied sessions, and session directories configured for every local harness (#325); the support table re-counted at nineteen engines, unchanged, so no coverage cell moves.
-Its Show HN on 2026-09-18 reached 2 points and a single comment, written by the author.
-**The launch footprint is nearly empty, which I read as adoption through word of mouth and through agents rather than through launches, the same reading this category applied to ctx, and as thin independent verification.**
 
 ## Strengths
 
@@ -106,6 +102,8 @@ My disagreeable claim: resume-in-place is the feature every archive tool in this
 - 2026-12-29 - Volatile re-verification: no release after v0.43.5 with the unreleased wave extending through 2026-12-29 (the memex daemon enabled on Windows through Task Scheduler, #358, landing after the 12-27 Antigravity-plugin trio); the support table re-counted at nineteen engines, unchanged, so no coverage cell moves; open issues 2 to 1 through the issues-only search with open pull requests 1 to 3 (the repos endpoint's 4 agreeing), forks 45 to 47, the pushed date moved to 2026-12-29.
 - 2026-12-30 - Volatile re-verification: no release after v0.43.5 with the unreleased wave extending through 2026-12-30 (the TUI restoring the terminal with panic diagnostics, terminal codes kept out of transcript previews and session labels, Windows key releases no longer triggering actions twice, #363 through #365, and accent-folded search mapped back to the original text, #357); the support table unchanged at nineteen engines; open issues 1 to 2 through the issues-only search with open pull requests 3 to 2 (the repos endpoint's 4 agreeing), forks unchanged at 47, the pushed date moved to 2026-12-30.
 - 2027-01-01 - The Compared-to agentsview figure moved from 75 supported-agent rows to the current 79 listed session sources (owed by the 2026-12-30 recount sweep).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [agentsview](../agentsview/index.md) - the retrospective archive with the broadest engine coverage
@@ -116,15 +114,12 @@ My disagreeable claim: resume-in-place is the feature every archive tool in this
 ## References
 
 - https://github.com/nicosuave/memex - repository, description, engine support table, surfaces (re-fetched 2026-12-09)
-- https://api.github.com/repos/nicosuave/memex - 259 stars (the dated baseline), 45 forks, 4 open issues and pull requests on the repos endpoint with the issues-only search reading 2, MIT license, counts re-read 2026-12-22
+- https://api.github.com/repos/nicosuave/memex - the repository, MIT license, 2 open issues and 2 open pull requests as of 2026-12-30
 - https://raw.githubusercontent.com/nicosuave/memex/main/README.md - features, engine matrix, install, MCP server, herdr plugin, and the remote-embeddings warning that transcript text and memory documents are sent to the configured API (re-fetched 2026-12-09)
-- https://github.com/nicosuave/memex/releases - v0.39.0 and v0.38.0 (2026-12-12, no notes), v0.37.0 (2026-12-03), v0.36.0 (2026-11-30), v0.35.0 (2026-11-29), v0.34.1 (2026-11-21, no notes), v0.34.0 (2026-11-10, no notes), v0.33.1 (2026-11-09, no notes), v0.33.0 (2026-11-06, no notes), v0.32.0 (2026-11-02, no notes), v0.31.1 (2026-10-24, no notes), v0.31.0 (2026-10-22, no notes), and the earlier line back to v0.25.0 (re-fetched 2026-12-12)
-- https://github.com/nicosuave/memex/compare/v0.37.0...v0.39.0 - the two commits behind the note-less releases: the session-catalog join-filter pushdown in Memex SQL (#308) and federated SQL querying multiple Memex indexes over SSH (#309) (fetched 2026-12-12)
+- https://github.com/nicosuave/memex/releases - the release feed behind the last-release fact, newest v0.43.5 (2026-12-25)
 - https://github.com/nicosuave/memex/commit/fea94b8756b9cd96cd13b26d4f42cf4640c8e736 - the secret-redaction commit behind the v0.32.0 redaction facts (index-time and egress redaction, source transcripts never rewritten) (fetched 2026-11-07)
 - https://raw.githubusercontent.com/nicosuave/memex/main/docs/projects.md - project assignments, tags, and where they apply (fetched 2026-11-07)
 - https://raw.githubusercontent.com/nicosuave/memex/main/docs/rex.md - the Rex module and its install path (fetched 2026-11-07)
 - https://raw.githubusercontent.com/nicosuave/memex/main/docs/installation.md - brew, AUR, Nix, and cargo install paths (re-fetched 2026-12-09)
 - https://hn.algolia.com/api/v1/items/49754771 - the 2-point Show HN of 2026-09-18, cited as the thin-footprint signal (re-fetched 2026-12-09)
 - https://api.github.com/repos/nicosuave/memex/releases/tags/v0.36.0 - the v0.36.0 release notes (browser-history sync, `memex why`, ranking), fetched 2026-12-01
-- https://api.github.com/repos/nicosuave/memex/releases/tags/v0.35.0 - released 2026-11-29 with an empty body
-- https://api.github.com/repos/nicosuave/memex/releases/tags/v0.37.0 - the SQL query, trigram index, multi-role search, and subagent-project notes, fetched 2026-12-03

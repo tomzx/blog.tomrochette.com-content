@@ -1,9 +1,9 @@
 ---
 title: ResearchClawBench
 created: 2026-10-28
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, benchmark, automated-research, ai-for-science, llm=glm-5.4]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, benchmark, automated-research, ai-for-science, llm=glm-5.4, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers tracking whether AI research agents can actually reproduce published science, and teams picking a yardstick for automated-research work.
@@ -21,16 +21,16 @@ Made by the InternScience organization, MIT licensed for code and dataset, mirro
 
 ## Status
 
-Active and research-backed: 276 stars, 27 forks, 2 open issues and pull requests as of 2026-10-28, created 2026-03-18, pushed 2026-12-22 (the README's NAIStein link updated to the official NST website, after the 2026-12-18 NAIStein leaderboard-results announcement and the 2026-12-01 commits announcing the paper's acceptance at AAAI 2027), with the paper at v6 (2026-12-18, the newest revision, dated the day of the NAIStein announcement) and the newest leaderboard news dated 2026-12-18.
+**Active.**
+Pushed 2026-12-22.
+2 open issues and pull requests as of 2026-10-28.
+The paper sits at v6, dated 2026-12-18.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=InternScience/ResearchClawBench&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=InternScience/ResearchClawBench&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=InternScience/ResearchClawBench&type=date&legend=top-left" />
 </picture>
-
-The paper's headline (as of v5): the strongest auto-research agent, Claude Code, averages 21.5 and the strongest ResearchHarness LLM, Claude-Opus-4.7, 20.7, so every published entry still sits well below the 50 line that means matching the paper, with InnoClaw 2.0's 34.89 average (second among agents as of 2026-09-17) still the best posted, past jiutian-DeepInsight's 28.38 over 33 retained tasks (announced 2026-10-28) and NAIStein's 27.13 over all 40 tasks on Solar Mini 4.5 (announced 2026-12-18).
-**Adoption lives inside the AI-for-Science community, where seven-plus external teams hold leaderboard entries and the Hugging Face mirror carries an official-benchmark model leaderboard, while the broader developer footprint is absent: zero Hacker News stories and zero comments as of 2026-12-18.**
 
 ## Strengths
 
@@ -73,6 +73,7 @@ Not for CI gating, and not as a leaderboard to quote at face value while the jud
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live, the paper re-confirmed at v5, the HN search re-confirmed at zero hits, and the 2026-12-18 push recorded: the README's news line adds NAIStein's community-submitted results for all 40 tasks (Solar Mini 4.5, average 27.13), below InnoClaw 2.0's 34.89, with the pace caution updated for the December announcements.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, the 2026-12-22 push recorded (the README's NAIStein link updated to the official NST website), and the NAIStein reference moved to that official NST site (fetched this run) with the earlier project page kept as a dated live citation.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed at its 2026-12-22 push, the HN search re-confirmed at zero hits, and the paper's revision recorded: arXiv moved from v5 (2026-07-03) to v6 (2026-12-18), dated the day of the NAIStein announcement.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the paper revision per the owner Status ruling, removing the star and fork figures, the headline scores, and the adoption commentary, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -83,13 +84,13 @@ Not for CI gating, and not as a leaderboard to quote at face value while the jud
 
 ## References
 
-- https://github.com/InternScience/ResearchClawBench - repository and README: task design, two-stage pipeline, rubric modes, agent presets, leaderboard news (as of 2026-10-28; the news lines re-read 2026-12-18)
+- https://github.com/InternScience/ResearchClawBench - repository and README: task design, two-stage pipeline, rubric modes, agent presets, leaderboard news (as of 2026-10-28)
 - https://www.nst.re.kr/nais/contents.do?key=398 - NAIStein's official site at the National Science AI Research Center, the autonomous multi-agent system for science whose community-submitted results the 2026-12-18 news line adds (the README's link moved here on 2026-12-22)
 - https://nais-kr.github.io/NAIStein/ - the earlier NAIStein project page the note cited until the README's 2026-12-22 link update; still live as of 2026-12-23
 - https://arxiv.org/abs/2606.07591 - the paper (v5 2026-07-03, now at v6, 2026-12-18): 40 tasks, protocol, headline scores, failure-mode analysis
 - https://huggingface.co/datasets/InternScience/ResearchClawBench - the MIT dataset mirror: 57 rows, task schema, official-benchmark model leaderboard
 - https://internscience.github.io/ResearchClawBench-Home/ - the leaderboard site (a client-rendered shell to fetchers)
 - https://raw.githubusercontent.com/InternScience/ResearchClawBench/main/LICENSE - the MIT license
-- https://api.github.com/repos/InternScience/ResearchClawBench - stars, forks, license, created and pushed dates as of 2026-10-28
+- https://api.github.com/repos/InternScience/ResearchClawBench - license, created and pushed dates (as of 2026-10-28)
 - https://api.github.com/orgs/InternScience/repos - the InternScience organization, Shanghai AI Laboratory's AI for Science center (InternAgent, SGI-Bench)
 - https://hn.algolia.com/api/v1/search?query=ResearchClawBench - the zero-coverage check: no stories or comments as of 2026-12-18

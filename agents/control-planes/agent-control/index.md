@@ -1,9 +1,9 @@
 ---
 title: Agent Control
 created: 2026-10-05
-updated: 2026-12-27
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, runtime-governance, open-source, llm=glm-5.4]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, policy-enforcement, runtime-governance, open-source, llm=glm-5.4, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers who want agent decisions governed by policy held outside the agent's code, and platform teams comparing centralized enforcement gates.
@@ -25,16 +25,16 @@ The vendor changed hands mid-train: Cisco announced its intent to acquire Galile
 
 ## Status
 
-Active and young: 327 stars, 55 forks, and 20 contributors as of 2026-10-14, with 53 open issues and pull requests (21 issues and 32 pull requests by the search API) as of 2026-12-23, created 2026-01-30, and a fast release train (v8.12.0 on 2026-10-09, v8.13.0 on 2026-10-13, v8.14.0 on 2026-10-19, v8.15.0 on 2026-10-23, v8.16.0 on 2026-11-20, v8.17.0 on 2026-11-20, v8.17.1 on 2026-12-10 (an evaluator bug fix blocking external JSON schema references), v8.17.2 on 2026-12-14 (the runtime's legacy protect fallback path removed from the evaluators, SAO-21724), mirrored by agent-control-sdk 8.17.2 on PyPI with the npm agent-control package holding at 3.6.0); the default branch's newest commit is on 2026-12-22 (the evaluator fix securing Cisco AI Defense credentials and endpoints, AC-4, #318, after the 2026-12-18 CI change protecting Agent Control package publishing, #316, after the 2026-12-14 v8.17.2 release chore and the ts-sdk v3.6.2 chore behind it, after the ts-sdk v3.6.1 chore of 2026-12-10 and the 2026-12-07 server fix validating control-binding targets and runtime token exchange locally, SAO-21395), with the 2026-11-20 v8.17.0 release commit and the 2026-11-05 pre-release fixes behind it and the 2026-11-09 through 2026-12-21 repo-level pushes side branches. The ownership moved to Cisco and Splunk after the May 2026 Galileo acquisition, and the launch post's galileo.ai URL now redirects to the Splunk Agent Observability product page (a 403 to a browser user agent this run, 200 to a plain fetch), and the Cisco and Splunk acquisition and product pages answer the same way.
+**Active.**
+The default branch's newest commit is the 2026-12-22 evaluator fix securing Cisco AI Defense credentials and endpoints (AC-4, #318).
+21 open issues and 32 open pull requests as of 2026-12-27 by the search API.
+Latest release v8.17.2, published 2026-12-14.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=agentcontrol/agent-control&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=agentcontrol/agent-control&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=agentcontrol/agent-control&type=date&legend=top-left" />
 </picture>
-
-**The community footprint is thin for the backing it carries: the Hacker News launch thread drew 2 points and zero comments, so the adoption evidence is the release cadence, the contributor count, and the launch-partner list rather than organic discussion.**
-A version line already at v8 eight months in says the API moves; the README's own quickstart warns that the default compose file starts without API keys configured, which it calls dangerous for any real-world usage.
 
 ## Strengths
 
@@ -85,6 +85,7 @@ Not for local-first or latency-critical enforcement, and not for anyone who need
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched, all live or answering the documented bot walls (the launch post redirect, the Cisco acquisition and Splunk product pages, and The New Stack coverage 403 to scripted fetches as recorded); the train holding at v8.17.2 with agent-control-sdk verified at 8.17.2 on PyPI and npm at 3.6.0, the default branch's newest commit still the 2026-12-18 CI change protecting package publishing (#316); the README's insecure-defaults warning re-read unchanged; the counters refreshed by type and holding (21 open issues and 33 open pull requests as of 2026-12-20).
 - 2026-12-23 - Volatile refresh: the default branch's newest commit moved to the 2026-12-22 evaluator fix securing Cisco AI Defense credentials and endpoints (AC-4, #318); the counters refreshed by type (21 open issues, 32 open pull requests as of 2026-12-23).
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched, all live or answering their documented walls (the launch post through its redirect, the Cisco acquisition and Splunk acquisition pages, and The New Stack coverage 403 to scripted fetches as recorded); the train holding at v8.17.2 with agent-control-sdk verified at 8.17.2 on PyPI and npm at 3.6.0, the default branch's newest commit still the 2026-12-22 evaluator fix (AC-4, #318), the README's insecure-defaults warning re-read unchanged, the project site serving, and the launch thread still 2 points with zero comments; the counters refreshed by type and holding (21 open issues and 32 open pull requests as of 2026-12-27); no drift.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star, fork, and contributor figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -97,13 +98,13 @@ Not for local-first or latency-critical enforcement, and not for anyone who need
 ## References
 
 - https://github.com/agentcontrol/agent-control - README: quickstart, SDKs, evaluator model, framework support, and the insecure-defaults warning
-- https://galileo.ai/blog/announcing-agent-control - launch post: the @control() design, deny/steer/warn/log/allow decisions, launch partners, and the Forrester framing (the domain now redirects to Splunk's Agent Observability page after Cisco's 2026-05-22 Galileo acquisition; fetched this run through the redirect)
+- https://galileo.ai/blog/announcing-agent-control - launch post: the @control() design, deny/steer/warn/log/allow decisions, launch partners, and the Forrester framing
 - https://www.cisco.com/site/us/en/about/corporate-development/acquisitions/galileo/index.html - the acquisition completion page: May 22, 2026, Splunk Observability Cloud integration
 - https://www.splunk.com/en_us/about-splunk/acquisitions/galileo.html - the Splunk acquisition page: Galileo now Splunk Agent Observability
 - https://www.splunk.com/en_us/products/agent-observability.html - the Agent Observability product page the galileo.ai domain now serves
 - https://agentcontrol.dev/ - project site: Control Store, audit logs, and the Galileo maintenance commitment
-- https://api.github.com/repos/agentcontrol/agent-control - stars, forks, issues, contributors, creation and push dates as of 2026-10-10
-- https://api.github.com/repos/agentcontrol/agent-control/releases - the v8.8.0 through v8.12.0 release train
-- https://pypi.org/pypi/agent-control-sdk/json - agent-control-sdk 8.12.0, Apache-2.0
+- https://api.github.com/repos/agentcontrol/agent-control - repository API: creation and push dates, read through 2026-12-27
+- https://api.github.com/repos/agentcontrol/agent-control/releases - the release list, most recently v8.17.2 (2026-12-14)
+- https://pypi.org/pypi/agent-control-sdk/json - the agent-control-sdk package on PyPI, most recently 8.17.2
 - https://thenewstack.io/galileo-agent-control-open-source/ - independent coverage of the launch
-- https://news.ycombinator.com/item?id=47355862 - the 2-point, zero-comment launch thread, the thin community footprint this note records
+- https://news.ycombinator.com/item?id=47355862 - the 2-point, zero-comment launch thread behind the HN-silence caution

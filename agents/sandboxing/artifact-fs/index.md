@@ -1,7 +1,7 @@
 ---
 title: ArtifactFS
 created: 2026-08-30
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, workspace-provisioning, git, cloudflare, open-source]
 readability: 3
@@ -24,16 +24,15 @@ Apache-2.0, Go 1.26+, source build only, no packaged releases.
 
 ## Status
 
-Early beta: 1,190 stars as of 2026-10-16, 58 forks and 17 open issues as of 2026-12-09, 21 open issues by the repository API as of 2026-12-16 and 7 open issues by the search API as of 2026-12-25 (the repository count includes pull requests), created 2026-03-29, last push 2026-11-13 (branch activity; the main branch has been quiet since 2026-08-12).
+**Dormant.**
+Last push 2026-11-13 (branch activity, the main branch quiet since 2026-08-12), with 21 open issues and PRs by the repository API as of 2026-12-16.
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cloudflare/artifact-fs&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cloudflare/artifact-fs&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=cloudflare/artifact-fs&type=date&legend=top-left" />
 </picture>
-
-Tags run `1.0.0-rc.1` through `rc.10` with no GitHub Releases; 57 commits concentrated in two Cloudflare engineers, and the repo ships its own AGENTS.md.
-**The launch drew a 217-point Hacker News thread, but "Used by" is empty; the pricing page now reads Artifacts as available on all plans (updated 2026-12-10, read 2026-12-16), the broadened availability the launch post aimed at, and repository pricing has not started.**
 
 ## Strengths
 
@@ -95,6 +94,8 @@ Not for small or medium repos, Windows or locked-down CI environments, or anyone
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and alive (repository data through the GitHub API, the launch post, the usage guide, the Artifacts pricing page re-read with the Workers Free tier, the unchanged paid rates, and the repository-count tier still marked coming soon, matching the 2026-12-10 version the 2026-12-16 read recorded, the 217-point thread, the README); the main branch still quiet since 2026-08-12 with the push holding at 2026-11-13 and the rc.1-through-rc.10 tag list re-confirmed with no new release objects, and forks at 59 with open issues holding at 21 as of 2026-12-22 (the star figure untouched per the exemption).
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and alive (repository data through the GitHub API, the launch post, the usage guide, the Artifacts pricing page re-read in full with the Workers Free tier, the unchanged paid rates, and repository pricing still marked coming soon with charges not started, the 217-point thread, the README); the main branch still quiet since 2026-08-12 with the push holding at 2026-11-13 and the rc.1-through-rc.10 tag list re-confirmed with no new release objects, and 7 open issues by the search API as of 2026-12-25 beside the repository API's 21 counting pull requests (forks at 59, the star figure untouched per the exemption).
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the beta announcement, the two docs pages, and the pricing page); the GitHub API citations re-checked through the authenticated API (still no release object, pushed 2026-11-13), with the recorded reading unchanged.
+
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

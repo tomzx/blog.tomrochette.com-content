@@ -1,9 +1,9 @@
 ---
 title: Spec-Driven Develop
 created: 2026-10-11
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, github-issues, workflow, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, github-issues, workflow, open-source, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers running large rewrites or migrations through a coding agent who want the work tracked in GitHub Issues instead of repo-side markdown state.
@@ -24,17 +24,15 @@ Release v1.15 made execution orchestrator-centric with tiered subagent dispatch 
 
 ## Status
 
-Quiet since late July.
-As of 2026-10-21: 986 stars and 101 forks since creation on 2026-03-21, pushed 2026-07-26, MIT, solo author (the zhu1090093659 account).
-All five GitHub releases landed in July 2026, three of them on July 1, and nothing has shipped since v1.15.0 (2026-07-26).
+**Dormant.**
+Pushed 2026-07-26.
+Latest release v1.15.0, published 2026-07-26.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=zhu1090093659/spec_driven_develop&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=zhu1090093659/spec_driven_develop&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=zhu1090093659/spec_driven_develop&type=date&legend=top-left" />
 </picture>
-
-**No Hacker News thread about it exists (re-checked 2026-11-14), and the only independent coverage found is a Hysen Labs directory review (updated 2026-09-10) that is more skeptical than the star count suggests, so the adoption case rests on stars and the bilingual README's Chinese-language community distribution (a linux.do link sits in the README's friendly-links section).**
 
 ## Strengths
 
@@ -78,6 +76,7 @@ Not for small changes, not for repos outside GitHub's tracker model, and not for
 - 2026-12-25 - Rotation re-verification of every cited source (the repository, both READMEs, the release atom, and the HN search alive, the LLM-Friendly Summary section, drift thresholds, and S.U.P.E.R table confirmed in place; hysenlabs.com's review answering 522 again with its citation standing at its last full read); the repository stays dormant at its 2026-07-26 push with v1.15.0 still the newest of the five releases, and still no Hacker News thread.
 - 2026-12-29 - Rotation re-verification of every cited source (the repository, both READMEs, the release atom, and the HN search alive, hysenlabs.com's review answering 522 again with its citation standing at its last full read); the repository stays dormant at its 2026-07-26 push with v1.15.0 still the newest of the five releases, and still no Hacker News thread.
 - 2027-01-01 - Rotation re-verification of every cited source (the repository, both READMEs with the LLM-Friendly Summary and S.U.P.E.R content confirmed in place, the release atom at five entries with v1.15.0 the newest, and the HN search still returning zero stories all alive; hysenlabs.com's review answering 522 again with its citation standing at its last full read); the repository stays dormant at its 2026-07-26 push with v1.15.0 still the newest of the five July releases.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -89,9 +88,8 @@ Not for small changes, not for repos outside GitHub's tracker model, and not for
 
 ## References
 
-- https://github.com/zhu1090093659/spec_driven_develop - repository: stars, forks, dates, license (986 stars as of 2026-10-14)
+- https://github.com/zhu1090093659/spec_driven_develop - repository: dates, license
 - https://raw.githubusercontent.com/zhu1090093659/spec_driven_develop/main/README.md - the seven-phase pipeline, the S.U.P.E.R table, the drift thresholds, and the platform install surface
 - https://raw.githubusercontent.com/zhu1090093659/spec_driven_develop/main/README.zh-CN.md - the Chinese README grounding the bilingual distribution claim
 - https://github.com/zhu1090093659/spec_driven_develop/releases.atom - the release history: five releases, all July 2026, through v1.15.0 (2026-07-26)
 - https://hysenlabs.com/en/projects/zhu1090093659-spec-driven-develop - the independent directory review (updated 2026-09-10), the critical source
-- https://hn.algolia.com/api/v1/search?query=zhu1090093659&hitsPerPage=5 - the missing Hacker News footprint, re-checked 2026-12-09

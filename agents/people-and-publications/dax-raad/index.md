@@ -1,7 +1,7 @@
 ---
 title: Dax Raad
 created: 2026-09-24
-updated: 2026-12-25
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, coding-agents, opencode, practitioner]
 readability: 3
@@ -24,10 +24,8 @@ There is no blog to subscribe to: his personal site thdxr.com has been dormant s
 
 ## Status
 
-Active as a maintainer, defender, and occasional poster, with a scattered publication footprint.
-He answered a detailed July 2026 security takedown of OpenCode (wren.wtf's "Stop Using OpenCode") point by point in the Hacker News thread himself, citing v2 beta fixes, pruning disabled by default, and a cache-friendly system-prompt design.
-He still submits stories to Hacker News (Rebase, July 2026) and surfaces in third-party accounts: commenters call him "creator of opencode" and "behind OC", and he has given podcast interviews (Pragmatic Engineer and Pragmatic Programmer, per commenters) plus YouTube interviews on OpenCode's architecture and business model.
-He has about 6k GitHub followers as of 2026-12-16.
+**Active.**
+His newest dated public activity is the July 2026 Hacker News story submission (Rebase), and his GitHub bio still read "building opencode" as of 2026-12-25.
 
 ## Strengths
 
@@ -78,6 +76,7 @@ Not for readers who need a citable feed or essays, and not as a source on Exo La
 - 2026-12-09 - Rotation re-verification, every cited URL re-fetched and live: GitHub followers moved to about 6k as of 2026-12-09, the bio still reads "building opencode", the exoharness/exo contributor list (17 contributors) still excludes him, and no other claim moved.
 - 2026-12-16 - Rotation re-verification, every cited URL re-fetched and live: the profile reads 6,129 followers (still about 6k) as of 2026-12-16, the bio still reads "building opencode", the exoharness/exo contributor list (17 contributors) still excludes him, and no other claim moved.
 - 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live: the profile reads 6,278 followers (still about 6k) as of 2026-12-25, the bio still reads "building opencode", the exoharness/exo contributor list (18 named contributors) still excludes him, and no other claim moved.
+- 2027-01-02 - Reduced the Status section to the activity verdict and the last-activity evidence per the owner Status ruling, removing the follower figure and the thread-and-interview narrative, and trimmed the References to match.
 
 ## See also
 
@@ -89,7 +88,7 @@ Not for readers who need a citable feed or essays, and not as a source on Exo La
 
 ## References
 
-- https://github.com/thdxr - profile: bio, about 6k followers, pinned SST, OpenCode, OpenAuth, and OpenNext repositories (as of 2026-12-16)
+- https://github.com/thdxr - profile: bio ("building opencode") and pinned SST, OpenCode, OpenAuth, and OpenNext repositories
 - https://thdxr.com/ - his personal site, dormant since October 2021, grounding the no-blog caution
 - https://hn.algolia.com/api/v1/search?query=%22dax+raad%22&hitsPerPage=20 - third-party record: OpenCode creator, podcast and YouTube interviews, quoted posts
 - https://hn.algolia.com/api/v1/search?tags=author_thdxr&hitsPerPage=15 - his Show HN launch of OpenCode and his own replies to critics

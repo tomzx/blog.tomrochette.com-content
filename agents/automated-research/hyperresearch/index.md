@@ -1,9 +1,9 @@
 ---
 title: Hyperresearch
 created: 2026-12-05
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, automated-research, deep-research, citation-verification]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, automated-research, deep-research, citation-verification, llm=glm-5.3-flash]
 readability: 3
 audience_notes: >
   Engineers who want a cited research report from inside Claude Code or Codex and are weighing an agent-judged pipeline against a self-hosted loop.
@@ -25,12 +25,10 @@ The repository is jordan-gibbs/hyperresearch, created 2026-04-09, MIT, and the s
 
 ## Status
 
-Active: 5,246 stars and 532 forks as of 2026-12-05, created 2026-04-09, last pushed 2026-12-08, 26 open issues and pull requests by the repository API as of 2026-12-23 (12 issues and 14 pull requests by the search API, against 19 on 2026-12-09), and a GitHub release train at v0.13.3 (November 16, 2026) four days after v0.13.2, the latest notes fixing `run verify` measuring mixed Chinese and English reports at about a third of their length (#71).
-The December 8 batch, unreleased past v0.13.3, adds Outcrawl and Sofya as web search providers and drops the Phase 2 lead quota (pull requests #189, #191, and #227).
-The community is one lead author with helpers: jordan-gibbs holds 75 of the commits, the next two contributors hold 22 and 18, and 28 people appear in the contributor list.
-The footprint is thin for the star count: one Hacker News story, a self-submission of 2026-04-29 at 2 points whose single comment is the author's own, claiming a DeepResearch Bench lead, and web results beyond GitHub that are skill and plugin directories (SkillsLLM, mcpchannel.ai, ClaudePluginHub, proskills.md) plus one third-party Facebook post.
-One directory page mirrors an earlier README that claimed the lead on the DeepResearch-Bench RACE leaderboard "benchmarked internally", which is the history behind today's DRACO claim.
-The README carries its own criticism: the sample reports are hosted Deep runs rather than local runs, the Finance, Academic and Law reports were written by the Deep writer from research each task's run collected, and the README announcement says the Codex port is new.
+**Active.**
+Last push 2026-12-08, main quiet since the December 8 batch, as of 2026-12-30.
+36 open issues and pull requests by the repository API as of 2026-12-30.
+Latest release v0.13.3, published 2026-11-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=jordan-gibbs/hyperresearch&type=date&theme=dark&legend=top-left" />
@@ -89,6 +87,7 @@ Every account starts with $5 of credit with no card, and a top-up is at least $1
 - 2026-12-16 - Rotation re-verification: status unchanged (last push still the December 8 batch, v0.13.3 still the latest GitHub release with PyPI at 0.13.3 at the re-read); every cited URL re-fetched, all live.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, v0.13.3 still the latest release, and the open counts restated (26 by the repository API, 12 issues and 14 pull requests by the search API, against 19 on 2026-12-09).
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live, v0.13.3 still the latest release with main quiet since the December 8 batch, and the open counts restated (36 by the repository API, 19 issues and 17 pull requests by the search API, against 12 and 14 on December 23).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -100,14 +99,12 @@ Every account starts with $5 of credit with no card, and a top-up is at least $1
 
 ## References
 
-- https://api.github.com/repos/jordan-gibbs/hyperresearch - repository: 5,246 stars, 532 forks, 21 open issues and pull requests on 2026-12-07 (17 on 2026-12-05), created 2026-04-09, pushed 2026-12-03, MIT, default branch main (fetched 200 through the authenticated API, 2026-12-05 and 2026-12-07)
+- https://api.github.com/repos/jordan-gibbs/hyperresearch - repository: open-issue and pull-request counts, pushed date, MIT, default branch main (fetched 200 through the authenticated API, 2026-12-05 and 2026-12-07)
 - https://api.github.com/repos/jordan-gibbs/hyperresearch/readme - the README: the pipeline's audits, install routes, the vault, sample reports, the DRACO claim, the hosted tier, and the Codex announcement (fetched 200 through the authenticated API, 2026-12-05)
 - https://api.github.com/repos/jordan-gibbs/hyperresearch/releases?per_page=2 - the v0.13.3 (2026-11-16) and v0.13.2 (2026-11-12) notes; v0.13.3 fixes `run verify` measuring mixed Chinese and English reports short (#71) (fetched 200 through the authenticated API, 2026-12-05)
-- https://api.github.com/repos/jordan-gibbs/hyperresearch/contributors?per_page=100 - 28 contributors: jordan-gibbs at 75 commits, polonuim210 at 22, fduple at 18 (fetched 200 through the authenticated API, 2026-12-05)
 - https://hyperresearch.ai - the hosted workspace: pages, cited answers, Light and Deep reports, the MCP surface, and the DRACO line (fetched 200, 2026-12-05)
 - https://hyperresearch.ai/pricing - the plans, per-report prices, report sizes, and credit terms (fetched 200, 2026-12-05)
 - https://hyperresearch.ai/benchmarks/draco - the vendor's method page: DRACO as a Perplexity and Harvard benchmark of 100 tasks, the 10 tasks run, and the grading, updated 2026-11-02 (fetched 200, 2026-12-05)
 - https://hn.algolia.com/api/v1/search?query=hyperresearch&tags=story - the one-story footprint: a 2-point self-submission of 2026-04-29 (fetched 200, 2026-12-05)
 - https://hn.algolia.com/api/v1/items/47953372 - the story's single comment, the author's own DeepResearch Bench claim (fetched 200, 2026-12-05)
 - https://pypi.org/pypi/hyperresearch/json - version 0.13.3, uploaded 2026-11-16 20:10 UTC, Python 3.11 to 3.14 (fetched 200, 2026-12-05)
-- https://api.github.com/repos/jordan-gibbs/hyperresearch/commits?since=2026-12-07T00:00:00Z&per_page=10 - the three December 8 commits behind the batch reading: the Outcrawl and Sofya provider additions and the Phase 2 lead-quota removal (fetched 200 through the GitHub API, 2026-12-09)

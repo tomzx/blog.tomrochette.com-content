@@ -1,9 +1,9 @@
 ---
 title: AgentInspect
 created: 2026-12-14
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, trajectory-checking, ci, typescript]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=deepseek-v4.1-flash, evaluation, trajectory-checking, ci, typescript]
 readability: 3
 audience_notes: >
   Engineers shipping TypeScript AI agents who want CI to catch the wrong tool path without shipping traces to a vendor.
@@ -24,16 +24,15 @@ The adapter list covers the TypeScript agent stack (LangChain, LangGraph, OpenAI
 
 ## Status
 
-Active and young: 223 stars as of 2026-12-14, the repository created 2026-05-02, pushed 2027-01-01 (the default branch's latest commits, 2027-01-01: the 7.0.3 patch for evalRun check-entry validation, its release recording, and the standalone starter pins moved to 7.0.3, packaged through the Version Packages batch (PR 678), after the 2026-12-29 7.0.1 patch prep and release recording, PRs 667 and 669, with the standalone starter pins moved to 7.0.1, beside the offline SkillCI routing recipe with an optional first-read check, PR 666, after the 2026-12-28 7.0.0 release recording, PR 653, marking the verified 7.0.0 release and the completion of the behavioral-testing sequence, with all 18 npm packages matching their release artifacts and the standalone starter pins moved to 7.0.0, beside the Version Packages batch (PR 652) and the offline WebMCP refusal replay recipe added to the docs (PR 654), after the 2026-12-27 TraceContract batch, PRs 626 through 628, adding shared TraceContract declaration validation to the core checks, opt-in strict validation without changing the 6.x JavaScript defaults, and a versioned TraceContract decision object with a strict-versus-legacy comparison, packaged through the changeset Version Packages releases, after the 2026-12-24 recipe-fix batch (refund checks failing for the cases they cover, and timeout-ledger checks requiring identity and a post-action read-back) and the Version Packages release-prep commit, PR 616, after the 2026-12-20 merge of PR 597, docs clarifying the S06 recorded-outcome failure in the broken-agent-debugging starter, which followed the 2026-12-21 repository-level side-branch push and the 12-18 OTLP exporter preserving explicit cache token counts in OTLP JSON, PR 595, packaged through the changeset Version Packages release, then README commits marking 6.31.52 published with the OTLP cache verification recorded), npm at 7.0.3 (published 2027-01-01, the evalRun check-entry validation patch) and the newest GitHub release @agent-inspect/eval@6.31.37 (2026-11-18), MIT.
-The README labels the project Stable.
+**Active.**
+Pushed 2027-01-01 (PR 678), with PRs still landing.
+Latest release 7.0.3, published 2027-01-01 (npm).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=rajudandigam/agent-inspect&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=rajudandigam/agent-inspect&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=rajudandigam/agent-inspect&type=date&legend=top-left" />
 </picture>
-
-**The independent footprint is zero: no Hacker News story on the exact name, no third-party coverage, and the listing that surfaced it is the maker's own pull request to the awesome-agent-observability list, so every claim on record is the author's.**
 
 ## Strengths
 
@@ -76,6 +75,7 @@ Not for judging output quality, and not as a validated safety gate until someone
 - 2026-12-28 - Refreshed the activity line: the default branch moved 2026-12-28 with the 7.0.0 release recording (PR 653, the verified 7.0.0 release completing the behavioral-testing sequence, all 18 npm packages matching their artifacts, and the starter pins updated), the Version Packages batch (PR 652), and the offline WebMCP refusal replay recipe (PR 654), and npm moved from 6.31.62 to 7.0.0 (2026-12-28, the first 7.x major); @agent-inspect/eval@6.31.37 still the newest GitHub release.
 - 2026-12-29 - Refreshed the activity line: pushed moved to 2026-12-29 with the 7.0.1 patch prep and recording (PRs 667 and 669, starter pins moved to 7.0.1) and the offline SkillCI routing recipe with an optional first-read check (PR 666), and npm moved from 7.0.0 to 7.0.1 (2026-12-29); @agent-inspect/eval@6.31.37 still the newest GitHub release.
 - 2027-01-01 - Refreshed the activity line: pushed moved to 2027-01-01 with the 7.0.3 patch (evalRun check-entry validation, its release recording, and the starter pins moved to 7.0.3, packaged through the Version Packages batch, PR 678), and npm moved to 7.0.3 (published 2027-01-01); @agent-inspect/eval@6.31.37 still the newest GitHub release.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -86,9 +86,8 @@ Not for judging output quality, and not as a validated safety gate until someone
 
 ## References
 
-- https://github.com/rajudandigam/agent-inspect - repository and README: the three jobs, the trajectory preset and exit codes, Evidence v2, MIT, counts as of 2026-12-14
+- https://github.com/rajudandigam/agent-inspect - repository and README: the three jobs, the trajectory preset and exit codes, Evidence v2, MIT
 - https://agentinspect.vercel.app - the product site and pitch
 - https://agentinspect.vercel.app/docs/ - the docs hub
-- https://registry.npmjs.org/agent-inspect - the npm package: 7.0.1 published 2026-12-29, with 7.0.0 (2026-12-28, the first 7.x major) beside it in the version history
-- https://github.com/rajudandigam/agent-inspect/releases - the GitHub release train, @agent-inspect/eval@6.31.37 (2026-11-18)
+- https://registry.npmjs.org/agent-inspect - the npm package: 7.0.3 published 2027-01-01
 - https://hn.algolia.com/api/v1/search?query=%22agent+inspect%22&tags=story&hitsPerPage=5 - the footprint scan: zero stories on the exact name

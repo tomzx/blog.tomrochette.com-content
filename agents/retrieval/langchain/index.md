@@ -1,7 +1,7 @@
 ---
 title: LangChain
 created: 2026-08-24
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, rag, agents, frameworks, llm=glm-5.4]
 readability: 3
@@ -22,17 +22,15 @@ The commercial side is LangSmith: tracing, evaluation, deployment, sandboxes, an
 
 ## Status
 
-Active and dominant by footprint.
-The `langchain-ai/langchain` repository shows 147.8k stars (147,789) and 24.8k forks as of 2026-10-13, extending the recovery above the 147.4k recorded 2026-10-09, with 17,455 commits last counted 2026-12-27 and a repository-level push on 2027-01-01, a push off master with the default branch's latest commit unchanged at the model-profiles data refresh, #42725, dated 2026-12-31, while the releases list's newest tag stays a core package, langchain-core==1.9.8 (published 2026-12-29, re-read unchanged 2027-01-01, 2026-12-30, and 2026-12-31), two days after langchain-core==1.9.7 (published 2026-12-26), which followed the integration tag langchain-anthropic==1.9.3 (published 2026-12-22), which followed the 2026-12-21 train, langchain==1.7.1, langchain-openrouter==0.3.1, langchain-fireworks==1.8.3, langchain-core==1.9.6, and langchain-anthropic==1.9.2, past langchain-fireworks==1.8.2 (published 2026-12-18), langchain-openai==1.8.11 (published 2026-12-17), and the meta-package itself, langchain==1.7.0 (published 2026-12-15), and langchain-openai==1.8.10 and langchain-core==1.9.5 (both 2026-12-14), and PyPI serves the langchain meta-package at 1.7.1 (published 2026-12-21) and langchain-core at 1.9.8 (published 2026-12-29, whose notes keep declared message fields when converting message dicts), after 1.9.7 (published 2026-12-26, defaulting `BaseTool.args` to empty properties) and 1.9.6 (published 2026-12-21, adding Python 3.15 support and cutting traced-run input re-sends) and 1.7.0 and 1.9.5 (published 2026-12-15 and 2026-12-14), after 1.6.0 and 1.9.4 (both 2026-12-10), 1.9.4 bumping the LangSmith and LangGraph SDK minimums, after 1.5.3 and 1.9.3 (both 2026-12-09), 1.9.3 raising `IncompleteStreamError` when a stream ends without a finish signal, keeping the cancel message when ending cancelled `agenerate` runs, and accepting a single message as model input, 1.9.2 (2026-12-07), which ends chat model runs when `ainvoke` is cancelled, 1.9.1 (2026-12-04), and 1.9.0 (2026-12-03), which gives every message a generated id by default (GitHub and PyPI, as of 2027-01-01).
-The next-day recovery supports the reading that the dip was GitHub's periodic removal of bulk-created accounts, not an adoption signal.
+**Active.**
+Pushed 2027-01-01 at the repository level, a push off master with the default branch's latest commit the model-profiles data refresh (#42725), dated 2026-12-31 (GitHub API, as of 2027-01-01).
+Latest release langchain-core 1.9.8, published 2026-12-29 (GitHub releases and PyPI).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langchain-ai/langchain&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=langchain-ai/langchain&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=langchain-ai/langchain&type=date&legend=top-left" />
 </picture>
-
-**The telling history: after the 2024 "death by abstraction" wave, the company publicly moved to lower-level primitives (LangGraph, then create_agent), and is now climbing back up with Deep Agents, dcode, and OpenWiki, a CLI that writes agent wikis for coding agents.**
 
 ## Strengths
 
@@ -121,6 +119,7 @@ Disagree if you like; the retrieval-first framing is my call, not the docs'.
 - 2026-12-30 - Refreshed the repository activity (pushed 2026-12-30 with the default branch's latest commit the model-profiles data refresh, #42687, dated 2026-12-29); the releases list still leads with langchain-core==1.9.8 and PyPI is unchanged at langchain==1.7.1 and langchain-core==1.9.8.
 - 2026-12-31 - Refreshed the repository activity (pushed 2026-12-31 with the default branch's latest commit the model-profiles data refresh, #42725, dated 2026-12-31); the releases list still leads with langchain-core==1.9.8 and PyPI is unchanged at langchain==1.7.1 and langchain-core==1.9.8.
 - 2027-01-01 - Refreshed the repository activity (pushed 2027-01-01 at the repository level, a push off master with the default branch's latest commit unchanged at the model-profiles data refresh, #42725); the releases list still leads with langchain-core==1.9.8 and PyPI is unchanged at langchain==1.7.1 and langchain-core==1.9.8.
+- 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner Status ruling, removing the star and fork figures and the release-train narrative, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -131,13 +130,9 @@ Disagree if you like; the retrieval-first framing is my call, not the docs'.
 
 ## References
 
-- https://github.com/langchain-ai/langchain - repository scale (147.8k stars as of 2026-10-13), MIT license, platform positioning, pushed 2027-01-01 at the repository level (fetched 2027-01-01, a push off master with the default branch's latest commit unchanged at the model-profiles data refresh, #42725, dated 2026-12-31; the releases list's newest tag re-read still a core package, langchain-core==1.9.8 published 2026-12-29, two days after langchain-core==1.9.7 of 2026-12-26, which followed the integration tag langchain-anthropic==1.9.3 of 2026-12-22 and the 2026-12-21 train, langchain==1.7.1, langchain-openrouter==0.3.1, langchain-fireworks==1.8.3, langchain-core==1.9.6, and langchain-anthropic==1.9.2, past langchain-fireworks==1.8.2 of 2026-12-18, langchain-openai==1.8.11 of 2026-12-17, and the langchain meta-package 1.7.0 of 2026-12-15, matching the latest PyPI releases langchain==1.7.1 (2026-12-21) and langchain-core==1.9.8 (2026-12-29), re-fetched 2027-01-01 and 2026-12-29, after langchain-core 1.9.6 of 2026-12-21, 1.7.0 and 1.9.5 of 2026-12-15 and 2026-12-14, 1.6.0 and 1.9.4 of 2026-12-10, 1.5.3 and 1.9.3 of 2026-12-09, 1.9.2 of 2026-12-07, 1.9.1 of 2026-12-04, and 1.9.0 of 2026-12-03; commits last counted 17,455 on 2026-12-27)
-- https://github.com/langchain-ai/langchain/releases/tag/langchain-core==1.9.4 - the langchain-core 1.9.4 release notes: the LangSmith and LangGraph SDK minimums bumped (fetched 2026-12-11 through the GitHub API)
-- https://github.com/langchain-ai/langchain/releases/tag/langchain-core==1.9.3 - the langchain-core 1.9.3 release notes: `IncompleteStreamError` raised when a stream ends without a finish signal, the cancel message kept when ending cancelled `agenerate` runs, image `detail` forwarded in `convert_to_openai_image_block`, and a single message accepted as model input (fetched 2026-12-10 through the GitHub API)
-- https://github.com/langchain-ai/langchain/releases/tag/langchain-core==1.9.0 - the langchain-core 1.9.0 release notes: every message gets a generated id by default, so replays keep message ids stable at the cost of snapshot tests asserting a null id (fetched 2026-12-05)
-- https://github.com/langchain-ai/langchain/releases/tag/langchain-core==1.9.2 - the langchain-core 1.9.2 release notes: chat model runs end when `ainvoke` is cancelled, with the batch cancellation test waiting for every run to end (fetched 2026-12-08 through the GitHub API)
-- https://docs.langchain.com/oss/deepagents/code/overview.md - dcode, the terminal coding agent built on Deep Agents (re-verified unchanged 2026-12-23, 2026-12-17, and 2026-11-29)
-- https://docs.langchain.com/oss/python/langchain/retrieval.md - RAG architectures: 2-step, agentic, hybrid, and the agentic-RAG-first framing (the URL now 308-redirects to docs.langchain.com/oss/python/deepagents/retrieval.md, fetched 2026-12-23 and 2026-12-17 with the same 2-Step, Agentic, and Hybrid architectures at the new path; re-verified unchanged 2026-11-29)
-- https://www.langchain.com/pricing - LangSmith tiers and LSU metering, as of 2026-11-29 (re-verified unchanged 2026-12-23, 2026-12-17, 2026-12-05, and 2026-11-29; previously recorded 2026-10-07, 2026-10-09, 2026-10-11, 2026-10-13, 2026-10-19, and 2026-11-25)
-- https://news.ycombinator.com/item?id=40739982 - the Octomind critique thread with the CEO's response acknowledging over-abstraction (re-verified 2026-12-23 at 480 points; the 297-comment count last read 2026-12-17; previously 2026-11-29)
-- https://python.langchain.com/api_reference/text_splitters/text_splitters/code_splitter.html - the text-splitters package catalog, separator-based code splitting only and no AST chunker class (re-verified 2026-11-29; fetched 2026-12-23 and 2026-12-17 with the URL now redirecting to reference.langchain.com/python/langchain-text-splitters, which lists RecursiveCharacterTextSplitter and no AST chunker class)
+- https://github.com/langchain-ai/langchain - repository scale, MIT license, platform positioning, pushed 2027-01-01 at the repository level with the default branch's latest commit the model-profiles data refresh (#42725), dated 2026-12-31, the releases list's newest tag langchain-core==1.9.8 published 2026-12-29 (GitHub API, as of 2027-01-01)
+- https://docs.langchain.com/oss/deepagents/code/overview.md - dcode, the terminal coding agent built on Deep Agents
+- https://docs.langchain.com/oss/python/langchain/retrieval.md - RAG architectures: 2-step, agentic, hybrid, and the agentic-RAG-first framing
+- https://www.langchain.com/pricing - LangSmith tiers and LSU metering, as of 2026-11-29
+- https://news.ycombinator.com/item?id=40739982 - the Octomind critique thread with the CEO's response acknowledging over-abstraction (480 points)
+- https://python.langchain.com/api_reference/text_splitters/text_splitters/code_splitter.html - the text-splitters package catalog, separator-based code splitting only and no AST chunker class

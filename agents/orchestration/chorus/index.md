@@ -1,7 +1,7 @@
 ---
 title: Chorus
 created: 2026-11-01
-updated: 2026-12-27
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, multi-agent, kanban, human-in-the-loop]
 readability: 3
@@ -24,18 +24,15 @@ By Chorus-AIDLC, repository created 2026-02-04, an implementation of AWS's AI-DL
 
 ## Status
 
-Active: 1,216 stars, 110 forks, and 19 open issues and pull requests as of 2026-11-01 (GitHub API), with 65-plus releases since June 2026, v0.24.1 on 2026-11-14 (its `chorus agents run` now syncing runs to Chorus by default, streaming the live transcript into the agent's conversation) after v0.24.0 (2026-11-05, owner-scoped Agent Teams templates), and the train running roughly weekly; the default branch's latest commit landed 2026-11-14, the day v0.24.1 published.
-The npm CLI has 55 published versions (first in June 2026) and 5,591 downloads in October 2026 (npm APIs, as of 2026-11-14, the dated window backfilled upward from the 5,293 first recorded).
-As of 2026-12-18 v0.25.0 (2026-12-18, a /pending view listing everything waiting on you, proposals to approve and tasks to verify included, with inline approve, reject, verify, and reopen actions and an optional daily digest, plus Antigravity CLI support) is the latest release, the default branch pushed 2026-12-18 with it, per the GitHub releases feed.
-As of 2026-12-27 the repository reads pushed 2026-12-26 (repo-level) with v0.25.0 (2026-12-18) still the latest release (GitHub API).
+**Active.**
+Pushed 2026-12-26 (repo-level, GitHub API, as of 2026-12-27), with 19 open issues and pull requests as of 2026-11-01.
+Latest release v0.25.0, published 2026-12-18.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Chorus-AIDLC/Chorus&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Chorus-AIDLC/Chorus&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Chorus-AIDLC/Chorus&type=date&legend=top-left" />
 </picture>
-
-Coverage is a launch echo: one 3-point Show HN on 2026-02-25 and nothing since, so the footprint is the repository, the release blog, the docs site, and a four-language README set.
 
 ## Strengths
 
@@ -75,6 +72,7 @@ Not for solo terminal speed runs, and not for teams needing inline diff review, 
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-12-10, not archived); the record stands unchanged, v0.24.1 still the latest release.
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state and releases re-read through `gh api`); recorded v0.25.0 (2026-12-18, the /pending view and Antigravity CLI support) as the new latest release, the default branch pushed 2026-12-18 with it.
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v0.25.0 (2026-12-18) still the latest release, with the repository now reading pushed 2026-12-26 (repo-level).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -85,11 +83,10 @@ Not for solo terminal speed runs, and not for teams needing inline diff review, 
 
 ## References
 
-- https://api.github.com/repos/Chorus-AIDLC/Chorus - stars, license, activity, and topic set as of 2026-11-01
+- https://api.github.com/repos/Chorus-AIDLC/Chorus - license, activity, and topic set as of 2026-11-01
 - https://raw.githubusercontent.com/Chorus-AIDLC/Chorus/HEAD/README.md - the pipeline, permission matrix, daemons, and quick start
-- https://api.github.com/repos/Chorus-AIDLC/Chorus/releases?per_page=100 - the 63-release train through v0.23.0 (2026-10-22)
-- https://registry.npmjs.org/@chorus-aidlc/chorus - the CLI package, 53 versions since June 2026
-- https://api.npmjs.org/downloads/point/2026-10-01:2026-10-31/@chorus-aidlc/chorus - October 2026 downloads (5,293)
+- https://api.github.com/repos/Chorus-AIDLC/Chorus/releases?per_page=100 - the release train; v0.25.0 (2026-12-18) the latest release
+- https://registry.npmjs.org/@chorus-aidlc/chorus - the CLI package @chorus-aidlc/chorus
 - https://chorus-ai.dev/ - the product site
 - https://doc.chorus-ai.dev/guides/manage-agents/ - the agent and permission documentation
 - https://chorus-ai.dev/blog/chorus-v0.23.0-release/ - the release-post series

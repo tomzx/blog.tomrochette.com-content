@@ -1,9 +1,9 @@
 ---
 title: ax
 created: 2026-10-23
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, memory, local-first, cost-tracking]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, memory, local-first, cost-tracking, llm=glm-5.4]
 readability: 3
 audience_notes: >
   Engineers running Claude Code or Codex daily who want their session history to answer questions and to fix the next run, not just to be searchable.
@@ -24,17 +24,16 @@ Made by Necmettin Karakaya (Necmttn) under AGPL-3.0, with a paid commercial lice
 
 ## Status
 
-Young and shipping in public: 121 stars (the dated baseline), 17 forks, 70 open issues and pull requests on the repos endpoint with the issues-only search reading 43 beside 27 open pull requests, created 2026-05-08, pushed 2026-12-23 with the push landing outside the default branch and no default-branch commit since 2026-10-07, v0.44.4 the latest version (the announced release list runs through v0.44.3 on 2026-09-14, and the changelog's generated section now also carries v0.44.4 dated 2026-10-02), as of 2026-12-29.
-The release history is unusually transparent for a 0.x project: v0.40.0 (2026-08-20) rebuilt storage from SurrealDB to embedded DuckDB at a claimed 21 times faster ingest, and v0.40.1 (2026-08-21) closed 19 of the 24 bugs a five-lane audit found in it, mixed-model session costs and silent duplicate-row drops included.
-An independent RepoGrade scan of the repository (its scan data from mid-2026) graded it C at 77/100, top 36% of 5,156 graded repositories as of 2026-12-20 (the score moved from 76 while the percentile held): documentation 96, project health 92, engineering 58, with no linter configuration found and thin test coverage, while median issue response ran 3 hours and the median PR merged in under an hour.
+**Dormant.**
+No default-branch commit since 2026-10-07, the last push being 2026-12-23 outside the default branch, as of 2027-01-01.
+43 open issues and 27 open pull requests as of 2027-01-01.
+Latest version v0.44.4, dated 2026-10-02 in the changelog.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Necmttn/ax&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Necmttn/ax&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Necmttn/ax&type=date&legend=top-left" />
 </picture>
-
-**A solo-maintained 0.x with a thin 121-star footprint and no independent review of its claims, but with public engineering records (16 architecture decision records), a changelog that documents its own bugs, and an author who answers issues in hours.**
 
 ## Strengths
 
@@ -88,6 +87,7 @@ Not for teams needing hosted multi-user analytics today, for AGPL-incompatible e
 - 2026-12-25 - Volatile re-verification: no release after v0.44.4 and no default-branch commit after 2026-10-07 with the pushed date moved to 2026-12-23 landing outside the default branch per the count ruling; open issues and pull requests 68 to 69 on the repos endpoint with the issues-only search reading 43 beside 26 open pull requests (the split recorded with both endpoints named), forks unchanged at 16.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines retried through the authenticated API per the transient-403 ruling, the default branch's newest commit still 2026-10-07); no release after v0.44.4 with the 2026-12-23 push still the latest; forks 16 to 17 and the repos endpoint 69 to 70 with the issues-only search's 43 issues unchanged beside open pull requests 26 to 27 (the split recorded with both endpoints named).
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines retried through the authenticated API per the transient-403 ruling, the default branch's newest commit still 2026-10-07); no release after v0.44.4 with the 2026-12-23 push still the latest; forks 17 to 18 with the repos endpoint unchanged at 70 and the issues-only search unchanged at 43 beside 27 open pull requests; the Compared-to agentsview figure swept from 75 listed session sources to the current 79 per the sibling-count ruling (owed by the 12-30 recount).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -98,9 +98,9 @@ Not for teams needing hosted multi-user analytics today, for AGPL-incompatible e
 
 ## References
 
-- https://api.github.com/repos/Necmttn/ax - the repository, 121 stars (the dated baseline), AGPL-3.0, created 2026-05-08, pushed 2026-12-23 (counts re-read 2026-12-29)
+- https://api.github.com/repos/Necmttn/ax - the repository, 121 stars (the dated baseline), AGPL-3.0, created 2026-05-08, pushed 2026-12-23 (re-read 2027-01-01)
 - https://raw.githubusercontent.com/Necmttn/ax/main/README.md - the graph model, six-harness ingest, recall, costs, routing, hooks SDK, MCP server, and privacy rules (re-fetched 2026-11-18)
 - https://ax.necmttn.com/docs - the docs hub at v0.44.4, the guide set, and the MCP server's ten read-only queries (re-fetched 2026-11-18)
-- https://ax.necmttn.com/changelog - the release history from v0.1.0 (2026-05-09) through v0.44.3 (2026-09-14), the generated v0.44.4 entry (2026-10-02), the DuckDB rebuild in v0.40.0, and the 19-bug fix wave in v0.40.1 (re-fetched 2026-11-18)
+- https://ax.necmttn.com/changelog - the release history, its generated v0.44.4 entry dated 2026-10-02 the latest (re-fetched 2026-11-18)
 - https://ax.necmttn.com/teams - the $20 per seat founding-cohort team rollup, the redacted-aggregate privacy model, and the five-team cap (re-fetched 2026-11-18, one spot claimed and four open)
-- https://www.repo-grade.com/report/necmttn/ax - the independent C grade (77/100), the engineering hygiene findings, and the 3-hour median issue response (re-fetched 2026-12-20, top 36% holding)
+- https://www.repo-grade.com/report/necmttn/ax - the independent C grade (77/100) and the engineering hygiene findings (re-fetched 2026-12-20)

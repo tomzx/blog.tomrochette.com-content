@@ -1,7 +1,7 @@
 ---
 title: Flue
 created: 2026-08-30
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, agent-frameworks, typescript, open-source]
 readability: 3
@@ -24,21 +24,15 @@ Made by the Astro Technology Company team under Fred Schott, acquired by Cloudfl
 
 ## Status
 
-Young and fast: 8,459 stars as of 2026-10-13, 530 forks and 82 open issues and PRs as of 2026-11-29, then 4 open issues and PRs by the repository API (1 issue only by the search API) as of 2026-12-09 and 0 by both APIs as of 2026-12-11, then 2 by the repository API as of 2026-12-16 and 3 by both APIs as of 2026-12-19, created 2026-02-07, 1,154 commits as of 2026-12-11.
+**Active.**
+Pushed 2026-12-31, with 4 open issues and PRs as of 2027-01-01.
+Latest stable release 2.3.1, published 2026-11-18, with prerelease 3.0.0-beta.4 (2026-12-11) on the next dist-tag.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=withastro/flue&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=withastro/flue&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=withastro/flue&type=date&legend=top-left" />
 </picture>
-
-Flue 2.0 (2026-07-31) is the first stable release after a ground-up hooks rewrite; the 2.2.0-next prerelease wave graduated to stable, npm `@flue/runtime` moved to 2.3.1 (2026-11-18) with the git tags caught up to v2.3.1, and the GitHub release latest alone still holds at @flue/cli@2.2.2 (2026-09-28), so two of the three release surfaces now agree.
-A 3.0 beta line opened on main: v3.0.0-beta.1 tagged 2026-12-08, v3.0.0-beta.2 on 2026-12-09, v3.0.0-beta.3 on 2026-12-10, and v3.0.0-beta.4 on 2026-12-11, npm's `next` dist-tag carrying 3.0.0-beta.4 while `latest` holds at 2.3.1, and no 3.0.0 release object published as of 2026-12-16, so the GitHub releases latest still holds at @flue/cli@2.2.2.
-The beta.4 cut carries a runtime fix refusing oversized records on the Cloudflare binding with base validation beside it.
-The beta train carries a migration note that reply.data values are no longer arrays, runtime fixes for the unknown-provider hint under `flue run`, terminating tools' data parts in reply.data, and Gemini tool-call thought signatures on the Cloudflare binding, and development moved fully into the public repository with releases published from GitHub Actions under npm trusted publishing; beta.3 passes the Agents SDK's Pi tracing through to PiHarness on the Cloudflare binding, with CI forwarding main pushes and release tags to the Waffle factory behind a full check bar a release must pass.
-Main added two commits after the beta.4 cut: the docs stating where state setters and data writers work (2026-12-17), and the Cloudflare adapter moved to agents 0.37 and Pi 1.10.0 (2026-12-18), with the three release surfaces unchanged (npm latest 2.3.1 and next 3.0.0-beta.4, the GitHub releases latest at @flue/cli@2.2.2) and the repository pushed 2026-12-18.
-Main added two more commits on 2026-12-31, both blueprint fixes on the Daytona adapter (an explicit lifetime given to Daytona sandboxes, and cleanup of failed Daytona creates and pending work), with the three release surfaces unchanged (npm latest 2.3.1 and next 3.0.0-beta.4, tags at v3.0.0-beta.4, the GitHub releases latest at @flue/cli@2.2.2) and the repository pushed 2026-12-31.
-**The single-author concentration is stark, about 98 percent of commits, and the API was rebuilt within six months of going public.**
 
 ## Strengths
 
@@ -95,6 +89,8 @@ Not for anyone needing the framework itself to be the security boundary, or bett
 - 2026-12-23 - Volatile refresh: main's one commit since the 2026-12-19 read a docs change on 2026-12-21 (the MCP docs showing how to change MCP results and call MCP tools from code), the three release surfaces unchanged (npm latest 2.3.1 and next 3.0.0-beta.4, the GitHub releases latest at @flue/cli@2.2.2), with the repository pushed 2026-12-21.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched (all alive; the dogfooding coverage still answering 403 to scripted fetches with the article body reading through the text path, the recorded exception holding), the three release surfaces unchanged (npm latest 2.3.1 and next 3.0.0-beta.4, the GitHub releases latest at @flue/cli@2.2.2), no main commit since 2026-12-21 with open issues and PRs holding at 3 by the repository API, and the repository pushed 2026-12-21, the star figure untouched per the exemption.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched (all alive; the dogfooding coverage still answering 403 to scripted fetches with the article body reading through the text path, the recorded exception holding), the three release surfaces unchanged (npm latest 2.3.1 and next 3.0.0-beta.4, tags at v3.0.0-beta.4, the GitHub releases latest still @flue/cli@2.2.2), main's two Daytona blueprint fixes of 2026-12-31 (an explicit lifetime for Daytona sandboxes, cleanup of failed Daytona creates and pending work) the only default-branch movement, open issues and PRs moving from 3 to 4 by the repository API as of 2027-01-01, and the repository pushed 2026-12-31, the star figure untouched per the exemption.
+
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

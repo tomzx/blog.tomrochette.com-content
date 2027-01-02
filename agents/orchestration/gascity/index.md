@@ -1,7 +1,7 @@
 ---
 title: Gas City
 created: 2026-10-12
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, sdk, multi-agent, formulas, worktrees]
 readability: 3
@@ -24,18 +24,10 @@ Yegge's own Gas Town page names Gas City the retired build's successor, which sp
 
 ## Status
 
-**Active, and the only living branch of the Gas Town lineage.**
-1,390 stars, 446 forks, 1,538 open issues, created 2026-02-22, pushed 2026-11-27, as of 2026-11-25 (GitHub API).
-As of 2026-11-27 the default branch's latest commit is 2026-11-27, v1.5.1 still the latest release, and main's unreleased batch reads: cooldown event fallback bounded to 30 days, missing base refs rejected before routing, routing targets distinguished from event metadata in the docs (GitHub API).
-As of 2026-12-11 the stable line stands at v1.5.2 (2026-12-10, a bridge release whose one gc binary works with either Beads 1.3.x or 1.4.x, so a city can move to Beads 1.4 when ready), per the GitHub releases feed.
-As of 2026-12-17 the stable line stands at v1.5.3 (2026-12-16) past v1.5.2 (2026-12-10), per the GitHub releases feed.
-As of 2026-12-20 main pushed 2026-12-20 with v1.5.3 (2026-12-16) still the stable head (GitHub API), per the GitHub releases feed.
-Yegge announced the direction in the May 2026 "Welcome to Gas City" essay, and the 33-point Hacker News thread on it (2026-05-04) is the project's main independent record.
-Development continued after Gas Town itself was shut down in September 2026, and the migration doc maps every Town role, mechanism, and command onto City primitives.
-The release list corrected this run: stable semver releases do exist, v1.4.2 (2026-09-18), v1.5.0 (2026-10-05), and v1.5.1 (2026-10-24), which its own notes call "the new stable release and supersedes v1.4.2", tagged from `release/v1.5.0`, installable with `brew install gascity`, and requiring Beads (`bd`) v1.3.1, which now owns the Dolt process of every new city; the rolling `edge` and Bazel toolchain tags sit beside that line, so the earlier "no stable-release marker" read was wrong (GitHub releases API, as of 2026-10-25).
-
-As of 2026-12-30 the repository reads pushed 2026-12-30 (repo-level) with v1.5.3 (2026-12-16) still the stable head and the v1.6.0-rc1 and v1.6.0-rc2 prereleases (both 2026-12-29) past it (GitHub API).
-As of 2026-12-31 the stable head reads v1.6.1 (2026-12-31) past v1.6.0 (2026-12-30), the first stable majors past the v1.6.0-rc1/rc2 prereleases (2026-12-29) and v1.5.3 (2026-12-16) recorded here, with the repository pushed 2026-12-31 (repo-level) (GitHub releases feed).
+**Active.**
+Pushed 2026-12-31 (GitHub API, as of 2026-12-31).
+1,538 open issues as of 2026-11-25 (GitHub API).
+Latest release v1.6.1, published 2026-12-31.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=gastownhall/gascity&type=date&theme=dark&legend=top-left" />
@@ -90,6 +82,7 @@ Not for teams that need a release line with months of seasoning, or anyone unwil
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the push refreshed to 2026-12-25 with v1.5.3 (2026-12-16) still the stable head.
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the push refreshed to 2026-12-30 with v1.5.3 (2026-12-16) still the stable head and the v1.6.0-rc1/rc2 prerelease line (2026-12-29) recorded past it; the migration doc re-read still carrying the Mayor, Polecat, and Refinery mapping tables.
 - 2026-12-31 - Recorded the first stable v1.6.x landing: v1.6.0 (2026-12-30) and v1.6.1 (2026-12-31), past the rc pair recorded here (GitHub releases feed).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -100,12 +93,12 @@ Not for teams that need a release line with months of seasoning, or anyone unwil
 
 ## References
 
-- https://github.com/gastownhall/gascity - repository, 1,390 stars, forks, issues, dates, MIT license, and the provider list, as of 2026-10-15 (fetched through the GitHub API)
-- https://github.com/gastownhall/gascity/releases - the stable line, v1.5.1 (2026-10-24) still the newest stable at re-verification, after v1.5.0 (2026-10-05) and v1.4.2 (2026-09-18) (fetched through the GitHub API, re-fetched 2026-11-08)
+- https://github.com/gastownhall/gascity - repository, issues, dates, MIT license, and the provider list, as of 2026-10-15
+- https://github.com/gastownhall/gascity/releases - the stable release line grounding v1.6.1 (2026-12-31) as the stable head
 - https://github.com/gastownhall/gascity/blob/main/README.md - the extraction framing, city.toml model, dependency list, and the coming-from-Gas-Town pointer
 - https://docs.gascityhall.com - the six primitives (Agent, Bead, Formula, Rig, Pack, Event) and the software-factory positioning (now a 301 to docs.gascity.com, where the content lives, re-followed 2026-11-08)
 - https://docs.gascity.com/getting-started/coming-from-gastown - the role, mechanism, and command mapping tables grounding the extraction claims
 - https://news.ycombinator.com/item?id=48015146 - the 33-point May 2026 thread on Yegge's "Welcome to Gas City" essay, the main independent record
-- https://hn.algolia.com/api/v1/search?query=%22Welcome%20to%20Gas%20City%22&tags=story - the thread search confirming points and dates (2026-10-12); the Yegge Medium essay itself returned 403 to automated fetch this run
-- https://yegge.ai/gastown.html - Steve Yegge's Gas Town page: the retired build, Gas City as its successor, run by a company he advises (fetched 2026-11-25)
-- https://yegge.ai/ - his homepage, pairing Beads with Gas City and listing Gas City under the companies he advises (fetched 2026-11-25)
+- https://hn.algolia.com/api/v1/search?query=%22Welcome%20to%20Gas%20City%22&tags=story - the thread search confirming the 33-point May 2026 thread's points and dates
+- https://yegge.ai/gastown.html - Steve Yegge's Gas Town page: the retired build, Gas City as its successor, run by a company he advises
+- https://yegge.ai/ - his homepage, pairing Beads with Gas City and listing Gas City under the companies he advises

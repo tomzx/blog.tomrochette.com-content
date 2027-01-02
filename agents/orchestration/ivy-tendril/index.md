@@ -1,7 +1,7 @@
 ---
 title: Ivy Tendril
 created: 2026-10-24
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agentic-development-environment, multi-agent, worktrees, source-available]
 readability: 3
@@ -27,19 +27,16 @@ A headless mode (`tendril --web`) runs the same engine as a local web server wit
 
 ## Status
 
-Mid-rewrite and cooling: the C# main repository was created 2026-04-15, held 203 stars, 9 forks, and 173 open issues as of 2026-10-24, and has not been pushed since 2026-09-15, with the release train stopping at v1.2.4 on 2026-09-14 (GitHub API, as of 2026-10-24).
-The C# repository took its first push since then on 2026-11-23, a single Dependabot configuration commit with no code change, and its release train still stops at v1.2.4; the repository reports a push on 2026-11-30 while development's newest commit is still that Dependabot change (GitHub API, as of 2026-12-01).
-Development moved to Ivy-Tendril-V2, a TypeScript-and-Rust monorepo (Tauri desktop shell, React frontend, Axum server daemon, SQLite worktree engine, pnpm and Cargo workspaces) created 2026-09-14 and pushed 2026-09-23.
-The V2 README says it is "a WIP upgrade of Tendril" and that the repo "will be deleted once we are done", and neither repository shows a push in the month to 2026-10-24, so the rewrite itself is quiet too.
+**Dormant.**
+Development's newest commit is the 2026-11-23 Dependabot change, with the repository-level push at 2026-12-21 on side branches (GitHub API, as of 2026-12-29).
+173 open issues as of 2026-10-24.
+Latest release v1.2.4, published 2026-09-14.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Ivy-Interactive/Ivy-Tendril&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Ivy-Interactive/Ivy-Tendril&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Ivy-Interactive/Ivy-Tendril&type=date&legend=top-left" />
 </picture>
-
-The community footprint is the vendor plus silence: the exact-phrase HN search returns zero stories, the loose search returns only botanical and academic hits, and the only writing about Tendril outside its repository is the company's own 24-post blog, much of it a "Tendril versus" comparison wave.
-As of 2026-12-29 the main repository reads pushed 2026-12-21 with the default branch head still the 2026-11-23 Dependabot commit and v1.2.4 (2026-09-14) still the release head; the V2 monorepo reads pushed 2026-11-23 with its default branch still at the 2026-09-23 commit (GitHub API).
 
 ## Strengths
 
@@ -94,6 +91,7 @@ Not for anyone needing an OSI open-source license, working documentation links, 
 - 2026-12-13 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); ivy.app/pricing re-read with Free at $0 and Enterprise custom pricing unchanged and no Pro tier back, the repository pushed 2026-11-30, no factual drift..
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the push readings restated (main repository pushed 2026-12-21 with the default branch still at the 2026-11-23 Dependabot commit, V2 pushed 2026-11-23 with its branch still at 2026-09-23), v1.2.4 (2026-09-14) still the release head, and the quiet-since-September Cautions line corrected.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the push readings restated (main repository pushed 2026-12-21 with the development branch still at the 2026-11-23 Dependabot commit, V2 pushed 2026-11-23 with its branch still at 2026-09-23), v1.2.4 (2026-09-14) still the release head, no factual drift.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -104,7 +102,7 @@ Not for anyone needing an OSI open-source license, working documentation links, 
 
 ## References
 
-- https://api.github.com/repos/Ivy-Interactive/Ivy-Tendril - repository, license detection, counts, and dates (as of 2026-10-24)
+- https://api.github.com/repos/Ivy-Interactive/Ivy-Tendril - repository, license detection, issue count, and dates (as of 2026-10-24)
 - https://raw.githubusercontent.com/Ivy-Interactive/Ivy-Tendril/development/README.md - the feature table, agent list, skills catalog, and FSL notice
 - https://api.github.com/repos/Ivy-Interactive/Ivy-Tendril/releases?per_page=5 - the release train ending at v1.2.4 (2026-09-14)
 - https://raw.githubusercontent.com/Ivy-Interactive/Ivy-Tendril/development/LICENSE - the FSL-1.1-ALv2 terms and the two-year Apache-2.0 conversion <!-- preflight-license: unknown -->

@@ -1,7 +1,7 @@
 ---
 title: LoopTroop
 created: 2026-09-27
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, planning, worktrees, opencode]
 readability: 3
@@ -23,22 +23,15 @@ A human approval gate sits before any code is committed, and the README and docs
 
 ## Status
 
-Active and early: about 162 stars and 14 forks as of 2026-10-15, created 2026-03-03, with commits through 2026-11-30 (13 past the tag, dependency updates and a tracked AGENTS.md) and a latest release of v0.6.5 (2026-11-24, AI tasks recovering unfinished background commands and pending permissions after crashes, restarts, or lost OpenCode connections, and background commands from previous AI tasks stopped before new work begins), after v0.6.4 (2026-11-06), v0.6.3 (2026-11-02), a point release after v0.6.2 (2026-10-30), itself after v0.6.1 (2026-10-13), itself after v0.6.0 (2026-10-01), the major update (80 commits since v0.5.9) that added OpenCode v2 support, traceable skip reasons and decision history, and more than doubled the passing test count to 8,099.
-
-As of 2027-01-01 the default branch pushed 2026-12-31 with v0.6.5 (2026-11-24) still the newest release (GitHub API).
+**Active.**
+Default branch pushed 2026-12-31 (GitHub API, as of 2027-01-01).
+Latest release v0.6.5, published 2026-11-24.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=looptroop-ai/LoopTroop&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=looptroop-ai/LoopTroop&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=looptroop-ai/LoopTroop&type=date&legend=top-left" />
 </picture>
-
-The documentation is unusually complete for an alpha, but the project's own status page calls it "early alpha software" with bugs still likely, and it lists two configured constraints: councils of 2 to 10 models, and one active ticket per project in the execution band.
-**A repo-scale orchestrator that can only run one ticket at a time per project is betting that depth beats throughput, which is the opposite of the parallel-session tools beside it.**
-As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 2026-12-19 (side branches) with v0.6.5 (2026-11-24) still the latest release (GitHub API).
-As of 2026-12-23 the repository reads pushed 2026-12-22 with main's head commit 2026-12-22 (side branches) with v0.6.5 (2026-11-24) still the latest release (GitHub API).
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -88,6 +81,7 @@ Not for anyone who needs multi-harness support, parallel tickets, or a mature to
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the release list still at v0.6.5 with the default branch pushed 2026-12-13.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-22 (main's head commit 2026-12-22) with v0.6.5 (2026-11-24) still the latest release.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -99,7 +93,7 @@ Not for anyone who needs multi-harness support, parallel tickets, or a mature to
 
 ## References
 
-- https://github.com/looptroop-ai/LoopTroop - repository, feature set, license, stars, and release data
+- https://github.com/looptroop-ai/LoopTroop - repository, feature set, license, and release data
 - https://www.looptroop.ovh/ - product positioning, LLM council, beads, Ralph loop, and human approval gate
 - https://www.looptroop.ovh/docs/ - architecture, workflow, context engineering, and the early-alpha status statement
 - https://openorchestrators.org/ - the curated directory's LoopTroop entry

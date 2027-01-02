@@ -1,7 +1,7 @@
 ---
 title: Vibe Kanban
 created: 2026-08-24
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, orchestration, kanban, git-worktrees, open-source]
 readability: 3
@@ -24,16 +24,10 @@ Self-hosting via Docker was documented for teams.
 
 ## Status
 
-Company dead, project alive.
-The second post-shutdown release landed 2026-11-29 as v0.1.47 (tag v0.1.47.1795936102), a security release fixing two high-severity issues in the local app: DNS rebinding against the local API (GHSA-6x2m-grfc-8m6f, the server now checks the Host header on every request) and unsigned relayed requests (GHSA-rrhv-24wq-6q5j, relayed requests now need a valid signature on every route), shipping the unreleased batch recorded on 2026-11-27 (GitHub releases, as of 2026-11-29).
-Bloop shut down on 2026-04-10, with CEO Louis Knight-Webb writing that "the vast majority are free users and we couldn't find a business model".
-Remote services (kanban issues, comments, projects, organisations) were removed 30 days after the announcement; refunds were issued and subscriptions terminated.
-**Local workspaces keep working, and the unpaid community has kept moving: as of 2026-11-12 the default branch shows twenty-one community commits since the shutdown, the first a 2026-09-15 Copilot version bump by a former Bloop maintainer, then nine more between 2026-09-16 and 2026-09-19 with substantive fixes (server startup routing, session-replay performance, swapped stream labels, an IME Enter fix, pnpm audit fixes, and a SECURITY.md), two on 2026-10-26 (a local CI script that runs GitHub workflow checks without Actions), one on 2026-10-28 after a thirty-seven-day silence, one on 2026-11-03 (a Cargo.lock version update for the relay-tunnel and remote crates, merged through PR #3490), and six more between 2026-11-09 and 2026-11-12, the project's first post-shutdown feature work rather than fixes: installing and running agents from the ACP registry, setting model, reasoning, mode, and permissions over ACP, a Copilot package pulled from the registry, and Copilot sign-in restored, most of it from a second active contributor.
-On 2026-09-19 the community committed a version bump to 0.1.45 and published a prerelease GitHub release named v0.1.45 from the timestamped tag v0.1.45-20260919085201; that prerelease release is no longer listed on GitHub as of 2026-09-30 (the release URL returns 404 and the release list stopped at 0.1.44), and no plain v0.1.45 tag exists.
-**The stalemate ended 2026-11-15: the community published v0.1.46, the project's first post-shutdown stable release, from the timestamped tag v0.1.46.1794744340, bundling the ACP-registry agent installs, the model-reasoning-mode-permission controls over ACP, the restored Copilot sign-in, and the session-replay and IME fixes, with three first-time contributors in the batch, and npm now serves 0.1.46 as latest (GitHub releases, npm registry, as of 2026-11-16), while the tracker stands at 544 open issues and pull requests.**
+**Active.**
+Pushed 2026-12-05 (GitHub API), with 544 open issues and pull requests as of 2026-11-16.
+Latest release v0.1.48, published 2026-12-05.
 
-As of 2026-12-07 the latest release is v0.1.48 (2026-12-05, fixing three critical, one high, and one medium security issue in the local app, starting with an OAuth callback page XSS).
-As of 2026-12-29 the repository reads pushed 2026-12-05 with v0.1.48 (2026-12-05) still the latest release and npm still serving 0.1.48 as latest (GitHub API, npm registry), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=BloopAI/vibe-kanban&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=BloopAI/vibe-kanban&type=date&legend=top-left" />
@@ -96,6 +90,7 @@ My disagreeable claim: bloop's failure is evidence that this orchestration layer
 - 2026-12-13 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); v0.1.48.1796459290 (2026-12-05) still the latest release with the default branch pushed 2026-12-05, no factual drift..
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-05 with v0.1.48 (2026-12-05) still the latest release, no factual drift.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-05 with v0.1.48.1796459290 (2026-12-05) still the latest release and npm's latest still 0.1.48, no factual drift.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -110,4 +105,4 @@ My disagreeable claim: bloop's failure is evidence that this orchestration layer
 - https://www.vibekanban.com/blog/shutdown - shutdown announcement, service removal details, refunds
 - https://www.vibekanban.com/ - product overview, 30,000 active users claim, sunset banner
 - https://news.ycombinator.com/item?id=44533004 - launch thread with the telemetry and permissions critique
-- https://registry.npmjs.org/vibe-kanban - npm registry version history: 0.1.44 the last company publish, 0.1.45 the community bump, 0.1.46 the first post-shutdown stable (dist-tags latest as of 2026-11-16)
+- https://registry.npmjs.org/vibe-kanban - npm registry, dist-tags latest 0.1.48

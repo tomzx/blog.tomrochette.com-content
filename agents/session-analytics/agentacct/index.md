@@ -1,7 +1,7 @@
 ---
 title: agentacct
 created: 2026-12-05
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, token-usage, coding-agents, open-source]
 readability: 3
@@ -24,19 +24,15 @@ It installs with `pipx install agentacct` and `agentacct onboard`, runs as `agen
 
 ## Status
 
-**Early alpha by its own description: created 2026-07-24, at v0.12.11 on 2026-10-03, with main's newest commit the same day and no push in the nine weeks since.**
-752 stars (the dated baseline), 80 forks, 36 open issues through the issues-only endpoint (the repos endpoint's 62 counting open pull requests), and 7 contributors, re-read 2026-12-31.
-PyPI lists 44 versions, all between 2026-07-24 and 2026-10-03.
-v0.12.11 fixes two Claude accounts on one machine reading as one client's contradictory meters, by labeling every provider-limit reading with the account and source it belongs to.
+**Dormant.**
+No push since 2026-10-03, the date of main's newest commit, with 36 open issues through the issues-only endpoint as of 2026-12-31 (the repos endpoint's 62 counting open pull requests).
+Latest release v0.12.11, published 2026-10-03.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mikehasa/agentacct&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=mikehasa/agentacct&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=mikehasa/agentacct&type=date&legend=top-left" />
 </picture>
-
-The Hacker News search I ran on the name returned fuzzy matches about other projects and no story about the tool, so its stars come with no discussion thread I could read.
-It sits one star over the 751-star line below which this section holds a candidate without independent coverage, the thinnest record in this batch of admissions.
 
 ## Strengths
 
@@ -79,6 +75,7 @@ Not for anyone who wants a tool that leaves client configs untouched, or anyone 
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-10-03, v0.12.11 the newest GitHub release and PyPI upload at 44 versions, forks unchanged at 81, open issues unchanged at 36 through the issues-only endpoint with the repos endpoint reading 62 counting open pull requests), and the empty Hacker News footprint unchanged.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-10-03, v0.12.11 the newest GitHub release and PyPI upload at 44 versions); open issues unchanged at 36 through the issues-only endpoint with the repos endpoint reading 62 counting open pull requests; forks 81 to 80 and the contributor count 6 to 7 through the anon-inclusive contributors list, both swept through the Status and the Caution; the empty Hacker News footprint unchanged.
 - 2027-01-01 - The Compared-to agentsview figure moved from 75 to the current 79 listed session sources (owed by the 2026-12-30 recount sweep).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -89,14 +86,14 @@ Not for anyone who wants a tool that leaves client configs untouched, or anyone 
 
 ## References
 
-- https://api.github.com/repos/mikehasa/agentacct - 752 stars, 80 forks, MIT, created 2026-07-24, pushed 2026-10-03, as of 2026-12-05
+- https://api.github.com/repos/mikehasa/agentacct - MIT, created 2026-07-24, pushed 2026-10-03 (re-read 2026-12-31)
 - https://api.github.com/repos/mikehasa/agentacct/readme - the receipts, the Reported-versus-Verified split, the work groups, the onboard and uninstall steps, the local-only claims, and the early-alpha statement
 - https://api.github.com/repos/mikehasa/agentacct/license - the MIT text, Copyright (c) 2026 agentacct contributors
-- https://api.github.com/repos/mikehasa/agentacct/releases/latest - v0.12.11, published 2026-10-03, and the provider-limit labeling fix
+- https://api.github.com/repos/mikehasa/agentacct/releases/latest - v0.12.11, published 2026-10-03
 - https://api.github.com/repos/mikehasa/agentacct/commits - main's newest commit dated 2026-10-03
-- https://api.github.com/search/issues?q=repo:mikehasa/agentacct+type:issue+state:open - 36 open issues
-- https://api.github.com/repos/mikehasa/agentacct/contributors?per_page=100&anon=1 - 6 contributors
+- https://api.github.com/search/issues?q=repo:mikehasa/agentacct+type:issue+state:open - 36 open issues as of 2026-12-31
+- https://api.github.com/repos/mikehasa/agentacct/contributors?per_page=100&anon=1 - 7 contributors
 - https://api.github.com/repos/mikehasa/agentacct/contents/docs/reference.md - the deep reference naming the confidence glossary, the MCP tools, and the local JSON API
-- https://pypi.org/pypi/agentacct/json - 0.12.11 as the newest of 44 versions, first uploaded 2026-07-24, Python 3.11 or later (re-fetched 2026-12-13)
+- https://pypi.org/pypi/agentacct/json - 0.12.11 as the newest PyPI upload
 - https://trytofu.ai - the homepage the repository links, the maker's Tofu app-hosting site
 - https://hn.algolia.com/api/v1/search?query=agentacct&tags=story&hitsPerPage=4 - no story about the tool among the top hits

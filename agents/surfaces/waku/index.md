@@ -1,7 +1,7 @@
 ---
 title: Waku
 created: 2026-10-23
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, surfaces, desktop, open-source, multi-agent]
 readability: 3
@@ -20,14 +20,14 @@ Waku is a GPL-3.0 native desktop app, written in Rust on GPUI, that drives the c
 A desktop application for macOS (a signed, auto-updating `.dmg` via Sparkle), Linux (an install script into `~/.local`, no root), and Windows (a per-user installer plus a portable `.zip`), with a browser client that talks to the same daemon.
 Each agent connects over its strongest native interface, stream-json, JSON-RPC, or live events, normalized into one provider-neutral model, so sessions, transcripts, tool activity, and checkpoints land in one timeline.
 The architecture splits the desktop (an RPC client) from a standalone `waku-daemon` that owns task SQLite data, provider session forks, and all workspace filesystem and Git operations; every prompt checkpoints your working tree under a hidden git ref, so a rewind restores the code and the provider conversation together.
-It is built by EGOIST, a long-standing open-source author (about 14,000 GitHub followers and 843 public repositories as of 2026-11-14, 14,065 followers and 847 public repositories as of 2026-11-29, 14,206 followers and 852 public repositories as of 2026-12-22, the CEO of ChatWise), and the site jokes "Not backed by Y Combinator".
+It is built by EGOIST, a long-standing open-source author (14,206 GitHub followers and 852 public repositories as of 2026-12-22, the CEO of ChatWise), and the site jokes "Not backed by Y Combinator".
 
 ## Status
 
-**Active and young.**
-1,586 stars as of 2026-10-23 and 155 open issues and pull requests as of 2026-11-29 (GitHub API), repository created 2026-07-31, last pushed 2026-10-02, with v0.1.20 (2026-10-02) as the latest release in a steady 0.1.x train.
-The self-submitted Show HN ("I built a native app for coding agents with Rust and GPUI", August 15, 2026) drew 39 points and 17 comments, a modest footprint for a tool this polished.
-Everything runs on your machine: no account, no telemetry, no Waku cloud, and the daemon stays loopback-only unless you deliberately expose it.
+**Dormant.**
+The default branch's latest commit sits at 2026-10-02, with pushed_at reading December 4, 2026 on side branches (GPL-3.0, not archived).
+155 combined open issues and pull requests on the API count as of 2026-11-29.
+Latest release v0.1.20, published 2026-10-02.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=egoist/waku&type=date&theme=dark&legend=top-left" />
@@ -78,6 +78,7 @@ Not for teams that need remote access, mobile surfaces, or a vendor to call, and
 - 2026-12-16 - Rotation re-verification, every cited URL re-fetched live: the dormant record stands, v0.1.20 (October 2) still the latest release with pushed_at still reading December 4 and the repository not archived (GPL-3.0), the README, waku.sh, the Show HN thread, and the author record answering live, and the wakujs/waku name-collision caution unchanged.
 - 2026-12-22 - Rotation re-verification, every cited URL re-fetched live: the dormancy record stands with v0.1.20 (October 2) still the latest release and pushed_at still December 4, the README and waku.sh standing with the native pitch and the Not-backed-by-Y-Combinator line unchanged, the Show HN thread live, the author record refreshed (14,206 followers, 852 public repositories), and the wakujs/waku name-collision caution standing (GPL-3.0, not archived).
 - 2026-12-29 - Rotation re-verification, every cited URL re-fetched live: the dormancy record stands with v0.1.20 (October 2) still the latest release and pushed_at still reading December 4, the README and waku.sh standing, the Show HN thread live, the author record refreshed (14,256 followers, 853 public repositories), and the wakujs/waku name-collision caution standing at 6,516 stars (GPL-3.0, not archived).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star figure and the adoption commentary, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -89,10 +90,10 @@ Not for teams that need remote access, mobile surfaces, or a vendor to call, and
 
 ## References
 
-- https://github.com/egoist/waku - repository facts: 1,586 stars, GPL-3.0, Rust, created 2026-07-31, pushed 2026-10-02, 159 open issues (GitHub API, as of 2026-10-23), re-fetched 2026-11-14 via the API (still pushed 2026-10-02, not archived, 152 open issues), re-fetched again 2026-11-19 (same push date, not archived, 154 open issues and pull requests combined)
+- https://github.com/egoist/waku - repository facts: GPL-3.0, Rust, created 2026-07-31, pushed 2026-10-02 with pushed_at reading December 4, 2026 on side branches, 155 combined open issues and pull requests as of 2026-11-29, not archived
 - https://raw.githubusercontent.com/egoist/waku/main/README.md - the supported-agent list, the daemon architecture, checkpoints under a hidden git ref, and the install paths (fetched 2026-10-23)
 - https://waku.sh - the product site: the native pitch, GPUI, keyboard-first controls, local-by-architecture, and the "Not backed by Y Combinator" line (fetched 2026-10-23)
 - https://api.github.com/repos/egoist/waku/releases/latest - v0.1.20 (2026-10-02) as the latest release (fetched 2026-10-23)
 - https://hn.algolia.com/api/v1/items/49315709 - the August 15, 2026 Show HN (39 points): the author's Electron-frustration motivation and the skeptical "wrapper over the existing agents" thread (fetched 2026-10-23)
-- https://api.github.com/users/egoist - the author record: 13,638 followers, 833 public repositories, CEO of ChatWise (fetched 2026-10-23), re-fetched 2026-11-14 (14,000 followers, 843 public repositories), re-fetched again 2026-11-19 (14,035 followers, 844 public repositories), re-fetched again 2026-11-29 (14,065 followers, 847 public repositories), re-fetched again 2026-12-22 (14,206 followers, 852 public repositories)
-- https://github.com/wakujs/waku - the React framework of the same name (6,474 stars) behind the disambiguation caution (GitHub API, as of 2026-10-23), re-fetched 2026-11-19 (6,492 stars, the caution standing), re-fetched again 2026-11-29 (6,496 stars, the caution standing)
+- https://api.github.com/users/egoist - the author record: 14,206 followers, 852 public repositories, CEO of ChatWise (read 2026-12-22)
+- https://github.com/wakujs/waku - the React framework of the same name (6,516 stars as of 2026-12-29) behind the disambiguation caution

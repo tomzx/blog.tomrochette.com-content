@@ -1,7 +1,7 @@
 ---
 title: Code Atelier Governance SDK
 created: 2026-09-27
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, agent-governance, policy-enforcement, audit-trail, postgres, human-in-the-loop]
 readability: 3
@@ -24,19 +24,16 @@ The vendor is Code Atelier, and the source lives at imleopereira/agentic-governa
 
 ## Status
 
-Dormant since July 2026 and essentially unadopted.
-The SDK is at version 0.7.3 with 11 PyPI releases, and the repository was created 2026-04-09 with its last source push on 2026-07-23, more than five months before this check (as of 2026-12-26, re-checked 2027-01-01).
-The repository has 0 stars, 0 forks, and no description or topics, which is unusual for a project with a polished documentation site and a hosted platform bridge.
+**Dormant.**
+The repository's last source push was 2026-07-23.
+0 open issues and pull requests as of 2027-01-01.
+Latest release 0.7.3, published 2026-06-02.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=imleopereira/agentic-governance&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=imleopereira/agentic-governance&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=imleopereira/agentic-governance&type=date&legend=top-left" />
 </picture>
-
-**The community footprint is absent: a Hacker News search for Code Atelier governance returns nothing, so every claim here rests on the vendor's own pages and the repository.**
-**What earns the note despite the silence is the threat model, which states plainly what the SDK does not protect against instead of implying it is a complete security boundary.**
-The vendor also publishes a scaffolder (`codeatelier-governance recipe agt`) that wires a Microsoft Agent Framework agent through these gates, which is a rare, concrete interoperability gesture in this category.
 
 ## Strengths
 
@@ -86,6 +83,7 @@ A hosted platform exists through an opt-in bridge that dual-writes audit events 
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live (the governance and quickstart pages, the repository, the PyPI API, and the production-branch changelog); the repository and PyPI unchanged again (0 stars, 0 forks, 0 open issues and pull requests, v0.7.3 on PyPI against the v0.7.2 tag, dormant since 2026-07-23); no drift.
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the governance page with its Article 12 framing intact, the quickstart page serving at 0.7.3, the repository, the PyPI API, and the production-branch changelog still holding its unreleased halt-path notes); the repository and PyPI unchanged again (0 stars, 0 forks, 0 open issues and pull requests, v0.7.3 with 11 releases, dormant since 2026-07-23, the HN search still returning nothing); no drift.
 - 2027-01-01 - Full rotation re-verification: every cited URL re-fetched and live (the governance and quickstart pages with the Article 12 framing intact at 0.7.3, the repository, the PyPI API at 0.7.3, and the production-branch changelog still holding its unreleased halt-path notes); the repository and PyPI unchanged again (0 stars, 0 forks, 0 open issues and pull requests, v0.7.3 with 11 releases, dormant since 2026-07-23); no drift.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the community-footprint commentary, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -100,6 +98,6 @@ A hosted platform exists through an opt-in bridge that dual-writes audit events 
 - https://www.codeatelier.tech/governance - overview: modules, comparison table, Article 12 framing
 - https://www.codeatelier.tech/governance/quickstart - quickstart: install, schema, gates, console, sync wrapper
 - https://github.com/imleopereira/agentic-governance - README: modules, threat model, configuration, standards
-- https://api.github.com/repos/imleopereira/agentic-governance - stars, forks, creation and push dates as of 2026-10-10
-- https://pypi.org/pypi/code-atelier-governance/json - version 0.7.3, MIT license, 11 releases
+- https://api.github.com/repos/imleopereira/agentic-governance - repository API: 0 stars, creation and push dates, and the open issue and pull request counts, read through 2027-01-01
+- https://pypi.org/pypi/code-atelier-governance/json - latest 0.7.3, published 2026-06-02, MIT license, 11 releases
 - https://raw.githubusercontent.com/imleopereira/agentic-governance/production/CHANGELOG.md - release notes: fail-closed defaults and the AGT recipe scaffolder

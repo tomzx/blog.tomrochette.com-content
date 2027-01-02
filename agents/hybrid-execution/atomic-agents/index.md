@@ -1,7 +1,7 @@
 ---
 title: Atomic Agents
 created: 2026-10-07
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, python-framework]
 readability: 3
@@ -23,23 +23,15 @@ Example projects ship for RAG chatbots, web search, deep research, orchestration
 
 ## Status
 
-Active: created 2024-06-03, 6,283 stars as of 2026-10-15, three releases on 2026-10-19 (v2.12.1, v2.13.0, and v2.13.1) followed by v2.14.0 on 2026-10-20, v2.15.0 on 2026-10-21, v2.16.0 on 2026-11-14, and v2.16.1 and v2.16.2 on 2026-11-17, v2.16.3 on 2026-12-20, and v2.17.0 on 2026-12-22, PyPI at 2.17.0, pushed 2026-12-31 (ten same-day commits: the docs-trained plugin skills checked on every pull request (#601), the Python 3.12 to 3.14 test matrix with refreshed locks (#599), every example running with its README command (#598), unknown-config and missing-model warnings (#596), component schemas on the class with shared types (#595), dict input acceptance (#594), and example, error-handling, and Instructor-mode fixes), as of 2026-12-31.
-The 2.11.0 release added an optional OpenInference instrumentor (`atomic-agents[observability]`) that emits AGENT and TOOL spans for Arize Phoenix, and 2.12.0 hardened the MCP surface (tool pagination, schema-reference resolution, error-result propagation) alongside new Firecrawl Search and FXMacroData tools.
-The 2026-10-19 train then un-pinned the foundation: 2.12.1 capped `mcp` below 2.0 so fresh installs can import the connector, 2.13.0 replaced the exact Instructor pin with `instructor>=1.17.0,<2` while documenting Instructor 1.17's changed `max_retries` counting (a value of 3 now permits three retries after the first attempt, so older budgets shrink by one), and 2.13.1 made two agent-config fields type-checker-friendly under Pyright and Pylance.
-The 2026-10-20/21 train rebuilt the observability layer: v2.14.0 activates the framework through the standard `opentelemetry-instrument` launcher with both OpenTelemetry and Phoenix discovery entry points, and v2.15.0 moved tracing onto `opentelemetry-api` alone, emitting OpenTelemetry GenAI semantic-convention spans that any OTLP backend reads (a plain collector, Grafana Tempo, Sentry, Datadog, Honeycomb, PostHog, Jaeger, Arize Phoenix, Langfuse), so Phoenix and the OpenInference packages are no longer required, with one `chat {model}` CLIENT span per Instructor attempt carrying per-attempt and total token usage, the responding model, attempt count, and validation errors as events.
-The 2026-11-14 v2.16.0 release moved the framework's defaults and hardened its edges: `AgentConfig.model` now defaults to `gpt-5.6-terra` (the old default `gpt-5-mini` sits on OpenAI's deprecation list with a 2026-12-11 shutdown, so an upgrade that never set a model switches the model underneath you), an agent's `mode` now comes from its Instructor client with a warning on explicit disagreement, `ChatHistory(max_messages=...)` rejects non-int and negative capacities and trims an oversize snapshot right after loading, media on `exclude=True` fields is no longer sent to the model, MCP endpoint URLs keep their query strings and pass through paths already ending in `/mcp` or `/sse` unchanged, and a failed Atomic Assembler clone or tool copy cleans up after itself so it can be retried.
-The two 2026-11-17 point releases then patched the 2.15/2.16 window: v2.16.1 fixes a tracing privacy leak (with `hide_inputs` on and outputs visible, a failed tool call, agent run, or model attempt wrote the raw exception message and stack trace to the span's exception event, and a Pydantic validation error quotes the rejected input, so hidden tool arguments could land in traces recorded by 2.15.0 and 2.16.0), and v2.16.2 validates `max_context_tokens` as positive-or-None instead of silently trimming, makes `TokenCounter.count_text()` count the text alone (it used to wrap the text in a chat message, so budgets calibrated against the old numbers drop by that overhead), and stops MCP server arguments named `tool_name`, `resource_name`, or `prompt_name` from being overwritten by the routing fields.
-Past v2.16.2 the default branch carries an unreleased batch that landed later on 2026-11-17 (an MCP fix preserving recursive schemas and explicit object data (#389), schema resolution through generic component subclasses (#348), dropping the user turn when an agent run fails (#481), and sub-day datetime shifts applied as elapsed time (#353), with PDF-reader, weather, and chat-history fixes merged the same afternoon) and a 2026-11-22 publication-process change keeping version bumps local behind a reviewed publication plan (#500), 24 commits ahead of the release tag with no release past v2.16.2.
-A docs-and-plugin-fix batch landed 2026-12-17 (the basic-chatbot quickstart paths and a README table-of-contents sync, the plugin skill documenting which system-prompt sections can be omitted, and fixes for searxng result titles carrying empty metadata, weather coordinates rejected instead of geocoded, fractional seconds retained in human-readable datetime differences, and provider errors preserved with zero-capacity history, #493, #502, #503, #504, #505, #507, #511), taking the default branch 31 commits past the release tag with still no release past v2.16.2 (as of 2026-12-18). The 2026-12-20 v2.16.3 release then shipped that whole unreleased set, and the 2026-12-22 v2.17.0 release ships the same-day batch: AtomicDecision, a decision-model component joining the framework's surface (#544), an Instructor floor of 1.18 with Instructor 1.18's strict OpenAI JSON_SCHEMA documented (optional fields become required, free dictionaries raise, and `model_api_parameters={"strict": False}` restores the earlier format, #542), reasoning turned off for gpt-5.6-terra so agents work again (#545), and type checkers accepting async clients in AgentConfig (#546), with the release commit #547 the newest on the default branch.
+**Active.**
+Pushed 2026-12-31, with PRs still merging (#601 among ten same-day commits), as of 2026-12-31.
+Latest release v2.17.0, published 2026-12-22.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Eigenwise/atomic-agents&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Eigenwise/atomic-agents&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Eigenwise/atomic-agents&type=date&legend=top-left" />
 </picture>
-
-Development is steady rather than explosive: a maintained 2.x line, documentation current with releases, and a maintainer-visible community.
-Its Hacker News footprint is negligible, so adoption evidence is the star and PyPI record, not forum debate.
 
 ## Strengths
 
@@ -95,6 +87,7 @@ Not for anyone who can stay on one provider's native strict mode, and not for gu
 - 2026-12-25 - Volatile re-verification after the pushed-date move to 2026-12-25 (no release past v2.17.0): four commits join the unreleased set past the v2.17.0 release commit #547, the inline object-schema field fix (#340), the datetime elapsed-time and missing-clock-time-offset fixes (#550, #531), and the wikipedia failed-query reporting (#538), four unreleased past the release commit at this read; fetched and re-cited.
 - 2026-12-27 - Volatile re-verification after the pushed-date move to 2026-12-26 (no release past v2.17.0, PyPI re-read at 2.17.0): two commits join the unreleased set past the v2.17.0 release commit #547, untitled nested MCP objects named after their field (#558) and the Windows assembler's temporary clone deleted on failure (#553), six unreleased past the release commit at this read; fetched and re-cited.
 - 2026-12-31 - Volatile re-verification after the pushed-date move to 2026-12-31 (no release past v2.17.0): ten same-day commits (docs-trained plugin skills checked on every pull request #601, the Python 3.12 to 3.14 test matrix with refreshed locks #599, every example running with its README command #598, component schemas on the class #595, and dict input acceptance #594 among them); pushed date moved to 2026-12-31.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -105,8 +98,8 @@ Not for anyone who can stay on one provider's native strict mode, and not for gu
 
 ## References
 
-- https://github.com/Eigenwise/atomic-agents - repository, MIT license, component model, and the Instructor-plus-Pydantic foundation (fetched 2026-10-22, re-fetched 2026-12-05 with the pushed date still 2026-11-22; re-fetched 2026-12-23 with the pushed date at 2026-12-22)
-- https://api.github.com/repos/Eigenwise/atomic-agents - stars, created date, and push date for the as-of status (fetched 2026-10-22, re-fetched 2026-12-05; re-fetched 2026-12-23)
-- https://eigenwise.github.io/atomic-agents/ - the framework documentation: schema-bounded components, provider integrations, the Atomic Assembler CLI, and example projects (fetched 200, 2026-10-17; re-fetched 2026-12-05, the site at 2.16.2; re-fetched 2026-12-23, the site at 2.17.0)
-- https://pypi.org/pypi/atomic-agents/json - the published package, 2.17.0 since 2026-12-22 (fetched 2026-10-22 at 2.16.2; re-fetched 2026-12-05 and 2026-12-23; 2.16.3 published 2026-12-20)
-- https://api.github.com/repos/Eigenwise/atomic-agents/releases - the v2.12.1 through v2.15.0 releases of 2026-10-19 to 10-21 and the release cadence (fetched 2026-10-22, re-fetched 2026-12-05 with v2.16.2 (2026-11-17) still the latest release, v2.16.1 and v2.16.2 published the same day; re-fetched 2026-12-23 with v2.17.0 (2026-12-22) the latest release, after v2.16.3 on 2026-12-20)
+- https://github.com/Eigenwise/atomic-agents - repository, MIT license, component model, and the Instructor-plus-Pydantic foundation
+- https://api.github.com/repos/Eigenwise/atomic-agents - created date and push date for the Status line
+- https://eigenwise.github.io/atomic-agents/ - the framework documentation: schema-bounded components, provider integrations, the Atomic Assembler CLI, and example projects (serving 2.17.0 as of 2026-12-23)
+- https://pypi.org/pypi/atomic-agents/json - the published package, 2.17.0 since 2026-12-22
+- https://api.github.com/repos/Eigenwise/atomic-agents/releases - the releases through v2.17.0 (2026-12-22) and the release cadence

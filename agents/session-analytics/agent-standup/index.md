@@ -1,7 +1,7 @@
 ---
 title: Agent Standup
 created: 2026-12-01
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, live-observation, coding-agents, visualization, open-source, llm=glm-5.3-flash]
 readability: 3
@@ -24,22 +24,16 @@ The maker signs the MIT copyright line as Arthur and publishes under the DoubleG
 
 ## Status
 
-**Young and shipping daily: created 2026-10-10, at v1.56.0 on 2026-12-28, twelve days after v1.55.1.**
-454 stars (the dated baseline), 86 forks, and 2 open issues through the issues-only search beside 1 open pull request (the repos endpoint's 3 the sum), re-read 2026-12-28, pushed 2026-12-28, with the npm package first published 2026-10-10 and last at 1.56.0 on 2026-12-28, as of 2026-12-28.
-v1.54.0 (2026-12-02) adds a second opinion from another model: `agent-standup ask "QUESTION"` or the plugin's `/agent-standup:second-opinion` skill lets the agent ask Antigravity, Codex, Mistral Vibe, Claude with another model, any model `llm` reaches, or a command of its own, read-only with a time limit, a price cap where the tool has one, and at most ten asks per session, with the reviewer joining the call as a sub-agent named after its tool or model.
-v1.54.1 (2026-12-06) keeps `status`, `report`, `credits --here`, and the status line finding a Claude Code session after it moves into a subfolder of the folder it was launched in, gives a command run through `xargs` its own step after options that take a value, so `ls | xargs -J % rm %` reads as a delete rather than a search, and stops a redrawn Claude Sheet drawing empty rows and columns after its last cells are cleared.
-v1.55.0 (2026-12-10, published 13:21 UTC) shipped that wave: the call's lead panel gains a Second opinion card listing the reviewers your computer has (Antigravity, Codex, Mistral Vibe, Claude, `llm`) for one or several picks with a ready sentence to copy into your Claude Code session, `agent-standup ask --with codex,agy` (up to four, or the card's picks) asks each reviewer the same question separately and in parallel with none seeing the others' answers, each joining the call as its own sub-agent and each counting toward the per-session ask limit, the `second-opinion` skill reporting where the reviewers agree and differ, and Claude Code is told when the installed plugin is too old.
-v1.56.0 (2026-12-28, published 05:30 UTC) brings Cursor Agent CLI sessions into the list, the board, and the call next to Claude Code, Codex, Mistral Vibe, and Antigravity: `agent`/`cursor-agent` sessions appear titled as Cursor titles them, with their Task-call sub-agents as their own characters, read from `~/.cursor` and never written there, with the `agentStandup.cursor` setting, `--cursor off`, or `AGENT_STANDUP_CURSOR=off` turning it off (started by vtsmau, #21), beside commands run through `sudo` or `env` with options showing what they really do (#54), `ask` leaving out a reviewer command that is not executable (#49), and `ask --timeout` and `--budget` stopping with a clear error on non-numeric values (#52), shipping the fixes the 2026-12-27 pass recorded unreleased.
-Its commit messages are prose sentences rather than conventional-commit lines, and the four commits above the 1.53.0 landing all describe watching Antigravity write its answer.
+**Active.**
+Pushed 2026-12-28, the v1.56.0 landing and main's newest commit, as of 2027-01-01.
+2 open issues and 1 open pull request as of 2027-01-01.
+Latest release v1.56.0, published 2026-12-28.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Atoll92/agent-standup&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Atoll92/agent-standup&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Atoll92/agent-standup&type=date&legend=top-left" />
 </picture>
-
-Its Hacker News thread of 2026-10-11, "AI agents in a stand-up call", reached 48 points and 52 comments a day after the repository was created, submitted by jonbaer and not by the owner, who appears nowhere in the thread; the fourteen top-level replies split between affection for the characters and two objections, that a stand-up is a human information-flow ritual agents do not need, and that one faster instance would obsolete the whole board.
-The one Hacker News search I ran surfaced that thread and no other coverage.
 
 ## Strengths
 
@@ -91,6 +85,7 @@ Not for anyone who needs a searchable record, cost reports, or a write path into
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (46 across the rotation slice, with the api.github.com lines retried through the authenticated API per the transient-403 ruling); no release after v1.55.1 and npm latest unchanged at 1.55.1, with unreleased fixes landing 2026-12-26 and 12-27 (ask refusing non-numeric --timeout and --budget values with a clear error and the non-executable reviewers fix, PRs #49 and #52); open issues 1 to 2 through the issues-only search beside 2 open pull requests (the repos endpoint's 4 the sum), forks unchanged at 86, the pushed date moved to 2026-12-27.
 - 2026-12-28 - Recorded v1.56.0 (2026-12-28, published 05:30 UTC, npm latest 1.56.0: Cursor Agent CLI sessions joining the list, board, and call beside Claude Code, Codex, Mistral Vibe, and Antigravity, read from `~/.cursor` with their Task-call sub-agents as their own characters and the off switch in three spellings, beside the sudo and env command display and the ask fixes shipping the unreleased fixes the 12-26 and 12-27 passes recorded); the definition's harness list gained Cursor Agent CLI beside the matrix cell, open issues unchanged at 2 through the issues-only search beside 1 open pull request (the repos endpoint's 3 the sum), forks unchanged at 86, and the pushed date moved to 2026-12-28.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines answered 403 to the unauthenticated batch and were read through the authenticated API per the transient-403 ruling); repository state unchanged (no release after v1.56.0, npm latest 1.56.0, the default branch's newest commit the v1.56.0 landing on 2026-12-28, forks unchanged at 86, open issues unchanged at 2 through the issues-only search beside 1 open pull request, the repos endpoint's 3 the sum), and the Show HN thread unchanged at 48 points and 14 top-level replies.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -101,12 +96,12 @@ Not for anyone who needs a searchable record, cost reports, or a write path into
 
 ## References
 
-- https://api.github.com/repos/Atoll92/agent-standup - 454 stars (the dated baseline), 86 forks, 3 open issues, MIT, created 2026-10-10, pushed 2026-12-16 (counts re-read 2026-12-18)
+- https://api.github.com/repos/Atoll92/agent-standup - 2 open issues beside 1 open pull request, MIT, created 2026-10-10, pushed 2026-12-28 (re-read 2027-01-01)
 - https://api.github.com/repos/atoll92/agent-standup/readme - the surfaces, the five harness sections, the reply field and its stated risk, the gauges, the Sessions view, and the Halloween pack terms
-- https://api.github.com/repos/Atoll92/agent-standup/releases/latest - v1.55.1, published 2026-12-16 (re-fetched 2026-12-18)
-- https://api.github.com/repos/Atoll92/agent-standup/commits - the prose-sentence commits of 2026-12-01 above the 1.53.0 landing, the newest commit 2026-12-16 (re-fetched 2026-12-18)
+- https://api.github.com/repos/Atoll92/agent-standup/releases/latest - v1.56.0, published 2026-12-28
+- https://api.github.com/repos/Atoll92/agent-standup/commits - main's newest commit dated 2026-12-28
 - https://api.github.com/repos/atoll92/agent-standup/contents/LICENSE - the MIT text, Copyright (c) 2026 Arthur
-- https://registry.npmjs.org/@double_geste/agent-standup - 1.55.1 on 2026-12-16, first published 2026-10-10, MIT (re-fetched 2026-12-18)
+- https://registry.npmjs.org/@double_geste/agent-standup - 1.56.0, published 2026-12-28, MIT (re-read 2027-01-01)
 - https://atoll92.github.io/agent-standup/ - the project site the Hacker News thread links, fetched 2026-12-01
 - https://agent-standup.com/shop/ - the Halloween pack at 2 € (about US$2), fetched 2026-12-01
 - https://hn.algolia.com/api/v1/search?query=agents+in+a+stand-up+call&tags=story - the 48-point, 52-comment story of 2026-10-11 and no other hit on the name

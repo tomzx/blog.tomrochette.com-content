@@ -1,7 +1,7 @@
 ---
 title: JetBrains IDEs
 created: 2026-08-23
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, surfaces, ai-editors, jetbrains]
 readability: 3
@@ -24,14 +24,8 @@ Pricing runs through JetBrains AI Pro and AI Ultimate subscriptions metered in A
 
 ## Status
 
-**Active and shipping.**
-Junie went from IDE agent (January 2025) to GA (April 2025) to an LLM-agnostic CLI with plan files and CI integration; the harness side is profiled in the [Junie](../../harnesses/junie/index.md) note.
-On September 22, 2026 the vendor wrapped this stack into JetBrains Air, a system of products spanning Air in the IDEs, Air Teams for coordinating delivery workflows of developers and autonomous agents, and Air Governance (the former JetBrains Central) for organizational policy, cost, and audit, with Junie supported across all Air surfaces.
-On October 22, 2026 Air Governance became generally available as that system's organization layer, managing which agents, models, and providers teams use with credit limits, centralized BYOK, company-level MCP servers, and spend analytics, working with Claude Agent, Codex, Gemini CLI, Junie, and other ACP-compatible agents.
-The AI family entry page, read 2026-12-02, presents that system with four client surfaces (the IDEs, the browser, the command line through Air Gateway for terminal agents such as Claude Code and Codex, and a phone app), Air Context's semantic indexing, Mellum for routing and specialized tasks, an agent registry, and JetBrains AI credits billed at public API rates alongside BYOK, with cloud runs already available to some customers and rolling out gradually; the system has its own [JetBrains Air](../../orchestration/jetbrains-air/index.md) note.
-**The vendor's 2025 statutory results surfaced on October 6, 2026 and show the AI race reaching its income statement: revenue for the Czech entity JetBrains s.r.o. rose 6.3% to a record CZK 16,008 million while the same filing recorded a net loss of CZK 315 million.**
-The figures are unconsolidated Czech GAAP statements from the business register, so they describe the home entity rather than the full group, and the story drew a Hacker News thread that has grown to 596 points as of 2026-11-01.
-The AI layer was unbundled into a separate, removable plugin in March 2024 after the backlash.
+**Active.**
+Active, with the vendor's newest dated post in this note's record the Air Governance general availability of October 22, 2026.
 
 ## Strengths
 
@@ -49,11 +43,10 @@ The AI layer was unbundled into a separate, removable plugin in March 2024 after
 
 ## Pricing
 
-AI Pro is $8.33 per user/month (annual) and AI Ultimate is $25 per user/month, metered in AI credits, re-observed on 2026-09-27 (the junie.jetbrains.com page again exposed both numbers to static fetch, as it also did on 2026-09-22 after briefly hiding them on 2026-09-20).
-The redesigned page hid both numbers from 2026-10-04 while pitching free-to-start Junie CLI and Junie Local, and the pricing route the AI pages linked (jetbrains.com/ai-ides/buy/) rendered only through JavaScript; as of 2026-10-09 the redesigned page exposes both figures again, unchanged, with the credit metering now stated per 30 days (AI Pro 10 AI Credits, AI Ultimate 35 AI Credits, both with anytime top-ups).
-**Junie BYOK bypasses metering at provider rates** (the page states provider-rate pricing with zero markup and support for locally running models), and the tier starts free: the page now describes that start as Junie Lite, a free model always on in every JetBrains account, where the 2026-09-27 reading recorded it as 5 credits with no card.
-A static fetch on 2026-10-12 rendered both figures again, unchanged ($8.33 and $25.00 per user/month, 10 and 35 AI Credits per 30 days, Junie Lite as the free start), and one on 2026-10-22 did the same, so the ladder stands re-observed 2026-10-22.
-Organizationally, Air Governance is available to all organizational customers under a Business plan at $20 per user per month for each developer with AI access, drawing on a shared pool of AI credits the organization buys separately, as of 2026-10-22; a static fetch on 2026-11-01 rendered junie.jetbrains.com's marketing shell without the individual figures again, and one on 2026-11-08 rendered both figures again, unchanged, so the ladder stands re-observed 2026-11-08; one on 2026-11-21 rendered the marketing shell without the figures again, and one on 2026-12-02 did the same (the shell still stating BYOK at provider rates with zero markup and Junie Lite as the free start, naming AI Pro and AI Ultimate as the credit sources without figures), so the ladder stands dated 2026-11-08; a static fetch on 2026-12-30 rendered the same shell without the figures again, the ladder standing dated 2026-11-08.
+AI Pro is $8.33 per user/month (annual) and AI Ultimate is $25 per user/month, metered in AI credits, as of 2026-11-08 (the last date the junie.jetbrains.com page rendered both figures).
+The credit metering is stated per 30 days (AI Pro 10 AI Credits, AI Ultimate 35 AI Credits, both with anytime top-ups).
+**Junie BYOK bypasses metering at provider rates** (provider-rate pricing with zero markup and support for locally running models), and the tier starts free as Junie Lite, a free model always on in every JetBrains account.
+Organizationally, Air Governance is available to all organizational customers under a Business plan at $20 per user per month for each developer with AI access, drawing on a shared pool of AI credits the organization buys separately, as of 2026-10-22.
 
 ## Price history
 
@@ -95,6 +88,7 @@ Not for anyone who needs an open editor or a large community ecosystem.
 - 2026-12-19 - Rotation re-verification, all cited URLs re-fetched live: junie.jetbrains.com rendered a redesigned marketing shell leading with Air (Junie as the coding agent in Air) and the up-to-35%-lower-cost-per-task claim, again without the plan figures, so the $8.33 and $25.00 ladder stands dated 2026-11-08.
 - 2026-12-23 - Rotation re-verification on the continuation worker, the seven cited pages re-read live after the sweep: junie.jetbrains.com still renders the Air-led marketing shell without the plan figures (its FAQ now adds an offer-valid-until-31-December-2026 clause), so the $8.33 and $25.00 ladder stands dated 2026-11-08; the guidelines docs restate the AGENTS.md discovery order and the AI Assistant help page (2026.3 docs) still states Junie reads instructions from the AGENTS.md file in the project root; helgilibrary.com serves the 2025 figures to a static fetch (revenue CZK 16,008 million, net loss CZK 315 million); the Air announcement and the Air Governance GA post stand with the USD 20 Business plan line intact, and the AI entry page still presents Air with its four surfaces, agent registry, and credits billed at public API rates; prices unchanged.
 - 2026-12-30 - Rotation re-verification, all cited URLs re-fetched live: junie.jetbrains.com renders the same Air-led shell without the plan figures, so the $8.33 and $25.00 ladder stands dated 2026-11-08; the AI entry page still presents Air, helgilibrary serves the 2025 figures, and the guidelines docs, the help page, and both Air posts stand; prices unchanged.
+- 2027-01-02 - Reduced the Status section to the activity verdict per the owner Status ruling, removing the product-launch narrative, the statutory-results figures, and the run-by-run fetch chains in Status and Pricing, and trimmed the References to match.
 
 ## See also
 
@@ -106,14 +100,11 @@ Not for anyone who needs an open editor or a large community ecosystem.
 
 ## References
 
-- https://www.jetbrains.com/ai/ - the AI product family entry point, read 2026-12-02 as the JetBrains Air page: Air in IDEs, Air Teams (early access), Air Governance, the agent registry, Air Gateway for terminal agents, Air Context, Mellum, Junie as the vendor's own agent, and JetBrains AI credits billed at public API rates alongside BYOK; re-read 2026-12-23 with the presentation standing (IDEs, web, CLI, and mobile surfaces, the agent registry with Claude Agent, Codex, Junie, Copilot, and OpenCode over ACP, cloud runs in gradual rollout, credits billed at public API rates beside bring-your-own keys and base URLs)
-- https://junie.jetbrains.com/ - plans, credits, and BYOK through 2026-09-27; hidden on the redesigned page from 2026-10-04; both figures exposed again as of 2026-10-09 ($8.33 and $25.00 per user/month, 10 and 35 AI Credits per 30 days, Junie Lite as the free start, BYOK at provider rates with zero markup); a static fetch on 2026-10-11 rendered a client shell, one on 2026-10-12 rendered both figures again, one on 2026-11-01 rendered the marketing shell without the figures again, one on 2026-11-08 rendered both figures again unchanged, and one on 2026-11-21 rendered the marketing shell without the figures again, and one on 2026-12-02 did the same (the shell still stating BYOK at provider rates with zero markup and Junie Lite as the free start, naming AI Pro and AI Ultimate as the credit sources without figures), so the ladder stands dated 2026-11-08; the 2026-12-19 fetch rendered a redesigned shell leading with Air (Junie as the coding agent in Air) and the up-to-35%-lower-cost claim, again without figures, the ladder standing dated 2026-11-08; the 2026-12-23 fetch rendered the same Air-led shell without figures and added an offer-valid-until-31-December-2026 clause to the FAQ; the 2026-12-30 fetch rendered the same shell without figures
-- https://blog.jetbrains.com/blog/2026/09/22/introducing-jetbrains-air/ - the Air announcement: Air in IDEs, Air Teams, Air Governance (formerly JetBrains Central), and the ACP Registry, re-fetched 2026-11-21 unchanged, re-fetched 2026-12-23 unchanged
-- https://junie.jetbrains.com/docs/guidelines-and-memory.html - Junie's guidelines discovery order: `.junie/AGENTS.md` first, then project-root AGENTS.md combined with `.junie/playbook.md` and `.junie/rules/*.md`, then `.junie/guidelines.md` (or folder) the legacy format still supported, plus global `~/.junie/AGENTS.md` with project rules taking precedence, page redated November 19, re-fetched 2026-11-21, re-fetched 2026-12-23 with the order restated
-- https://www.jetbrains.com/help/ai-assistant/junie-agent.html - the AI Assistant help page stating Junie reads instructions from the AGENTS.md file in the root project directory, fetched 2026-11-15, re-fetched 2026-11-21 unchanged (2026.3 docs); re-fetched 2026-12-23 with the AGENTS.md statement intact under Add instructions (2026.3 docs)
-- https://www.helgilibrary.com/companies/jetbrains - the 2025 Czech statutory figures (revenue CZK 16,008 million, up 6.3%, net loss CZK 315 million), read from the business register and updated October 6, 2026; the page's data timestamp read October 23, 2026 on the 2026-11-01 re-fetch; the domain serves a site-wide 403 bot wall to non-browser fetches as of 2026-11-08 (the root included), citation kept with the wall recorded, wall confirmed standing on the 2026-11-21 re-fetch; the wall lifted by the 2026-12-12 re-fetch, the page again serving the figures to a static fetch with both readings intact; re-fetched 2026-12-23 with both readings serving intact
-- https://news.ycombinator.com/item?id=49977072 - the October 6, 2026 thread on the 2025 results, 596 points as of 2026-11-01, re-fetched 2026-11-21 unchanged
-- https://blog.jetbrains.com/blog/2026/10/22/air-governance-manage-ai-agents-access-and-spend-throughout-your-organization/ - the October 22, 2026 Air Governance general availability: the organization layer of Air, agent and provider access management with credit limits, centralized BYOK, company-level MCP servers, spend and outcome analytics across Claude Agent, Codex, Gemini CLI, Junie, and other ACP-compatible agents, and the $20/user/month Business plan, fetched 2026-11-01, re-fetched 2026-11-21 unchanged
+- https://www.jetbrains.com/ai/ - the AI product family entry page presenting the Air system (read 2026-12-02)
+- https://junie.jetbrains.com/ - the AI Pro and AI Ultimate plan figures ($8.33 and $25.00 per user/month, 10 and 35 AI Credits per 30 days, Junie Lite as the free start, BYOK at provider rates with zero markup), last rendered 2026-11-08, with fetches since (most recently 2026-12-30) returning the marketing shell without the figures
+- https://junie.jetbrains.com/docs/guidelines-and-memory.html - Junie's guidelines discovery order: `.junie/AGENTS.md` first, then project-root AGENTS.md combined with `.junie/playbook.md` and `.junie/rules/*.md`, then `.junie/guidelines.md` (or folder) the legacy format still supported, plus global `~/.junie/AGENTS.md` with project rules taking precedence
+- https://www.jetbrains.com/help/ai-assistant/junie-agent.html - the AI Assistant help page stating Junie reads instructions from the AGENTS.md file in the root project directory (2026.3 docs)
+- https://blog.jetbrains.com/blog/2026/10/22/air-governance-manage-ai-agents-access-and-spend-throughout-your-organization/ - the October 22, 2026 Air Governance general availability: the organization layer of Air, agent and provider access management with credit limits, centralized BYOK, company-level MCP servers, spend and outcome analytics across Claude Agent, Codex, Gemini CLI, Junie, and other ACP-compatible agents, and the $20/user/month Business plan
 - https://blog.jetbrains.com/junie/2025/01/meet-junie-your-coding-agent-by-jetbrains/ - Junie's January 2025 launch
 - https://news.ycombinator.com/item?id=39238666 - the bundling outcry thread (February 2024)
 - https://news.ycombinator.com/item?id=39636060 - the March 2024 unbundling thread

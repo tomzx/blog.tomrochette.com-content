@@ -1,7 +1,7 @@
 ---
 title: MemMachine
 created: 2026-10-11
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, open-source]
 readability: 3
@@ -23,29 +23,16 @@ The project was incubated inside MemVerge and is now described as community-driv
 
 ## Status
 
-**Active and mid-scale, with a corporate backer and no benchmark record.**
-3,072 stars and 220 forks, created 2025-08-15, Apache-2.0, as of 2026-10-28 (GitHub API), with the repository pushed 2026-12-24, the horizontal-scaling branch merged to the default branch on 2026-11-18, stars as of 2026-11-25 (GitHub API, push date re-checked 2026-12-26).
+**Active.**
+Pushed 2026-12-31, with 56 commits sitting past the v0.4.0 tag.
+The latest named pull request #2165 (2026-12-30).
+Latest release v0.4.0, published 2026-10-08 (both PyPI distributions in sync).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=MemMachine/MemMachine&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=MemMachine/MemMachine&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=MemMachine/MemMachine&type=date&legend=top-left" />
 </picture>
-
-Both PyPI distributions moved to 0.4.0 on 2026-10-08.
-The Hacker News record is thin: a 4-point Show HN in November 2025 and a 2-point story the month before, so adoption rests on registry and framework channels rather than public debate.
-The site names Arista Networks, Hugging Face, and Duke University among trusted teams and publishes customer quotes, but no independent evaluation of the engine exists in either direction.
-The default branch moved again (November 19 to 23, no release after v0.4.0): store incarnations replaced by partition UUIDs from one registry per partition namespace, segment-store key-list lookups kept from scanning a whole tenant on PostgreSQL, PostgreSQL 18 in the server's test run, and the milvus extra installed in the Docker images.
-
-The default branch moved again (November 25 to 26, no release after v0.4.0): `memmachine-server prepare` creates every configured store's schema before servers start, embedders, rerankers, and language models are built without sending them a request, the contributing and maintainer guides are consolidated into CONTRIBUTING.md, and the SBOM is uploaded once.
-
-The default branch moved again (December 3 to 5, no release after v0.4.0): the numbered partitions series continues with `resolve_uuid` looking a live partition up by its UUID (#2029) and `unregister_uuid` deleting a partition by its UUID (#2036), MCP HTTP requests work across replicas (#2027), and the Postgres, Bedrock, Cohere, and sqlite-vec libraries move into named extras.
-The default branch moved again (December 1 to 3, no release after v0.4.0): a segment deletion and its partition purge kept from deadlocking on PostgreSQL (#1995), and the first commit of a numbered partitions series adds `list_partitions`, which lists a partition namespace's partitions by name.
-
-The default branch moved again (December 19 to 22, no release after v0.4.0): the episode count cache disabled by default (#2054), the SQLite store publishing vector index files atomically and durably (#1460), the Cohere and Bedrock rerankers' keys naming an environment variable the way api_key does (#2072), a Cohere rerank retried once when its idle connection drops, and Ollama installed from its release build on macOS CI runners (#2063).
-
-The default branch moved again (December 23 to 24, no release after v0.4.0): the SQLite store fixes continue with row ids never reused in SQLiteVectorStore (#1469), a Qdrant datetime property stored as its instant in UTC (#2136), and partition name limits shared without private imports (#2122).
-## Strengths
 
 ## Strengths
 
@@ -108,6 +95,8 @@ My disagreeable claim: publishing zero numbers in a benchmark-obsessed category 
 - 2026-12-30 - Volatile re-verification: no release after v0.4.0; the pending batch extended from 52 to 53 commits past the tag (December 29: the short-term memory implementation removed #2125, now the batch's newest commit); the push date refreshed to 2026-12-30.
 - 2026-12-31 - Volatile re-verification: no release after v0.4.0; the pending batch extended from 53 to 56 commits past the tag (December 30-to-31: the duplicate-UUID upsert refusal #2160, the dead integrations and OpenClaw plugin removed #2165, and the design-doc corrections); the push date refreshed to 2026-12-31.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Memory Feature Matrix](../memory-feature-matrix/index.md) - the category comparison this note joins
@@ -117,10 +106,9 @@ My disagreeable claim: publishing zero numbers in a benchmark-obsessed category 
 
 ## References
 
-- https://github.com/MemMachine/MemMachine - repository, Apache-2.0, 3,065 stars, 219 forks, created 2025-08-15, pushed 2026-10-10, verified through the GitHub API as of 2026-10-11
+- https://github.com/MemMachine/MemMachine - repository, Apache-2.0, created 2025-08-15, activity
 - https://raw.githubusercontent.com/MemMachine/MemMachine/main/README.md - the episodic-plus-profile architecture, the integration table, MCP server, and the MemVerge-incubated FAQ pointer
 - https://docs.memmachine.ai - the documentation root: quickstart, install guide, and core concepts
 - https://memmachine.ai - the MemVerge incubation FAQ, the trusted-teams wall, the NeMo integration post, and the enterprise announcement
 - https://pypi.org/pypi/memmachine-client/json - memmachine-client 0.4.0 (2026-10-08), the release-sync record
-- https://hn.algolia.com/api/v1/search?query=memmachine&tags=story - the thin-discussion record (4-point Show HN 2025-11-21, 2-point story 2025-10-23)
 - https://github.com/TeleAI-UAGI/Awesome-Agent-Memory - the entrant source that surfaced it, as of 2026-10-11

@@ -1,9 +1,9 @@
 ---
 title: Workshop
 created: 2026-08-30
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, observability, debugging, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation, observability, debugging, open-source, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers developing agents locally who want traces, evals, and fixes in one loop instead of a dashboard plus a spreadsheet.
@@ -24,17 +24,16 @@ Made by Raindrop, an agent-observability startup; Workshop is the free local tie
 
 ## Status
 
-Young with a strong launch, then a quiet fall that October ended: 1,111 stars, 70 forks, and 9 open issues as of 2026-10-13, created 2026-05-01, with no release between v0.1.21 (2026-08-22) and v0.1.23 (2026-10-26, dependency updates plus the Swift SDK guidance an outside pull request had proposed), the repository's first maintainer shipping in two months, then v0.1.24 (2026-11-05, third-party dependency updates and security patches: the Express body-parser fix, CI action pinning, and the Socket vulnerability patch); the 2026-10-20 push had been an outside pull request the maintainer closed unmerged the same day, and two more outside pull requests opened 2026-10-22 (a daemon-reuse feature and a dependency bump) that still sit unmerged, and the repository-level 2026-12-17 push a side-branch move with the default branch still at 2026-11-05.
+**Active.**
+The default branch last moved 2026-11-05, with a repository-level side-branch push 2026-12-17.
+9 open issues as of 2026-10-13, with two outside pull requests opened 2026-10-22 still unmerged.
+Latest release v0.1.24, published 2026-11-05.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=raindrop-ai/workshop&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=raindrop-ai/workshop&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=raindrop-ai/workshop&type=date&legend=top-left" />
 </picture>
-
-Funding: a $50M Series A led by CRV announced September 17, 2026, which the post counts as $50M in total funding, alongside a Simulations early-access product that replays production traffic against proposed agent changes.
-39 commits, 9 contributors, 21 patch releases in four months.
-**The launch testimonials are real engineers but the vendor's scale claims (billions of traces per month, Fortune 100 customers) are unverified marketing, and a 9-point Hacker News thread is the entire independent discussion.**
 
 ## Strengths
 
@@ -91,6 +90,7 @@ Not for teams needing CI-gated eval suites today, or Windows-primary shops hedge
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live (the repository, the raindrop.ai pages, the pricing home, the Series A post, and the launch thread still 9 points), v0.1.24 still the newest release, and the repository-level 2026-12-17 push read as a side-branch move with the default branch still 2026-11-05.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the repository re-confirmed at pushed 2026-12-17 with the default branch still 2026-11-05 and v0.1.24 the newest release, the raindrop.ai home re-read with Hobby still $0 with 1,000 events a month included and Pro still $299 plus the $0.003 up to 1M then $0.002 per-event overage, the launch thread re-confirmed at 9 points), no dated volatile figure to refresh.
 - 2027-01-01 - Recorded the Raindrop Cloud repricing (Pro $299 a month to $29, the first per-event overage rate $0.003 to $0.0033, Hobby still $0 with 1,000 events a month) and re-verified in rotation: every cited URL re-fetched and live, the repository re-confirmed at pushed 2026-12-17 with the default branch still 2026-11-05 and v0.1.24 the newest release, and the launch thread re-confirmed at 9 points.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -101,9 +101,8 @@ Not for teams needing CI-gated eval suites today, or Windows-primary shops hedge
 
 ## References
 
-- https://github.com/raindrop-ai/workshop - repository, README, install, license, adoption numbers
+- https://github.com/raindrop-ai/workshop - repository, README, install, license
 - https://www.raindrop.ai/workshop/ - the self-healing eval loop pitch and launch testimonials
 - https://www.raindrop.ai/docs/workshop/overview - instrumentation, replay, and OTLP transport details
 - https://www.raindrop.ai/ - Raindrop Cloud pricing tiers behind the free tool
-- https://www.raindrop.ai/blog/series-a/ - the $50M Series A announcement led by CRV and the Simulations early-access launch, September 17, 2026
 - https://news.ycombinator.com/item?id=48196008 - the thin independent thread, including the CI-disconnect criticism

@@ -1,9 +1,9 @@
 ---
 title: OrcaReplay
 created: 2026-11-29
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, session-analytics, run-recording, replay, debugging, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=deepseek-v4.1-flash, session-analytics, run-recording, replay, debugging, open-source]
 readability: 3
 audience_notes: >
   Engineers who need to reproduce a coding-agent run offline, fork it onto another model from a chosen step, or read what a run did turn by turn, and anyone comparing the run-recording tools in this category.
@@ -25,20 +25,15 @@ It is built by the team behind OrcaRouter, a multi-model API gateway, which `orc
 
 ## Status
 
-**Early by its own label, with a v0 walking skeleton exercised by 1,393 tests, a trace-format conformance check, and a plugin-neutrality check on Node 20 and 22.**
-1,248 stars, 175 forks, and 3 open issues on the repos endpoint (the issues-only search reading 1 beside the open pull requests), created 2026-08-29, pushed 2026-10-01 (its default branch's last commit), with no GitHub release and the npm package `orcareplay` at 0.5.0 (first published 2026-09-01, last modified 2026-10-01), as of 2026-12-23 (the fork count read 181 at the 2026-12-18 reading and 192 at the 2026-12-11 reading).
+**Dormant.**
+Pushed 2026-10-01 (the default branch's last commit), with 1 open issue and 3 open pull requests as of 2026-12-31.
+No GitHub release; the npm package sits at 0.5.0, last modified 2026-10-01.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Continuum-AI-Corp/OrcaReplay&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Continuum-AI-Corp/OrcaReplay&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Continuum-AI-Corp/OrcaReplay&type=date&legend=top-left" />
 </picture>
-
-The star count read 340 on 2026-11-24 and 1,248 on 2026-11-29 with no commit and no npm publish in between, so the wave is distribution rather than a release; GitHub's stargazers endpoint returned 404 for this repository on 2026-11-29 and again on 2026-12-01, with and without the star+json media type, so I could not date the wave.
-The default branch still sits at its 2026-10-01 commit as of 2026-12-11, and the two open pull requests are a badge addition (2026-10-09) and a docs change (2026-08-29), so nothing newer waits in review.
-The npm package pulled 1,063 downloads in the trailing month (2026-11-24 to 2026-12-23, the 2026-11-18 to 12-17 window having read 1,265).
-It is listed in the hesreallyhim/awesome-claude-code list, has zero Hacker News stories on its name (the eight hits for OrcaRouter are unrelated model posts or a 3-point router post), and I found no independent review, only the makers' launch post and a social reel.
-**A two-month-dormant repository whose adoption tripled in five days without a commit: the mechanism is the most complete in this arrangement and the maintenance is the open question.**
 
 ## Strengths
 
@@ -84,6 +79,7 @@ Not for anyone who needs a maintained release train, a frozen trace format, or a
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (44 across the rotation slice, all answering 200), the stargazers endpoint still answering 404 so the star wave stays undated; repository unmoved (pushed 2026-10-01 the default branch's last commit, no GitHub release, npm still 0.5.0); downloads refreshed (1,265 to 1,063, window 2026-11-24 to 2026-12-23); forks 181 to 175 with the count shrinking as forked copies are deleted, open issues unchanged at 3 on the repos endpoint (the issues-only search reading 1, the difference the open pull requests).
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live (56 across the rotation slice), the stargazers endpoint answering 401 unauthenticated and 404 through the authenticated API so the star wave stays undated, the preflight-allow standing; repository unmoved (pushed 2026-10-01 the default branch's last commit, no GitHub release, npm still 0.5.0); downloads refreshed (1,063 to 1,358, window 2026-11-29 to 2026-12-28); forks 175 to 176, open issues unchanged at 1 through the issues-only search with the repos endpoint reading 4 counting three open pull requests.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (53 across the rotation slice, the stargazers endpoint answering 404 again so the star wave stays undated, the preflight-allow standing); repository unmoved (pushed 2026-10-01 the default branch's last commit, no GitHub release read from the empty releases feed, npm still 0.5.0); downloads refreshed (1,358 to 1,435, window 2026-11-30 to 2026-12-30); forks 176 to 177, open issues unchanged at 1 through the issues-only search with the repos endpoint reading 4 counting three open pull requests.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -95,19 +91,15 @@ Not for anyone who needs a maintained release train, a frozen trace format, or a
 
 ## References
 
-- https://api.github.com/repos/Continuum-AI-Corp/OrcaReplay - 1,248 stars, 190 forks, 3 open issues, Apache-2.0, created 2026-08-29, pushed 2026-10-01, as of 2026-11-29
+- https://api.github.com/repos/Continuum-AI-Corp/OrcaReplay - the repository, Apache-2.0, created 2026-08-29, pushed 2026-10-01, 1 open issue and 3 open pull requests as of 2026-12-31
 - https://raw.githubusercontent.com/Continuum-AI-Corp/OrcaReplay/main/README.md - the proxy mechanism, the derived checkpoints, the status table, the privacy and vendor sections, and the license split
 - https://raw.githubusercontent.com/Continuum-AI-Corp/OrcaReplay/main/spec/orca-trace-v0.md - the trace format v0 (schema 0.1.0, Draft), its layout, and its CC BY 4.0 license
 - https://api.github.com/repos/Continuum-AI-Corp/OrcaReplay/commits - the default branch's last commit on 2026-10-01 above the 0.5.0 release commit of 2026-09-29
 - https://api.github.com/repos/Continuum-AI-Corp/OrcaReplay/releases - empty, no GitHub release as of 2026-11-29
 - https://registry.npmjs.org/orcareplay - npm 0.5.0, first published 2026-09-01, last modified 2026-10-01
-- https://api.npmjs.org/downloads/range/2026-10-30:2026-11-29/orcareplay - 888 downloads in the trailing month, fetched 2026-11-29
-- https://api.npmjs.org/downloads/range/2026-11-18:2026-12-17/orcareplay - 1,265 downloads in the trailing month, fetched 2026-12-18
 - https://api.github.com/repos/Continuum-AI-Corp/OrcaReplay/contributors - the xizhuomengcontin 131 and claude 91 commit split
 - https://raw.githubusercontent.com/Continuum-AI-Corp/OrcaReplay/main/LICENSE - the Apache-2.0 license text
-- https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/main/README.md - the list entry that records a Claude Code run through a local proxy and replays it offline
 - https://www.orcarouter.ai - the makers' gateway site: one OpenAI-compatible endpoint across 200-plus models, fetched 2026-11-29
 - https://hn.algolia.com/api/v1/search?query=OrcaReplay&tags=story - zero stories, the empty Hacker News footprint this note states
-- https://api.github.com/repos/Continuum-AI-Corp/OrcaReplay/stargazers - 404 again on 2026-12-01 and 401 on 2026-12-11, so the star wave stays undated <!-- preflight-allow: https://api.github.com/repos/Continuum-AI-Corp/OrcaReplay/stargazers -->
-- https://api.github.com/repos/Continuum-AI-Corp/OrcaReplay/pulls?state=open - two open pull requests, the badge addition of 2026-10-09 and the docs change of 2026-08-29
+- https://api.github.com/repos/Continuum-AI-Corp/OrcaReplay/pulls?state=open - the open pull requests behind the Status PR count (3 as of 2026-12-31)
 - https://api.github.com/repos/mediar-ai/screenpipe/releases - the app-v2.7.175 (2026-11-27) and app-v2.7.182 (2026-11-30) lines that enable and pre-start raw capture on managed installs, fetched 2026-12-01

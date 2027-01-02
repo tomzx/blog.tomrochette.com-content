@@ -1,7 +1,7 @@
 ---
 title: Worktrunk
 created: 2026-08-30
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, git-worktrees, cli, open-source]
 readability: 3
@@ -23,24 +23,15 @@ Dual MIT or Apache-2.0 license, Homebrew, cargo, winget, and Arch (pacman) distr
 
 ## Status
 
-The leading worktree manager of the agent wave: about 9.2k stars, 328 forks, 55 open issues and PRs as of 2026-10-11, created 2025-10-17, more than 5,000 commits on main, a push on 2026-11-27 (GitHub API, as of 2026-11-25), latest release v0.83.0 (2026-11-21, experimental PyPI wheels publishing the same binaries as the GitHub releases so `uv tool install worktrunk` or `pip install worktrunk` installs `wt` and `git-wt`, and JSON Schemas for the user and project config files published under worktrunk.dev/schema/) after v0.82.0 (2026-11-14) after v0.81.0 (2026-10-20), which made foreground hooks interactive (they inherit wt's stdin and can prompt), added `wt merge --branch`, and routed OpenCode 2 worktrees through the plugin, with breaking changes to how hooks receive context. Main, pushed 2026-11-27, carries an unreleased shell fix that uninstalls only files opening with worktrunk's header, beside dependency and documentation chores (GitHub API, as of 2026-11-25).
-As of 2026-11-27 the default branch's latest commit is 2026-11-27, v0.83.0 still the latest release, and main's unreleased batch reads: a bare root's missing default-branch worktree reported without a panic, a failed directory change reported by the PowerShell wrapper (GitHub API).
-
-As of 2026-12-14 the release line stands at v0.85.1 (2026-12-13), per the GitHub releases feed.
-As of 2026-12-18 the default branch pushed 2026-12-18, v0.85.1 (2026-12-13) still the latest release, per the GitHub API.
-As of 2026-12-20 main pushed 2026-12-20 with v0.85.1 (2026-12-13) still the latest release (GitHub API).
-As of 2026-12-09 Worktrunk's release line stands at v0.84.0 (2026-12-08), per the GitHub releases feed.
-As of 2026-12-31 the release line stands at v0.86.0 (2026-12-30) past v0.85.1 (2026-12-13) recorded here, with the repository pushed 2026-12-31 (repo-level) (GitHub API and releases feed).
+**Active.**
+Pushed 2026-12-31 (repo-level, GitHub API), with 55 open issues and PRs as of 2026-10-11.
+Latest release v0.86.0, published 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=max-sixty/worktrunk&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=max-sixty/worktrunk&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=max-sixty/worktrunk&type=date&legend=top-left" />
 </picture>
-
-About 150 releases in eleven months; still pre-1.0 with breaking changes per release, and effectively a single-maintainer project.
-
-As of 2026-12-30 the repository reads pushed 2026-12-30 (repo-level) with v0.85.1 (2026-12-13) still the latest release (GitHub API).
 
 ## Strengths
 
@@ -94,6 +85,7 @@ Not for GUI-first workflows, and not for anyone who needs a project to promise s
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api: pushed 2026-12-30, repo-level, not archived); v0.85.1 (2026-12-13) still the latest release with the default branch at 2026-12-30, and the README re-read still carrying the worktree-and-hooks model.
 - 2026-12-31 - Recorded the release line moving to v0.86.0 (2026-12-30) past v0.85.1 (GitHub API and releases feed).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -108,6 +100,5 @@ Not for GUI-first workflows, and not for anyone who needs a project to promise s
 - https://worktrunk.dev - documentation and agent-integration guides
 - https://worktrunk.dev/hook/ - hook types, blocking semantics, and the approval security model
 - https://github.com/max-sixty/worktrunk/releases/tag/v0.81.0 - latest release, cadence, and breaking changes
-- https://github.com/max-sixty/worktrunk/releases/tag/v0.83.0 - the PyPI-wheel and config-schema release notes (fetched 2026-11-22)
 - https://raw.githubusercontent.com/max-sixty/worktrunk/HEAD/README.md - quick start and the maintainer's own positioning
 - https://github.com/smtg-ai/claude-squad - comparison data for the TUI alternative

@@ -1,7 +1,7 @@
 ---
 title: Lilian Weng (Lil'Log)
 created: 2026-08-29
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, llm=glm-5.4, people, publications, research, agents, reference]
 readability: 3
@@ -22,10 +22,8 @@ The famous [LLM Powered Autonomous Agents](https://lilianweng.github.io/posts/20
 
 ## Status
 
-Active, though at a low and variable frequency as of 2026-12-11.
-The most recent post, "Harness Engineering for Self-Improvement" (2026-07-04), is directly on-topic for this section, discussing recursive self-improvement and the harnesses that let a model improve its own pipeline.
-Two posts have landed so far in 2026, "Scaling Laws, Carefully" (2026-06-24) and the harness post, so the cadence stays at a few long surveys per year.
-The blog moved to the lilianweng.github.io repo; the older lilianweng/lil-log repo is marked deprecated.
+**Active.**
+Last post "Harness Engineering for Self-Improvement" (2026-07-04), a few long surveys per year.
 
 ## Strengths
 
@@ -77,6 +75,7 @@ Not for practitioners who want current tooling guidance or a daily feed.
 - 2026-12-11 - Rotation re-verification, every cited URL re-fetched: the homepage post list still ends at "Harness Engineering for Self-Improvement" (2026-07-04), so the two-2026-posts cadence and every dated claim hold unchanged; the Antoine Buteau profile still answers 403 to the scripted fetchers under its standing preflight-allow marker.
 - 2026-12-20 - Rotation re-verification, every cited URL re-fetched: the homepage post list still ends at "Harness Engineering for Self-Improvement" (2026-07-04), so the two-2026-posts cadence and every dated claim hold unchanged; the Antoine Buteau profile was read through the webfetch tool again this run under its standing preflight-allow marker.
 - 2026-12-29 - Rotation re-verification, every cited URL re-fetched: the homepage post list still ends at "Harness Engineering for Self-Improvement" (2026-07-04), so the two-2026-posts cadence and every dated claim hold unchanged; the Antoine Buteau profile was read through the webfetch tool again this run under its standing preflight-allow marker.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

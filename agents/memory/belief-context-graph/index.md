@@ -1,7 +1,7 @@
 ---
 title: Belief Context Graph
 created: 2026-10-16
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, knowledge-graphs, belief, open-source]
 readability: 3
@@ -23,18 +23,15 @@ The docs state the project boundaries plainly: no production graph-database adap
 
 ## Status
 
-**Active, young, and research-institute-led, with adoption still near zero.**
-224 stars, 2 forks, 0 tagged releases, and 8 contributors as of 2026-10-20 (GitHub API), on a repository created 2026-06-03, MIT; pushed_at reads 2026-12-24 from further side-branch pushes while the default branch stays quiet since 2026-10-15, and the repository was renamed from `bigai-nlco/bcg`, which still resolves.
+**Active.**
+Pushed 2026-12-24 (side-branch pushes only, the default branch quiet since 2026-10-15).
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=bigai-nlco/belief-context-graph&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=bigai-nlco/belief-context-graph&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=bigai-nlco/belief-context-graph&type=date&legend=top-left" />
 </picture>
-
-The project's own evidence is self-published: the site reports +3.79pp accuracy over Default on BrowseComp (1,266 tasks, 16.2 percent fewer total tokens) and +9.69pp on BrowseComp-ZH (289 tasks, 9.5 percent fewer), with gpt-5.6-luna as the agent, as of 2026-10-16, and I found no independent replication of either run.
-I found no Hacker News thread and no independent coverage through 2026-10-16 searches, so the footprint is the repository and its placement on the Awesome-Agent-Memory list.
-The strongest critical source is the project itself: its status section concedes the probability calculation and propagation are not yet grounded in Bayesian inference or any mathematically justified framework, naming priors, likelihoods, evidence dependence, and calibration as open work.
 
 ## Strengths
 
@@ -86,6 +83,7 @@ Not for production teams needing releases, support, or independently validated b
 - 2026-12-26 - Volatile re-verification: the pushed_at movement to 2026-12-24 resolved to further side-branch pushes with the default branch still quiet since 2026-10-15 (zero commits since the 2026-12-22 check) and no tagged release; the push date refreshed.
 - 2026-12-29 - Volatile re-verification: the pushed_at movement to 2026-12-29 resolved again to side-branch pushes with the default branch still quiet since 2026-10-15 (zero commits since the 2026-12-26 check) and no tagged release; no facts changed.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the repository, raw README, LICENSE, and the chart endpoints), no facts changed (no tagged release, the default branch quiet, the pushed_at movement to 2026-12-29 already recorded); the push date re-check refreshed to 2026-12-29.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -96,7 +94,7 @@ Not for production teams needing releases, support, or independently validated b
 
 ## References
 
-- https://github.com/bigai-nlco/belief-context-graph - repository, stars, license, activity (GitHub API, as of 2026-10-16)
+- https://github.com/bigai-nlco/belief-context-graph - repository, license, activity (GitHub API, as of 2026-10-16)
 - https://raw.githubusercontent.com/bigai-nlco/belief-context-graph/main/README.md - architecture, quick start, Codex integration, the comparison table, and the self-disclosed status section
 - https://bigai-nlco.github.io/belief-context-graph/ - the project site and its self-published BrowseComp benchmark figures
 - https://belief-context-graph.docs.buildwithfern.com/ - the documentation: backends, integration paths, and the stated project boundaries

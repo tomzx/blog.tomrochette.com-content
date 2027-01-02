@@ -1,7 +1,7 @@
 ---
 title: agtx
 created: 2026-11-01
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, terminal, worktree, blackboard]
 readability: 3
@@ -24,19 +24,15 @@ By Fynn Fluegge, repository created 2026-02-08, Apache-2.0 licensed.
 
 ## Status
 
-Active: 1,728 stars, 144 forks, and 28 open issues and pull requests as of 2026-11-01 (GitHub API), last push 2026-12-19.
-As of 2026-11-27 the default branch's latest commit is 2026-11-26, v1.0.6 still the latest release, and main's unreleased batch reads: the active task focused from the project sidebar, OpenCode's Working, Blocked, and Idle states reported through hooks (GitHub API).
-
-As of 2026-12-19 the release line stands at v1.0.7 (2026-12-19) past v1.0.6 (2026-09-16), with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
+**Active.**
+Pushed 2026-12-24 (GitHub API, as of 2026-12-29).
+28 open issues and pull requests as of 2026-11-01 (GitHub API).
+Latest release v1.0.7, published 2026-12-19.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fynnfluegge/agtx&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=fynnfluegge/agtx&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=fynnfluegge/agtx&type=date&legend=top-left" />
 </picture>
-
-Zero Hacker News stories found as of 2026-11-01; the footprint is the repository, a Trendshift listing, and the README feature set.
-
-As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) with v1.0.7 (2026-12-19) still the release head (GitHub API).
 
 ## Strengths
 
@@ -78,6 +74,7 @@ Not for GUI-first users, and not for remote or VPS workflows, which it does not 
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-11-29, not archived, and the HN search still only fuzzy non-agent noise); the record stands unchanged, v1.0.6 still the latest release.
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-12-24, not archived); the push refreshed, v1.0.7 (2026-12-19) still the latest release.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-12-24, not archived); the record stands unchanged, v1.0.7 (2026-12-19) still the latest release.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -88,8 +85,8 @@ Not for GUI-first users, and not for remote or VPS workflows, which it does not 
 
 ## References
 
-- https://api.github.com/repos/fynnfluegge/agtx - stars, license, and activity as of 2026-11-01
+- https://api.github.com/repos/fynnfluegge/agtx - license and repository activity as of 2026-11-01
 - https://raw.githubusercontent.com/fynnfluegge/agtx/HEAD/README.md - the blackboard model, phases, worktrees, mobile app, and oneshot skill
-- https://api.github.com/repos/fynnfluegge/agtx/releases?per_page=100 - the 27-release train through v1.0.6 (2026-09-16)
+- https://api.github.com/repos/fynnfluegge/agtx/releases?per_page=100 - the release list grounding the latest-release claim (v1.0.7, 2026-12-19)
 - https://hn.algolia.com/api/v1/search?query=agtx&tags=story&hitsPerPage=5 - the zero-story Hacker News footprint as of 2026-11-08 (the query returns only fuzzy non-agent noise, re-checked 2026-11-08)
 - https://trendshift.io/repositories/23889 - the Trendshift listing linked from the README (the page serves a 403 bot wall to both fetch clients as of 2026-11-16 while the domain root serves 200; the citation stands through the README link)

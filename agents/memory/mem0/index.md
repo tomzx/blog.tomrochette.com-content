@@ -1,7 +1,7 @@
 ---
 title: Mem0
 created: 2026-08-24
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, developer-tools]
 readability: 3
@@ -24,23 +24,16 @@ The company (YC S24) was founded by Taranjeet Singh and Deshraj Yadav, previousl
 
 ## Status
 
-**Active and the adoption leader.**
-The repository shows about 67.3k stars as of 2026-10-16 and 2,674 commits as of 2026-10-22.
-
-The repository's default branch was last pushed 2026-12-16 (GitHub API, as of 2026-12-16; pushed_at reads 2026-12-16), where its first commit past the December 8 platform-docs commit on search hiding superseded memories released owned vector stores on reset and Memory.close() in the TypeScript SDK (#8333, December 16); the branch's five commits since 2026-11-20 before that are four Dependabot security sweeps (22 HIGH and CRITICAL alerts on mongoose and nltk on November 23, 5 LOW on November 25, and 46 HIGH and MEDIUM alerts on zod, next, vitest, mem0ai, and brace-expansion on November 27, with the three example manifests cleared of a zod advisory) and a README update; no release after v2.2.1 and ts-v3.3.1 (both 2026-09-25).
+**Active.**
+Pushed 2026-12-16, with no default-branch commit after the recorded December 16 pair.
+The latest named pull request #8333 (2026-12-16).
+Latest releases v2.2.1 and ts-v3.3.1, both published 2026-09-25.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mem0ai/mem0&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=mem0ai/mem0&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=mem0ai/mem0&type=date&legend=top-left" />
 </picture>
-
-TechCrunch reported a $24M round (a $3.9M seed plus a $20M Series A led by Basis Set Ventures, with Peak XV and the GitHub Fund) in October 2025, 186M API calls in Q3 2025, and exclusive-memory-provider status for AWS's Agent SDK.
-The site claims 150,000+ developers.
-**The company launched its own benchmark, DolphinBench** (September 2026): three knowledge-work personas with roughly 500k tokens of history each, 600 tasks graded on the action an agent takes rather than on recall, with cost and latency mandatory in every report.
-The harness is Apache-2.0 at mem0ai/dolphinbench (35 stars as of 2026-10-08), the paper (arXiv 2609.24971) carries Mem0's founders among its authors, and the leaderboard's results are client-rendered, so I could not verify any standings.
-The 2024 Show HN drew 201 points and 61 comments, though moderators flagged booster comments in that thread.
-The first independent academic comparison naming Mem0 has landed: SWE-ContextBench (arXiv 2602.08316, twelve academic authors, February 2026) ran four memory-retrieval frameworks on 99 related coding tasks, and its paper reports Mem0 weakest of the four on fail-to-pass tests (20.24 percent against Supermemory's 55.95) at the highest per-task cost ($0.62), on a benchmark measuring coding-agent context reuse rather than conversational memory.
 
 ## Strengths
 
@@ -108,6 +101,8 @@ I would not choose any memory vendor on benchmark leaderboards, this field's num
 - 2026-12-29 - Rotation re-verification re-read the pricing page and found the self-serve ladder gone from the rendered plans: the page now sells Free and Custom only, the $19 Starter and $249 Pro legacy plans no longer appear at all, and the free plan's past-limit behavior reads usage-based billing with a self-set monthly cap instead of the erroring record; Pricing rewritten, a Price history row appended, and the matrix pricing cell moved with it.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (the site, the pricing page re-read with the rendered Free and Custom plans standing exactly as the 2026-12-29 record, the pricing FAQ's BYOK figures unchanged, the TechCrunch piece, the DolphinBench repository and site, the HN items); no release after v2.2.1 and ts-v3.3.1 and no default-branch commit after the recorded December 16 pair (the pushed_at movement to 2026-12-30 sits outside the default branch).
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - where a memory layer sits relative to harnesses and models
@@ -117,14 +112,13 @@ I would not choose any memory vendor on benchmark leaderboards, this field's num
 ## References
 
 - https://mem0.ai/ - product surfaces, developer-count claim, deployment options
-- https://github.com/mem0ai/mem0 - stars and commits as of 2026-10-08, April 2026 algorithm, OSS-vs-platform disclaimer
+- https://github.com/mem0ai/mem0 - repository, April 2026 algorithm, OSS-vs-platform disclaimer
 - https://mem0.ai/pricing - tier structure re-read 2026-12-29 with the rendered page selling Free and Custom only (Starter and Pro gone from the page, legacy subscribers grandfathered per the 2026-10-26 terms); the ladder had surfaced in the page's JSON-LD offers as recently as 2026-12-26 (Hobby free, Starter $19, Pro $249, Enterprise unpriced)
 - https://docs.mem0.ai/platform/pricing - the pricing FAQ page (added 2026-10-26): legacy-plan grandfathering, the free plan's 30-day sponsored window and post-window BYOK limits, and the per-1,000-adds provider cost estimate
 - https://dolphinbench.ai/ - DolphinBench: the action-graded benchmark, its three personas and 600 tasks, and the client-rendered leaderboard
 - https://arxiv.org/abs/2609.24971 - the DolphinBench paper (submitted 2026-09-21) with Mem0's founders as authors
 - https://github.com/mem0ai/dolphinbench - the Apache-2.0 benchmark harness, 37 stars as of 2026-10-09
-- https://arxiv.org/abs/2504.19413 - the paper behind the SOTA claims
-- https://techcrunch.com/2025/10/28/mem0-raises-24m-from-yc-peak-xv-and-basis-set-to-build-the-memory-layer-for-ai-apps/ - funding, traction, AWS Agent SDK deal
+- https://arxiv.org/abs/2504.19413 - the Mem0 paper whose SOTA claims Zep's rebuttal addresses
 - https://blog.getzep.com/lies-damn-lies-statistics-is-mem0-really-sota-in-agent-memory/ - competitor rebuttal of the benchmark claims
 - https://arxiv.org/abs/2602.08316 - SWE-ContextBench: the independent four-framework comparison on coding-task context reuse (Mem0 weakest, highest cost)
 - https://news.ycombinator.com/item?id=41447317 - launch thread, community reception, flagged boosterism

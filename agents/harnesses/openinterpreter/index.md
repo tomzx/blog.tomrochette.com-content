@@ -1,7 +1,7 @@
 ---
 title: Open Interpreter
 created: 2026-09-27
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, harnesses, coding-agents, open-source, harness-emulation]
 readability: 3
@@ -26,18 +26,15 @@ The release tags keep the `rust-v` prefix, the commands are `interpreter` or `i`
 
 ## Status
 
-Active and fast-moving again after roughly nineteen quiet months: 68,554 stars and 5,892 forks as of 2026-10-12, 40 open issues and pull requests as of 2026-12-12 (GitHub API, re-read through the authenticated API, up from 14 open issues at the 2026-10-12 reading), with pushes continuing through 2026-12-14, which tells you issue intake is tightly curated.
+**Active.**
+Pushed 2026-12-28 (GitHub API, as of 2027-01-01), with 36 open issues and pull requests as of 2026-12-16.
+Latest release rust-v0.0.71, published 2026-12-07.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=openinterpreter/openinterpreter&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=openinterpreter/openinterpreter&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=openinterpreter/openinterpreter&type=date&legend=top-left" />
 </picture>
-
-The latest release is rust-v0.0.71 (published 2026-12-07: the Codex 0.166 compatibility profile makes newer models selectable for eligible ChatGPT accounts, with GPT-6.2 Sol validated on a turn that executed a tool, and the standard archives omit `llama-server` and GGUF model files because no release manifest is published for the optional llama.cpp engine download, so local GGUF models need a compatible `llama-server` you supply), after rust-v0.0.70 (published 2026-12-04, carrying protected runtime maintenance updates with model and provider behavior preserved, reconciling a claimed admission from the exact native client receipt after response loss without resubmitting the effect, and retaining the admission claim across a cold runtime reopen), after rust-v0.0.66 through rust-v0.0.69, which carry no release notes, and rust-v0.0.65 (published 2026-11-28, adding MiniMax M3.1 Flash to the provider catalogs, keeping model aliases from overriding canonical model ids and honoring provider API URL overrides when generating catalogs, the immutable Goal id in thread Goal update notifications, and caller policy attestation reported through agent execution), then rust-v0.0.64 (published 2026-11-26, adding a maximum yield time setting for code-mode cells and building the macOS release binaries on standard runners, with no model-catalog or request-admission changes), then rust-v0.0.61 (published 2026-11-11, attesting the Linux archives and their checksum manifest in the original tagged build and verifying build provenance before republishing existing artifacts, with no model-catalog changes), then rust-v0.0.60 (published 2026-11-09, adding one canonical file-backed managed-Goal creation contract for an explicit authenticated absent/noGoal state, with creation IDs durable across response loss and restarts), then rust-v0.0.59 (published 2026-11-04, adding an owner-bound read-only background-terminal status with bounded terminal metrics and fail-closed thread ownership on the app server, with no model-catalog changes), then rust-v0.0.58 (published 2026-11-01, re-validating the maintained Codex 0.159.0 compatibility profile for model discovery and request admission and preserving legacy feedback delivery alongside optional signed attachment uploads), then rust-v0.0.57 (published 2026-10-31, validating the maintained Codex 0.159.0 compatibility profile for Open Interpreter model discovery and request admission), then rust-v0.0.56 (published 2026-10-07, adding GPT-6.1 Sol metadata, the current claude-sonnet-5-5 Anthropic choice with existing catalog safeguards, and a fix that rebinds shell-environment values when resuming an eligible idle thread), then rust-v0.0.54 and rust-v0.0.55, both published 2026-09-30: 0.0.54 bundles the maintained Codex 0.156.1 client with GPT-6 Astra, Sol, and Luna metadata and refreshes the Kimi, Qwen, DeepSeek, and Anthropic model catalogs, and 0.0.55 fixes offline model listing for configured non-OpenAI providers.
-The legacy Python line is stranded: PyPI shows open-interpreter 0.4.3, the last of 130 releases, uploaded 2024-10-26.
-The history matters: a Show HN on 2023-08-30 (82 points), a 117-point thread in November 2023, a 72-point "natural language interface for computers" thread in November 2024, then silence until the relaunch post of 2026-07-13.
-The README now opens by calling the project "a coding agent optimized for low-cost models", with the "Today: Kimi K3 is here" callout (the reimplementation of the provider-recommended Kimi Code harness in Rust) directly below it.
 
 ## Strengths
 
@@ -49,7 +46,7 @@ The README now opens by calling the project "a coding agent optimized for low-co
 ## Cautions
 
 - **The star count flatters the present: most of the 68k stars date to the 2023 hype cycle, and the current user base is whoever adopted a July 2026 fork, not the historical total.**
-- It is a downstream fork of Codex, pinned to upstream base commit 6837a0f9 in FORK_DELTA.md as of 2026-12-28 (re-read, unchanged), a base the fork moved up from 90b9cdaa on a December sync that no release has carried (rust-v0.0.71, published December 7, still the newest), and advertising a Codex 0.166 compatibility profile in rust-v0.0.71, so OpenAI owns the core and Open Interpreter's differentiation is a provider, harness, and branding layer on top.
+- It is a downstream fork of Codex, pinned to upstream base commit 6837a0f9 in FORK_DELTA.md as of 2026-12-28, a sync no release has carried (rust-v0.0.71, published December 7, still the newest), and advertising a Codex 0.166 compatibility profile, so OpenAI owns the core and Open Interpreter's differentiation is a provider, harness, and branding layer on top.
 - The evidence for harness emulation is vendor-run: the relaunch post reports the project's own Terminal-Bench 2.1 measurement of DeepSeek V4 Flash, unverified independently.
 - The identity churn is three pivots deep (code interpreter, OS-mode natural language interface, Codex fork), so anything built on its platform story should expect another turn.
 - An installer that pipes `curl | sh` from the project's own domain, for a binary fork of a fast-moving upstream, is a supply-chain surface worth pinning.
@@ -97,6 +94,7 @@ My disagreeable claim: harness emulation is a configuration layer rather than ne
 - 2026-12-23 - The repository pushed 2026-12-22 (GitHub API, re-read through the authenticated API), with rust-v0.0.71 still the newest release on the feed.
 - 2026-12-27 - Rotation re-verification, re-fetching every cited reference (all live; the api.github.com references answered the plain fetcher's 403 and were re-read through the authenticated API): the repository pushed 2026-12-27 with the default branch's last commit still December 14, rust-v0.0.71 (published December 7) still the newest release, and FORK_DELTA.md re-read with its pinned Codex base commit unchanged at 6837a0f9, against the GitHub API and the repository files.
 - 2027-01-01 - Refreshed the push date to 2026-12-28 (GitHub API), with rust-v0.0.71 (published December 7) still the newest release and the default branch's last commit still December 14, against the GitHub API.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -107,11 +105,11 @@ My disagreeable claim: harness emulation is a configuration layer rather than ne
 
 ## References
 
-- https://api.github.com/repos/openinterpreter/openinterpreter - 68,554 stars, 5,892 forks, Apache-2.0, pushed 2026-10-11, 14 open issues, as of 2026-10-12; re-read 2026-12-16 through the authenticated API (pushed 2026-12-14, 36 open issues and pull requests; re-read 2026-12-23: pushed 2026-12-22; re-read 2026-12-27: pushed 2026-12-27, the default branch's last commit still December 14; re-read 2026-12-28: pushed 2026-12-28, FORK_DELTA.md's base unchanged at 6837a0f9)
+- https://api.github.com/repos/openinterpreter/openinterpreter - repository: 68,554 stars as of 2026-10-12, Apache-2.0, pushed 2026-12-28, 36 open issues and pull requests as of 2026-12-16 (re-read through the authenticated API)
 - https://raw.githubusercontent.com/openinterpreter/openinterpreter/main/README.md - the Kimi K3 note, the `/harness` list, ACP and Codex SDK compatibility, and the portability story
 - https://www.openinterpreter.com/blog/open-interpreter - the 2026-07-13 relaunch post: Apache-2.0, built on Codex CLI, and the harness-emulation rationale (the page is JS-rendered, so I extracted its text through a proxy; the direct fetch returned 200 with only the title)
-- https://raw.githubusercontent.com/openinterpreter/openinterpreter/main/FORK_DELTA.md - the fork delta: the official Codex base commit and the per-path list of upstream files the fork changed, moved, or removed, as of 2026-12-27, the base commit re-read at 6837a0f9 (90b9cdaa at the 2026-12-12 reading, a288a05d at the 2026-12-08 reading)
-- https://api.github.com/repos/openinterpreter/openinterpreter/releases/latest - rust-v0.0.71, published 2026-12-07 (re-read 2026-12-27 through the authenticated API, still the newest)
+- https://raw.githubusercontent.com/openinterpreter/openinterpreter/main/FORK_DELTA.md - the fork delta: the official Codex base commit and the per-path list of upstream files the fork changed, moved, or removed, pinned at 6837a0f9 as of 2026-12-28
+- https://api.github.com/repos/openinterpreter/openinterpreter/releases/latest - rust-v0.0.71, published 2026-12-07, still the newest release
 - https://pypi.org/pypi/open-interpreter/json - the legacy Python line: 0.4.3, 130 releases, last upload 2024-10-26
 - https://hn.algolia.com/api/v1/items/37315866 - the Show HN of 2023-08-30, 82 points, the original CodeLlama terminal CLI
 - https://hn.algolia.com/api/v1/items/38242343 - the 2023-11-12 thread, 117 points, carrying the early local-execution skepticism

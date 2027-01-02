@@ -1,7 +1,7 @@
 ---
 title: BrainAPI
 created: 2026-12-18
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, agent-memory, knowledge-graph, source-available]
 readability: 3
@@ -23,20 +23,15 @@ It is listed in the TeleAI Awesome-Agent-Memory directory under Closed-Source pr
 
 ## Status
 
-**Real documentation surface and steady commits, with a thin public record.**
-561 stars as of 2026-12-18 on a repository created 2025-10-19 and pushed 2026-12-30, default branch main, license NOASSERTION by the GitHub detector (the BSL 1.1 text reads fine), push date re-checked 2026-12-30 (GitHub API).
+**Active.**
+Pushed 2026-12-30 (GitHub API), with PRs still landing, the latest #314.
+Latest release v2.23.11, published 2026-12-29.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Lumen-Labs/brainapi2&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Lumen-Labs/brainapi2&type=date&theme=light&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Lumen-Labs/brainapi2&type=date&legend=top-left" />
 </picture>
-
-The public footprint is thin: the project's own Show HN ("BrainAPI's event-centric graph from any data with four-stage pipeline", June 2026) sat at 2 points with 0 comments as of 2026-12-18, and I found no independent writeup or benchmark coverage, so the 561 stars rest on the docs site and directory placement, the category's stars-ahead-of-discussion pattern at its most closed.
-
-v2.23.10 (December 23) shipped the recorded December 20 batch and everything else the branch had accumulated since v2.22.0: the release body names source sync and scheduled re-crawl, much stronger conflict detection, grounded recall with no-match filtering, staged batch ingestion, new embeddings providers (the Cohere client #227 among them), and the contributor launch docs, and it is the only release object after v2.22.0.
-The default branch moved on after it (30 commits past the v2.23.10 tag, December 23 to 25): URL ingestion gained a sync mode (#253) that re-imports only new or changed sections and holds unusually large changes for approval, agents check existing memory before saving new facts (#258), evidence search gained bounded PostgreSQL excerpts with reranking by full passage and question intent (#264, #265), MCP correction is blocked from changing verified facts (#260), and the graph refreshes when stored rows change rather than when their number does (#267). The pending batch extended to 84 commits past the tag (December 27-to-28: Milvus vector fields kept on read with brain merges supported past 16,384 vectors #289, hub-bridge import fixes saving vectors under the id facts point at and undoing imports that removed their own vectors #288, relationships embedded by description rather than name #287, and writes paused while a brain is copied with the brain lock held through long deletes, clears, and merges #291).
-v2.23.11 (December 29, published after the December 28 pass read the train at v2.23.10, the lead moved) ships that recorded batch and more: concurrent retrieval isolated from multi-brain ingestion with dedicated pools, backpressure, and `/ready` event-loop readiness probes (#269, #302), stronger `/retrieve/context` lexical matching with BM25 and dense fusion, brain backup, export, and import with off-site copies and multi-part archive uploads, scoped credential protection, and further evidence and context retrieval improvements; 17 commits sit past the tag (December 29-to-30, the dashboard brain merge #313 and the 2.23.14 image-audit dependency updates #314 at their head).
 
 ## Strengths
 
@@ -73,6 +68,7 @@ Not for anyone who needs an open license in production before 2030, published be
 - 2026-12-26 - Volatile re-verification: recorded v2.23.10 (December 23), the release object that shipped the recorded December 20 batch and the rest of the branch since v2.22.0; the pending batch moved to 30 commits past the v2.23.10 tag (December 23 to 25: sync-mode URL ingestion #253, agent ingestion checking existing memory before saving #258, bounded PostgreSQL evidence search with passage-intent reranking #264 and #265, verified facts blocked from MCP correction #260, graph freshness keyed to row changes #267); the push date re-check refreshed to 2026-12-25.
 - 2026-12-28 - Volatile re-verification: no release after v2.23.10; the pending batch extended from 30 to 84 commits past the tag (December 27-to-28: the Milvus vector and large-brain merge fixes #289, the hub-bridge vector-id and import-undo fixes #288, description-based relationship embeddings #287, and the backup write fence pausing writes during a brain copy #291); the push date re-check refreshed to 2026-12-28.
 - 2026-12-30 - Volatile re-verification: recorded v2.23.11 (December 29, published after the December 28 pass read the train at v2.23.10, the lead moved), shipping the recorded 84-commit batch: concurrent retrieval isolated from multi-brain ingestion with dedicated pools and backpressure and `/ready` readiness probes (#269, #302), stronger `/retrieve/context` lexical matching, brain backup, export, and import with off-site copies and multi-part archive uploads, scoped credential protection, and evidence and context retrieval improvements; 17 commits sit past the tag (the dashboard brain merge #313 and the 2.23.14 image-audit dependency updates #314 at their head); the push date re-check refreshed to 2026-12-30.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -83,7 +79,7 @@ Not for anyone who needs an open license in production before 2030, published be
 
 ## References
 
-- https://github.com/Lumen-Labs/brainapi2 - the source-available repository, 561 stars, created 2025-10-19, pushed 2026-12-16, as of 2026-12-18 (GitHub API)
+- https://github.com/Lumen-Labs/brainapi2 - the source-available repository, created 2025-10-19, pushed 2026-12-30 (GitHub API)
 - https://raw.githubusercontent.com/Lumen-Labs/brainapi2/main/README.md - the four-stage pipeline quickstart, the node and relationship responses, and the console UI
 - https://brainapi.lumen-labs.ai/docs/v2 - the BrainAPI V2 documentation site: the API surface and the self-host path
 - https://raw.githubusercontent.com/Lumen-Labs/brainapi2/main/LICENSE - Business Source License 1.1: Licensor Lumen Platforms, Inc., Additional Use Grant None, Change Date 2030-08-13, Change License Apache-2.0 <!-- preflight-license: unknown -->

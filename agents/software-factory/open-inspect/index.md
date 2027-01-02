@@ -1,7 +1,7 @@
 ---
 title: Open-Inspect
 created: 2026-11-07
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, background-agents, self-hosted, multi-agent]
 readability: 3
@@ -22,24 +22,16 @@ The project has 61 contributors and bilingual English and Chinese documentation.
 
 ## Status
 
-Young but growing: 3,467 stars since creation on 2026-01-25, pushed 2026-12-31 (main's newest commits the 2026-12-31 batch storing workspace and scoped settings in one settings table, #2860, with the web flow choosing the authentication provider first, #2929, the over-long Modal endpoint hosts shortened with undelivered saves failed fast, #2940, and the ws and glob dependencies patched, #2941, after hiding the next run for paused automations, #2928, after the on-demand trigger batch adding {{context}} variables and a new automation form layout, #2803, after the 2026-12-29 batch suspending members removed from the GitHub organization that admitted them (#2909) beside the Terraform provider bumps and the Vercel region migration (#2927), after the e2b upgrade to 2.68.1 (#2910), after the 2026-12-28 batch adding Kimi K3.2 Flash and moving the default model to Claude Sonnet 5.6 (#2908), letting personal access tokens download session media (#2904), and pinning the sandbox toolchain (#2906), after the batch honouring the bot's own and signed review commands in the GitHub bot, #2903, after the 2026-12-27 batch letting personal access tokens edit automations (#2899) and deleting stopped EC2 sandboxes after a retention period (#2895), after the 2026-12-23 batch adding Claude Opus 5.6 and Sonnet 5.6 support, #2893, and the dependency batches already recorded), MIT, per the GitHub API as of 2026-12-31.
+**Active.**
+Pushed 2026-12-31 (GitHub API, as of 2026-12-31).
+PRs still landing, the latest #2941 (2026-12-31).
+No releases; deployments track main.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=open-inspect/background-agents&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=open-inspect/background-agents&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=open-inspect/background-agents&type=date&legend=top-left" />
 </picture>
-
-**There is no release train and no independent coverage: the repository publishes no GitHub release tags, so deployments track main, and a Hacker News search returns no story about it (2026-12-11, six hits, all unrelated stories).**
-The missing community footprint is itself the signal this note states, and the documentation is the counterweight: the security model, getting-started, and setup guides read as production runbooks, down to credential scoping, enforcement modes, and break-glass read paths.
-Main moved after the 2026-11-22 reading, with no release tag: since 2026-11-23 a personal access token can start and steer a session through the MCP server's `get_session`, `create_session`, and `send_prompt` (stopping, archiving, and pull request creation still refuse tokens), a Slack routing rule can start a session with no repository (2026-11-24), and Cloudflare Workers deploy separately from Terraform, per the changelog.
-**Main's 2026-11-29 to 2026-12-02 batch (still no release tag) builds the hosted MCP series and the model layer: clients sign in with OAuth (hosted MCP, part 3 of 6) and can stop, archive, rename, and read child sessions from MCP (part 2 of 6), a new GitHub event cancels the automation run in progress and PR-event runs post a commit status, a model provider catalog with reported connection status replaces hard-coded providers (parts 1 and 2 of 8), spend is charted per day by source, Haiku 5.5 and new models arrive with retired ones removed, and the web app runs on the EC2 instance as an opt-in container, per the changelog and commit history.**
-**Main's 2026-12-02 and 2026-12-03 batch (still no release tag) continues both series: a remote MCP server using each user's OAuth connection needs only its URL, the issuer and resource read from the server's own metadata (changelog, 2026-12-03), hosted MCP part 4 of 6 marks apps' tokens in Access tokens, MCP exposes cost and reliability analytics with a Reliability tab for failed turns and 30 days of spend and failures shown per automation, Claude subagent tokens count toward turn usage, and sandboxes move to agent-browser 0.45.0, per the changelog and commit history.**
-**Main's 2026-12-09 batch (still no release tag) serves the hosted MCP endpoint from the web app, adds a Slack option requiring a linked GitHub account, routes pull request mentions when a team is required, shares one cleanup deadline between stop and recovery, and upgrades the Cloudflare packages for the ws advisory, per the commit history.**
-**Main's 2026-12-11 to 2026-12-13 batches (still no release tag) continue the platform work: web intents that prefill the new-session form (#2820), the archive refusal reason shown in the error toast (#2826), the onboarding skill synced with the current setup guide (#2827), GPT-6.3 Astra added and the model catalog synced with models.dev (#2829), and a sandbox toolchain update carrying reference URLs (#2831), per the commit history.**
-**Main's 2026-12-14 to 2026-12-15 batches (still no release tag) finish the hosted-MCP series and keep polishing the edges: sandbox images rebuilt off OpenCode 2.2.5 (#2838), the Slack experience aligned with best practices (#2830), a failed sandbox build's setup output reported (#2839), curl progress silenced in sandbox image downloads (#2842), and the modal dependency bumped to 1.7.0, per the commit history.**
-**Main's 2026-12-16 batch (still no release tag) stays on the edges: a Slack session acknowledges with a reaction and puts the session link on the first plan (#2841), Fetch Metadata and Content-Type are enforced on API mutations (#2851), and the react-doctor false positives get documented and suppressed (#2854, #2856), per the commit history.**
-**Main's 2026-12-18 batch (still no release tag) auto-merges queued prompts into one turn instead of leaving them queued (#2834), and the 2026-12-19 semver dependency bump follows (#2871), per the commit history.**
 
 ## Strengths
 
@@ -100,6 +92,7 @@ My disagreeable claim: per-session credential scoping makes Open-Inspect the saf
 - 2026-12-29 - Volatile re-verification: recorded the 2026-12-28 additions (Kimi K3.2 Flash added with the default model moved to Claude Sonnet 5.6, #2908, personal access tokens downloading session media, #2904, the sandbox toolchain pins, #2906, e2b upgraded to 2.68.1, #2910, main's newest, beside the terminal-iframe and changelog documentation chores #2905 and #2907, joining the bot review-command and token batches already recorded); pushed date refreshed to 2026-12-29; the release list still empty; no loop change.
 - 2026-12-30 - Volatile re-verification: recorded the 2026-12-29 and 2026-12-30 additions (members suspended when removed from the GitHub organization that admitted them, #2909, on-demand automation triggers with {{context}} variables and the new form layout, #2803, and the next run hidden for paused automations, #2928, main's newest, beside the Terraform provider bumps, the Vercel region migration, and the npm group bump, #2924, #2927, #2925); pushed date refreshed to 2026-12-30; the release list still empty; no loop change.
 - 2026-12-31 - Volatile re-verification: recorded the 2026-12-31 additions (workspace and scoped settings stored in one settings table, #2860, the web flow choosing the authentication provider first, #2929, the over-long Modal endpoint hosts shortened with undelivered saves failed fast, #2940, and the ws and glob dependencies patched, #2941, main's newest); pushed date refreshed to 2026-12-31; the release list still empty; no loop change.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star figure and the batch-by-batch commit chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -112,7 +105,6 @@ My disagreeable claim: per-session credential scoping makes Open-Inspect the saf
 
 - https://github.com/open-inspect/background-agents - the README: the loop, intake surfaces, model routing, and the single-tenant security model
 - https://github.com/open-inspect/background-agents/blob/main/docs/GETTING_STARTED.md - the deployment runbook: Terraform, scoped sandbox credentials, fail-closed resolution, and the GitLab PAT caveat
-- https://github.com/open-inspect/background-agents/blob/main/CHANGELOG.md - the changelog entries for 2026-11-23 through 2026-11-30 and 2026-11-24 (token-driven sessions, repository-less Slack routing, the Cloudflare deploy step)
 - https://api.github.com/repos/open-inspect/background-agents/releases - the empty release list grounding the no-release-train caution
 - https://hn.algolia.com/api/v1/search?query=open-inspect&tags=story - the footprint scan finding no story (2026-12-23, seven unrelated hits)
 - https://builders.ramp.com/post/why-we-built-our-background-agent - Ramp's Inspect post, the pattern this project replicates, with its sandbox, attribution, and multiplayer design

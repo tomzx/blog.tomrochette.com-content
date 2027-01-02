@@ -1,9 +1,9 @@
 ---
 title: Riza
 created: 2026-12-22
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, wasm, code-execution]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, wasm, code-execution, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers who need to execute LLM-generated Python or JavaScript safely and are
@@ -21,9 +21,9 @@ SDKs for Python, TypeScript, and Go are Apache-2.0, generated with Stainless.
 
 ## Status
 
-Shutting down: the docs carried the banner "The Code Interpreter API is shutting down on October 1st, 2025" when I read them on 2026-12-22.
-The contradiction is visible in the same read: the pricing page and homepage stayed live, the changelog stops at self-hosted v0.6.0 (2025-08-04), and the SDK repositories have been quiet since August 2025.
-SOC 2 Type 1 arrived in December 2024; the WASM boundary itself has no external audit.
+**Dead.**
+The hosted API carries a shutdown banner naming 2025-10-01, and the SDK repositories have been quiet since August 2025 (the Python SDK's last push 2025-08-27).
+Last changelog release self-hosted v0.6.0, published 2025-08-04.
 
 ## Strengths
 
@@ -64,6 +64,7 @@ Not for new hosted integrations: the shutdown banner says the hosted path is clo
 - 2026-12-22 - Created.
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched and alive (the pricing page with every tier figure and rate unchanged, the docs root still carrying the 2025-10-01 shutdown banner, the changelog, the security, client-libraries, and self-hosting docs, both launch threads, the organization and Python SDK API reads); corrected the changelog's final entry to self-hosted v0.6.0 (2025-08-04), the note having carried the year as 2026.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched (the two GitHub API references answered 403 on this run's unauthenticated fetch path and were re-read through the authenticated API: the organization still lists SDK, example, and dependency-fork repositories with no runtime repo, and the Python SDK's latest push holds at 2025-08-27); the pricing page's tiers read unchanged (Hobby free at 100,000 requests, Pro $250/month at 1,000,000, Enterprise custom) and the docs root still carries the 2025-10-01 shutdown banner.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

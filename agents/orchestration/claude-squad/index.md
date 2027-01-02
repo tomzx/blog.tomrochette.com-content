@@ -1,7 +1,7 @@
 ---
 title: Claude Squad
 created: 2026-08-24
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, orchestration, git-worktrees, terminal]
 readability: 3
@@ -25,17 +25,15 @@ Prerequisites are just tmux and the GitHub CLI.
 
 ## Status
 
-Active but slow-burning.
-The repository was created in March 2025, was last pushed to on 2026-11-13, a single fix commit (removing a failing `gh repo sync` call before push) that broke an eighty-five-day quiet spell since the 2026-08-20 push, and shows 223 commits, 8,607 stars, and 625 forks as of 2026-10-15.
+**Dormant.**
+Last pushed 2026-11-13, a single fix commit after an eighty-five-day quiet spell since the 2026-08-20 push.
+Latest release v1.0.20.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=smtg-ai/claude-squad&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=smtg-ai/claude-squad&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=smtg-ai/claude-squad&type=date&legend=top-left" />
 </picture>
-
-Homebrew reports 5,032 installs over the last 365 days as of 2026-12-25 (5,110 as of 2026-11-14, 5,142 as of 2026-10-29), modest usage for its star count.
-**Its Hacker News footprint is nearly empty (a 5-point launch thread in April 2025), so adoption spread through GitHub and word of mouth, not press.**
 
 ## Strengths
 
@@ -82,6 +80,7 @@ For most engineers, Claude Squad plus a small setup script covers 90 percent of 
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-11-13, not archived); the dormant record stands unchanged, v1.0.20 still the latest release.
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-11-13, not archived; the homebrew formula re-read at 1.0.20 with 5,032 installs over the last 365 days); the dormant record stands unchanged, v1.0.20 still the latest release.
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository, the homebrew formula through its JSON API, still at 1.0.20 with the 30-day install analytics present); the repository quiet since 2026-11-13.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -93,7 +92,7 @@ For most engineers, Claude Squad plus a small setup script covers 90 percent of 
 ## References
 
 - https://github.com/smtg-ai/claude-squad - README, features, profiles, install options
-- https://api.github.com/repos/smtg-ai/claude-squad - creation and push dates, stars, AGPL license
+- https://api.github.com/repos/smtg-ai/claude-squad - creation and push dates, AGPL license
 - https://smtg-ai.github.io/claude-squad/ - official site and prerequisites
-- https://formulae.brew.sh/formula/claude-squad - homebrew-core packaging, version 1.0.20, install analytics
-- https://news.ycombinator.com/item?id=43575127 - the small April 2025 launch thread
+- https://formulae.brew.sh/formula/claude-squad - homebrew-core packaging, version 1.0.20
+- https://news.ycombinator.com/item?id=43575127 - the small April 2025 launch thread behind the launch-buzz claim

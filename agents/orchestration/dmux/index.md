@@ -1,7 +1,7 @@
 ---
 title: dmux
 created: 2026-08-24
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, orchestration, git-worktrees, terminal, open-source]
 readability: 3
@@ -25,19 +25,15 @@ Extras include lifecycle hooks (worktree create, pre-merge, post-merge), macOS n
 
 ## Status
 
-Quiet and on the watch list.
-The repository was created 2025-08-20, was last pushed 2026-08-16, ninety days before this check, and shows 747 commits, about 1,794 stars, and 138 forks as of 2026-10-06.
+**Dormant.**
+Last push 2026-08-16 (GitHub API).
+Latest release v5.11.1.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=standardagents/dmux&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=standardagents/dmux&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=standardagents/dmux&type=date&legend=top-left" />
 </picture>
-
-npm recorded 861 downloads in the month ending 2026-11-13, down from the 970 of the month ending 2026-10-29 though a step up from the 791 of the week-earlier window, against the silent repo.
-**Ninety days without a push keeps dmux on the watch list, and the installs sit under their October level over the same window: its own historical cadence (747 commits in roughly one year) makes the gap stand out more with every quiet week, and the next move to watch is either a release or an abandonment notice.**
-Community discussion is thin: the August 2025 launch thread got 3 points and the February 2026 thread got 9 points with zero comments on Hacker News.
-That gap between repo activity and discussion footprint is the main signal to watch.
 
 ## Strengths
 
@@ -84,6 +80,7 @@ My disagreeable claim: multi-agent fan-out is mostly a gimmick, and dmux's genui
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-08-16, not archived); the quiet record stands unchanged, v5.11.1 still the latest release.
 - 2026-12-25 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-08-16, not archived); the quiet record stands unchanged, v5.11.1 still the latest release.
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository, site, the npm dated-window query re-read at 1006 for the month ending 2026-11-13 against the 861 recorded); the repository quiet since 2026-08-16 with v5.11.1 still the latest release.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -95,7 +92,7 @@ My disagreeable claim: multi-agent fan-out is mostly a gimmick, and dmux's genui
 ## References
 
 - https://github.com/standardagents/dmux - README, agent list, requirements, hooks
-- https://api.github.com/repos/standardagents/dmux - stars, commits, push dates, MIT license
+- https://api.github.com/repos/standardagents/dmux - push dates, MIT license
 - https://dmux.ai - official site, authors, license and sponsorship credit
 - https://news.ycombinator.com/item?id=47075312 - February 2026 thread (9 points) showing the small discussion footprint
 - https://api.npmjs.org/downloads/point/2026-10-14:2026-11-13/dmux - 861 downloads in the month ending 2026-11-13 (dated-range query)

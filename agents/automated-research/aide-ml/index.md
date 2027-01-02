@@ -1,7 +1,7 @@
 ---
 title: AIDE ML
 created: 2026-10-11
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, machine-learning-engineering, tree-search, open-source]
 readability: 3
@@ -23,8 +23,9 @@ The repository description notes AIDE is referenced in OpenAI's MLE-bench.
 
 ## Status
 
-Active-adjacent and widely forked: 1,576 stars as of 2026-10-17, 241 forks, created 2024-04-03, last pushed 2026-11-21 (a README cleanup removing the outdated Weco product pointer), following the October 16 CVE-driven datasets dependency upgrade and the October 13 configurable-provider-models commit, as of 2026-11-22.
-The Hacker News footprint is nearly absent: the April 2024 launch thread drew 1 point and zero comments, as of 2026-10-11.
+**Dormant.**
+Last pushed 2026-11-21 (as of 2026-11-22).
+Latest PyPI release 0.2.2.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=WecoAI/aideml&type=date&theme=dark&legend=top-left" />
@@ -76,6 +77,8 @@ Not for production ML engineering: the open package moves slowly, and since Nove
 - 2026-12-20 - Rotation re-verification: all six references re-fetched and live (the dark star-history chart's batch 403 answered 200 on a solo retry through its redirect), PyPI still at 0.2.2, no push since the November 21 README cleanup, and the launch thread still at one point and zero comments.
 - 2026-12-28 - Rotation re-verification: all six references re-fetched and live, PyPI still at 0.2.2, no push since the November 21 README cleanup, and the launch thread still at one point and zero comments.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Karpathy Autoresearch](../karpathy-autoresearch/index.md) - the keep-or-revert counterpart whose single lineage AIDE's tree generalizes
@@ -85,9 +88,9 @@ Not for production ML engineering: the open package moves slowly, and since Nove
 
 ## References
 
-- https://github.com/WecoAI/aideml - repository, MIT license, 1,576 stars, last push 2026-10-16, MLE-bench reference (as of 2026-10-17)
-- https://raw.githubusercontent.com/WecoAI/aideml/main/README.md - the two-layer split since the November 21 cleanup removed the Weco product row (algorithm, reference build) and the tree-search description; the three-layer split with the product pointer at the earlier fetches (fetched 200, 2026-10-11 and 2026-11-22, 2026-12-28)
-- https://arxiv.org/abs/2502.13138 - the AIDE paper: authors and the tree-search formulation (fetched 200 via the arXiv API, 2026-10-11, 2026-12-28)
-- https://pypi.org/pypi/aideml/json - the aideml package at version 0.2.2 (fetched 200, 2026-10-11, 2026-12-28)
-- https://agentlaboratory.github.io/ - the independent MLE-Bench medal comparison scoring AIDE at two medals on ten challenges (fetched 200, 2026-10-11, 2026-12-28)
-- https://hn.algolia.com/api/v1/search?query=aideml - the 1-point, zero-comment launch thread from April 2024 (fetched 200, 2026-10-11, 2026-12-28)
+- https://github.com/WecoAI/aideml - repository, MIT license, 1,576 stars (as of 2026-10-17), MLE-bench reference
+- https://raw.githubusercontent.com/WecoAI/aideml/main/README.md - the two-layer split (algorithm, reference build) and the tree-search description (fetched 200, 2026-12-28)
+- https://arxiv.org/abs/2502.13138 - the AIDE paper: authors and the tree-search formulation (fetched 200 via the arXiv API, 2026-12-28)
+- https://pypi.org/pypi/aideml/json - the aideml package at version 0.2.2 (fetched 200, 2026-12-28)
+- https://agentlaboratory.github.io/ - the independent MLE-Bench medal comparison scoring AIDE at two medals on ten challenges (fetched 200, 2026-12-28)
+- https://hn.algolia.com/api/v1/search?query=aideml - the 1-point, zero-comment launch thread from April 2024 (fetched 200, 2026-12-28)

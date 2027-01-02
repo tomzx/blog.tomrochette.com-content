@@ -1,9 +1,9 @@
 ---
 title: Marvin
 created: 2026-10-15
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, pydantic, validation, agents]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, pydantic, validation, agents, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Python engineers who want typed values out of an LLM with the smallest possible API, and anyone comparing the validate-and-retry family.
@@ -23,19 +23,16 @@ Under the model layer it is Pydantic AI all the way: the README states Marvin na
 
 ## Status
 
-Active on a resumed train: 6,204 stars as of 2026-10-15, 437 forks and 179 open issues on the repository endpoint, which counts pull requests too, as of 2026-12-29, created 2023-03-10, pushed 2026-12-23 on branch activity with the default branch head still the 2026-12-10 turbopuffer dependency bump (#1481, one commit past the v3.3.2 release day's #1464) and v3.3.2 the latest release (GitHub API, as of 2026-12-29).
+**Active.**
+Created 2023-03-10 and pushed 2026-12-23 on branch activity, the default branch head still the 2026-12-10 turbopuffer dependency bump (#1481).
+179 open issues on the repository endpoint, which counts pull requests too, as of 2026-12-29.
+Latest release v3.3.2, published 2026-12-01.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=PrefectHQ/marvin&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=PrefectHQ/marvin&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=PrefectHQ/marvin&type=date&legend=top-left" />
 </picture>
-
-The release train ran v3.2.5 through v3.2.7 between January 6 and March 4, 2026, went quiet for nearly eight months, and resumed on 2026-10-27 with three same-day releases (v3.2.8, v3.2.9, v3.2.10, PyPI at 3.2.10): the underlying commits support current AI dependencies without upper bounds, the current Qdrant memory APIs, and repair stale examples and the API-reference generation (#1408 through #1410), so the train's return is dependency and docs catch-up rather than new features.
-v3.3.0 (2026-11-20) then made the resumed train's first platform release: Pydantic AI 2 is required (`pydantic-ai>=2.71`, the 1.x code paths removed), Python 3.11 or newer, the MCP surface moved to Pydantic AI 2's `MCPToolset` and FastMCP types with sanitized environments for stdio servers, and the locked dependencies refreshed (Prefect 3.9, fastmcp 4.2, mcp 2.3), with the release notes directing projects that cannot meet the requirements to stay on 3.2.10.
-Two correctness releases followed, both on the agentic layer: v3.3.1 (2026-11-29) applies `MARVIN_AGENT_RETRIES` to the validation of typed agent results (ordinary tool calls and generic end-turn outputs keep their previous retry budgets, #1459), and v3.3.2 (2026-12-01) sends messages added through `Thread.add_system_message()` to the model, where earlier versions saved them but left them out of requests, with no storage migration and dependency requirements unchanged (#1464), so the four structured-output functions are untouched and the resumed train is now fixing the agent layer in place.
-The project has twice rebuilt its identity: v1 launched on 2023-03-30 as "AI functions that use an LLM as a runtime" (a 127-point Show HN thread, still the project's largest forum footprint), v2.0 relaunched it as a multi-modal AI toolkit in January 2024 (a 20-point thread), and the 2024 ControlFlow spin-off was merged back in as the 3.0 agentic layer, with the repository description now reading "an ambient intelligence library".
-I read the star count (6,204, the validate-and-retry family's second after Instructor) against that thin forum record (127 points is the ceiling across three launches) as a quietly used library rather than a debated one, and the March-to-October release gap, now closed by a one-day catch-up train, as the signal to keep watching.
 
 ## Strengths
 
@@ -85,6 +82,7 @@ The disagreeable claim I will defend: Marvin's four-function API is the correct 
 - 2026-12-16 - Volatile re-verification after the pushed-date move to 2026-12-15: branch activity, the default branch head still the 2026-12-10 turbopuffer bump (#1481), with v3.3.2 still the latest release; forks re-read at 434 and open issues at 171 on the repository endpoint, which counts pull requests too.
 - 2026-12-23 - Rotation re-verification, every cited URL re-fetched and holding (repository, README, PyPI at 3.3.2, the releases feed still ending at v3.3.2 of 2026-12-01, the project site at /welcome, the archived ControlFlow, both HN threads at 127 and 20 points): the repository still pushed 2026-12-15 with no default-branch commit past the #1481 turbopuffer bump and no release past v3.3.2; forks re-read at 436 and open issues at 172 on the repository endpoint, which counts pull requests too; nothing else changed.
 - 2026-12-29 - Rotation re-verification, every cited URL re-fetched and live (repository, README, PyPI at 3.3.2, the releases feed still ending at v3.3.2 of 2026-12-01, the project site at /welcome, the archived ControlFlow, both HN threads at 127 and 20 points): the repository pushed 2026-12-23 on branch activity with the default branch head still the #1481 turbopuffer bump and no release past v3.3.2; forks re-read at 437 and open issues at 179 on the repository endpoint, which counts pull requests too; nothing else changed.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -96,10 +94,10 @@ The disagreeable claim I will defend: Marvin's four-function API is the correct 
 
 ## References
 
-- https://github.com/PrefectHQ/marvin - repository: Apache-2.0, created 2023-03-10, 6,204 stars, 434 forks, 171 open issues on the repository endpoint, pushed 2026-12-15 on branch activity with the default branch head still the 2026-12-10 turbopuffer bump (#1481) past the v3.3.2 release day's #1464 commit, described as "an ambient intelligence library" (GitHub API, as of 2026-12-23; 434 forks and 171 open issues on 2026-12-16, 433 and 170 on 2026-12-12, 430 and 168 on 2026-12-05; re-fetched 2026-12-29 with the pushed date at 2026-12-23 on branch activity, the head still #1481, 437 forks and 179 open issues)
+- https://github.com/PrefectHQ/marvin - repository: Apache-2.0, created 2023-03-10, pushed 2026-12-23 on branch activity, described as "an ambient intelligence library" (GitHub API, as of 2026-12-29)
 - https://raw.githubusercontent.com/PrefectHQ/marvin/main/README.md - the four structured-output utilities (cast, extract, classify, and generate), the task-agent-thread layer, and the Pydantic AI model support (re-fetched 2026-12-05; the ControlFlow lineage this line once credited to the README is no longer in it, the archived parent staying on its own reference)
 - https://pypi.org/pypi/marvin/json - the published package, 3.3.2 (3.3.1 published 2026-11-29 and 3.3.2 on 2026-12-01; fetched 2026-12-05)
-- https://api.github.com/repos/PrefectHQ/marvin/releases - v3.2.5 through v3.2.7, 2026-01-06 through 2026-03-04, then v3.2.8 through v3.2.10 all published 2026-10-27, v3.3.0 published 2026-11-20, v3.3.1 on 2026-11-29, and v3.3.2 on 2026-12-01 (fetched 2026-12-04)
+- https://api.github.com/repos/PrefectHQ/marvin/releases - v3.3.2 published 2026-12-01, the latest release (fetched 2026-12-04)
 - https://askmarvin.ai/ - the project site (fetched 200, redirecting to /welcome, 2026-12-04; re-fetched 2026-12-05)
 - https://github.com/prefecthq/controlflow - the archived parent of the 3.0 agentic layer: 1,387 stars, archived, last pushed 2025-08-22 (GitHub API, re-read 2026-12-05)
 - https://news.ycombinator.com/item?id=35366838 - the 127-point launch thread (2023-03-30, fetched via the Algolia items API, re-read 2026-12-05 through the Firebase API), the project's largest forum footprint and its critical source

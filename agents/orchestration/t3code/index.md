@@ -1,7 +1,7 @@
 ---
 title: T3 Code
 created: 2026-10-07
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, mobile-client, control-surface]
 readability: 3
@@ -23,27 +23,15 @@ Install is a curl script or brew cask, with nightly releases (v0.0.46-nightly li
 
 ## Status
 
-Active and shipping daily: created 2026-02-08, 27,671 stars in eight months, nightly releases with v0.1.12 (2026-11-25, multi-repository projects, durable workflows with schedules, webhooks, and human approvals in beta, linked threads across machines, and MCP sign-in from a thread warning, among 1,092 changes from 226 contributors) the newest stable, after v0.1.10 (2026-11-17, reply-to-response threading and custom theme colors among 1,924 changes from 360 contributors), after v0.1.9 (2026-11-11), v0.1.8 (2026-11-09) and v0.1.7 (2026-11-04, subagent transcript updates kept off the shell stream, pinned patched package versions, and a documented GitCafe mirror), then v0.1.2 (2026-10-22) and v0.1.1 (2026-10-21), with v0.1.0 (2026-10-15) having opened Orchestrator V2's stable line, and the nightlies moved onto a v0.1.11-preview line by 2026-11-17 (issue tracking across GitHub, GitLab, Azure DevOps, Forgejo, and Linear among its changes) and onto `v0.1.12-nightly` tags by 2026-11-21 before v0.1.12 went stable on 2026-11-25, pushed 2026-11-25, as of 2026-11-25 (GitHub API).
-As of 2026-12-13 the newest stable is v0.1.16 (2026-12-12, thread groups and thread windows in beta, 1,360 changes from 143 contributors), per the GitHub releases feed.
-As of 2026-11-27 the newest stable is v0.1.13 (2026-11-26, 401 changes from 52 contributors, workflow runs linkable to an issue or pull request as their subject, and workflow concurrency limits), with a v0.1.14 nightly already out on 2026-11-27, per the GitHub releases feed.
-
-As of 2026-12-09 T3 Code's release line stands at v0.1.15 (2026-12-08), per the GitHub releases feed.
-As of 2026-12-19 the newest stable is v0.1.17 (2026-12-19), with a v0.1.18-nightly line riding and the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
-As of 2026-12-20 main pushed 2026-12-20 with v0.1.17 (2026-12-19) still the newest stable and the v0.1.18-nightly line riding (GitHub API), per the GitHub releases feed.
-As of 2026-12-23 main pushed 2026-12-23 with v0.1.17 (2026-12-19) still the newest stable and the v0.1.18-nightly line riding (GitHub API), per the GitHub releases feed.
-As of 2027-01-01 v0.1.18 (2026-12-26) is still the newest stable with the nightly line riding to v0.1.19-nightly (2027-01-01) and the default branch pushed 2027-01-01 (GitHub API).
+**Active.**
+Pushed 2027-01-01 (GitHub API).
+Latest release v0.1.18, published 2026-12-26.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=pingdotgg/t3code&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=pingdotgg/t3code&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=pingdotgg/t3code&type=date&legend=top-left" />
 </picture>
-
-The site claims more than 400,000 developers tolerated it, a marketing number with no published denominator.
-Its Hacker News footprint is small (three submissions in March 2026, the largest at 6 points), so adoption evidence is the star curve and the vendor's own counter, not independent measurement.
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
-As of 2026-12-26 the release line reads v0.1.18 (2026-12-26) past v0.1.17 (2026-12-19), the repository pushed 2026-12-26 (GitHub API).
 
 ## Strengths
 
@@ -94,6 +82,7 @@ Not for teams needing audited remote access today, and not for anyone who wants 
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); main pushed 2026-12-23 with v0.1.17 (2026-12-19) still the newest stable.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v0.1.18 (2026-12-26) as the release line head past v0.1.17 (2026-12-19) with the push refreshed to 2026-12-26 (GitHub API).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -107,6 +96,4 @@ Not for teams needing audited remote access today, and not for anyone who wants 
 - https://github.com/pingdotgg/t3code - repository, MIT license, harness list, install paths, and the early-stage and no-contributions notices (fetched 200, 2026-10-07)
 - https://api.github.com/repos/pingdotgg/t3code - stars, created date, and push date for the as-of status (fetched 200, 2026-10-07)
 - https://t3.codes - the four client surfaces, the bring-your-own-subscription rule, the thread-to-PR flow, and the 400,000-developer claim (fetched 200, 2026-10-07)
-- https://api.github.com/repos/pingdotgg/t3code/releases - the nightly v0.0.46 release line and cadence (fetched 200, 2026-10-07)
-- https://hn.algolia.com/api/v1/items/47283489 - the largest T3 Code thread, 6 points, March 2026, grounding the small-HN-footprint observation (fetched 200, 2026-10-07)
-- https://api.github.com/repos/pingdotgg/t3code/releases/tags/v0.1.12 - the v0.1.12 release notes (2026-11-25): multi-repository projects, workflows, linked threads, MCP sign-in (fetched 2026-11-25)
+- https://api.github.com/repos/pingdotgg/t3code/releases - the release line, latest v0.1.18 (2026-12-26)

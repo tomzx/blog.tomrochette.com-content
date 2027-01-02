@@ -1,9 +1,9 @@
 ---
 title: CCPM
 created: 2026-10-23
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, task-management, github-issues, worktrees, multi-agent, spec-driven, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=deepseek-v4.1-flash, task-management, github-issues, worktrees, multi-agent, spec-driven, open-source]
 readability: 3
 audience_notes: >
   Teams already on GitHub who want a PRD pipeline and parallel agent execution without adopting another datastore, and engineers comparing forge-native task state with repo-local trackers.
@@ -22,19 +22,16 @@ It came out of Automaze, Ran Aroussi's CTO-as-a-service consultancy, as the open
 
 ## Status
 
-Active and used in the vendor's own practice, mid-scale for this category.
-As of 2027-01-01: 8,414 stars (as of 2026-10-23), 834 forks, 4 open issues and pull requests (3 issues and 1 pull request by the search API), created 2025-08-18, pushed 2026-11-04, MIT-licensed, with no tagged releases, development moving on branches (main, v1, rc).
-The 2026-11-04 push ended the quiet stretch that ran from 2026-10-19: a fix syncing issue bodies, dependency checks, task globs, and validate exit codes (#1031), beside README updates adding a Neon database guide and its `neon-branch.sh` helper script; no push has landed since.
+**Active.**
+Pushed 2026-11-04.
+4 open issues and pull requests as of 2027-01-01 (3 issues and 1 pull request by the search API).
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=automazeio/ccpm&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=automazeio/ccpm&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=automazeio/ccpm&type=date&legend=top-left" />
 </picture>
-
-The launch was a 175-point Show HN thread on 2025-08-20 with 112 comments, one of the larger community footprints in this category, and the discussion pushed back hard on the autonomous-parallelism pitch.
-A September 2025 thread on subagent parallelization names ccpm beside BMAD and conductor, with the commenter's own doubt that context-poor subagents can rely on a GitHub issue for their context.
-In 2026 the project rebranded from "Claude Code PM" slash commands to a harness-agnostic skill following the agentskills.io standard, keeping v1 on its branch, and third-party writeups of the parallel-claims debate keep appearing.
 
 ## Strengths
 
@@ -94,6 +91,7 @@ My disagreeable claim: GitHub Issues is the most underrated agent task store in 
 - 2026-12-27 - Rotation re-verification with every cited URL re-fetched live (repository, README, the ccpm skill document, automaze.io with the consulting tiers re-read unchanged at CTO as a Service from $12,400/mo, Automaze Works from $980/mo, and the $4,780 AI Visibility one-off, the critical-coverage piece, the Show HN thread, the chart): nothing material changed with pushed still 2026-11-04 and no tagged release, and counts refreshed (3 open issues and pull requests).
 - 2026-12-29 - Rotation re-verification with every cited URL re-fetched live (repository, README, the ccpm skill document, automaze.io with the consulting tiers re-read unchanged at CTO as a Service from $12,400/mo, Automaze Works from $980/mo, and the $4,780 AI Visibility one-off, the critical-coverage piece, the Show HN thread, the chart): nothing material changed with pushed still 2026-11-04 and no tagged release, and counts refreshed (4 open issues and pull requests).
 - 2027-01-01 - Rotation re-verification with every cited URL re-fetched live (repository, README with the fifteen-script count intact, SKILL.md, automaze.io with the consulting tiers re-read unchanged at CTO as a Service from $12,400/mo, Automaze Works from $980/mo, and the $4,780 AI Visibility one-off, the critical-coverage piece, the Show HN thread, the chart); nothing material changed with pushed still 2026-11-04 and no tagged release, and counts refreshed (834 forks, 4 open issues and pull requests, 3 issues and 1 pull request by the search API).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -105,12 +103,10 @@ My disagreeable claim: GitHub Issues is the most underrated agent task store in 
 
 ## References
 
-- https://github.com/automazeio/ccpm - repository, MIT license, stars baseline, and push activity as of 2026-11-13
+- https://github.com/automazeio/ccpm - repository, MIT license, and push activity as of 2026-11-13
 - https://raw.githubusercontent.com/automazeio/ccpm/main/README.md - the workflow, parallel streams, proven-results claims, and the agent-skill rewrite (re-fetched 2027-01-01)
 - https://raw.githubusercontent.com/automazeio/ccpm/main/skill/ccpm/SKILL.md - the skill entry point: the five phases, the script-first rule, and the harness list (re-fetched 2027-01-01)
-- https://api.github.com/repos/automazeio/ccpm - stars, forks, dates, and license as of 2027-01-01
-- https://news.ycombinator.com/item?id=44960594 - the 175-point, 112-comment Show HN launch thread (2025-08-20), re-fetched 2026-11-13
+- https://api.github.com/repos/automazeio/ccpm - dates and license as of 2027-01-01
 - https://hn.algolia.com/api/v1/items/44960594 - the launch thread's comment tree, the supervision and review skepticism, re-fetched 2026-11-13
 - https://finance.biggo.com/news/202508201915_Claude_Code_PM_Parallel_AI_Development_Questioned - the critical read of the parallel-execution claims, re-fetched 2026-11-13
 - https://automaze.io - the vendor: CTO as a Service from $12,400 per month, the Automaze Works plan from $980 per month (re-fetched 2027-01-01)
-- https://news.ycombinator.com/item?id=45237239 - the 2025-09-14 comment naming ccpm beside BMAD and conductor, with the context-starvation doubt, re-fetched 2026-11-13

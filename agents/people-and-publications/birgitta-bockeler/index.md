@@ -1,7 +1,7 @@
 ---
 title: Birgitta Böckeler
 created: 2026-10-04
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, consulting, agentic-engineering, tdd, harness-engineering, spec-driven-development, llm=glm-5.4]
 readability: 3
@@ -26,11 +26,8 @@ Her own site, birgitta.info, indexes all of it by topic.
 
 ## Status
 
-Active and current as of 2027-01-01.
-Her newest items are the November 2026 entries on her own site: the AI Native Dev podcast episode "Ten MCP Servers, Still Too Little Context" and the "Context != Context" talk at AI DevCon New York, both listed above the Unblocked onboarding post ("Onboarding to Unblocked, with Unblocked", 2026-10-20, on her new employer's blog), the first-person record of her first coding task after joining Unblocked, which she credits with letting her contribute almost autonomously from day one, with stated caveats about noise and misread context.
-On martinfowler.com, her newest solo piece is still the TDD evaluation (2026-08-10), and the series continued with colleagues' memos after it, the latest being "Are Harnesses Worth the Cost?" (Naresh Jain, 2026-10-13), the count holding at 33 memos as of 2027-01-01.
-The TDD evaluation is her most consequential claim: across five batches of paired TDD and non-TDD runs judged blind by Opus 4.8, TDD showed no discernible quality benefit and cost roughly 3 to 8.5 times the tokens, and she states she has stopped telling her coding agents to write tests first.
-Community reception is uneven: her spec-driven-development comparison drew a 128-point Hacker News thread with 32 comments (October 2025), while the TDD evaluation drew a 4-point thread (August 2026), and her conference talks, not her links, carry most of her reach.
+**Active.**
+Her newest items, as of 2027-01-01, are the November 2026 entries on her own site: the AI Native Dev podcast episode "Ten MCP Servers, Still Too Little Context" and the "Context != Context" talk at AI DevCon New York.
 
 ## Strengths
 
@@ -81,6 +78,7 @@ Not for release tracking, model news, or anyone who needs large-sample benchmark
 - 2026-12-16 - Rotation re-verification, every cited URL re-fetched and live, no claim moved: birgitta.info still lists the two November 2026 entries above the October 2026 Unblocked onboarding post, and the series index still leads with "Are Harnesses Worth the Cost?" (2026-10-13), so the 33-memo count holds and the TDD evaluation (2026-08-10) remains her newest solo piece.
 - 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live, no claim moved: birgitta.info still lists the two November 2026 entries above the October 2026 Unblocked onboarding post, and the series index still holds 33 memos with "Are Harnesses Worth the Cost?" (2026-10-13) newest and the TDD evaluation (2026-08-10) her newest solo piece.
 - 2027-01-01 - Rotation re-verification, every cited URL re-fetched and live, no claim moved: birgitta.info still lists the two November 2026 entries as her newest items (no December entries), and the series index still leads with "Are Harnesses Worth the Cost?" (2026-10-13), so the 33-memo count holds and the TDD evaluation (2026-08-10) remains her newest solo piece.
+- 2027-01-02 - Reduced the Status section to the activity verdict and the newest-items evidence per the owner Status ruling, removing the TDD-result and community-reception commentary and the memo-count line, and trimmed the References to match.
 
 ## See also
 
@@ -97,8 +95,8 @@ Not for release tracking, model news, or anyone who needs large-sample benchmark
 - https://martinfowler.com/articles/harness-engineering.html - the harness-engineering framing article for coding agent users (2026-04-02)
 - https://martinfowler.com/articles/sensors-for-coding-agents.html - the maintainability-sensors follow-up (2026-05-27)
 - https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html - the Kiro, spec-kit, and Tessl comparison (2025-10-15)
-- https://birgitta.info - her own index of memos, articles, talks, and interviews, grounding the role and the record, including the October 2026 Unblocked post listed as her latest
+- https://birgitta.info - her own index of memos, articles, talks, and interviews, grounding the newest-items claim and the role record
 - https://getunblocked.com/blog/onboarding-with-unblocked - her 2026-10-20 onboarding write-up on her new employer's blog, grounding the move from Thoughtworks to Unblocked
 - https://newsletter.pragmaticengineer.com/p/two-years-of-using-ai - her June 2025 Pragmatic Engineer guest post
-- https://news.ycombinator.com/item?id=45610996 - the 128-point Hacker News discussion of the SDD comparison, including the skeptical comments on markdown specs (as of 2026-10-04)
+- https://news.ycombinator.com/item?id=45610996 - the Hacker News discussion of the SDD comparison, including the skeptical comments on markdown specs
 - https://github.com/birgitta410/tdd-comparisons - the TDD evaluation's session transcripts and analysis artifacts

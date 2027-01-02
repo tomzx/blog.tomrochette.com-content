@@ -1,7 +1,7 @@
 ---
 title: apowerb
 created: 2026-10-21
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agents, self-hosted, open-core]
 readability: 3
@@ -25,23 +25,14 @@ It is an open core by declaration: the published package is a complete generic s
 
 ## Status
 
-Young and shipping fast: 149 stars and 22 forks as of 2026-10-21, repository created 2026-07-29, default-branch push 2026-11-18 (three commits past the tag, a verify smoke-test skill and a self-hosted dots.ocr provider for the Read document node), PyPI at 0.2.98 (2026-11-17, the audio default swapped from the shut-down gemini-2.0-flash to gemini-3.6-flash) with 141 releases since July, three of them on 2026-10-20 alone (GitHub API and PyPI, as of 2026-12-01).
-
-As of 2026-12-19 the latest release is v0.2.101 (2026-12-17), with the default branch pushed 2026-12-17 (GitHub API), per the GitHub releases feed.
-As of 2026-12-20 v0.2.101 (2026-12-17) is the latest tag and PyPI release past v0.2.100, with the repository pushed 2026-12-17 (GitHub API).
+**Active.**
+Pushed 2026-12-21 (GitHub API, as of 2026-12-29).
+Latest release v0.2.101, published 2026-12-17.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=apowerb/apowerb&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=apowerb/apowerb&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=apowerb/apowerb&type=date&legend=top-left" />
 </picture>
-
-The independent footprint is the founder's own HN threads, a four-point Show HN with one reply and a five-point Helm-chart post, with no third-party coverage found as of 2026-10-21.
-**Three months, 135 releases, and no outside voice yet: the velocity is documented, the corroboration is not.**
-
-As of 2026-12-03 v0.2.99 (2026-12-02, the release that ships the three-commit batch, a verify smoke-test skill for code agents and a self-hosted dots.ocr provider for the Read document node, plus a formatting instruction keeping visible text in the user's language on Gemini 3.x Flash-Lite and `gemini-3.6-flash` replacing the retired `gemini-2.0-flash` for transcription) is the latest tag, with PyPI at 0.2.99 (uploaded 2026-12-02, 142 releases) and the repository pushed 2026-12-02, per the GitHub API and the PyPI JSON API.
-As of 2026-12-07 the latest release is v0.2.100 (2026-12-03), one tag past v0.2.99 (2026-12-02), with main last pushed the same day (GitHub releases feed) and PyPI at 0.2.100 over 143 releases (PyPI JSON API, as of 2026-12-07).
-  As of 2026-12-15 v0.2.100 (2026-12-03) remains the latest tag and PyPI release over 143 releases, with the default branch's last commit still 2026-12-03 (the repository-level pushed timestamp moved to 2026-12-15 on side branches).
-As of 2026-12-25 the repository reads pushed 2026-12-21 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -96,6 +87,7 @@ Not for coding-agent orchestration, and not without pinning versions and verifyi
 - 2026-12-20 - Volatile refresh: recorded v0.2.101 (2026-12-17) as the release head past v0.2.100.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-21 (repo-level, GitHub API).
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through gh api behind the shared unauthenticated limit); v0.2.101 (2026-12-17) still the latest tag and PyPI release, the default branch quiet since 2026-12-17 with the repository pushed 2026-12-21 on side branches, no factual drift.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -106,10 +98,10 @@ Not for coding-agent orchestration, and not without pinning versions and verifyi
 
 ## References
 
-- https://api.github.com/repos/apowerb/apowerb - repository, license, counts, and dates (as of 2026-10-21)
+- https://api.github.com/repos/apowerb/apowerb - repository, license, and dates (as of 2026-10-21)
 - https://raw.githubusercontent.com/apowerb/apowerb/main/README.md - capabilities, the ADK/LiteLLM stack, and the quota claim
 - https://docs.apowerb.com/ - architecture, capability summary, and the orchestration patterns
 - https://docs.apowerb.com/concepts/editions - the open-core boundary and the absent commercial bricks
-- https://pypi.org/pypi/apowerb/json - version 0.2.97 and the release train (as of 2026-11-01)
-- https://api.github.com/repos/apowerb/apowerb/releases - the release cadence, three releases on 2026-10-20
+- https://pypi.org/pypi/apowerb/json - the PyPI package record grounding the latest-release claim (0.2.101, 2026-12-17)
+- https://api.github.com/repos/apowerb/apowerb/releases - the release cadence
 - https://hn.algolia.com/api/v1/items/49739951 - the founder's four-point HN thread and its single reply

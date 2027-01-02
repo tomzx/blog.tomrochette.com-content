@@ -1,7 +1,7 @@
 ---
 title: Omnara
 created: 2026-08-30
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-control-plane, mobile, self-hosted, yc]
 readability: 3
@@ -25,36 +25,15 @@ It sits in the orchestration layer of this section's taxonomy (control plane and
 
 ## Status
 
-**Active, well-capitalized by YC standards, and shipping daily.**
-As of 2026-12-15 both lines stand at v0.2.39, omnarad-v0.2.39 and cluster-v0.2.39 (both 2026-12-15), per the GitHub releases feed.
-As of 2026-12-16 both lines stand at v0.2.40, omnarad-v0.2.40 and cluster-v0.2.40 (both 2026-12-15), per the GitHub releases feed.
-As of 2026-12-17 both lines stand at v0.2.41, omnarad-v0.2.41 and cluster-v0.2.41 (both 2026-12-16), per the GitHub releases feed.
-  As of 2026-12-14 both lines stand at v0.2.38, omnarad-v0.2.38 and cluster-v0.2.38 (both 2026-12-13), per the GitHub releases feed.
-As of 2026-12-13 the daemon line stands at omnarad-v0.2.37 (2026-12-12, canonical omnarad binaries built from one commit), per the GitHub releases feed.
-2,917 stars and 237 forks as of 2026-10-15 on a repo created July 9, 2025, with pushes landing within a day of verification (GitHub API).
-The release train runs two product lines recorded 2026-11-25: `omnarad`, the daemon line, at v0.2.27 (2026-11-20, canonical binaries built from one commit; the v0.2.26 pair landed 2026-11-19, after v0.2.25 on 2026-11-18, v0.2.24 on 2026-11-17, after v0.2.23 on 2026-11-13, after v0.2.22 earlier the same day, v0.2.21 on 2026-11-12, v0.2.20 on 2026-11-10, v0.2.19 on 2026-11-09, v0.2.17 on 2026-11-04, v0.2.16 on 2026-11-03, v0.2.15 on 2026-10-30, v0.2.14 on October 29 with its canonical daemon binaries, v0.2.13 on October 28, and v0.2.12 on October 27), and `cluster`, a separate line at v0.2.27 on 2026-11-20 (canonical images from the same commit, after the v0.2.26 pair on 2026-11-19, v0.2.25 on 2026-11-18, v0.2.24 on 2026-11-17 and v0.2.23 on 2026-11-13, v0.2.22 earlier that day and v0.2.21 on 2026-11-12, v0.2.19 on 2026-11-09 and v0.2.18 on 2026-11-09), both lines having moved on from the v0.2.2 tags they shared on 2026-10-10 (GitHub releases, as of 2026-11-25), and all postdating the `cli` line's last tag (cli-v1.0.11, 2026-09-12).
-As of 2026-11-27 both lines have tagged twice since: the v0.2.28 pair (2026-11-25, the GitHub assign-pull-request tool) and the v0.2.29 pair (2026-11-26, reconcile-defaults output grouped), per the GitHub releases feed.
-As of 2026-12-03 both lines have tagged four more times, the v0.2.30 pair (2026-12-01), the v0.2.31 pair (2026-12-02), and the v0.2.32 and v0.2.33 pairs (both 2026-12-03), each an auto-generated canonical binaries and images note with no feature description, per the GitHub releases feed.
-As of 2026-12-05 both lines have tagged once more, the v0.2.34 pair (2026-12-04, OpenRouter costs recovered for cut-off model calls, a web warning that code mode exposes tools to the machine, and macOS 13 or later required by the daemon binaries), per the GitHub releases feed.
-As of 2026-12-07 the latest cluster release is cluster-v0.2.35 (2026-12-05, canonical web and API images with no release notes beyond their digests).
-As of 2026-12-10 both lines have tagged once more, the v0.2.36 pair (2026-12-10: omnarad-v0.2.36 and cluster-v0.2.36, canonical images from one commit), per the GitHub releases feed.
-
-Neither line has tagged since, while main, pushed 2026-11-25, carries an unreleased batch: organization and project budgets with estimated model costs (#809, 2026-11-24), a GitHub assign-pull-request tool (#864), and a 401 in place of a 503 when an injected machine token is missing (#866) (GitHub API, as of 2026-11-25).
-
-As of 2026-12-19 both lines stand at v0.2.42, omnarad-v0.2.42 and cluster-v0.2.42 (both 2026-12-17), with the default branch pushed 2026-12-18 (GitHub API), per the GitHub releases feed.
-As of 2026-12-20 the repository reads pushed 2026-12-19 with main's head commit 2026-12-18 (side branches) with both lines still at omnarad-v0.2.42 and cluster-v0.2.42 (both 2026-12-17) (GitHub API), per the GitHub releases feed.
-As of 2026-12-22 both lines stand at v0.2.43, omnarad-v0.2.43 (2026-12-21) and cluster-v0.2.43 (2026-12-22), per the GitHub releases feed.
-As of 2026-12-27 the repository reads pushed 2026-12-23 (repo-level) (GitHub API).
-As of 2026-12-31 both daemon trains moved together: omnarad-v0.2.44 and cluster-v0.2.44 (both 2026-12-31) past the v0.2.43 pair recorded here, with the repository pushed 2026-12-31 (repo-level) (GitHub releases feed).
+**Active.**
+Pushed 2026-12-31 (repo-level, GitHub API).
+Latest release omnarad-v0.2.44, published 2026-12-31.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=omnara-ai/omnara&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=omnara-ai/omnara&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=omnara-ai/omnara&type=date&legend=top-left" />
 </picture>
-
-Two HN threads anchor its traction: a 310-point Show HN on August 12, 2025 ([HN](https://news.ycombinator.com/item?id=44878650)) and a 147-point Launch HN on February 12, 2026 ([HN](https://news.ycombinator.com/item?id=46991591)).
-The product's own framing moved between those dates, from "run Claude Code from anywhere" to "the API for production-grade agents" with managed-agent execution.
 
 ## Strengths
 
@@ -73,7 +52,7 @@ The product's own framing moved between those dates, from "run Claude Code from 
 ## Pricing
 
 The platform is open source under Apache-2.0 and self-hostable at no cost.
-Omnara Cloud now publishes usage-based pricing, a change from the no-pricing-page state I recorded on 2026-08-30: $0 platform fee with no per-seat charges, Omnara-managed models at provider token rates, and Omnara-managed machines at $0.0414 per GiB of memory per hour online (idle machines auto-sleep) plus $0.20016 per GiB of memory per 30 days of retention, re-verified unchanged as of 2026-10-02; the page states a 5 percent service fee on credits for Omnara-managed models and machines, first observed 2026-12-13 (absent from the note's 2026-10-02 pricing re-read).
+Omnara Cloud now publishes usage-based pricing, a change from the no-pricing-page state I recorded on 2026-08-30: $0 platform fee with no per-seat charges, Omnara-managed models at provider token rates, and Omnara-managed machines at $0.0414 per GiB of memory per hour online (idle machines auto-sleep) plus $0.20016 per GiB of memory per 30 days of retention, as of 2026-10-02; the page states a 5 percent service fee on credits for Omnara-managed models and machines, first observed 2026-12-13.
 Enterprise adds deployment, integrations, and support at custom terms.
 You pay your own model costs when you bring your own keys.
 
@@ -129,6 +108,7 @@ I believe every serious agent deployment eventually needs exactly what Omnara is
 - 2026-12-22 - Volatile refresh: recorded both lines at v0.2.43, omnarad-v0.2.43 (2026-12-21) and cluster-v0.2.43 (2026-12-22).
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, both lines still at v0.2.43, with the repository now reading pushed 2026-12-23 (repo-level).
 - 2026-12-31 - Recorded both daemon trains moving to omnarad-v0.2.44 and cluster-v0.2.44 (both 2026-12-31) (GitHub releases feed).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -139,11 +119,9 @@ I believe every serious agent deployment eventually needs exactly what Omnara is
 
 ## References
 
-- https://github.com/omnara-ai/omnara - repository, Apache-2.0, 2,871 stars as of 2026-09-26
+- https://github.com/omnara-ai/omnara - repository, Apache-2.0
 - https://www.omnara.com/pricing - usage-based pricing: $0 platform fee, token-rate models, per-GiB machine runtime and retention (re-verified 2026-09-26)
 - https://docs.omnara.com/introduction - agent YAML model, dashboard/CLI/API surfaces, use cases
 - https://raw.githubusercontent.com/omnara-ai/omnara/main/README.md - current positioning and getting-started flow
 - https://www.omnara.com/ - "open-source alternative to Claude Managed Agents" positioning
 - https://www.ycombinator.com/companies/omnara - YC S25 batch, founders, self-host-or-cloud model
-- https://news.ycombinator.com/item?id=44878650 - the August 12, 2025 Show HN, 310 points (verified via Algolia API)
-- https://news.ycombinator.com/item?id=46991591 - the February 12, 2026 Launch HN, 147 points (verified via Algolia API)

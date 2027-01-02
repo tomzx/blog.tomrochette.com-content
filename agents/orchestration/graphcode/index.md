@@ -1,7 +1,7 @@
 ---
 title: GraphCode
 created: 2026-09-27
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, orchestration, macos, graph, loops]
 readability: 3
@@ -24,26 +24,15 @@ It bundles no agents and drives five backends (Claude Code, GitHub Copilot CLI, 
 
 ## Status
 
-New and fast-moving: about 139 stars and 19 forks as of 2026-10-11, created 2026-07-26, pushed 2026-11-26 (GitHub API, as of 2026-11-19), with v0.1.85 (2026-11-19, fixing the high CPU and log flooding that followed opening a link whose handler writes to stderr) the latest stable release after v0.1.84 (2026-11-06) after v0.1.83 (2026-10-27, `--json` output for the projects and workspaces commands) and v0.1.82 (2026-10-27, a `graphcode workspaces` command listing every workspace on the Mac and marking the current one) and v0.1.81 (2026-10-19, images paste into remote and Codespace loops with Cmd-V/Ctrl-V) after v0.1.80 (2026-10-12, finished loops rename their Claude Code session), which followed v0.1.78 (2026-10-04, promoted from the October 3 beta line) and the first stable v0.1.76 of 2026-09-28, still a pre-1.0 line.
-As of 2026-11-27 the default branch's latest commit is 2026-11-26, v0.1.85 still the latest stable, and main's unreleased batch reads: a 0.1.86-beta1 prerelease cut on main (a direct send typed into any loop whose session is up) (GitHub API).
-A beta prerelease line runs beside the stable tags (`0.1.85-beta1` on 2026-11-18, and the Windows line through `0.1.84-windows.beta32` after `0.1.83-windows.beta30` opened it 2026-10-28, the first signal of a platform beyond the Mac), while the site still advertises macOS 15+ on Apple Silicon only.
-As of 2026-12-03 v0.1.86 (2026-11-28, messages sent to a loop reaching its session whenever it is running, including stopped loops and finished loops on remote hosts) is the latest stable after 0.1.86-beta1 (2026-11-26), with 0.1.87-beta1 (2026-11-30) the newest prerelease, per the GitHub releases feed.
-As of 2026-12-11 the repository was last pushed 2026-12-09 with v0.1.86 still the latest stable (GitHub API).
-As of 2026-12-17 the prerelease line stands at 0.1.87-beta4 (2026-12-09) past beta3 the same day and beta2 (2026-12-08), prereleases published before the 2026-12-11 verification and missed by it, with v0.1.86 (2026-11-28) still the latest stable, per the GitHub releases feed.
-
-As of 2026-12-22 the stable line stands at v0.1.89 (2026-12-21) past v0.1.88 (2026-12-21), per the GitHub releases feed.
+**Active.**
+Pushed 2026-12-28 (GitHub API, as of 2026-12-28).
+Latest release v0.1.93, published 2026-12-27.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=scgopi/GraphCode&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=scgopi/GraphCode&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=scgopi/GraphCode&type=date&legend=top-left" />
 </picture>
-
-It is maintained by one developer, scgopi, on top of Ghostty's terminal engine and the zmx session daemon.
-**Two months old, one maintainer, and a 0.1.x version mean GraphCode is an idea to try, not infrastructure to depend on, and its FSL-1.1-MIT license is source-available rather than OSI open source until the future license converts.**
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.1.91 (2026-12-25) the release head past v0.1.89 (2026-12-21) (GitHub API).
-As of 2026-12-28 the repository reads pushed 2026-12-28 (repo-level) with v0.1.93 (2026-12-27) the release head past v0.1.91 (2026-12-25) (GitHub API).
 
 ## Strengths
 
@@ -98,6 +87,7 @@ Not for Intel Macs, Linux, or Windows, and not for anyone who requires an OSI op
 - 2026-12-22 - Volatile refresh: recorded the stable line at v0.1.89 (2026-12-21).
 - 2026-12-25 - Volatile refresh: recorded v0.1.91 (2026-12-25) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-28 - Volatile refresh: recorded v0.1.93 (2026-12-27) as the release head with the push refreshed to 2026-12-28 (repo-level, GitHub API).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -109,7 +99,7 @@ Not for Intel Macs, Linux, or Windows, and not for anyone who requires an OSI op
 
 ## References
 
-- https://github.com/scgopi/GraphCode - repository, loop types, daemon and CLI, license split, stars, and release data
+- https://github.com/scgopi/GraphCode - repository, loop types, daemon and CLI, license split, and release data
 - https://graphcode.app/ - the graph-engineering model, loop types, self-improving loop, and architecture
 - https://raw.githubusercontent.com/scgopi/GraphCode/HEAD/README.md - install, five backends, zmx sessions, and the FSL-1.1-MIT license text
 - https://github.com/scgopi/GraphCode/blob/main/LICENSE - the license split between FSL-1.1-MIT app and MIT integration surfaces <!-- preflight-license: unknown -->

@@ -1,7 +1,7 @@
 ---
 title: CLI Agent Orchestrator
 created: 2026-10-28
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, aws, python, tmux]
 readability: 3
@@ -21,16 +21,10 @@ It needs Python 3.10+, tmux 3.3+, and at least one authenticated provider CLI, i
 
 ## Status
 
-Active and vendor-backed: 1,483 stars on a repository created 2025-07-29 under the awslabs org, pushed 2026-11-27, with GitHub releases v2.5.4 and v2.5.5 (both 2026-11-23; a blocking mypy ratchet, three dependency advisories cleared, self-contained agent help, and live worker status in session status) after v2.5.3 (2026-10-08), PyPI tracking at 2.5.5, uploaded 2026-11-24 after 2.5.4 (2026-10-20) (GitHub API, PyPI, as of 2026-11-24).
-As of 2026-11-27 the default branch's latest commit is 2026-11-27, v2.5.5 still the latest release, and main's unreleased batch reads: a push from a linked worktree no longer writing into the pushed repository, a PENDING inbox message claimed with a compare-and-set before sending (GitHub API).
-**No independent coverage exists: I found no HN thread, and the footprint is the vendor's own docs, course, and repository, the same launch-echo-only record that OpenHarness carried at admission.**
+**Active.**
+Pushed 2026-12-25 (repo-level, GitHub API).
+Latest release v2.8.0 (2026-12-28) on GitHub, with PyPI still at 2.7.0.
 
-As of 2026-12-14 CLI Agent Orchestrator's release line stands at GitHub v2.6.0 (2026-12-07) with PyPI re-read still at 2.5.5, per the GitHub releases feed.
-As of 2026-12-20 main pushed 2026-12-20 with the GitHub v2.6.0 (2026-12-07) release still the newest and PyPI caught up at 2.6.0 (checked 2026-12-20), the two channels now level.
-As of 2026-12-22 PyPI has caught up to GitHub at 2.6.0 (published 2026-12-17, checked 2026-12-22), the two channels aligned, per PyPI and the GitHub releases feed.
-
-As of 2026-12-25 both channels stand at 2.7.0: GitHub v2.7.0 (2026-12-25) with PyPI re-read at 2.7.0, per PyPI and the GitHub releases feed.
-As of 2026-12-29 the channels have diverged again: GitHub v2.8.0 (2026-12-28) with PyPI re-read still at 2.7.0 (checked 2026-12-29), per PyPI and the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=awslabs/cli-agent-orchestrator&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=awslabs/cli-agent-orchestrator&type=date&legend=top-left" />
@@ -76,6 +70,7 @@ Not for anyone needing independent validation first, and not for local-first min
 - 2026-12-22 - Recorded PyPI catching up to GitHub at 2.6.0 (published 2026-12-17), the channels' divergence closed.
 - 2026-12-25 - Volatile refresh: recorded v2.7.0 (2026-12-25) on both channels, GitHub and PyPI level, with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-29 - Volatile refresh: recorded the channels diverging again (GitHub v2.8.0 of 2026-12-28, PyPI still at 2.7.0).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -88,8 +83,8 @@ Not for anyone needing independent validation first, and not for local-first min
 
 - https://raw.githubusercontent.com/awslabs/cli-agent-orchestrator/main/README.md - repository README grounding the architecture, provider list, and supervisor pattern.
 - https://awslabs.github.io/cli-agent-orchestrator/ - the documentation site grounding the control-plane, flows, and course claims.
-- https://pypi.org/project/cli-agent-orchestrator/ - the package, 2.5.4 released 2026-10-20 with provenance, grounding version and platform claims.
-- https://api.github.com/repos/awslabs/cli-agent-orchestrator/releases?per_page=5 - the release feed, v2.5.5 and v2.5.4 (2026-11-23) after v2.5.3 (2026-10-08), as of 2026-11-24.
-- https://pypi.org/pypi/cli-agent-orchestrator/json - the PyPI JSON record, latest 2.5.4 uploaded 2026-10-20 on the first fetch of 2026-11-24 and 2.5.5 uploaded 2026-11-24 on the re-fetch.
-- https://api.github.com/repos/awslabs/cli-agent-orchestrator - repository metadata, counts, and dates (as of 2026-10-28).
+- https://pypi.org/project/cli-agent-orchestrator/ - the package page, grounding the install and platform claims.
+- https://api.github.com/repos/awslabs/cli-agent-orchestrator/releases?per_page=5 - the release feed; v2.8.0 (2026-12-28) the newest GitHub release.
+- https://pypi.org/pypi/cli-agent-orchestrator/json - the PyPI JSON record, latest 2.7.0 as of 2026-12-29.
+- https://api.github.com/repos/awslabs/cli-agent-orchestrator - repository metadata and dates (as of 2026-10-28).
 - https://hn.algolia.com/api/v1/search?query=%22cli-agent-orchestrator%22&tags=story - the one-story HN footprint grounding the missing-coverage caution.

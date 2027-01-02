@@ -1,9 +1,9 @@
 ---
 title: OpenAPPA
 created: 2026-10-07
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, information-flow-control, policy-enforcement, prompt-injection, rust, llm=glm-5.4]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, information-flow-control, policy-enforcement, prompt-injection, rust, llm=glm-5.4, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers who need sensitive data to stay inside an authorized audience even when the agent is prompt-injected, and who can accept a preview-stage engine.
@@ -24,16 +24,16 @@ Recorders shipped in v0.39.0 (2026-11-08, PR 790): a file-tracker keeps a label 
 
 ## Status
 
-Active and fast-growing for its age: 1,561 stars and 66 forks as of 2026-10-14 since creation on 2026-08-18, the default branch pushed 2026-12-31 (its newest commits the archestra rule for the secret request tool, #1205, and the service account owned-resources tool rule, #1203, after the breaking google-workspace refactor dropping the commands from the Annotators' hint, #1196, after the 0.53.0 release chore (#1164) and the yell feature sending reports to a Sentry project, #1185, after the custom-battery guide streamlined with visual figures, #1171, the Google Workspace clarification that a loading formula in a table counts as reading the file, #1183, the installer finishing when SHELL or HOME is unset, #1174, the SafeBash cancellation stopping the sandboxed command, #1180, and the kagent-adk fix closing only the run whose runner ended, #1179, after the appa battery gaining MCP schema and validation checks, #1170, and the data rules made final to catch content that loads an address, #1172, after the breaking fix naming the arguments a review's approval releases, #1156, and the breaking Google Workspace check confining Drive reads and writes to who can open the file, #1153, after the dependency bump of Go, x/net, the DHI Python base, npm-12, and brace-expansion in images, #1145 of 2026-12-21, after the release chore minting the updater App token through workload federation, #1144, and the multi-user target for Google Drive reads, #1139, of 2026-12-20, after the Claude Code adapter fixes checking a subagent's return instead of scanning for maxTurns, #1140, and giving SafeBash read-only defaults with alerts on canary failures, after the 2026-12-16 engine fix judging a declaration's currency in the menu where the decision lands, #1126, beside refuting an unanswerable recipient check at once and blocking an unconfigured audience argument, after the 2026-12-15 replay fix keeping recorded decisions instead of deciding them again, #1125, and the release-workflow dependency bumps of the archestra-ai/.github actions, #1117, #1120, #1122, and #1123, after the 2026-12-14 commit bringing the usage-report tools under rules, #1106, after the 2026-12-13 fix saying only that policy refused a call when no remedy is offered, #1105, and the 2026-12-12 refactor removing unused playground components, Rust APIs, and benchmark code, #1104, after the 2026-12-11 fixes stopping a reviewer report of a narrowing the agent accepts, #1103, persisting body-detached view checkpoints in PostgreSQL, #1101, and failing a recipient check over an audience level nothing can answer instead of an unrecorded integrity denial, #1099, and the 2026-12-10 runtime fix avoiding full history replay on long tool sessions, #1097), with 44 open issues and pull requests (4 issues and 40 pull requests by the search API) as of 2027-01-01 (39 with 3 issues and 36 pull requests on 2026-12-29, 31 with 28 on 2026-12-28, 40 with 37 pull requests on 2026-12-25), the release train moving to v0.52.0 (2026-12-23, the battery checking Drive files itself with each person's own Google login, breaking for google-workspace, after v0.51.0 the same day breaking the Rust RemedyOutcome fields with offers and review on NoAnswer and denied_by on Declined, after v0.50.0 (2026-12-20, the releases list now carrying it beside the breaking StepOutcome::Mismatch reasons field the rc line carried, after the breaking v0.48.0 of 2026-11-26), positioned as a preview and an RFC where config and wire surfaces may break without shims.
+**Active.**
+The default branch pushed 2026-12-31.
+44 open issues and pull requests (4 issues and 40 pull requests) as of 2027-01-01.
+Latest release v0.52.0, published 2026-12-23.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=archestra-ai/OpenAPPA&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=archestra-ai/OpenAPPA&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=archestra-ai/OpenAPPA&type=date&legend=top-left" />
 </picture>
-
-**The formal claim has an actual paper behind it: APPA (arXiv 2607.24625, revised 2026-08-26) proves no-laundering and recovery-containment invariants and reports 6,600 benchmark episodes, and the work was accepted to the NeurIPS 2026 Workshop on Agents in the Wild.**
-The community footprint is still thin (a 2-point, zero-comment HN thread on 2026-10-01), and every benchmark number is self-reported, though the suites (Bench-Corp, AgentThreatBench, Tau) are public and the baselines are named.
 
 ## Strengths
 
@@ -90,6 +90,7 @@ Not for teams that need budgets, org models, or fleet approvals, because OpenAPP
 - 2026-12-23 - Volatile refresh: unreleased default-branch work added the breaking Google Workspace check confining Drive reads and writes to who can open the file (#1153) and the breaking fix naming the arguments a review's approval releases (#1156), with no release past v0.50.0; the counters refreshed by type (3 open issues, 28 open pull requests as of 2026-12-23).
 - 2026-12-29 - Volatile refresh: the default branch moved to the 0.53.0 release chore (#1164) and the yell feature sending reports to a Sentry project (#1185) with the release train holding at v0.52.0; the counters refreshed by type (3 open issues, 36 open pull requests as of 2026-12-29).
 - 2027-01-01 - Volatile refresh: the default branch moved to the archestra rules for the secret request tool (#1205) and the service account owned-resources tool (#1203); the counters refreshed by type (4 open issues, 40 open pull requests as of 2027-01-01).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -100,11 +101,10 @@ Not for teams that need budgets, org models, or fleet approvals, because OpenAPP
 
 ## References
 
-- https://github.com/archestra-ai/OpenAPPA - README: the algebra, remedy plans, integrations, benchmarks summary, license; re-read 2026-12-28 the tagline now reads Deterministic guardrails that don't break agents with how-it-works and policy-reference links, the remedy phrasing no longer in the README and kept at its last full read
-- https://api.github.com/repos/archestra-ai/OpenAPPA - stars, forks, creation and push dates as of 2026-10-11
+- https://github.com/archestra-ai/OpenAPPA - README: the algebra, remedy plans, integrations, benchmarks summary, license
+- https://api.github.com/repos/archestra-ai/OpenAPPA - the default branch's push date (2026-12-31) and the open issue and pull request counts (as of 2027-01-01)
 - https://openappa.com/ - the flow-tracking argument, the label model, remedy plans
 - https://openappa.com/evaluation - the 1,320-episode results, the FIDES and auto-mode comparisons, token overhead, ablations
 - https://openappa.com/archestra - the sponsorship statement and the proxy-level integration
-- https://arxiv.org/abs/2607.24625 - the APPA paper: invariants, recovery containment, 6,600 episodes, NeurIPS workshop acceptance
-- https://api.github.com/repos/archestra-ai/OpenAPPA/releases - v0.48.0 (2026-11-26), the latest release
-- https://news.ycombinator.com/item?id=49918330 - the 2-point, zero-comment thread, the thin community signal
+- https://arxiv.org/abs/2607.24625 - the APPA paper behind the algebra: invariants, recovery containment, NeurIPS workshop acceptance
+- https://api.github.com/repos/archestra-ai/OpenAPPA/releases - v0.52.0 (2026-12-23), the latest release

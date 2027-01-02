@@ -1,7 +1,7 @@
 ---
 title: NanoResearch
 created: 2026-10-11
-updated: 2026-12-27
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, paper-generation, slurm, gpu, open-source]
 readability: 3
@@ -23,8 +23,9 @@ The README's core claim: every number, table, and chart in the output paper come
 
 ## Status
 
-Active: 1,340 stars as of 2026-10-11, 92 forks, created 2026-03-17, last pushed 2026-10-09, as of 2026-11-11.
-The release history is thin (a single assets release in March 2026) despite the README's v1.0 milestone, and a search for the name returns no Hacker News threads as of 2026-10-11.
+**Dormant.**
+Last pushed 2026-10-09, quiet through the 2026-12-27 re-verification.
+One release, published 2026-03-19 (the repository's single assets release).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=OpenRaiser/NanoResearch&type=date&theme=dark&legend=top-left" />
@@ -71,6 +72,7 @@ Not for anyone needing verified data integrity: the binding-to-logs claim is sel
 - 2026-12-09 - Rotation re-verification: status unchanged (last push still 2026-10-09, the single assets release still the whole release train, and the name's HN search still carrying its single record); every cited URL re-fetched, all live.
 - 2026-12-19 - Rotation re-verification: status unchanged (last push still 2026-10-09, the single assets release still the whole release train, and the name's HN story search still carrying no thread about the project); every cited URL re-fetched, all live.
 - 2026-12-27 - Rotation re-verification: status unchanged (last push still 2026-10-09, the assets release still the whole release train, re-read through the batched repository-state pass); every cited URL re-fetched, all live, the star-history chart's batched 403 reading as rate limiting beside the solo re-attempt's canonicalization redirect.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -81,8 +83,8 @@ Not for anyone needing verified data integrity: the binding-to-logs claim is sel
 
 ## References
 
-- https://github.com/OpenRaiser/NanoResearch - repository, MIT license, 1,340 stars, last push 2026-10-09 (as of 2026-10-11)
+- https://github.com/OpenRaiser/NanoResearch - repository, MIT license, and the 2026-10-09 push date (as of 2026-10-11)
 - https://raw.githubusercontent.com/OpenRaiser/NanoResearch/main/README.md - the Chinese main README: the actually-runs-experiments claim, nine stages, SLURM, Evo pipeline, Claude Code mode, Feishu bot (fetched 200, 2026-10-11)
 - https://raw.githubusercontent.com/OpenRaiser/NanoResearch/main/README_en.md - the English README: v1.0 milestones, OpenAlex and Semantic Scholar search, checkpoint-and-resume, per-stage routing, the $0.5-per-paper claim (fetched 200, 2026-10-11)
 - https://api.github.com/repos/OpenRaiser/NanoResearch/releases?per_page=5 - the single assets release of 2026-03-19 (fetched 200, 2026-10-11)
-- https://hn.algolia.com/api/v1/search?query=NanoResearch - the search returning no threads (fetched 200, 2026-10-11)
+- https://hn.algolia.com/api/v1/search?query=NanoResearch - the zero-thread footprint scan behind the no-independent-evaluation caution (fetched 200, 2026-10-11)

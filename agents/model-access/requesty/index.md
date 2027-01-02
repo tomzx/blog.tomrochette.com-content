@@ -1,9 +1,9 @@
 ---
 title: Requesty
 created: 2026-09-26
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, ai-gateway, llm-routing, eu-data-residency]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, ai-gateway, llm-routing, eu-data-residency, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   For engineers deciding how to route and pay for LLM traffic in production.
@@ -22,8 +22,8 @@ Their own June 2026 comparison post said the gateway is built in Rust (the page 
 
 ## Status
 
-- Alive and funded: a $3M seed led by 20VC was announced 2025-09-26, with Tapestry VC, Insiders Ventures, and Tiny Supercomputer, and Business Insider covered the pitch deck.
-- The site footer reads © 2026 Requesty Ltd, their blog kept shipping through October 2026 (an Auto Routing beta launched 2026-10-27 with a decision model that reads the first message, picks a route, and pins it for 60 minutes, and their own routing comparison was rebuilt around it on 2026-10-28), and an hn.algolia.com search for "requesty.ai" surfaced a first story about the company on 2026-10-28 at 1 point; three more HN stories surfaced in December 2026, all pointing at the company's own blog posts (a Claude-versus-GPT prompt-cache comparison that reached 464 points on 2026-12-01 and a token-price decline piece at 2 points on 2026-12-06, and a DeepSeek Flash coding-benchmark piece at 239 points on 2026-12-16), so the footprint now includes two large HN discussions of Requesty's own content while a direct story about the company stays at the single 1-pointer.
+**Active.**
+The company blog kept publishing through December 2026 (its coding-benchmark post surfaced 2026-12-16), with the Auto Routing beta launched 2026-10-27.
 
 ## Strengths
 
@@ -73,6 +73,7 @@ My most contestable claim: without repetitive traffic that actually hits the cac
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched live (all 200), the pricing page reading the same state as the 2026-11-01 re-verification (the plus-5% markup stated with the $10-to-$10.50 example, Free at 200 requests/day with routing, caching, fallbacks, spend tracking, and EU residency, and no per-seat pricing or minimum spend); no price change, so no price history row.
 - 2026-12-22 - Rotation re-verification with a footprint move: every cited URL re-fetched live (all 200), the pricing page reading the same state as the 2026-11-01 and 12-14 re-verifications (the plus-5% markup with the $10-to-$10.50 example, Free at 200 requests per day with routing, caching, fallbacks, spend tracking, and EU residency, no per-seat pricing or minimum spend), and the HN search returning a third company-blog story, a DeepSeek Flash coding-benchmark piece at 239 points on 2026-12-16, recorded in Status; no price change, so no price history row.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched live (all 200), the pricing page reading the same state as the 2026-11-01, 12-14, and 12-22 re-verifications (the plus-5% markup with the $10-to-$10.50 example, Free at 200 requests per day, 600+ models, EU residency, no per-seat pricing or minimum spend), and the HN search returning the same four stories with the direct company footprint still at the single 1-point story; no price change, so no price history row.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -82,8 +83,8 @@ My most contestable claim: without repetitive traffic that actually hits the cac
 
 ## References
 
-- https://requesty.ai/pricing - 5% markup quote, tier table, 200 requests/day free tier, EU residency (re-verified unchanged 2026-10-06, 2026-10-11, 2026-10-14, 2026-10-16, 2026-10-17, and 2026-10-18; re-verified unchanged 2026-11-01; re-fetched 2026-11-17 unchanged; re-fetched 2026-12-02 unchanged; re-fetched 2026-12-10 with the 5% markup, 200 requests/day free tier, 600-plus catalog, and EU residency unchanged; re-fetched 2026-12-27 with the same state unchanged; re-fetched 2027-01-01 with the same state unchanged)
-- https://www.requesty.ai/blog/requesty-raises-3m - $3M seed led by 20VC, investor list, EU positioning (published 2025-09-26; re-fetched 2026-10-18 unchanged; re-fetched 2026-11-01 unchanged; re-fetched 2026-11-17 unchanged; re-fetched 2026-12-02 unchanged, the investor list and SOC 2-in-progress status read on a full page; re-fetched 2026-12-10 with the 20VC lead readable and unchanged; re-fetched 2026-12-27 at 200 unchanged; re-fetched 2027-01-01 at 200 unchanged)
-- https://www.requesty.ai/blog/best-llm-routing-platforms-compared-2026-requesty-portkey-litellm-openrouter - their own marketing comparison; Rust, 8ms P50 claim, OpenRouter's 5.5% credit fee (published 2026-06-23; re-fetched 2026-10-18 unchanged, still listing 400+ models in its own table; re-fetched 2026-11-01 with the page updated 2026-10-28 into Auto Routing content, now reading 600+ models and no longer carrying the 400+ table or the Rust/8ms claims as fetched; re-fetched 2026-11-17 unchanged in that form; re-fetched 2026-12-02 with the page's updated date now 2026-11-18, still in its Auto Routing form; re-fetched 2026-12-10 still in its Auto Routing form with the updated date reading Nov 18, 2026; re-fetched 2026-12-27 at 200, still in its Auto Routing form; re-fetched 2027-01-01 still in its Auto Routing form with the updated date reading Nov 18, 2026)
-- https://www.truefoundry.com/blog/requesty-ai-pricing - competitor-authored critical guide; BYOK 0%, 30-day prompt retention, SOC 2 in progress (published 2026-09-11; re-fetched 2026-10-18 unchanged; re-fetched 2026-11-01 unchanged; re-fetched 2026-11-17 unchanged; re-fetched 2026-12-02 with the hosted-only, BYOK 0%, 30-day retention, and SOC 2-in-progress findings confirmed on a full-page read; re-fetched 2026-12-10 with the hosted-only and BYOK-0% findings readable and unchanged; re-fetched 2026-12-27 at 200; re-fetched 2027-01-01 with the page's updated date now December 3, 2026 and the hosted-only, BYOK 0%, 30-day retention, and SOC 2-in-progress findings standing)
-- https://hn.algolia.com/api/v1/search?query=requesty.ai&tags=story - HN footprint check (no meaningful story found, queried 2026-09-26; re-queried 2026-10-16, 2026-10-17, and 2026-10-18, still no story about the company; re-queried 2026-11-01 returning a first story, "Requesty: AI Gateway and LLM Router for 600 Models in EU Datacenters", 1 point, 2026-10-28; re-queried 2026-11-17 with the same single 1-point story; re-queried 2026-12-02 with the same single 1-point story; re-queried 2026-12-10 with two more stories pointing at the company's own blog posts: the prompt-cache comparison at 464 points (2026-12-01) and a token-price piece at 2 points (2026-12-06); re-queried 2026-12-22 with a fourth company-blog story, the DeepSeek Flash coding-benchmark piece at 239 points (2026-12-16), beside them; re-queried 2026-12-27 with the same four stories and the direct footprint unchanged; re-queried 2027-01-01 with the same four stories, a fifth unrelated 2025 Show HN hit surfacing at 3 points, and the direct footprint unchanged)
+- https://requesty.ai/pricing - 5% markup quote, tier table, 200 requests/day free tier, EU residency
+- https://www.requesty.ai/blog/requesty-raises-3m - the $3M seed announcement carrying the EU positioning (published 2025-09-26)
+- https://www.requesty.ai/blog/best-llm-routing-platforms-compared-2026-requesty-portkey-litellm-openrouter - their own routing comparison, rebuilt into Auto Routing content (the beta launched 2026-10-27), grounding the catalog-count closure and the Compared-to OpenRouter fee figures
+- https://www.truefoundry.com/blog/requesty-ai-pricing - competitor-authored critical guide: hosted-only, BYOK 0%, 30-day prompt retention, SOC 2 in progress
+- https://hn.algolia.com/api/v1/search?query=requesty.ai&tags=story - the HN footprint: stories pointing at the company's blog posts (the newest 2026-12-16), grounding the blog's publication evidence

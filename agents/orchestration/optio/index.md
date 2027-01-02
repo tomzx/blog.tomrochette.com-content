@@ -1,9 +1,9 @@
 ---
 title: Optio
 created: 2026-12-05
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, workflow-automation, pull-requests, kubernetes, self-hosted, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, workflow-automation, pull-requests, kubernetes, self-hosted, open-source]
 readability: 3
 audience_notes: >
   Engineers who want tickets, schedules, and alerts to end in pull requests without watching an agent, and who already run Kubernetes or are willing to.
@@ -23,20 +23,10 @@ It ships as a web app with native iOS and Android apps, installs locally with Do
 
 ## Status
 
-Active on the default branch: pushed 2026-12-03, 68 open issues, 1,134 stars, and 144 forks as of 2026-12-05 (GitHub API).
-As of 2026-12-14 the release line has run to v0.28.0 (2026-12-13) past v0.27.0 (2026-12-11), per the GitHub releases feed.
-  As of 2026-12-15 the release line stands at v0.29.0 (2026-12-14), per the GitHub releases feed, with the default branch pushed 2026-12-14.
-As of 2026-12-17 the release line stands at v0.29.1 (2026-12-16) past v0.29.0 (2026-12-14), with the default branch pushed 2026-12-16, per the GitHub releases feed and the GitHub API.
-The release line counts 55 releases to v0.26.10 (2026-12-03) since the repository was created on 2026-03-19.
-The launch record is one self-submitted Show HN of 2026-03-25 at 88 points and 60 comments, and a second self-submitted Show HN of 2026-10-25 at 1 point.
-I found no third-party test or write-up in this pass.
+**Active.**
+Pushed 2026-12-28 (repo-level, GitHub API), with 68 open issues as of 2026-12-05.
+Latest release v0.30.0, published 2026-12-20.
 
-As of 2026-12-12 the latest release is v0.27.0 (2026-12-11, the bundled PostgreSQL moving to 18 with an automatic upgrade, subagents made visible, and the CLI needing Node 22.12, with no migrations).
-As of 2026-12-19 the release line stands at v0.29.3 (2026-12-18) past v0.29.2 (2026-12-18), with the default branch pushed 2026-12-18 (GitHub API), per the GitHub releases feed.
-As of 2026-12-20 main pushed 2026-12-20 with v0.29.3 (2026-12-18) still the latest release (GitHub API), per the GitHub releases feed.
-As of 2026-12-22 the latest release is v0.30.0 (2026-12-20) past v0.29.3 (2026-12-18), with main pushed 2026-12-21 (GitHub API), per the GitHub releases feed.
-
-As of 2026-12-30 the default branch pushed 2026-12-27 and the repository reads pushed 2026-12-28 (repo-level) with v0.30.0 (2026-12-20) still the latest release (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=jonwiggins/optio&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=jonwiggins/optio&type=date&legend=top-left" />
@@ -86,6 +76,7 @@ Not for anyone without a cluster, anyone who needs a boundary between hostile te
 - 2026-12-22 - Volatile refresh: recorded v0.30.0 (2026-12-20) past v0.29.3 (2026-12-18).
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api`); the push refreshed to 2026-12-28 (repo-level) with the default branch at 2026-12-27 and v0.30.0 (2026-12-20) still the latest release; the README re-read still carrying the fifteen trigger types and the hostile-tenant pod warning.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -97,12 +88,12 @@ Not for anyone without a cluster, anyone who needs a boundary between hostile te
 
 ## References
 
-- https://api.github.com/repos/jonwiggins/optio - repository metadata: created 2026-03-19, default branch main, MIT, pushed 2026-12-03, 1,134 stars, 144 forks, 68 open issues, as of 2026-12-05
+- https://api.github.com/repos/jonwiggins/optio - repository metadata: created 2026-03-19, default branch main, MIT, license and push dates, and the 68 open issues as of 2026-12-05
 - https://raw.githubusercontent.com/jonwiggins/optio/main/README.md - the work table, the fifteen trigger types, the five answers, the execution pool and session sharing limits, and the install paths
 - https://api.github.com/repos/jonwiggins/optio/contents/LICENSE - the MIT terms, Copyright (c) 2026 Optio Contributors
 - https://optio.host/ - the product site: the issue-to-pull-request, automation, and persistent-agent modes, and the Web, iOS, and Android surfaces
 - https://optio.host/docs/getting-started/ - the five attributes of a piece of work, the quick start prerequisites, and authentication disabled by default in local development
-- https://api.github.com/repos/jonwiggins/optio/releases?per_page=100 - the release list, 55 releases to v0.26.10 (2026-12-03)
+- https://api.github.com/repos/jonwiggins/optio/releases?per_page=100 - the release list, v0.30.0 (2026-12-20) the latest release
 - https://api.github.com/repos/jonwiggins/optio/contributors?per_page=100 - 25 contributors, as of 2026-12-05
 - https://hn.algolia.com/api/v1/items/47520220 - the Show HN thread of 2026-03-25 (88 points, 60 comments): the isolation, output quality, and Kubernetes questions from other users
 - https://hn.algolia.com/api/v1/search?query=optio%20orchestration&tags=story&hitsPerPage=8 - the two self-submitted Show HNs by jawiggins (88 points on 2026-03-25, 1 point on 2026-10-25), as of 2026-12-05

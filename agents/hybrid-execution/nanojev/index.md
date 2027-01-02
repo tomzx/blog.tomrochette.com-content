@@ -1,9 +1,9 @@
 ---
 title: NanoJev
 created: 2026-09-21
-updated: 2026-12-27
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, hybrid-execution, structured-outputs, system-one-models, decision-models, open-weights, game-agents]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, hybrid-execution, structured-outputs, system-one-models, decision-models, open-weights, game-agents, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers who followed the Jev wave and want to know how far a hobby-scale replica of the decision-model contract gets, especially on game and RL tasks.
@@ -23,18 +23,15 @@ The code is MIT, by an individual developer signing as Tianyu (43 GitHub followe
 
 ## Status
 
-**Active, forty-five days old as of 2026-11-01, mid-pack among the open replicas by stars, with the smallest community footprint.**
+**Active.**
+Created 2026-09-17 and pushed 2026-12-18.
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=TianyuCodings/NanoJev&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=TianyuCodings/NanoJev&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=TianyuCodings/NanoJev&type=date&legend=top-left" />
 </picture>
-
-The repository was created 2026-09-17, pushed 2026-12-18, and shows about 2,500 stars as of 2026-10-07 and 269 forks as of 2026-12-14.
-The weights show 797 downloads and 96 likes, the dataset 483 downloads and 12 likes, as of 2026-12-19 (Hugging Face's counters roll on a month window and swing both ways, so the movement reads as window drift, not decay); the weights still carry no license tag.
-The author published a follow-up project, JevHarness, for letting an LLM build task-specific decision harnesses with rewards and execution traces, and on 2026-10-16 the README began leading with System1-Arena, the author's academic benchmark of the same decision contract (92k questions, 30 models, closed-loop environments), which this category now profiles in its own note.
-The Hacker News submission (2026-09-18) sits at 2 points and zero comments, the third-party JevBench board ranks no NanoJev checkpoint, and I found no independent discussion, evaluation, or runtime anywhere; **that silence is itself a signal, and it is why I weight every number below as unreplicated.**
 
 ## Strengths
 
@@ -83,6 +80,7 @@ The disagreeable claim I will defend: NanoJev beating hosted Jev at three of fou
 - 2026-12-14 - Rotation re-verification: all six references re-fetched and live, the repository still unchanged since 2026-10-16 (forks re-read at 269), the README unchanged (System1-Arena, JevHarness, and the RLCD roadmap line still present), the HN submission still 2 points with zero comments, the weights still license-less, and the rolling-month counters re-read with a fresh as-of date (weights 809 downloads and 96 likes, dataset 651 and 12, window drift with no trend read into it); nothing material moved.
 - 2026-12-19 - Volatile re-verification after the pushed-date move to 2026-12-18: three evening commits added a CITATION.cff and a README citation section citing NanoJev as "A Nano Replica of Jev" (the README otherwise unchanged, still leading with System1-Arena and JevHarness with RLCD on the roadmap), and the rolling-month counters re-read with a fresh as-of date (weights 797 downloads and 96 likes, dataset 483 and 12, window drift with no trend read into it); the HN submission still 2 points with zero comments.
 - 2026-12-27 - Rotation re-verification: all six references re-fetched and live, the repository still pushed 2026-12-18 on the citation commit batch (forks refreshed to 270), the README re-read with the citation title heading it and System1-Arena, JevHarness, and the RLCD roadmap line all present, the HN submission still 2 points with zero comments, the weights still license-less, and the rolling-month counters re-read with a fresh as-of date (weights 757 downloads and 97 likes, dataset 413 and 12, window drift with no trend read into it); nothing material moved.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -94,9 +92,9 @@ The disagreeable claim I will defend: NanoJev beating hosted Jev at three of fou
 
 ## References
 
-- https://github.com/TianyuCodings/NanoJev - repository: MIT, created 2026-09-17, about 2,500 stars, 270 forks (GitHub API, as of 2026-12-27; pushed 2026-12-18 on the citation commit batch)
+- https://github.com/TianyuCodings/NanoJev - repository: MIT, created 2026-09-17, pushed 2026-12-18 on the citation commit batch (GitHub API, as of 2026-12-27)
 - https://raw.githubusercontent.com/TianyuCodings/NanoJev/main/README.md - the four-game claims, dataset scale, and the roadmap with RLCD pending (re-fetched 2026-12-19, still leading with System1-Arena, the citation section added)
 - https://raw.githubusercontent.com/TianyuCodings/NanoJev/main/docs/SONIC_PREDICT_POSITION_RESULTS.md - the detailed test and OOD tables, including the Maze losses and McNemar p-values (re-fetched 200, 2026-12-19)
-- https://huggingface.co/C-Tianyu/NanoJev - weights: created 2026-09-17, 797 downloads, 96 likes, no license tag (as of 2026-12-19, rolling window)
-- https://huggingface.co/datasets/C-Tianyu/NanoJev-Data - the 18,760-question mixed-task dataset, 483 downloads, 12 likes (as of 2026-12-19, rolling window)
+- https://huggingface.co/C-Tianyu/NanoJev - weights: created 2026-09-17, no license tag (as of 2026-12-19)
+- https://huggingface.co/datasets/C-Tianyu/NanoJev-Data - the 18,760-question mixed-task dataset
 - https://news.ycombinator.com/item?id=49757421 - the 2-point, zero-comment submission grounding the missing-footprint claim (re-read 2026-12-14)

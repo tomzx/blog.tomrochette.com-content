@@ -1,9 +1,9 @@
 ---
 title: Sandstorm
 created: 2026-10-31
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, gvisor, firecracker, sandbox-lifecycle]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, microvm, gvisor, firecracker, sandbox-lifecycle, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers running self-hosted fleets of agent sandboxes who are paying for idle machines.
@@ -24,22 +24,15 @@ Apache-2.0, by DeepLethe (whose own site, deeplethe.com, is a Chinese-language c
 
 ## Status
 
-Active and newly released: 3,270 stars, 293 forks as of 2026-10-31 (GitHub API), 11 open issues and PRs as of 2026-11-18, 36 as of 2026-12-09, 14 as of 2026-12-11 and 15 as of 2026-12-15, 14 as of 2026-12-18, and 13 as of 2026-12-23 (5 issues only by the search API, unchanged), and 21 as of 2026-12-28 (8 issues only by the search API), pushed 2026-12-21 (the Afloat16 PR train merged into dev on 2026-12-09 and 12-10, followed by dev fixes on 2026-12-16 and 2026-12-21), with v0.6.0 (2026-11-01) still the newest release after the five-month v0.5.3 stall.
-v0.6.0 shipped hours after the release-preparation pass that fixed the packaging (the release binary had been built against glibc 2.38 and would not start on Ubuntu 22.04 or Debian 12, and the Docker image had quietly stopped building): gVisor becomes the default backend, so a node needs no KVM while Firecracker stays opt-in per node behind `--backend firecracker`, master, node, and web console collapse into the one binary, the control plane runs over mutual TLS in both directions with each sandbox's own token checked at the gateway, host groups add fleet placement, the design is recorded as ADRs, the console was rewritten in TypeScript and React, and the official E2B SDKs work against Sandstorm.
-The README now publishes three rounds of fleet measurements (2026-10-28 through 10-31) with methodology and raw result links, plus a self-run comparison chart against CubeSandbox, microsandbox, Kata, Docker, and bubblewrap.
-The post-v0.6.0 fix train continued through 2026-11-20 (gateway-activity retries after failed node reports, output isolation between concurrent runsc calls, snapshot-tag encoding in the Python SDK, admission enforcement for pinned placement, revoked-node rejection after long-poll wakes, detached archives preserved across failed starts, MCP progress markers found outside the log excerpt, and stale console refreshes kept from overwriting fleet state).
-The fix train ran on through 2026-12-03 after a quiet stretch on dev from 2026-11-21 to 2026-12-01: PTY streams given a controlling terminal and kept alive after commands close stdin, sandbox lists filtered and paged on the master, egress policies and sandbox placement options exposed in the SDKs, lifecycle tier and retry controls in the Python SDK, compressed private-CA responses decoded in the TypeScript SDK, credentials kept on the configured master, non-finite readiness budgets rejected before creation, installer fixes (literal paths preserved in preflight and node units, verified guest kernels replaced atomically, token files restricted before writing secrets), the MCP log polling timeout honored, and a run of console and benchmark harness fixes, with v0.6.0 still the newest release as of 2026-12-04.
-The dev-branch quiet then ended: seventeen Afloat16 PRs merged into dev on 2026-12-09 (fragmented JSON input scanned without repeated prefixes, interactive PTY streams sized and resized, stream EOF preserved alongside PTY resize) and four more plus the console dialog fixes on 2026-12-10 (streamed commands allowed to finish on stdin EOF, warm runtime evaluation requests bounded with recovery after a timeout, queued stream input drained before EOF, slow stream uploads backpressured, stop kept responsive while stream input blocks, console responses isolated to their dialog instance, and network save completion retained after closing), with v0.6.0 still the newest release and the repository pushed 2026-12-10.
-Dev's fix train extended by one commit on 2026-12-16 (TCP port selection for template defaults in the images) and by one on 2026-12-21 (exec descendants terminated when a command times out), still unreleased past v0.6.0.
+**Active.**
+Pushed 2026-12-21 (GitHub API), with 21 open issues and PRs as of 2026-12-28.
+Latest release v0.6.0, published 2026-11-01.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=deeplethe/sandstorm&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=deeplethe/sandstorm&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=deeplethe/sandstorm&type=date&legend=top-left" />
 </picture>
-
-Zero independent footprint: a Hacker News search returns no story about this project as of 2026-11-18, and every benchmark on the README, including the runtime comparison chart, is self-published and self-measured.
-The name collides with Sandstorm.io, the long-archived self-hosted app platform, which still owns search results for the word.
 
 ## Strengths
 
@@ -83,6 +76,7 @@ Recommended for engineers running self-hosted agent-sandbox fleets on their own 
 - 2026-12-18 - Volatile refresh: dev's fix train extended by one commit on 2026-12-16 (TCP port selection for template defaults in the images), still unreleased past v0.6.0, open issues and PRs moving from 15 to 14 by the repository API (5 issues only by the search API) as of 2026-12-18, and the repository pushed 2026-12-16.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and alive (repository, README with the measurement rounds and the self-run comparison chart, OPTIMIZATIONS.md, the releases page, the maker's site, the HN search still returning zero stories), dev's fix train extended by one commit on 2026-12-21 (exec descendants terminated when a command times out), still unreleased past v0.6.0, open issues and PRs moving from 14 to 13 by the repository API (5 issues only by the search API, unchanged), and the repository pushed 2026-12-21.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and alive (repository, README with the measurement rounds and the self-run comparison chart, OPTIMIZATIONS.md, the releases page, the maker's site, the HN search still returning zero stories), v0.6.0 still the newest release with no default-branch commit past the 2026-12-21 exec-descendants fix, open issues and PRs moving from 13 to 21 by the repository API (8 issues only by the search API) as of 2026-12-28, and the repository pushed 2026-12-21.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

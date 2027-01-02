@@ -1,7 +1,7 @@
 ---
 title: Agent Swarm
 created: 2026-10-02
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, lead-worker, docker, slack, multi-agent]
 readability: 3
@@ -23,41 +23,15 @@ Around that core it layers a dashboard UI, DAG workflows with human-in-the-loop 
 
 ## Status
 
-Active and shipping fast: 885 stars as of 2026-10-15, created 2025-12-19, daily releases through v1.173.0 (2026-10-15, a day after v1.172.0 and two after v1.171.1), then a version-line reset: v2.0.0 landed 2026-10-16, v2.1.0 2026-10-17, v2.2.0 and v2.3.0 2026-10-18, and v2.4.0 through v2.4.2 on 2026-10-19, then v2.4.3 through v2.4.5 on 2026-10-20 and 2026-10-21, v2.5.0 on 2026-10-22, v2.5.1 and v2.5.2 on 2026-10-23, v2.5.3 on 2026-10-24, v2.5.4 on 2026-10-25, v2.6.0 on 2026-10-26, and v2.7.0 on 2026-10-27 with v2.7.1 and v2.7.2 on 2026-10-28 and v2.7.3 on 2026-10-29, then v2.7.4 and v2.7.5 on 2026-10-30, v2.7.6 on 2026-10-31, v2.7.7 on 2026-11-01, and v2.7.8 through v2.7.10 on 2026-11-02 through 2026-11-04, then v2.8.0 through v2.8.2 on 2026-11-05 and 2026-11-06, then v2.8.3 on 2026-11-07 and v2.9.0 on 2026-11-08, then v2.9.1 on 2026-11-09, v2.10.0 on 2026-11-10, v2.11.0 on 2026-11-11, v2.12.0 on 2026-11-12, and v2.13.0 on 2026-11-13 followed by v2.13.1 on 2026-11-14, v2.13.2 on 2026-11-15, v2.13.3 on 2026-11-16, and v2.13.4 on 2026-11-17, then v2.13.5 on 2026-11-18 and v2.14.0 on 2026-11-19, followed by v2.14.1 on 2026-11-20, v2.14.2 on 2026-11-21, v2.14.3 on 2026-11-22, v2.14.4 on 2026-11-23, v2.14.4 on 2026-11-23, and v2.14.5 on 2026-11-24, then v2.15.0 on 2026-11-25 (the alert task source and a tags filter on the tasks API, realtime row refresh and page presence over the existing socket, and agent-fs 0.18.38), a jump to a v2 major one day after the v1.173.0 tag, with the release bodies carrying install tags and no breaking-change notes (GitHub API, releases, npm 2.15.0, as of 2026-11-25).
-As of 2026-12-17 the train has moved past v2.19.5 (2026-12-16) to v2.19.6 (2026-12-17) (GitHub releases feed).
-As of 2026-12-18 the train has moved past v2.19.6 (2026-12-17) to v2.20.0 (2026-12-18, install tags only), the default branch pushed 2026-12-18, per the GitHub releases feed.
-As of 2026-12-20 the train stands at v2.21.1 (2026-12-20), the v2.20 and v2.21 lines having run past the v2.19.5 last recorded here, with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
-As of 2026-12-15 the train has moved past v2.19.3 (2026-12-14) to v2.19.4 (2026-12-15) (GitHub releases feed).
-As of 2026-12-16 the train has moved past v2.19.4 (2026-12-15) to v2.19.5 (2026-12-16) (GitHub releases feed).
-  As of 2026-12-14 the train has moved past v2.19.2 (2026-12-13) to v2.19.3 (2026-12-14) (GitHub releases feed).
-As of 2026-12-13 the train has moved past v2.19.1 (2026-12-12) to v2.19.2 (2026-12-13), the release notes still carrying install tags only (GitHub releases feed).
-As of 2026-12-01 the train has moved six more times, to v2.15.1 (2026-11-26), v2.16.0 (2026-11-27), v2.16.1 (2026-11-28), v2.16.2 (2026-11-29), v2.16.3 (2026-11-30), and v2.16.4 (2026-12-01), all carrying install-only release notes (GitHub releases feed).
-As of 2026-12-12 the train has moved past v2.19.0 (2026-12-11) to v2.19.1 (2026-12-12), the release notes still carrying install tags only (GitHub releases feed).
-As of 2026-12-03 the train has moved twice more, to v2.16.5 (2026-12-02) and v2.16.6 (2026-12-03), both carrying install-only release notes (GitHub releases feed).
-As of 2026-12-05 the train has moved three more times, to v2.16.7 and v2.17.0 (both 2026-12-04) and v2.17.1 (2026-12-05), all carrying install-style release notes (GitHub releases feed).
-As of 2026-12-07 the latest release is v2.17.3 (2026-12-07, install-only release notes, GitHub releases feed), two tags past v2.17.1.
-As of 2026-12-10 the train has moved twice more, to v2.18.0 (2026-12-09) and v2.18.1 (2026-12-10), both carrying install-only release notes (GitHub releases feed); the 2026-12-09 refresh recorded v2.18.0 only in its Changes bullet, and this line repairs the prose lag.
-
-As of 2026-12-09 Agent Swarm's release line stands at v2.18.0 (2026-12-09), per the GitHub releases feed.
-As of 2026-12-22 the release line stands at v2.22.0 (2026-12-22), per the GitHub releases feed.
-As of 2026-12-23 the train stands at v2.23.0 (2026-12-23) past the v2.22.0 recorded here, per the GitHub releases feed.
-
-As of 2026-12-29 the train stands at v2.25.2 (2026-12-29) past the v2.23.0 recorded here, through v2.24.0 (2026-12-23), v2.25.0 (2026-12-27), and v2.25.1 (2026-12-28), per the GitHub releases feed.
-As of 2026-12-31 the release head reads v2.25.4 (2026-12-31) past v2.25.3 (2026-12-30), with the repository pushed 2026-12-31 (repo-level) (GitHub API and releases feed).
+**Active.**
+Pushed 2026-12-31 (GitHub API, as of 2026-12-31).
+Latest release v2.25.4, published 2026-12-31.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=desplega-ai/agent-swarm&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=desplega-ai/agent-swarm&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=desplega-ai/agent-swarm&type=date&legend=top-left" />
 </picture>
-
-**The adoption evidence is real but early: a 63-point Show HN thread in February 2026 and a live public demo, with the production claims self-reported by the vendor, whose Capchase case study (updated 2026-11-02) now reads 70-plus users and 28 agents, up from 44 users, 10k-plus tasks weekly, and 26 agents within a single quarter, and no longer carries the 80 percent onboarded and 800 weekly human requests this note recorded on 2026-10-02.**
-The README's own tip that the repo "evolves every single day" is the plain read of the risk: this is a high-velocity single-vendor product, not a community project.
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v2.24.0 (2026-12-23) the release head past v2.23.0 (GitHub API).
-As of 2026-12-27 the release head reads v2.25.0 (2026-12-27) past v2.24.0 (2026-12-23), with the repository pushed 2026-12-27 (repo-level) (GitHub API and releases feed).
-As of 2026-12-28 the release head reads v2.25.1 (2026-12-28) past v2.25.0 (2026-12-27), with the repository pushed 2026-12-28 (repo-level) (GitHub API and releases feed).
-As of 2026-12-30 the release head reads v2.25.3 (2026-12-30) past v2.25.2 (2026-12-29), with the repository pushed 2026-12-30 (repo-level) (GitHub API and releases feed).
 
 ## Strengths
 
@@ -140,6 +114,7 @@ Not for solo local parallelism (a worktree manager is lighter) or for anyone who
 - 2026-12-28 - Volatile refresh: recorded v2.25.1 (2026-12-28) as the release head with the push refreshed to 2026-12-28 (repo-level, GitHub API).
 - 2026-12-29 - Volatile refresh: recorded the train moving to v2.25.2 (2026-12-29) past v2.24.0 through v2.25.1.
 - 2026-12-31 - Recorded the release head moving to v2.25.4 (2026-12-31) (GitHub releases feed).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -151,12 +126,10 @@ Not for solo local parallelism (a worktree manager is lighter) or for anyone who
 
 ## References
 
-- https://github.com/desplega-ai/agent-swarm - repository, MIT license, stars, forks, contributors, and push activity as of 2026-10-02
+- https://github.com/desplega-ai/agent-swarm - repository, MIT license, and push activity as of 2026-10-02
 - https://docs.agent-swarm.dev - feature list, architecture (MCP API server, SQLite, Docker workers), and harness support, docs at v1.161.0 updated 2026-10-02
 - https://docs.agent-swarm.dev/docs/guides/harness-configuration - the Claude Code, Codex, pi, Devin, Claude Managed Agents, opencode, and ACP harness setup
 - https://raw.githubusercontent.com/desplega-ai/agent-swarm/main/MCP.md - schema-validated send-task results and deferred-task semantics
 - https://www.agent-swarm.dev - self-hosting positioning, public demo, and the vendor-reported Capchase adoption claims
-- https://www.agent-swarm.dev/case-studies/capchase - the customer case study behind the self-reported numbers (2026-10-02); the page, updated 2026-11-02 and re-fetched 2026-11-24, reads 70-plus users and 28 agents after a quarter from 44 users, 10k-plus tasks weekly, and 26 agents, its counters script-rendered
+- https://www.agent-swarm.dev/case-studies/capchase - the customer case study grounding the vendor-reported production numbers (70-plus users and 28 agents as of its 2026-11-02 update)
 - https://news.ycombinator.com/item?id=47165046 - the February 2026 Show HN thread (63 points, 46 comments), the main independent community footprint
-- https://api.github.com/repos/desplega-ai/agent-swarm/releases/tags/v2.14.5 - the v2.14.5 release notes (2026-11-24): install tags and no breaking-change notes (fetched 2026-11-24)
-- https://api.github.com/repos/desplega-ai/agent-swarm/releases/tags/v2.15.0 - the v2.15.0 release notes (2026-11-25): install tags, agent-fs 0.18.38, and no breaking-change notes (fetched 2026-11-25)

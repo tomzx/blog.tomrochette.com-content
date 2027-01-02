@@ -1,9 +1,9 @@
 ---
 title: "Kuasar Sandbox"
 created: 2026-12-26
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, microvm, self-hosted, e2b-compatible]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, microvm, self-hosted, e2b-compatible, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Platform teams comparing self-hosted microVM sandbox platforms for agent, serverless,
@@ -24,18 +24,15 @@ A sibling orchestrator repository owns multi-node clusters, managed lifecycle AP
 
 ## Status
 
-Young and active with almost no audience: 8 stars and 7 open issues as of 2026-12-26 (GitHub API), created 2026-08-07, pushed 2026-12-30, on a fast release train with v0.3.2 (2026-12-23), v0.3.3 (2026-12-25), and v0.4.0 (2026-12-25 11:02 UTC) the newest stable release, carrying the remote-checkpoint start.
-The 0.5.0 Daily line opened on main on 2026-12-26 with 0.4 builds routed to maintenance, and release-v0.5.0-preview.20261231.1 (published 2026-12-31 05:26 UTC, prerelease) is the newest release object, the train having moved twice on 2026-12-31 (the 20261231 cut at 02:01 UTC beside it), with main rebuilding all Go units against the published Go 1.27.5 Workbench, pinning Go 1.27.5 on both Linux architectures, and the CI qualifying Orchestrator against the published Sandboxer Preview, standalone Workers running isolated in Kubernetes CRI Pods, CRI policy transactions confirmed with failed preparation terminated, and native Worker images paired with Piloter, with v0.4.0 the newest stable release and the repository pushed 2026-12-31.
-Preview tags ride beside the stable cuts, and the train visible in the releases list is a December phenomenon despite the August repository creation, so the project's public history is shallow.
-The only Hacker News story is a 2023 namesake about the earlier Kuasar container runtime, which I cannot tie to this repository, so I treat the community footprint as the repository and its docs.
+**Active.**
+Pushed 2027-01-01 (GitHub API), with 7 open issues as of 2026-12-26.
+Newest release the prerelease release-v0.5.0-preview.20270101, published 2027-01-01; v0.4.0 (2026-12-25) remains the newest stable release.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kuasar-sandbox/kuasar-sandbox&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kuasar-sandbox/kuasar-sandbox&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=kuasar-sandbox/kuasar-sandbox&type=date&legend=top-left" />
 </picture>
-
-The train moved twice more by this read: release-v0.5.0-preview.20261231.2 (published 2026-12-31 09:43 UTC, prerelease) and release-v0.5.0-preview.20270101 (published 2027-01-01 02:16 UTC, prerelease), the latter the newest release object, each naming its predecessor, with main slimming Workbench archives and adding offline Piloter and K3s support on x86 (2027-01-01), v0.4.0 still the newest stable release, and the repository pushed 2027-01-01.
 
 ## Strengths
 
@@ -76,6 +73,7 @@ Not for anyone needing adoption, external validation, a current SDK line, or a p
 - 2026-12-31 - Volatile refresh: the 0.5.0 preview train moved twice on 2026-12-31 (release-v0.5.0-preview.20261231 published 02:01 UTC and release-v0.5.0-preview.20261231.1 published 05:26 UTC, both prerelease objects, the latter the newest release object) beside v0.4.0 the newest stable release, with main rebuilding the Go units against the published Go 1.27.5 Workbench and pinning it on both Linux architectures, and the repository pushed 2026-12-31.
 
 - 2027-01-01 - Volatile refresh: the 0.5.0 preview train moved twice more (release-v0.5.0-preview.20261231.2 published 2026-12-31 09:43 UTC and release-v0.5.0-preview.20270101 published 2027-01-01 02:16 UTC, both prerelease objects, the latter the newest release object) beside v0.4.0 the newest stable release, with main slimming Workbench archives and adding offline Piloter and K3s support on x86, and the repository pushed 2027-01-01.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -92,5 +90,5 @@ Not for anyone needing adoption, external validation, a current SDK line, or a p
 - https://raw.githubusercontent.com/kuasar-sandbox/kuasar-sandbox/HEAD/docs/README.md - the documentation index and recommended path
 - https://raw.githubusercontent.com/kuasar-sandbox/kuasar-sandbox/HEAD/docs/quickstart.md - the node-infra quickstart and its local-trial limits
 - https://raw.githubusercontent.com/kuasar-sandbox/kuasar-sandbox/HEAD/docs/sandboxes.md - the instance lifecycle and the E2B_API_URL, E2B_API_KEY, E2B_DOMAIN connection contract
-- https://api.github.com/repos/kuasar-sandbox/kuasar-sandbox/releases - the release train, v0.3.2 (2026-12-23), v0.3.3 and v0.4.0 (2026-12-25), and the daily release-v0.5.0-preview objects through 20261229 (2026-12-29)
+- https://api.github.com/repos/kuasar-sandbox/kuasar-sandbox/releases - the release record grounding the prerelease release-v0.5.0-preview.20270101 (published 2027-01-01) as the newest release object and v0.4.0 (2026-12-25) as the newest stable release
 - https://hn.algolia.com/api/v1/search?query=kuasar%20sandbox&tags=story - the footprint check returning only the 2023 namesake story

@@ -1,9 +1,9 @@
 ---
 title: git-ai
 created: 2026-10-11
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, provenance, git, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, llm=deepseek-v4.1-flash, session-analytics, provenance, git, open-source]
 readability: 3
 audience_notes: >
   Engineers who want to know which agent, model, and prompt wrote which line of their code, and anyone comparing provenance mechanisms across session analytics.
@@ -25,17 +25,15 @@ A vendor product, the Git AI Platform from Next Element, Inc., adds team rollout
 
 ## Status
 
-Acquired and active: the founders announced Git AI joining OpenAI's Codex team on 2026-09-11, with continued investment in the open-source CLI and the standard.
-2,829 stars (the dated baseline), 350 forks, 235 open issues on the repos endpoint (the issues-only search reading 97 beside 138 open pull requests), created 2025-07-02, pushed 2026-12-15, whose newest commit moved to 2026-12-15 on a large unreleased wave landing 2026-12-14 and 12-15 (AI attribution preserved across pre-commit renames, fast-forward merges, sibling resets, and worktree update-ref, with rename sources using decomposed Unicode covered, pending attribution kept on no-op merges, and cross-worktree working logs recovered on demand and across a bounded suffix of branch moves; Copilot hooks preserved through migration with custom platform hook commands kept, invalid configurations refused, and hook event names fixed; OpenCode-replayed Claude hook payloads ignored; an offline metrics database compaction running through the daemon with configurable retention, in-place auto-vacuum, and WAL space reclaimed after a failed low-disk compaction; and the README dropping its meeting links and enterprise section), after the 2026-11-30 version bump to 1.7.8 and the 2026-12-07 notes-preserving fetch merge the previous Status carried, newest tag and GitHub release v1.7.8 (published 2026-12-15, the same latest-channel build family with beta Windows MSI and macOS PKG installers and a changelog the release note says is still being generated, after v1.7.7 on 2026-11-30, with a v1.7.8-next prerelease tag and a 1.7.9 version bump already on main), with the curl install script still the README's distribution path, as of 2026-12-15.
+**Active.**
+Pushed 2026-12-28 (off the default branch, whose newest commit is 2026-12-15), with 97 open issues and 136 open pull requests as of 2026-12-30.
+Latest release v1.7.8, published 2026-12-15.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=git-ai-project/git-ai&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=git-ai-project/git-ai&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=git-ai-project/git-ai&type=date&legend=top-left" />
 </picture>
-
-The vendors claim hundreds of thousands of developer machines and Fortune 100 deployments.
-Independent discussion is thinner than those numbers: a 6-point, 4-comment Show HN from 2025-11-10, and peer citations in other tools' threads (the Selvedge launch names it as the incumbent that gets checked in) rather than public debate of its own.
 
 ## Strengths
 
@@ -86,6 +84,8 @@ Not for live observation, cost dashboards, or transcript search, and not for age
 - 2026-12-22 - Volatile re-verification: no release after v1.7.8 (read from the per_page=100 releases feed) and no default-branch commit after the 2026-12-15 wave, the 2026-12-21 push landing off the default branch; forks unchanged at 350 and open issues unchanged at 232 on the repos endpoint.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines retried through the authenticated API per the transient-403 ruling); no release after v1.7.8 (read from the per_page=100 releases feed) and no default-branch commit after the 2026-12-15 wave, the pushed date unchanged at 2026-12-21; the README's agent grid re-counted at the same fourteen named agents; forks unchanged at 350; open issues 232 to 235 on the repos endpoint with the issues-only search reading 97 beside 138 open pull requests (the sum agreeing per the count ruling).
 - 2026-12-30 - Volatile re-verification: no release after v1.7.8 (read from the per_page=100 releases feed) and no default-branch commit after the 2026-12-15 wave, the 2026-12-28 push landing off the default branch; forks unchanged at 350, open issues unchanged at 97 through the issues-only search with open pull requests 138 to 136 (the repos endpoint's 235 where the sum reads 233), the pushed date moved to 2026-12-28.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [ctx](../ctx/index.md) - the other provenance answer in this category, blaming from the transcript side instead of the repo side
@@ -94,13 +94,12 @@ Not for live observation, cost dashboards, or transcript search, and not for age
 
 ## References
 
-- https://api.github.com/repos/git-ai-project/git-ai - 2,829 stars, 312 forks, 261 open issues, Apache-2.0 license, Rust, created 2025-07-02, pushed 2026-10-07, as of 2026-10-11
+- https://api.github.com/repos/git-ai-project/git-ai - the repository, Apache-2.0 license, Rust, created 2025-07-02, 97 open issues and 136 open pull requests as of 2026-12-30
 - https://raw.githubusercontent.com/git-ai-project/git-ai/main/README.md - the mechanism, the 14-agent standard table, the capability and rewrite matrices, stats and blame commands, IDE plugins, and the FAQ
 - https://usegitai.com/docs/get-started/how-git-ai-works - the checkpoint, note-attachment, and rewrite mechanics, including the 5 to 100 millisecond consistency claim and the refs/notes/ai design (moved from the docs/cli path, re-verified at the new URL 2026-10-21)
 - https://usegitai.com/docs/agents/claude-web - the background-agent install guides extending checkpoint setup to Claude Web, Codex Cloud, Cursor Agent, and Devin
 - https://usegitai.com/blog/git-ai-is-joining-openai - the OpenAI Codex team acquisition announced 2026-09-11 and the hundreds-of-thousands-of-machines claim
 - https://usegitai.com - the enterprise surface: MDM rollout, PR-level percent-AI and cost views, the Fortune 100 claim, and Next Element, Inc. as the company
-- https://api.github.com/repos/git-ai-project/git-ai/releases - v1.7.8 published 2026-12-15 as the newest release (beta MSI and PKG installers, changelog still being generated), after v1.7.7 of 2026-11-30, a v1.7.8-next prerelease tag of 2026-12-15, v1.7.6 of 2026-11-05, a v1.7.6-next prerelease of 2026-11-04, and v1.7.5 of 2026-09-09, with the curl install script still the README's distribution path (re-fetched 2026-12-15; corrects the earlier no-releases claim, which the 2026-10-21 pass grounded in the tags endpoint alone)
+- https://api.github.com/repos/git-ai-project/git-ai/releases - the release feed behind the last-release fact, newest v1.7.8 (published 2026-12-15)
 - https://api.github.com/repos/git-ai-project/git-ai/tags?per_page=5 - v1.7.8 as the newest tag, matching the newest release (re-fetched 2026-12-15)
 - https://api.github.com/repos/acunniffe/git-ai - the original owner's URL now resolving to git-ai-project/git-ai, grounding the repository transfer
-- https://hn.algolia.com/api/v1/search?query=git-ai - the 6-point Show HN (2025-11-10) and the peer citations behind the thinner-than-adoption footprint claim, fetched 2026-10-11

@@ -1,7 +1,7 @@
 ---
 title: BoxLite
 created: 2026-12-25
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, microvm, embedded, vmm]
 readability: 3
@@ -25,23 +25,15 @@ The pitch is one engine from a laptop to a multi-tenant cloud, and the README na
 
 ## Status
 
-**Young, active, and barely discussed: 2,792 stars and 265 forks as of 2026-12-25 (GitHub API), created 2025-12-07, pushed 2026-12-28.**
+**Active.**
+Pushed 2027-01-01.
+Latest release v0.19.0, published 2026-12-31.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=boxlite-ai/boxlite&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=boxlite-ai/boxlite&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=boxlite-ai/boxlite&type=date&legend=top-left" />
 </picture>
-
-The releases list carries 66 objects from v0.2.1 (2025-12-09) to v0.19.0 (published 2026-12-31 09:18 UTC), the newest, with the 0.17 train cutting five releases between 2026-12-16 and 2026-12-23 (v0.17.0 on the 16th, v0.17.1 the 17th, v0.17.2 the 19th, v0.17.3 the 21st).
-v0.18.0 landed the checkpoint-restore wave: a checkpoint restore pipeline with commit and full export, full memory checkpoint save, restore, and jailed restore wired in the native runtime, one organization webhook callback managed from the Dashboard, box migration when draining a runner, and console sign-in screens skipped, with main's post-release batch (dashboard billing balances and funding actions, secrets CLI-write confirmation) unreleased as of 2026-12-27.
-All three language packages carry 0.18.0 as of 2026-12-27 (PyPI and crates.io fetched that day, crates.io at 14,638 downloads, npm dist-tag latest).
-Main ran on through 2026-12-28: agents gaining eleven key types and Claude Code sign-in, the API storing organization proxies with credential protection and gaining the CI-listener span switch, an experimental SDK for local and REST boxes landing under the blood package name, permitted traffic routed through outbound proxies, and dashboard billing and layout fixes, with v0.18.0 still the newest release.
-Main ran on through 2026-12-29: the VMM gaining full memory snapshots with nested virtualization, the dashboard showing subscription and credit costs before estimates, and the e2e suite running the ComputeSDK startup benchmark against Stage, with the repository pushed 2026-12-29.
-Main ran on through 2026-12-31: the network stack enforcing its bandwidth backend and reporting shaper metrics to Runner, cloud reconciling error boxes with bounded start retries, the blbench load-test framework added, a version bump to 0.19.0 on main with no release object behind it yet, and the console skipping the second trial prompt on the way to Stripe, with v0.18.0 still the newest release and the repository pushed 2026-12-31.
-The community footprint is self-submitted: the Show HN of 2026-05-03 (6 points, 2 comments), the project's VMM-building series posts of 2026-10-11 and 2026-10-22 (4 and 5 points), and the Show HN of 2026-12-21 (3 points) sit in a search record where every BoxLite-related story scores 6 points or fewer, so the adoption evidence is the README's embedder list rather than public discussion.
-
-v0.19.0 published 2026-12-31 09:18 UTC resolved the 0.19.0 version bump that the 2026-12-31 pass had read standing with no release object behind it: the dashboard's Box terminal fit to mobile screens, native IPv6 qualified on managed v2 Runners, the SDK separating secret-request errors with native Node call coverage, and secrets reporting confirmed CLI writes with redacted test failures, with all three language packages carrying 0.19.0 (PyPI, npm dist-tag latest, and crates.io fetched 2027-01-01). Main ran on past the release through 2027-01-01: the cloud renewing long stop jobs and allowing retries after pre-write conflicts, the runner rebinding agent paths and checking local mounts before checkpoint, apps coordinating wake requests with ingress readiness signals preserved, webhooks tolerating delayed visibility of accepted test messages, and the dashboard keeping confirmed actions, recovering failed reads, docking terminals, and keeping phone prompts visible, with the repository pushed 2027-01-01.
 
 ## Strengths
 
@@ -83,6 +75,8 @@ Recommended for developers building agent runtimes or harnesses who want persist
 
 - 2027-01-01 - Volatile refresh recording v0.19.0 (published 2026-12-31 09:18 UTC) resolving the 0.19.0 version bump that the 2026-12-31 pass read with no release object: the dashboard's Box terminal fit to mobile screens, native IPv6 qualified on managed v2 Runners, the SDK separating secret-request errors with native Node call coverage, and secrets reporting confirmed CLI writes with redacted test failures, all three language packages carrying 0.19.0 (PyPI, npm dist-tag latest, crates.io fetched 2027-01-01), main's post-release batch through 2027-01-01 (cloud renewing long stop jobs, the runner rebinding agent paths, apps coordinating wake requests, webhooks tolerating delayed test-message visibility, and the dashboard keeping confirmed actions and docking terminals), and the repository pushed 2027-01-01.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Sandboxing Feature Matrix](../sandboxing-feature-matrix/index.md) - the category comparison this note joins
@@ -93,12 +87,12 @@ Recommended for developers building agent runtimes or harnesses who want persist
 
 ## References
 
-- https://api.github.com/repos/boxlite-ai/boxlite - stars, forks, creation and push dates, license, and default branch as of 2026-12-25
+- https://api.github.com/repos/boxlite-ai/boxlite - creation and push dates, license, and default branch as of 2026-12-25
 - https://raw.githubusercontent.com/boxlite-ai/boxlite/HEAD/README.md - the Box model, daemonless embedding, allow_net egress, proxy-side secret injection, platform table, packaging, and the embedder list
-- https://api.github.com/repos/boxlite-ai/boxlite/releases?per_page=100 - the release record, 64 objects from v0.2.1 (2025-12-09) through v0.17.4 (2026-12-23), with the 0.17 train named
-- https://pypi.org/pypi/boxlite/json - the PyPI record, 0.17.4 uploaded 2026-12-23, Python 3.10+
-- https://registry.npmjs.org/@boxlite-ai/boxlite - the npm record, dist-tag latest at 0.18.0 (fetched 2026-12-27), package created 2026-01-11
-- https://crates.io/api/v1/crates/boxlite - the crate record, 0.17.4 with 14,395 downloads as of 2026-12-25
+- https://api.github.com/repos/boxlite-ai/boxlite/releases?per_page=100 - the release record from v0.2.1 (2025-12-09) through v0.19.0 (2026-12-31)
+- https://pypi.org/pypi/boxlite/json - the PyPI record, Python 3.10+
+- https://registry.npmjs.org/@boxlite-ai/boxlite - the npm record, dist-tag latest at 0.19.0 (fetched 2027-01-01), package created 2026-01-11
+- https://crates.io/api/v1/crates/boxlite - the crate record behind the crates.io packaging claim
 - https://news.ycombinator.com/item?id=47994768 - the Show HN of 2026-05-03, 6 points and 2 comments, where the founder names Polygala
 - https://news.ycombinator.com/item?id=50041755 - the VMM series post on replacing libkrun, 2026-10-11, 4 points
 - https://news.ycombinator.com/item?id=50992317 - the Show HN of 2026-12-21, 3 points

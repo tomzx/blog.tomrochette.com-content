@@ -1,9 +1,9 @@
 ---
 title: OpenReview
 created: 2026-10-11
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, developer-tools]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, llm=deepseek-v4.1-flash, code-review, ai-review, developer-tools]
 readability: 3
 audience_notes: >
   Engineers tempted by vendor-labs demos who want the record on a review bot that
@@ -22,16 +22,14 @@ The README states it was "built as an internal project to help the Vercel team t
 ## Status
 
 **Dormant.**
-The repo (vercel-labs/openreview) was created March 2, 2026, was pushed to last on March 6, 2026, and shows 1,696 stars as of 2026-10-11 and 123 forks as of 2026-12-25, with zero releases.
+Last pushed 2026-03-06, created 2026-03-02.
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=vercel-labs/openreview&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=vercel-labs/openreview&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=vercel-labs/openreview&type=date&legend=top-left" />
 </picture>
-
-Its Show HN (March 17, 2026) drew 4 points and one comment, so the star count came from visibility elsewhere, and nothing on the repo has moved since March.
-No shutdown notice exists; the repository simply stopped.
 
 ## Strengths
 
@@ -77,6 +75,7 @@ My disagreeable take: a one-word MIT line with no license file is barely better 
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched live; dormancy re-confirmed (still pushed March 6, still zero releases, the license endpoint still 404, the README's bare MIT line unchanged, the Sandbox docs still describing microVM isolation and Active CPU pricing, the Show HN still 4 points and one comment); the fork count read 124 and is dated in Status.
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched live; dormancy re-confirmed (still pushed March 6, still zero releases, the license endpoint still 404, the README's bare MIT line unchanged at lines 5 and 177 to 179, the Sandbox docs still describing microVM isolation and Active CPU pricing, the Show HN still 4 points and one comment); the fork count read 123 and is dated in Status.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live; dormancy re-confirmed (still pushed March 6, still zero releases, the license endpoint still 404, the README's bare MIT line unchanged at line 179, the Sandbox docs still describing microVM isolation and Active CPU pricing, the Show HN still 4 points and one comment); the fork count re-read 123, the same as the 2026-12-25 reading; no factual drift.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -88,9 +87,9 @@ My disagreeable take: a one-word MIT line with no license file is barely better 
 
 ## References
 
-- https://github.com/vercel-labs/openreview - repo facts: 1,696 stars, 121 forks, created 2026-03-02, pushed 2026-03-06, no license detected (GitHub API, as of 2026-10-11; re-queried 2026-10-20, 2026-10-27, 2026-11-07, 2026-11-14, and 2026-11-21, still pushed 2026-03-06, still no license; re-queried 2026-12-02, unchanged, and the root tree read the same day carries no LICENSE file, so GitHub reports no license and the grant is the README's bare MIT line alone, recorded as unknown; re-queried 2026-12-04, unchanged (pushed 2026-03-06, no license, the root tree still without a LICENSE file, 126 forks)); re-queried 2026-12-12, pushed 2026-03-06 unchanged, no license, 127 forks; re-queried 2026-12-19, unchanged (pushed 2026-03-06, no license, 124 forks); re-queried 2026-12-25, unchanged (pushed 2026-03-06, no license, 123 forks); re-queried 2026-12-29, unchanged (pushed 2026-03-06, no license, 123 forks) <!-- preflight-license: unknown -->
-- https://raw.githubusercontent.com/vercel-labs/openreview/HEAD/README.md - the beta warning ("internal project to help the Vercel team test their technologies together"), the mention trigger, the sandbox feature set, and the closing "License: MIT" line with no license file behind it, re-fetched 2026-10-20, 2026-10-27, 2026-11-07, 2026-11-14, 2026-11-21, 2026-12-02, 2026-12-04, 2026-12-19, and 2026-12-25 (unchanged: the beta line at README line 5 and the bare "MIT" under the License heading at line 179, with no LICENSE file in the repository); re-fetched 2026-12-29 (unchanged: the bare MIT at line 179, no LICENSE file in the tree)
-- https://api.github.com/repos/vercel-labs/openreview/license - returns 404, the no-license check (fetched 2026-10-11, re-fetched 2026-10-20, 2026-10-27, 2026-11-07, 2026-11-14, and 2026-11-21; 404 again on 2026-12-02 and 2026-12-04 through the authenticated API, and on 2026-12-19, 2026-12-25, and 2026-12-29 through the URL checker, kept on purpose as the evidence) <!-- preflight-allow: https://api.github.com/repos/vercel-labs/openreview/license -->
-- https://api.github.com/repos/vercel-labs/openreview/releases - zero releases (fetched 2026-10-11, re-fetched 2026-10-27, 2026-11-07, 2026-11-14, 2026-11-21, and 2026-12-04, zero again on the last read through the authenticated API; re-fetched 2026-12-19, 2026-12-25, and 2026-12-29, zero)
-- https://vercel.com/docs/sandbox - the Vercel Sandbox execution model: isolated Linux microVMs, active-CPU billing (fetched 2026-10-11, re-fetched 2026-10-27, 2026-11-07, 2026-11-14, 2026-11-21, 2026-12-04, 2026-12-19, 2026-12-25, and 2026-12-29, still describing isolated Linux microVMs and Active CPU pricing)
-- https://hn.algolia.com/api/v1/items/47413785 - the Show HN thread, 4 points and one comment, March 17, 2026, the thin-footprint signal, re-fetched 2026-11-14, 2026-11-21, 2026-12-04, 2026-12-19, 2026-12-25, and 2026-12-29 (unchanged)
+- https://github.com/vercel-labs/openreview - repo facts: created 2026-03-02, pushed 2026-03-06, no license detected (GitHub API, as of 2026-12-29) <!-- preflight-license: unknown -->
+- https://raw.githubusercontent.com/vercel-labs/openreview/HEAD/README.md - the beta warning ("internal project to help the Vercel team test their technologies together"), the mention trigger, the sandbox feature set, and the closing "License: MIT" line with no license file behind it
+- https://api.github.com/repos/vercel-labs/openreview/license - returns 404, the no-license check, kept on purpose as the evidence <!-- preflight-allow: https://api.github.com/repos/vercel-labs/openreview/license -->
+- https://api.github.com/repos/vercel-labs/openreview/releases - zero releases
+- https://vercel.com/docs/sandbox - the Vercel Sandbox execution model: isolated Linux microVMs, active-CPU billing
+- https://hn.algolia.com/api/v1/items/47413785 - the Show HN thread, 4 points and one comment, March 17, 2026, grounding the Cautions thin-footprint line

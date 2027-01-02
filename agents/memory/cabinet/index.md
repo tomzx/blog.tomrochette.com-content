@@ -1,7 +1,7 @@
 ---
 title: Cabinet
 created: 2026-10-02
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, knowledge-base, file-based, self-hosted]
 readability: 3
@@ -23,17 +23,15 @@ Desktop downloads exist for Mac and Windows (Linux coming soon), with hosted Cab
 
 ## Status
 
-Popular but quiet: 2,881 stars as of 2026-10-11 (302 forks as of 2026-10-03), created 2026-04-03, with the last release v0.6.0 on 2026-08-25 and no push since August 25.
+**Dormant.**
+No push since 2026-08-25.
+Latest release v0.6.0, published 2026-08-25.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cabinetai/cabinet&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cabinetai/cabinet&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=cabinetai/cabinet&type=date&legend=top-left" />
 </picture>
-
-The repository has moved from the founder's personal account to the cabinetai organization (the old hilash/cabinet URL redirects).
-**The star count outruns the community record: one founder-posted Show HN thread from April 2026 (16 points, 6 comments), which makes this one of the larger repos in the category whose adoption story rests on GitHub stars alone.**
-The cloud tiers (Pro, Max, and Ultra at the 2026-11-29 fetch) are waitlist stage, so the product today is the self-hosted free tier.
 
 ## Strengths
 
@@ -98,6 +96,7 @@ Not for Linux-first teams, or anyone who needs an actively shipping dependency, 
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched live (the repository, the pricing page, the HN thread, and npm answered through the registry where the package page served 403 to the fetch, create-cabinet confirmed live at 0.5.0), no facts changed (no release after v0.6.0, the repository quiet since 2026-08-25, and the pricing ladder unchanged: Pro $39, Max $69, and Ultra $119 on the yearly billing with Cabinet AI included and Cloud on waitlist); the push date re-check refreshed to 2026-12-22.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched live (the repository still quiet since 2026-08-25 with v0.6.0 the last release, create-cabinet still 0.5.0 on the registry, the npm site still serving its bot wall, the pricing page re-read), the recorded ladder unchanged (Pro $39, Max $69, and Ultra $119 on the yearly billing with Cabinet AI included and Cloud on waitlist), with the bring-your-own-AI ladder the page's "from $20 a month" title refers to named in Pricing (Pro $20, Max $50, Ultra $100); no headline facts changed.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched live (the repository still quiet since 2026-08-25 with v0.6.0 the last release and no push movement, the pricing page re-read with the from-$20 cloud title and the Cabinet AI included tiers unchanged), no facts changed.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -109,8 +108,8 @@ Not for Linux-first teams, or anyone who needs an actively shipping dependency, 
 
 ## References
 
-- https://github.com/cabinetai/cabinet - repository, MIT license, 2,881 stars, forks, release history, and the quiet-since-August push record as of 2026-10-11 (the hilash/cabinet URL redirects here)
+- https://github.com/cabinetai/cabinet - repository, MIT license, release history, and the quiet-since-2026-08-25 push record
 - https://runcabinet.com/ - product positioning, the ready-made AI team roles, the scheduled-work surface, and the download platforms
-- https://runcabinet.com/pricing - the four plans, the waitlist status of the cloud tiers, and the bring-your-own-AI FAQ, re-verified unchanged 2026-10-11
+- https://runcabinet.com/pricing - the four plans, the waitlist status of the cloud tiers, and the bring-your-own-AI FAQ
 - https://www.npmjs.com/package/create-cabinet - the create-cabinet bootstrap package, version 0.5.0 verified through the npm registry API (the npm site itself 403s to curl) <!-- preflight-allow: https://www.npmjs.com/package/create-cabinet -->
 - https://news.ycombinator.com/item?id=47649336 - the founder's Show HN thread (2026-04-05, 16 points, 6 comments), the one piece of independent-community record found on re-verification

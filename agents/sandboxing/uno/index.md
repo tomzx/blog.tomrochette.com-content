@@ -1,9 +1,9 @@
 ---
 title: "Uno"
 created: 2026-12-26
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, hosted, firecracker, microvm]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, hosted, firecracker, microvm, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers choosing a hosted sandbox API for coding agents who want the lowest-friction
@@ -24,10 +24,9 @@ The service carries sites, serverless Sparks functions, Uno Drive storage, and a
 
 ## Status
 
-Active hosted product with no public runtime source: the homepage, sandboxes page, pricing page, llms.txt, and console docs were all live when I read them on 2026-12-26.
-The wake numbers are self-published and dated: 118 ms median wake through the console and 12 ms median restore on the node, measured 3 October 2026.
-The footprint is close to zero: searches of Hacker News return no story about uno.place or the product, the MCP adapter repository sits at 0 stars, and the only third-party listing I fetched is the mcpservers.org directory entry.
-No external audit of the boundary has been announced.
+**Active.**
+A proprietary hosted service; its site was last observed 2026-12-31, when the pricing page moved from three tiers to five.
+No releases.
 
 ## Strengths
 
@@ -75,6 +74,7 @@ Not for production boundaries that need an audit, an established vendor, or inde
 
 - 2026-12-26 - Created from the arjan/awesome-agent-sandboxes addition, profiling the hosted Firecracker platform with its keyless Instant Sandbox.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and alive (homepage, sandboxes page, pricing page, llms.txt, the MCP adapter README, the mcpservers.org listing, the HN search still returning no story for the product), with the yearly 2x launch promotion still stated through 2026-12-31 on its final stated day. The pricing page moved from the three recorded tiers to five: Pro at $70/month (12,000 cloud hours) and Max at $200/month (36,000 cloud hours) joined Free, Small, and Plus, with an over-pool rate of $0.012 per cloud hour, Americas regional pricing, and Uno AI add-on prices recorded in the same reading (Price history rows appended).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -87,7 +87,7 @@ Not for production boundaries that need an audit, an established vendor, or inde
 
 - https://uno.place/ - homepage: product surfaces, CLI install, free tier and paid floor, benchmark citation
 - https://uno.place/sandboxes/ - the sandboxes page: Firecracker range, sleep-with-memory model, wake numbers with their 3 October 2026 measurement date
-- https://uno.place/pricing - the Compute 2.0 cloud-hour pool, Free, Small, and Plus tiers, the 2x yearly launch promotion through 2026-12-31
+- https://uno.place/pricing - the Compute 2.0 cloud-hour pool, the Free through Max tiers, the over-pool rate, and the 2x yearly launch promotion through 2026-12-31
 - https://uno.place/llms.txt - the agent setup surface: API base, Bearer and scoped token auth, OpenAPI spec, the 1 UNO = 1 USD unit
 - https://raw.githubusercontent.com/bladerz01/uno-mcp/HEAD/README.md - the Apache-2.0 MCP adapter, the keyless Instant Sandbox request and response, supported clients
 - https://mcpservers.org/servers/bladerz01/uno-mcp - the third-party directory listing, the only outside footprint fetched

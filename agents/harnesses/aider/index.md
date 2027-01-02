@@ -1,7 +1,7 @@
 ---
 title: aider
 created: 2026-08-22
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, coding-agents, harnesses, pair-programming, open-source]
 readability: 3
@@ -24,16 +24,15 @@ It connects to nearly any LLM, including local models.
 
 ## Status
 
-**Development stalled; the tool itself still works.**
-About 49.6k stars and 5.1k forks as of 2026-10-15, but the default branch has had no commits since May 22, 2026, and the last tagged release (v0.86.0) dates to August 2025.
+**Dormant.**
+No commits on the default branch since May 22, 2026 (GitHub API, as of 2026-12-28).
+Last tagged release v0.86.0, August 2025.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Aider-AI/aider&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Aider-AI/aider&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Aider-AI/aider&type=date&legend=top-left" />
 </picture>
-
-The polyglot leaderboard (225 Exercism exercises) is still published, but its newest results date to October 3, 2025 (DeepSeek v3.2 entries), and the site's "works best with" copy still names Claude 3.7 Sonnet-era models.
 
 ## Strengths
 
@@ -86,6 +85,7 @@ Not for long autonomous tasks, hands-off refactors, or teams that need an active
 - 2026-12-19 - Rotation re-verification, re-fetching every cited reference (all live): the leaderboard's newest results still the DeepSeek v3.2 entries dated October 3, 2025, the site's "works best with" copy still naming the Claude 3.7 Sonnet-era roster, and the repository still stalled with no default-branch commits after 2026-05-22 and v0.86.0 still the newest release, against the leaderboard page and the GitHub API.
 - 2026-12-25 - Rotation re-verification, re-fetching every cited reference (all live): the leaderboard's newest results still the DeepSeek v3.2 entries dated October 3, 2025, and the repository still stalled with no default-branch commits after 2026-05-22 and v0.86.0 still the newest release, against the leaderboard page and the GitHub API.
 - 2026-12-28 - Rotation re-verification, re-fetching every cited reference (all live): the repository still unpushed since 2026-05-22 and not archived (GitHub API), the leaderboards page still led by the DeepSeek v3.2 entries, and the launch and critical threads re-read through their pages, against the fetched pages and the GitHub API.
+- 2027-01-02 - Reduced the Status section to the activity verdict and the stalled-activity and last-release facts per the owner's Status ruling, removing the star, fork, and leaderboard staleness prose, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -96,8 +96,8 @@ Not for long autonomous tasks, hands-off refactors, or teams that need an active
 
 ## References
 
-- https://aider.chat/ - features, install stats, model recommendations
-- https://github.com/Aider-AI/aider - repository scale and license, re-checked 2026-12-28 (default branch still unpushed after 2026-05-22)
+- https://aider.chat/ - features and model breadth
+- https://github.com/Aider-AI/aider - license and repository, re-checked 2026-12-28 (default branch still unpushed after 2026-05-22)
 - https://aider.chat/docs/leaderboards/ - the polyglot benchmark, newest results the DeepSeek v3.2 entries dated October 3, 2025 (re-fetched 2026-12-28, still led by the DeepSeek v3.2 entries)
 - https://news.ycombinator.com/item?id=39995725 - launch-era discussion of strengths and failure modes
 - https://news.ycombinator.com/item?id=43672712 - critical thread on aider's wasted inference spend against agentic rivals

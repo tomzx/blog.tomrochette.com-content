@@ -1,9 +1,9 @@
 ---
 title: Traceroot
 created: 2026-12-17
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, tracing, evaluation, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=deepseek-v4.1-flash, session-analytics, observability, tracing, evaluation, open-source]
 readability: 3
 audience_notes: >
   Engineers running AI agents in production who want traces, detector verdicts, and eval-verified fixes in one platform, and who are weighing it against the langfuse and phoenix pattern they may already run.
@@ -24,15 +24,15 @@ Deployment is traceroot Cloud or a self-hosted instance through docker-compose, 
 
 ## Status
 
-Young and fast: created 2025-07-22, 1,675 stars (the dated baseline), 575 forks, and 612 open issues beside 756 open pull requests as of 2026-12-27, with the repos endpoint's 1,368 being the sum of the two, pushed 2026-12-27, latest release v1.3.19 on 2026-12-26 after v1.3.18 on 2026-12-19 after v1.3.17 on 2026-12-15 and v1.3.16 on 2026-12-12.
+**Active.**
+Pushed 2027-01-01, with 680 open issues and 868 open pull requests as of 2027-01-01.
+Latest release v1.3.19, published 2026-12-26.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=traceroot-ai/traceroot&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=traceroot-ai/traceroot&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=traceroot-ai/traceroot&type=date&legend=top-left" />
 </picture>
-
-The Show HN of 2025-08-01 reached 40 points and 5 comments, and the launch came one week after the repository was created, so adoption has grown through the year since.
 
 ## Strengths
 
@@ -86,6 +86,8 @@ Not for local session analytics (the ccusage and agentsview pattern), and not as
 - 2026-12-30 - Volatile re-verification: no release after v1.3.19 (read from the per_page=100 releases feed) with the wave landing unreleased through 2026-12-30 (Bedrock GovCloud Kimi, Grok and Gemini long-context, and OpenRouter Mistral Large pricing checks, #4261, #4257, and #4332, beside the agent run-loop failure fix, #4259, riding the first-look report-copy branch the 12-29 bullet recorded); forks 583 to 594, open issues 633 to 655 beside open pull requests 783 to 817 (the repos endpoint's 1,472 the sum of the two), the pushed date moved to 2026-12-30.
 - 2026-12-31 - Volatile re-verification: no release after v1.3.19 (read from the per_page=100 releases feed) with the wave landing unreleased through 2026-12-31 (MCP signal reads #4322, MCP evaluation reads #4321, MCP parity with CLI 0.11.0 #4320, the chat run error fixed live #4229, the long-context live cost fix #4161, and OpenAI service-tier pricing corrected #4140); forks 594 to 601, open issues 655 to 677 beside open pull requests 817 to 851 (the repos endpoint's 1,528 the sum of the two), the pushed date moved to 2026-12-31.
 - 2027-01-01 - Volatile re-verification: no release after v1.3.19 (read from the per_page=100 releases feed) with the wave landing unreleased through 2027-01-01 (detector triggers failing closed on malformed metadata keys, #4667, tied filter values kept in a stable order, #4668, compose SQL gateway caps with the integer-division and read-only-account behavior documented, #4624 and #4625, gemma-4, mistral-5-nano, mistral-5-flash, and gemini-helium pricing rows added, and telemetry, minimatch, and tar dependency security fixes); forks 601 to 608, open issues 677 to 680 beside open pull requests 851 to 868 (the repos endpoint's 1,548 the sum of the two), the pushed date moved to 2027-01-01.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category column this note adds
@@ -100,6 +102,6 @@ Not for local session analytics (the ccusage and agentsview pattern), and not as
 - https://traceroot.ai - the landing page: open-source Braintrust alternative positioning and Y Combinator backing
 - https://traceroot.ai/pricing - the Free, Starter USD 30, Pro USD 200, and Enterprise tiers as of 2026-12-17
 - https://traceroot.ai/docs/detectors/introduction - the detectors documentation: plain-English behavior definitions judged against finished traces
-- https://api.github.com/repos/traceroot-ai/traceroot/releases?per_page=100 - v1.3.17 (2026-12-15), v1.3.16 (2026-12-12), and v1.3.15 (2026-12-08)
+- https://api.github.com/repos/traceroot-ai/traceroot/releases?per_page=100 - the release feed behind the last-release fact, newest v1.3.19 (2026-12-26)
 - https://hn.algolia.com/api/v1/items/44759406 - the 40-point Show HN of 2025-08-01, with the BYOM request and the MCP-skepticism comments cited as the critical source
-- https://api.github.com/search/issues?q=repo:traceroot-ai/traceroot+type:issue+state:open - 578 open issues as of 2026-12-22 (530 as of 2026-12-18), the repos endpoint's 1,277 including 699 open pull requests
+- https://api.github.com/search/issues?q=repo:traceroot-ai/traceroot+type:issue+state:open - the open-issue and pull-request counts behind Status (680 issues, 868 pull requests as of 2027-01-01)

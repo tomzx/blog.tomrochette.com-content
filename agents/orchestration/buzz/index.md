@@ -1,7 +1,7 @@
 ---
 title: Buzz
 created: 2026-10-02
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, communication, nostr, self-hosted]
 readability: 3
@@ -23,23 +23,15 @@ Block positions it as infrastructure, the event store and delivery pipe, not the
 
 ## Status
 
-Active and heavily starred: about 35,981 stars since 2026-03-06 as of 2026-10-15, pushed 2026-11-26, with desktop releases at v0.5.30 (2026-11-14) ending a five-week desktop gap after v0.5.28 (2026-10-09), which had followed v0.5.27 (2026-10-06) three days apart (GitHub API, as of 2026-11-17). Main, pushed 2026-11-26, carries an unreleased batch through 2026-11-25: Android enrollment kept retryable across push replay races and restarts, a confirmed age restriction applied to Android push wakes, and nip-fi disconnects scoped to tokens issued through revoke_through (GitHub API, as of 2026-11-25).
-As of 2026-11-27 the default branch's latest commit is 2026-11-26, desktop v0.5.30 still the latest release, and main's unreleased batch reads: canvas set guarded with --expected, the iOS error for a channel that was not created, relay call-site stacks trimmed (GitHub API).
-
-As of 2026-12-19 the repository reads pushed 2026-12-19 with main's head commit 2026-12-18, and desktop-v0.5.30 (2026-11-14) is still the last release (GitHub API).
-As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 2026-12-19 (side branches), and desktop-v0.5.30 (2026-11-14) is still the last release (GitHub API).
+**Active.**
+Pushed 2026-12-24 (repo-level, GitHub API, as of 2026-12-25).
+Latest release desktop-v0.5.30, published 2026-11-14.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=block/buzz&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=block/buzz&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=block/buzz&type=date&legend=top-left" />
 </picture>
-
-**The caveat is that the star count tracks Block's name and the anti-Platform story, not field deployments: I found no independent HN thread and the public documentation lives in the repo's vision essays rather than operator guides.**
-The single-relay design is upfront about its trade: one event log, no federation, no gossip.
-
-Re-fetched 2026-12-12, the repository pushed 2026-12-12 with main's head commit 2026-12-11, and desktop-v0.5.30 (2026-11-14) still the last release (GitHub API, as of 2026-12-12).
-As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -90,6 +82,7 @@ Not for anyone who needs Slack-world integrations, federated availability, or a 
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched live (the repo API re-read through gh api); the repository reads pushed 2026-12-20 with main's head commit 2026-12-19 (side branches), desktop-v0.5.30 (2026-11-14) still the last release.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository, ARCHITECTURE.md, VISION.md, releases, the Nostr reference, the Nostr wiki after one 429 retry); ARCHITECTURE.md still carries the Nostr team-communication design the note cites; desktop v0.5.30 (2026-11-14) still the latest release.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -101,8 +94,8 @@ Not for anyone who needs Slack-world integrations, federated availability, or a 
 
 ## References
 
-- https://github.com/block/buzz - repository, Apache-2.0 license, stars, surfaces table, and the release cadence as of 2026-10-02
+- https://github.com/block/buzz - repository, Apache-2.0 license, and the surfaces table
 - https://github.com/block/buzz/blob/main/ARCHITECTURE.md - the Nostr NIP-01 event model, single-relay design, and community/host resolution
 - https://github.com/block/buzz/blob/main/VISION.md - the relay-is-the-workspace thesis and the incident-channel motivating story
-- https://github.com/block/buzz/releases - the desktop v0.5.26 release (2026-09-29) anchoring the version claim
+- https://github.com/block/buzz/releases - the desktop releases feed; desktop-v0.5.30 (2026-11-14) the last release
 - https://en.wikipedia.org/wiki/Nostr - the relay-and-signed-event protocol model Buzz builds its wire format on

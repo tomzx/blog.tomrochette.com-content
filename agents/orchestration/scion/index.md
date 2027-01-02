@@ -1,7 +1,7 @@
 ---
 title: Scion
 created: 2026-10-06
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, containers, isolation, control-plane, google]
 readability: 3
@@ -23,25 +23,15 @@ It ships Gemini CLI and Claude Code harnesses by default, with Codex, OpenCode, 
 
 ## Status
 
-Active and early: 1,859 stars and 280 forks as of 2026-10-15, created 2026-03-10, with 32 contributors, nightly releases, v0.4.0 (2026-12-07) the newest stable after v0.3.0 (2026-11-11), the v0.4.0-preview line that had run through preview.3 (2026-11-20, after preview.2 on 2026-11-13) having graduated, and a push on 2026-11-27 (GitHub API, as of 2026-11-25). Main, pushed 2026-11-27, carries an unreleased batch: Agents waiting and Reviews cards in the profile inbox, an advisory template drift warning at agent creation, and home persistence and a first-login message for execution containers (GitHub API, as of 2026-11-25).
-As of 2026-11-27 the default branch's latest commit is 2026-11-27, no new release on the line the note follows, and main's unreleased batch reads: hourly usage rollups, presence counters, and scoped usage APIs, hosted telemetry credential targets named (GitHub API).
-As of 2026-12-18 the default branch pushed 2026-12-18, v0.4.0 (2026-12-07) still the newest stable, with the nightly train publishing through nightly-20261218, per the GitHub API and releases feed.
-
-As of 2026-12-19 a v0.5.0-preview line has opened with v0.5.0-preview.2 (2026-12-18) past v0.5.0-preview.1 (2026-12-11), the nightly train publishing through nightly-20261219, with v0.4.0 (2026-12-07) still the newest stable, per the GitHub releases feed.
-As of 2026-12-20 main pushed 2026-12-20 with v0.4.0 (2026-12-07) still the latest stable, the v0.5.0-preview line and the nightly train publishing through nightly-20261220 (2026-12-20), per the GitHub API and releases feed.
-As of 2026-12-31 the stable head reads v0.5.0 (2026-12-28) past v0.4.0 (2026-12-07) recorded here, with the v0.6.0-preview.1 line (2026-12-28) riding beside it and the repository pushed 2026-12-31 (repo-level) (GitHub API and releases feed).
+**Active.**
+Pushed 2026-12-31 (repo-level, GitHub API).
+Latest release v0.5.0, published 2026-12-28.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=GoogleCloudPlatform/scion&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=GoogleCloudPlatform/scion&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=GoogleCloudPlatform/scion&type=date&legend=top-left" />
 </picture>
-
-The README states plainly that Scion is not an officially supported Google product and is not eligible for Google's support programs.
-InfoQ's April 2026 coverage framed it as an experimental testbed with partial Codex and OpenCode support and documented its idiosyncratic lexicon (grove, hub, runtime broker).
-The 230-point, 62-comment Hacker News thread from April 2026 is the largest practitioner debate in this category.
-
-As of 2026-12-30 the repository reads pushed 2026-12-30 (repo-level) with v0.4.0 (2026-12-07) still the newest stable and the preview line renumbered to v0.6.0-preview.1 (2026-12-28) past v0.5.0-preview.2 (2026-12-18), no v0.5.0 stable cut, the nightlies publishing through nightly-20261230 (GitHub API).
 
 ## Strengths
 
@@ -91,6 +81,7 @@ Not for anyone who needs a supported product with a roadmap commitment, or whose
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the preview line's renumber from v0.5.0-preview.2 (2026-12-18) to v0.6.0-preview.1 (2026-12-28) recorded beside v0.4.0 (2026-12-07) still the newest stable and the nightly train through nightly-20261230; the README re-read still carrying the not-officially-supported disclaimer and the VRP ineligibility.
 - 2026-12-31 - Recorded the stable head moving to v0.5.0 (2026-12-28) past v0.4.0 (GitHub API and releases feed).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -102,9 +93,7 @@ Not for anyone who needs a supported product with a roadmap commitment, or whose
 
 ## References
 
-- https://api.github.com/repos/GoogleCloudPlatform/scion - stars, forks, Apache-2.0 license, creation date, and push date as of 2026-10-06
+- https://api.github.com/repos/GoogleCloudPlatform/scion - Apache-2.0 license, creation date, and push date as of 2026-10-06
 - https://raw.githubusercontent.com/GoogleCloudPlatform/scion/main/README.md - the isolation model, Hub and Runtime Broker definitions, harness list, and the non-support disclaimer
 - https://googlecloudplatform.github.io/scion/overview/ - control plane versus execution layer, the four run modes, and the Managed Agent path
 - https://www.infoq.com/news/2026/04/google-agent-testbed-scion/ - the hypervisor framing, partial Codex and OpenCode support, the lexicon, and the experimental-testbed caveat
-- https://hn.algolia.com/api/v1/search?query=scion%20agents&tags=story - the launch thread's 230 points and 62 comments
-- https://news.ycombinator.com/item?id=47675213 - the April 2026 launch discussion

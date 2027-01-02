@@ -1,7 +1,7 @@
 ---
 title: TencentDB Agent Memory
 created: 2026-10-11
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, session-memory, openclaw, hermes, open-source]
 readability: 3
@@ -25,20 +25,15 @@ Published by Tencent (the repository moved from the Tencent org to TencentCloud)
 
 ## Status
 
-**Large and fast-rising, with a license detector footnote.**
-29,264 stars and 2,852 forks, created 2026-04-07, pushed 2027-01-01 (side branches; the `feat/server_team` default branch moving again past the recorded wiki-import and SKILL.md batch, 26 commits past the v2.0.4 tag), with the branch's movement since the 2026-12-02 verification a README translation, dead-link docs cleanup, local-time ISO 8601 logger timestamps, a copyable Pi setup and API endpoint, same-name skill replacement with confirmation on import, and panel fixes around team asset listing, stale team requests, cascade deletion with SkillCore disabled, per-resource saving state, and keyboard-operable Chat_Memory L2 row controls, as of 2026-12-12 (GitHub API); the branch has begun carrying panel and skill feature work past the scheduled count refreshes, keeping the in-development team-server signal (or a branch-management slip).
-- 2027-01-01 - Volatile re-verification: no release after v2.0.4; the batch past the tag stands at 26 commits (newest December 30) and the pushed_at movement to 2027-01-01 sits outside the default branch; no facts changed.
+**Active.**
+Pushed 2027-01-01 (GitHub API), with PRs still landing, the latest #2198 (2026-12-30).
+Latest release v2.0.4, published 2026-11-19.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=TencentCloud/TencentDB-Agent-Memory&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=TencentCloud/TencentDB-Agent-Memory&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=TencentCloud/TencentDB-Agent-Memory&type=date&legend=top-left" />
 </picture>
-
-The LICENSE wraps standard MIT terms in a Tencent notice, which is why GitHub's detector marks it unclassifiable; the 2026-10-07 entrant rejection (missing license) reversed once the file was read this run.
-The Hacker News footprint is one 2-point thread (August 2026), so a 29.3k-star rise in six months ran on Trendshift placement and awesome-list channels, the category's familiar stars-ahead-of-discussion pattern at Tencent scale.
-The v2.0.3 stable release (2026-10-26, release notes in Chinese) built on the beta.1's pluggable decision service with session default binding (a saved Team, Agent, and Task combination auto-applies to new sessions until unlocked), Wiki rich-document import and extraction for Word, Excel, PowerPoint, and PDF, and a default upstream wait raised from 10 minutes to 1 hour, plus fixes to the DeepSeek Harness auxiliary interface, memory time formats, the install script, and self-recovery after a Redis interruption.
-v2.0.4 (dated 2026-11-18, published 2026-11-19, release notes in Chinese) adds skill-archive batch import (select or drag multiple skill packages in the panel, each holding its own SKILL.md, with successes, skips, and failures listed separately and one failure not blocking the rest), a replacement mode for custom memory prompts (custom L1/L2/L3 prompts may replace the corresponding built-in system-prompt sections rather than only append, with output format, length caps, and tool scope still system-enforced and overly long or constraint-rewriting content refused at save, the mode fixed once chosen), steadier memory consolidation, better handling of long-running upstream requests, online session records, and troubleshooting logs, plus stability and permission fixes.
 
 ## Strengths
 
@@ -108,6 +103,8 @@ My disagreeable claim: reversible compression, not recall quality, is the featur
 - 2026-12-30 - Volatile re-verification: no release after v2.0.4; the batch past the tag stands at 22 commits (newest December 24) and the pushed_at movement to 2026-12-30 sits outside the default branch; no facts changed.
 - 2026-12-31 - Volatile re-verification: no release after v2.0.4; the `feat/server_team` default branch moved past the recorded batch to 26 commits past the tag (December 30-to-31: the ChatMemoryPanel toolbar refresh button #2120, hierarchical Wiki Pages tree navigation with link resolution #2121, and the knowledge package entrypoints aligned with the tsdown .mjs output #2198); the push date refreshed to 2026-12-31.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Memory Feature Matrix](../memory-feature-matrix/index.md) - the category comparison this note joins
@@ -117,9 +114,8 @@ My disagreeable claim: reversible compression, not recall quality, is the featur
 
 ## References
 
-- https://github.com/TencentCloud/TencentDB-Agent-Memory - repository, 27,909 stars, 2,713 forks, created 2026-04-07, pushed 2026-10-10, verified through the GitHub API as of 2026-10-11 (the Tencent/TencentDB-Agent-Memory URL redirects here)
+- https://github.com/TencentCloud/TencentDB-Agent-Memory - repository, created 2026-04-07 (the Tencent/TencentDB-Agent-Memory URL redirects here)
 - https://raw.githubusercontent.com/TencentCloud/TencentDB-Agent-Memory/main/README.md - the layering and symbolization architecture, the benchmark table, defaults, install paths, and the roadmap
 - https://raw.githubusercontent.com/TencentCloud/TencentDB-Agent-Memory/main/LICENSE - the MIT terms under Tencent's own notice, the reason the GitHub detector returns no SPDX id <!-- preflight-license: unknown -->
 - https://registry.npmjs.org/@tencentdb-agent-memory/memory-tencentdb - the plugin package at 1.0.3 (2026-09-22)
-- https://hn.algolia.com/api/v1/search?query=tencentdb%20agent%20memory&tags=story - the thin-discussion record (one 2-point thread, 2026-08-05)
 - https://github.com/TeleAI-UAGI/Awesome-Agent-Memory - the entrant source that surfaced it, as of 2026-10-11

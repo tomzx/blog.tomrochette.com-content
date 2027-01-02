@@ -1,9 +1,9 @@
 ---
 title: Veritas Kanban
 created: 2026-10-11
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, kanban, governance, local-first, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, kanban, governance, local-first, open-source, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Developers who want a board they own locally with an agent layer they switch on in measured steps,
@@ -23,12 +23,10 @@ Around the board: subtasks, bidirectional depends_on and blocks dependencies wit
 
 ## Status
 
-**Active, six versions deep in one year, single-maintainer.**
-840 stars as of 2026-10-14 (GitHub API), 95 forks, and 43 open issues and pull requests (39 issues and 4 pull requests by the search API) with main carrying the merged v7 build-out as of 2027-01-01 (main's newest commit dated 2027-01-01 with the day's push landing on main), created 2026-01-26.
-The main branch went quiet after the v6.2.1 release commit while side branches carried the work (2026-10-21), then resumed landing on 2026-10-23 with fixes for MCP tools using non-canonical task priorities, unparseable GitHub config JSON output, unbounded API body consumption, and desktop shutdown escalation.
-The newest tagged release is v6.4.0 (2026-12-12), which limits bulk actions to the tasks the current filters show, checks a SQLite import before replacing data, and flags when token costs are unknown, with the REST API still at v1 and no schema change from v6.3.1; v6.3.1 (2026-12-12) preserved task review history across storage backends and made interrupted restores recoverable, both landing after a v6.3.0 (2026-10-25) that added optional ChatGPT identity sign-in (a verified OpenAI identity linked to an existing user over a PKCE flow) and an opt-in OrcaRouter profile for Codex CLI, and completed the repository audit backlog; the dependency model landed in v3.3.0, team rosters in v5.2, and the run-scoped tool control plane in v6, all inside the project's first year.
-Main carries the v6.4.0 release merge and its verified-downloads-and-Homebrew readback, the thirteen commits dated 2026-12-20 of v7 work (board chat kept open across mobile and wide layouts with sidebar delivery exercised, task edits saved before an assigned review is accepted, starter navigation respecting a disabled Back, board loading and retry states kept in the task workspace, inline chat filters, and panel insets and settings fields aligned across workspace pages), PR #2197's store-profile metadata fix, and, merged after the 2026-12-22 pass read about fifteen commits on main, the release/v7-build-4 branch (PR #2201) beside the workspace-gallery docs (PR #2200) and Mac build 4 reserved after the launch-documentation update: 941 commits past v6.4.0 per the compare, its commit array truncating at 250 with the visible span dated 2026-12-24 to 2027-01-01 (the build-14 wave: Mac build 14 numbered, coding review kept inside Run with the board's components and palette, projects sharing a curated icon and color, board design tokens shared with Mac, in-flow reviews replacing board modals, and Mac startup choices persisted across relaunches, joined by reviewed native builds qualified on manual standard runner jobs), the v7 launch being staged.
-A Hacker News search returns no story about it (re-checked 2026-12-13), so adoption evidence is the repository curve plus the docs' own governance records.
+**Active.**
+Pushed 2027-01-01 on main (GitHub API, as of 2027-01-01).
+43 open issues and pull requests (39 issues and 4 pull requests by the search API) as of 2027-01-01.
+Latest release v6.4.0, published 2026-12-12.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=BradGroux/veritas-kanban&type=date&theme=dark&legend=top-left" />
@@ -95,6 +93,7 @@ My disagreeable claim: the run-scoped tool catalog belongs at the MCP layer, not
 - 2026-12-29 - Refreshed the v7-staging claim (main's newest commit now dated 2026-12-27 with the 2026-12-29 push landing off main again, the compare reading 903 commits past v6.4.0 with its array truncating at 250 and the visible span dated 2026-12-24 to 12-27, the build-14 wave: Mac build 14 numbered, coding review kept inside Run, projects sharing a curated icon and color, board design tokens shared with Mac, and in-flow reviews replacing board modals) and refreshed counts (29 open issues and pull requests, 26 issues and 3 pull requests by the search API); v6.4.0 still the newest tagged release.
 - 2026-12-31 - Refreshed the v7-staging claim (main's newest commit dated 2026-12-31 with the day's push landing on main, the compare reading 932 commits past v6.4.0 with its array truncating at 250 and the visible span dated 2026-12-24 to 12-31) and refreshed counts (14 open issues and pull requests, 11 issues and 3 pull requests by the search API); v6.4.0 still the newest tagged release.
 - 2027-01-01 - Refreshed the v7-staging claim (main's newest commit dated 2027-01-01 with the day's push landing on main, the compare reading 941 commits past v6.4.0 with its array truncating at 250 and the visible span dated 2026-12-24 to 2027-01-01, reviewed native builds qualified on manual standard runner jobs among the new joins) and refreshed counts (95 forks, 43 open issues and pull requests, 39 issues and 4 pull requests by the search API), returning the misplaced 2026-12-23, 2026-12-26, and 2026-12-27 bullets to date order; v6.4.0 still the newest tagged release.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -110,5 +109,4 @@ My disagreeable claim: the run-scoped tool catalog belongs at the MCP layer, not
 - https://raw.githubusercontent.com/BradGroux/veritas-kanban/main/README.md - the board-first pitch, setup layers, documentation map, provider list, and maintainer background (re-fetched 2026-11-07, current at v6.3.0)
 - https://raw.githubusercontent.com/BradGroux/veritas-kanban/main/docs/FEATURES.md - the feature reference: markdown storage, dependencies with cycle detection, run-scoped tools v6, team rosters, PRD-driven development, release provenance of v3.3.0/v5.2/v6
 - https://raw.githubusercontent.com/BradGroux/veritas-kanban/main/docs/SETUP-PATHS.md - the layered readiness ladder and the board-only quick start
-- https://api.github.com/repos/BradGroux/veritas-kanban/releases - v6.4.0 (2026-12-12) and v6.3.1 (2026-12-12) the newest tagged releases as of 2026-12-27, after v6.3.0 (2026-10-25, the ChatGPT sign-in and OrcaRouter notes) and v6.2.1 (2026-09-10) before them
-- https://hn.algolia.com/api/v1/search?query=%22veritas%20kanban%22&tags=story - the footprint scan finding no story (re-confirmed zero hits 2026-12-05)
+- https://api.github.com/repos/BradGroux/veritas-kanban/releases - v6.4.0 (2026-12-12), the newest tagged release

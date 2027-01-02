@@ -1,7 +1,7 @@
 ---
 title: EvoAgentX
 created: 2026-10-10
-updated: 2026-12-25
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, multi-agent, python, self-evolving, workflow-optimization]
 readability: 3
@@ -23,16 +23,15 @@ MIT per the LICENSE file (GitHub's license detection reports NOASSERTION), by Yi
 
 ## Status
 
-Active but quiet: 3,370 stars and 315 forks as of 2026-10-10 on a repository created 2025-04-15, with the release train stopped at v0.1.4 (2026-06-28) and the default branch silent from 2026-08-27 until a maintenance return began 2026-10-22 (pytest fixes and new evolution examples) that has kept small pushes going through 2026-10-31, while the community talk series kept running through June 2026 (GitHub API, as of 2026-11-01).
-The framework paper (arXiv 2507.03616, July 2025, revised September) and the team's self-evolving-agents survey (arXiv 2508.07407, August 2025) are the grounding publications.
+**Dormant.**
+Last push 2026-10-31 (GitHub API, as of 2026-12-25).
+Latest release v0.1.4, published 2026-06-28.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ANative-Lab/EvoAgentX&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ANative-Lab/EvoAgentX&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ANative-Lab/EvoAgentX&type=date&legend=top-left" />
 </picture>
-
-**The evaluation record is self-published and small: the headline gains (a 7.44 percent HotPotQA F1 rise, 10 percent on MBPP pass@1 and MATH, up to 20 percent on GAIA) rest on 50 validation and 100 test examples, and the project's entire Hacker News presence is self-posted stories that never cleared 5 points.**
 
 ## Strengths
 
@@ -75,6 +74,7 @@ My disagreeable claim: **the framework family's next differentiator is not anoth
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-10-31, not archived); the record stands unchanged, v0.1.4 still the latest release.
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-10-31, not archived); the record stands unchanged, v0.1.4 still the latest release.
 - 2026-12-25 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-10-31, not archived); the record stands unchanged, v0.1.4 still the latest release.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -86,7 +86,7 @@ My disagreeable claim: **the framework family's next differentiator is not anoth
 
 ## References
 
-- https://api.github.com/repos/ANative-Lab/EvoAgentX - stars, forks, dates, language, and the NOASSERTION license detection, as of 2026-10-10
+- https://api.github.com/repos/ANative-Lab/EvoAgentX - dates, language, and the NOASSERTION license detection, as of 2026-10-10
 - https://raw.githubusercontent.com/ANative-Lab/EvoAgentX/main/README.md - the workflow generation model, evolution algorithms, tools, HITL, and self-reported results
 - https://raw.githubusercontent.com/ANative-Lab/EvoAgentX/main/LICENSE - the MIT grant plus the AFlow and LiveCodeBench third-party notices <!-- preflight-license: unknown -->
 - https://arxiv.org/abs/2507.03616 - the framework paper's five-layer architecture, integrated optimizers, and benchmark claims

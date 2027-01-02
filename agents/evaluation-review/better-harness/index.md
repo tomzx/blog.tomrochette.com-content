@@ -1,9 +1,9 @@
 ---
 title: Better Harness
 created: 2026-10-13
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation-review, harness-engineering, workflow-quality]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=deepseek-v4.1-flash, evaluation-review, harness-engineering, workflow-quality]
 readability: 3
 audience_notes: >
   Engineers who review agent output and suspect the workflow around the agent, not the model, is the weak point.
@@ -23,16 +23,15 @@ Ten hosts are documented, including Claude Code, Codex, Cursor, Copilot CLI, Qwe
 
 ## Status
 
-Active, early, and vendor-backed: 2,374 stars, 192 forks, and 12 open issues as of 2026-10-13, created 2026-07-21 and pushed 2026-11-11, with npm at 0.6.6 (2026-08-31, eleven versions) as the newest stable and two alphas after it (0.7.0-alpha1, 2026-09-03, on npm; 0.7.0-alpha2, 2026-09-12, GitHub-only, never npm-published).
+**Active.**
+Pushed 2026-11-11, with 12 open issues as of 2026-10-13.
+Latest release 0.6.6, published 2026-08-31 (npm).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=QoderAI/better-harness&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=QoderAI/better-harness&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=QoderAI/better-harness&type=date&legend=top-left" />
 </picture>
-
-**The footprint is the weakness: I found no Hacker News or Reddit thread of its own (searches return only irrelevant comment matches), the npm train stopped in August, and the repository's activity since its near-daily push through 2026-10-20 amounts to three analysis fixes (2026-10-24 to 10-26), its first outside merged contribution (PR 213 on 2026-11-07, host-discovery evidence coverage), and another analysis fix merged 2026-11-11 (PR 215, requiring actual Qoder session files before preferring a home directory), so adoption evidence outside the vendor's own surfaces does not exist yet.**
-The docs are candid about the epistemics, which builds trust: unobserved behavior stays explicit, and only a comparable later result can prove a loop improved.
 
 ## Strengths
 
@@ -81,6 +80,7 @@ Not for anyone needing an independent referee (the vendor grades its own categor
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live (the npm package page again through the registry API, npm still 0.6.6 with eleven versions and 0.7.0-alpha1 the newest publish), the repository re-confirmed quiet since the PR 215 merge with no default-branch commit after 2026-11-11, and the no-thread-of-its-own HN story search re-confirmed.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the npm package page again through the registry API, npm still 0.6.6 with eleven versions and 0.7.0-alpha1 the newest publish), the repository re-confirmed quiet since the PR 215 merge with no default-branch commit after 2026-11-11, and the no-thread-of-its-own HN story search re-confirmed.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (the npm package page again 403 to the batch fetcher with the registry API read directly, npm still 0.6.6 with eleven versions), and the repository re-confirmed quiet with no default-branch commit after 2026-11-11 and v0.4.1 the newest release.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -92,7 +92,7 @@ Not for anyone needing an independent referee (the vendor grades its own categor
 
 ## References
 
-- https://github.com/QoderAI/better-harness - repository, MIT license, stars, forks, push activity, and the three-layer structure as of 2026-10-13
+- https://github.com/QoderAI/better-harness - repository, MIT license, push activity, and the three-layer structure
 - https://qoderai.github.io/better-harness/docs/introduction - the five work-loop dimensions, the evidence-and-findings model, and the deliberately candid epistemics
 - https://qoderai.github.io/better-harness/demo/better-harness-report/ - the rendered example report showing findings with evidence, outcomes, repair boundaries, and validation routes
 - https://www.npmjs.com/package/@qoder-ai/better-harness - package version 0.6.6 (2026-08-31) and the eleven-version history (the npm site 403s to curl, verified through the registry API)

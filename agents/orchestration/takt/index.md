@@ -1,9 +1,9 @@
 ---
 title: TAKT
 created: 2026-12-05
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, workflow-engine, multi-agent, agent-teams, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, workflow-engine, multi-agent, agent-teams, open-source]
 readability: 3
 audience_notes: >
   Engineers who want their plan, implement, and review loop enforced around coding agents instead of requested in prompts.
@@ -27,18 +27,10 @@ Beyond the terminal, the README's documentation table lists a GitHub Actions pip
 
 ## Status
 
-Active on the default branch: pushed 2026-12-05, 69 open issues, 1,500 stars, 122 forks, and 6 watchers as of 2026-12-05 (GitHub API).
-There are no GitHub releases; the line is tags and a changelog of over 130 versions from 0.1.1 (2026-01-25) running to 0.81.0 (tag commit 2026-12-16, npm latest 0.81.0 published 2026-12-16), the v0.79.0 through v0.81.0 tags having run past the v0.78.0 last recorded here, with an Unreleased section already on main that moves the Kiro provider to a V3 agent engine.
-The 0.78.0 notes add a resident daemon with workers on other machines and an experimental director, and tasks queue from GitHub and GitLab issues through the `gh` and `glab` CLIs.
-The npm package `takt`, the name the repository's package.json declares, reads 35,298 downloads in the trailing month to 2026-12-04 across 131 published versions.
-As of 2026-12-11 the trailing month reads 38,084 downloads (npm downloads API, month to 2026-12-09).
-  As of 2026-12-15 the tag line tops at 0.80.0 (2026-12-11, the experimental Director dashboard in `takt ui` sharing the daemon's conversations) after 0.79.0 (2026-12-05, `/skill:<tool>:<skill-name>` loading), still with no GitHub release cut (GitHub tags and the CHANGELOG).
-  As of 2026-12-15 the trailing month reads 37,393 downloads (npm downloads API, month to 2026-12-13), down from 38,084 (to 2026-12-09).
-The author holds 2,186 of 2,424 commits, about 90 percent (GitHub API, as of 2026-12-05).
-The independent record is one blog post (ZIDOOKA!, 2026-08-22) that walks the workflow model and closes on its maintenance cost; Hacker News carries no story naming the project, its only Takt hit being a 2015 Android library, and I found no benchmark or hands-on test.
+**Active.**
+Pushed 2026-12-30 (repo-level, GitHub API), with 69 open issues as of 2026-12-05.
+No GitHub releases; the newest tag v0.83.0 is dated 2026-12-27.
 
-As of 2026-12-19 the tag line tops at v0.82.0 (tag commit 2026-12-18), past the v0.81.0 recorded 2026-12-16, still with no GitHub release cut (GitHub tags).
-As of 2026-12-30 the repository reads pushed 2026-12-30 (repo-level) with the tag line topping at v0.83.0 (tag commit 2026-12-27) past v0.82.0 (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nrslib/takt&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=nrslib/takt&type=date&legend=top-left" />
@@ -85,6 +77,7 @@ Not for anyone who wants a supported release line, a second maintainer, or a gra
 - 2026-12-17 - Recorded the tag train at v0.81.0 (tag commit 2026-12-16, npm latest 0.81.0) past v0.80.0 (2026-12-11), repairing the matrix cell that had run ahead of the prose.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the tag train advanced to v0.83.0 (tag commit 2026-12-27) past v0.82.0 with no GitHub release cut, npm's trailing month re-read at 46,202 (to 2026-12-28), and the README re-read still carrying the nine-provider list.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -96,17 +89,14 @@ Not for anyone who wants a supported release line, a second maintainer, or a gra
 
 ## References
 
-- https://api.github.com/repos/nrslib/takt - repository metadata: created 2026-01-25, default branch main, MIT, pushed 2026-12-05, 1,500 stars, 122 forks, 69 open issues, as of 2026-12-05
+- https://api.github.com/repos/nrslib/takt - repository metadata: created 2026-01-25, default branch main, MIT, pushed 2026-12-05, 69 open issues, as of 2026-12-05
 - https://raw.githubusercontent.com/nrslib/takt/main/README.md - the workflow model, the providers, the requirements, the builtin workflows, the sponsors, and the license line
 - https://raw.githubusercontent.com/nrslib/takt/main/LICENSE - the MIT terms, Copyright (c) 2026 Masanobu Naruse
-- https://raw.githubusercontent.com/nrslib/takt/main/CHANGELOG.md - 128 versions from 0.1.1 (2026-01-25) to 0.78.0 (2026-11-30) and the Unreleased Kiro engine move
+- https://raw.githubusercontent.com/nrslib/takt/main/CHANGELOG.md - the changelog's version history behind the tag line
 - https://raw.githubusercontent.com/nrslib/takt/main/docs/workflows.md - the step schema, the rule condition types, parallel steps, and loop monitors
 - https://raw.githubusercontent.com/nrslib/takt/main/package.json - the package name, the bin entry points, and the Node.js floor
-- https://registry.npmjs.org/takt - 131 published versions, latest 0.78.0, created 2026-01-25, as of 2026-12-05
-- https://api.npmjs.org/downloads/point/last-month/takt - 35,298 downloads from 2026-11-05 to 2026-12-04
-- https://api.github.com/repos/nrslib/takt/tags - the tag line ending at v0.78.0 and v0.77.0, their commit dates read through the commits API
+- https://registry.npmjs.org/takt - the npm package metadata
+- https://api.github.com/repos/nrslib/takt/tags - the tag line, topping at v0.83.0 (2026-12-27)
 - https://nrslib.github.io/takt/ - the project site: the task cycle, YAML workflows, faceted prompting, review loops, and quality gates
 - https://api.github.com/repos/nrslib/takt/contributors?per_page=100&anon=1 - the author's 2,186 of 2,424 commits, as of 2026-12-05
 - http://www.zidooka.com/archives/4744 - the 2026-08-22 independent write-up on enforcing a workflow around Codex and Claude Code, and its maintenance cost
-- https://hn.algolia.com/api/v1/search?query=nrslib.github.io/takt&hitsPerPage=5 - zero stories naming the project site, as of 2026-12-05
-- https://hn.algolia.com/api/v1/search?query=takt%20coding%20agent&hitsPerPage=20 - no project story; the 2015 Android library namesake, as of 2026-12-05

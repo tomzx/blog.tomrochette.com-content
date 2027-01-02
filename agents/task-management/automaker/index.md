@@ -1,9 +1,9 @@
 ---
 title: Automaker
 created: 2026-10-28
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, task-management, kanban, multi-agent, electron, open-source, dormant]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, llm=deepseek-v4.1-flash, task-management, kanban, multi-agent, electron, open-source, dormant]
 readability: 3
 audience_notes: >
   Engineers who want a desktop board where each card is implemented end to end by an AI agent, and anyone weighing the kanban-to-code pattern it demonstrated.
@@ -24,19 +24,16 @@ It came out of the Agentic Jumpstart camp, Web Dev Cody's $129 Claude Code and C
 
 ## Status
 
-Dormant, and declared dead by its own repository.
-As of 2026-12-30: 3,227 stars (as of 2026-10-28), 578 forks, 9 open issues and pull requests, created 2025-12-07, pushed 2026-05-22, and v1.0.0 (2026-03-15) is the final tagged release.
-Both the README and the LICENSE file carry the same declaration: no bug fixes, no security updates, no new features, community contributions accepted with no guarantee of review.
-The product site, automaker.app, returns 404.
+**Dead.**
+Last push 2026-05-22.
+9 open issues and pull requests as of 2026-12-30.
+Final release v1.0.0, published 2026-03-15.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AutoMaker-Org/automaker&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=AutoMaker-Org/automaker&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=AutoMaker-Org/automaker&type=date&legend=top-left" />
 </picture>
-
-**The independent footprint is zero: an HN title search returns only car-industry stories, and this run's searches found no third-party coverage, so the adoption evidence is the repository's own curve.**
-The maintenance arc is visible in the repo itself: v0.15.0 (2026-02-25) removed an earlier maintenance notice from the README, development continued through v1.0.0 in March and a final push on 2026-05-22, and the declaration now sits at the top of the LICENSE file.
 
 ## Strengths
 
@@ -90,6 +87,7 @@ My disagreeable claim: Automaker's death is worth more to this category than its
 - 2026-12-19 - Rotation re-verification with every cited URL re-fetched live (repository page, README with the no-longer-maintained declaration and the credit-pool advertisement intact, LICENSE with the Project Status block above the MIT text, API, releases with v1.0.0 still the final release, the dead product site kept as the evidence of its passing, the HN search still car-industry only, the course site still at $129, Anthropic's Agent SDK article with the pause standing, the source list still carrying the unmaintained warning): nothing moved (pushed still 2026-05-22, v1.0.0 still the final release, 9 open issues and pull requests) and the fork count ticked back to 583.
 - 2026-12-23 - Rotation re-verification with every cited URL re-fetched (repository page, README with the no-longer-maintained declaration and the credit-pool advertisement intact, LICENSE with the Project Status block above the MIT text, API, releases with v1.0.0 still the final release, the dead product site re-confirmed 404 solo after the batch checker's dead verdict and kept as the evidence of its passing, the HN search still car-industry only, the course site still at $129, Anthropic's Agent SDK article with the pause standing, the source list): nothing moved (pushed still 2026-05-22, v1.0.0 still the final release, 9 open issues and pull requests) and the fork count ticked to 582.
 - 2026-12-30 - Rotation re-verification with every cited URL re-fetched (repository page, README with the no-longer-maintained declaration and the credit-pool advertisement intact, LICENSE with the Project Status block above the MIT text, API, releases with v1.0.0 still the final release, the dead product site kept as the evidence of its passing, the HN search still car-industry only, the course site still at $129, Anthropic's Agent SDK article with the pause standing, the source list): nothing moved (pushed still 2026-05-22, v1.0.0 still the final release, 9 open issues and pull requests) and the fork count ticked to 578.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -100,13 +98,12 @@ My disagreeable claim: Automaker's death is worth more to this category than its
 
 ## References
 
-- https://github.com/AutoMaker-Org/automaker - repository: stars, forks, dates, and the README's workflow and architecture
+- https://github.com/AutoMaker-Org/automaker - repository: the README's workflow and architecture
 - https://raw.githubusercontent.com/AutoMaker-Org/automaker/main/README.md - the kanban-to-code workflow, planning modes, storage layout, the security disclaimer, the maintenance declaration, and the Agent SDK credit-pool advertisement Anthropic has since paused
 - https://raw.githubusercontent.com/AutoMaker-Org/automaker/main/LICENSE - MIT plus the no-longer-actively-maintained declaration at the top of the file (read 2026-12-02: a Project Status block stating the project is no longer actively maintained, with no bug fixes, security updates, or new features and no guarantee of review for contributions, above the MIT License text under a 2025 Automaker Core Contributors copyright, which GitHub reports as no SPDX assertion) <!-- preflight-license: unknown -->
-- https://api.github.com/repos/AutoMaker-Org/automaker - stars, forks, dates, and last push as of 2026-12-30
+- https://api.github.com/repos/AutoMaker-Org/automaker - last push as of 2026-12-30
 - https://api.github.com/repos/AutoMaker-Org/automaker/releases - v1.0.0 (2026-03-15), the final release, and v0.15.0 (2026-02-25), which removed the earlier maintenance notice
-- https://automaker.app/ - the dead product site, 404 as of 2026-11-01, re-confirmed 404 on 2026-12-23 (solo after the batch checker's dead verdict, a transient block) and again 2026-12-30, kept as the evidence of its passing <!-- preflight-allow: https://automaker.app/ -->
+- https://automaker.app/ - the dead product site, 404 as of 2026-11-01, re-confirmed 404 on 2026-12-30, kept as the evidence of its passing <!-- preflight-allow: https://automaker.app/ -->
 - https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan - the authoritative Agent SDK billing article: the 2026-06-15 credit-pool change paused, subscription limits still applying, monthly API credits added to Max, Ultra, and Team 2026-10-07 (fetched 2026-11-01)
 - https://agenticjumpstart.com/ - the $129 course business the README and Discord route through
-- https://hn.algolia.com/api/v1/search?query=automaker&tags=story - the title search returning only car-industry stories, the zero-footprint signal
 - https://github.com/varun1505/awesome-software-factories - the source list whose 2026-10-26 entry flagged the repository here

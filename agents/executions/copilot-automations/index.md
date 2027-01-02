@@ -1,7 +1,7 @@
 ---
 title: GitHub Copilot automations
 created: 2026-08-24
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, executions, github-copilot, scheduling, llm=glm-5.3-flash, llm=glm-5.4]
 readability: 3
@@ -30,10 +30,8 @@ It ships with GitHub, on Copilot Pro, Pro+, Max, Business, and Enterprise plans,
 
 ## Status
 
-**Active and shipped, with the rationale-and-approvals layer still in public preview.**
-Documentation is extensive and the feature is on by default at the organization level (admins can disable it).
-The docs now split automations into personal and shared types at creation, the remedy to the creator-private model this note documented for most of its life.
-I found no independent benchmarking of automation quality; the community footprint is mostly GitHub's own docs and issue trackers, which is itself a signal worth noting.
+**Active.**
+Shipped with GitHub on paid Copilot plans, with the automations docs live as of 2027-01-01.
 
 ## Strengths
 
@@ -90,6 +88,7 @@ My disagreeable claim: shared automations fix the visibility hole on paper, but 
 - 2026-12-25 - Fully re-verified in rotation with every cited URL re-fetched: the personal-versus-shared type model (permanent at creation, the type not changeable later, personal definitions private and shared ones team-visible), the schedule and event triggers with their search and files-changed filters, the Can be triggered by Copilot-in-the-cloud exclusion, the MCP-server tools note, the automation groups' proposed improvements, the API trigger with the per-run minimum of 30 AI credits, the rationale layer with the Cautious default applying only high-confidence changes, the risks page's attribution split and untrusted-event mitigation, the 59-minute Actions session cap with one branch and one pull request per task, and the coding-agent path's redirect to the cloud agent page all re-confirmed unchanged.
 - 2026-12-29 - Fully re-verified in rotation with every cited URL re-fetched: the personal-versus-shared type model (permanent at creation, the type not changeable later, personal definitions private and shared ones team-visible), the schedule and event triggers with their search and files-changed filters, the Can be triggered by Copilot-in-the-cloud exclusion, the MCP-server tools note, the automation groups' proposed improvements, the API trigger with the per-run minimum of 30 AI credits, the rationale layer with the Cautious default applying only high-confidence changes, the risks page's attribution split and untrusted-event mitigation, the 59-minute Actions session cap with one branch and one pull request per task, and the coding-agent path's redirect to the cloud agent page all re-confirmed unchanged.
 - 2027-01-01 - Fully re-verified in rotation with every cited URL re-fetched: the personal-versus-shared type model (permanent at creation, the type not changeable later, personal definitions private and shared ones team-visible), the schedule and event triggers with their search and files-changed filters, the Can be triggered by Copilot-in-the-cloud exclusion, the MCP-server tools note, the automation groups' proposed improvements, the API trigger with the per-run minimum of 30 AI credits, the rationale layer with the Cautious default applying only high-confidence changes, the risks page's attribution split and untrusted-event mitigation, the 59-minute Actions session cap with one branch and one pull request per task, and the coding-agent path's redirect to the cloud agent page all re-confirmed unchanged.
+- 2027-01-02 - Reduced the Status section to the activity verdict per the owner Status ruling, removing the commentary lines, and trimmed the References to match.
 
 ## See also
 
@@ -101,9 +100,9 @@ My disagreeable claim: shared automations fix the visibility hole on paper, but 
 
 ## References
 
-- https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automations - triggers, availability, visibility, personal and shared types, API trigger, automation groups and proposed improvements, GitHub and MCP-server tools, security model (re-fetched 2026-12-13, 2026-12-18, 2026-12-20, 2026-12-25, 2026-12-29, and 2027-01-01)
-- https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/create-automations - creation flow, personal/shared choice, the Copilot-event trigger exclusion and its Can be triggered by dropdown, Run now testing, AI-credit limits, prompt warning (re-fetched 2026-12-13, 2026-12-18, 2026-12-20, 2026-12-25, 2026-12-29, and 2027-01-01, the per-run minimum still reading 30 AI credits)
-- https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/risks-and-mitigations - the automations section of GitHub's risk model (re-fetched 2026-12-13, 2026-12-18, 2026-12-20, 2026-12-25, 2026-12-29, and 2027-01-01; the section now carries the attribution split and the untrusted-event prompt-injection mitigation where the approvals warning sat through 2026-12-04)
-- https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automation-rationale-and-approvals - confidence levels and the approvals caveat (re-fetched 2026-12-13, 2026-12-18, 2026-12-20, 2026-12-25, 2026-12-29, and 2027-01-01)
-- https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github - Actions-powered sessions, 59-minute cap, minutes and credits billing, plus the environment split (GitHub Actions-based sessions against cloud sandboxes), the by-hand session entry points, and one pull request per task (re-fetched 2026-12-13, 2026-12-18, 2026-12-20, 2026-12-25, 2026-12-29, and 2027-01-01, the 59-minute cap still stated as non-extendable)
-- https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent - the agent's earlier `coding-agent` concept path, which now answers with a 301 redirect to the Copilot on GitHub page above (re-fetched 2026-12-13, 2026-12-18, 2026-12-20, 2026-12-25, 2026-12-29, and 2027-01-01, still redirecting)
+- https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automations - triggers, availability, visibility, personal and shared types, API trigger, automation groups and proposed improvements, GitHub and MCP-server tools, security model (re-fetched 2027-01-01)
+- https://docs.github.com/en/copilot/how-tos/use-copilot-agents/cloud-agent/create-automations - creation flow, personal/shared choice, the Copilot-event trigger exclusion and its Can be triggered by dropdown, Run now testing, AI-credit limits, prompt warning (re-fetched 2027-01-01, the per-run minimum still reading 30 AI credits)
+- https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/risks-and-mitigations - the automations section of GitHub's risk model (re-fetched 2027-01-01; the section carries the attribution split and the untrusted-event prompt-injection mitigation where the approvals warning sat through 2026-12-04)
+- https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automation-rationale-and-approvals - confidence levels and the approvals caveat (re-fetched 2027-01-01)
+- https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github - Actions-powered sessions, 59-minute cap, minutes and credits billing, plus the environment split (GitHub Actions-based sessions against cloud sandboxes), the by-hand session entry points, and one pull request per task (re-fetched 2027-01-01, the 59-minute cap still stated as non-extendable)
+- https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent - the agent's earlier `coding-agent` concept path, which now answers with a 301 redirect to the Copilot on GitHub page above (re-fetched 2027-01-01, still redirecting)

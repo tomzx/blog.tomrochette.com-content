@@ -1,9 +1,9 @@
 ---
 title: MiniMax Coding Plan
 created: 2026-09-26
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, coding-subscription, minimax, pricing]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, model-access, coding-subscription, minimax, pricing, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   For engineers evaluating token-metered coding subscriptions from Chinese labs.
@@ -24,9 +24,9 @@ Credits packages at 1,000 per dollar cover overflow once subscription quota runs
 
 ## Status
 
-Active at company scale but turbulent: H1 2026 revenue hit $117M (up 283% year over year), ARR passed $800M by August, and July token consumption ran 20 times January's.
-The stock fell more than 80% from its HK$1,330 peak to HK$298 by September 21, 2026, and JPMorgan downgraded it in June, citing M3's lack of pricing power.
-The June 2 apology and compensation package followed developer complaints after the billing switch, with a refund portal on June 3.
+**Active.**
+The M Plan docs were still changing as of 2027-01-01, the weekly-only quota carve-out naming DeepSeek V4.1 Flash added since the 2026-12-27 read.
+The June 2026 billing-bug GitHub issue stands open at 5 comments (as of 2027-01-01).
 
 ## Strengths
 
@@ -86,6 +86,7 @@ I will claim something arguable: until the quota denominator and per-call billin
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched live (all 200), the M Plan intro reading the same roster (M4 beside M3.1 Flash, H3 video on Explore and Build, four tiers with Scale), the monthly-offer page still carrying the ended October 14 launch offer under the standing-promotions framing, the usage rules holding the 5-hour and weekly windows with the M4, image, and video weekly-only carve-outs and Scale weekly-only, and the off-peak offer still live at 50% subscription-quota discount (7:00 AM to 5:00 PM PST daily, MiniMax Code only, end date unannounced); the billing-bug issue still open at 5 comments; every price stands at its last dated read and no price history row.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched live (all 200), the monthly-offer page still carrying the ended October 14 launch offer under the standing-promotions framing with the tier table unchanged, the intro reading the same roster (M4 beside M3.1 Flash, Go/Explore/Build/Scale) and the usage rules holding the 5-hour and weekly windows with the M4, image, and video weekly-only carve-outs and Scale weekly-only, and the off-peak offer still live at 50% with the end date unannounced; the billing-bug issue still open at 5 comments; every price stands at its last dated read and no price history row.
 - 2027-01-01 - Rotation re-verification with a quota-mechanics move: the weekly-only carve-out on Go, Explore, and Build now names DeepSeek V4.1 Flash beside M4, image, and video (added since the 2026-12-27 read), with the intro model table listing DeepSeek V4.1 Flash on all four tiers beside M4 and M3.1 Flash; every cited URL re-fetched live (all 200), the monthly-offer page still carrying the ended October 14 launch offer under the standing-promotions framing with the $22/$55/$132 tier prices, the usage rules holding the 5-hour and weekly windows with Scale weekly-only, and the off-peak offers still live at 50% with the end date unannounced; the billing-bug issue still open at 5 comments; every price stands at its last dated read and no price history row.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -96,14 +97,14 @@ I will claim something arguable: until the quota denominator and per-call billin
 
 ## References
 
-- https://platform.minimax.io/docs/guides/pricing-token-plan - current tiers $22/$55/$132, quota windows, agent counts, Credits packages, as of 2026-10-11 and re-fetched 2026-10-14 unchanged; on 2026-10-16 the URL rendered the M Plan overview instead, so the figures stand as the last Token Plan read; still rendering the M Plan overview on 2026-10-31 (200 again on 2026-12-02) (re-fetched 2026-12-10 at 200, still the M Plan overview) (re-fetched 2026-12-27 at 200, still the M Plan overview) (re-fetched 2027-01-01 at 200, still the M Plan overview).
-- https://platform.minimax.io/docs/m-plan/monthly-offer - the M Plan tier prices (Go $22, Explore $55, Build $132) and the 50%-off launch offer through October 14 (fetched 200, 2026-10-16; re-fetched 2026-10-31, the offer page now marked ended with the tier table unchanged; re-fetched 2026-11-15 with the tier table unchanged and the page now framed as the standing promotions reference) (re-fetched 2026-12-02 with the tier table unchanged and the promotions framing standing) (re-fetched 2026-12-10 with the tier table unchanged, the promotions framing standing, and no Scale row on the table) (re-fetched 2026-12-27 with the ended-offer framing, the $22/$55/$132 regular prices, and the tier table unchanged) (re-fetched 2027-01-01 with the same state unchanged).
-- https://platform.minimax.io/docs/m-plan/token-plan-notice - the keep-or-upgrade arrangement: grandfathering, one-way prorated upgrades, forfeited Token Plan perks (fetched 200, 2026-10-16; re-fetched 2026-10-31 unchanged; re-fetched 2026-11-15 unchanged) (re-fetched 2026-12-02 unchanged, the prorated upgrade and auto-renewal grandfathering) (re-fetched 2026-12-10 at 200, the proration language readable and unchanged) (re-fetched 2026-12-27 at 200) (re-fetched 2027-01-01 at 200).
-- https://platform.minimax.io/docs/m-plan/usage-rules - the M Plan window mechanics: 5-hour non-video and weekly all-model windows, credit-pack overage, peak-hour dynamic rate limiting (fetched 200, 2026-10-16; re-fetched 2026-10-31 unchanged; re-fetched 2026-11-15 unchanged) (re-fetched 2026-12-02 unchanged, the 5-hour and weekly windows) (re-fetched 2026-12-10 with the windows unchanged and the weekly-only carve-outs now recorded: M4, image, and video on the lower tiers, Scale weekly-only) (re-fetched 2026-12-27 with the windows and the weekly-only carve-outs unchanged, Scale weekly-only in this fetch) (re-fetched 2027-01-01 with the weekly-only carve-out now naming DeepSeek V4.1 Flash beside M4, image, and video, Scale weekly-only unchanged).
-- https://platform.minimax.io/docs/m-plan/intro - the M Plan roster: M3.1 Flash Preview text, H3 video on Explore and Build, harness guides for Claude Code, Codex, Cursor, OpenCode, Pi, Hermes Agent, and OpenClaw (fetched 200, 2026-10-16; re-fetched 2026-10-31 with the Preview-retirement notice) (re-fetched 2026-12-02 with the Preview-retirement notice unchanged) (re-fetched 2026-12-10 with the roster now listing M4 beside M3.1 Flash under the M4 Flagship Released banner) (re-fetched 2026-12-27 with the roster (M4 beside M3.1 Flash, four tiers with Scale) unchanged) (re-fetched 2027-01-01 with the roster now listing DeepSeek V4.1 Flash on all four tiers beside M4 and M3.1 Flash).
-- https://platform.minimax.io/docs/token-plan/faq - Subscription Key mechanics, no-refund policy, production guidance, peak-hour rate limiting (live 200 on 2026-10-16 as the legacy plan's FAQ, content not re-read that run; on 2026-10-31 the URL serves the M Plan FAQ, carrying the production guidance, peak-hour rate limiting, and credit-pack rules) (re-fetched 2026-12-02, still silent on refunds in the fetched text) (re-fetched 2026-12-10, still silent on refunds in the fetched text) (re-fetched 2026-12-27 at 200) (re-fetched 2027-01-01 at 200, still silent on refunds in the fetched text).
-- https://github.com/MiniMax-AI/MiniMax-M2.7/issues/47 - critical billing-bug report: passive quota drain, unverifiable cache discount, $20 Plus in June 2026 (200 again on 2026-10-31; re-checked 2026-11-15, still open at 5 comments) (re-checked 2026-12-02, still open at 5 comments) (re-checked 2026-12-10, still open at 5 comments) (re-checked 2026-12-27, still open at 5 comments) (re-checked 2027-01-01, still open at 5 comments).
-- https://news.aibase.com/news/28699 - the June 2, 2026 apology, compensation package, and Coding Plan to Token Plan switch (200 again on 2026-10-31) (200 again on 2026-12-02) (200 again on 2026-12-10) (200 again on 2026-12-27) (200 again on 2027-01-01).
-- https://eu.36kr.com/en/p/3993817731234817 - critical business reporting: developer backlash, JPMorgan downgrade, market value collapse, H1 2026 financials (200 again on 2026-10-31) (200 again on 2026-12-02) (200 again on 2026-12-10) (200 again on 2026-12-27) (200 again on 2027-01-01).
-- https://github.com/MiniMax-AI/MiniMax-M4 - the M4 flagship repository, created 2026-12-03, grounding the M4 release date recorded in What it is (fetched via the GitHub API, 2026-12-10) (re-fetched 2027-01-01 at 200).
-- https://platform.minimax.io/docs/m-plan/off-peak-offer.md - the off-peak offer page (50% subscription-quota discount on MiniMax language models in MiniMax Code, 7:00 AM to 5:00 PM PST daily, and DeepSeek V4.1 Flash at 50% off during DeepSeek's official off-peak hours), fetched 2026-12-14; re-fetched 2026-12-27 with the offer still live at 50%; re-fetched 2027-01-01 with the offer still live at 50%.
+- https://platform.minimax.io/docs/guides/pricing-token-plan - the last Token Plan read: tiers $22/$55/$132, quota windows, Credits packages; the URL now serves the M Plan overview
+- https://platform.minimax.io/docs/m-plan/monthly-offer - the M Plan tier prices (Go $22, Explore $55, Build $132), the ended 50%-off launch offer through October 14, and the standing-promotions framing
+- https://platform.minimax.io/docs/m-plan/token-plan-notice - grandfathering, one-way prorated upgrades, forfeited Token Plan perks
+- https://platform.minimax.io/docs/m-plan/usage-rules - the M Plan window mechanics: 5-hour non-video and weekly all-model windows, the weekly-only carve-outs naming M4, image, video, and DeepSeek V4.1 Flash, Scale weekly-only, credit-pack overage, peak-hour rate limiting
+- https://platform.minimax.io/docs/m-plan/intro - the M Plan roster: M4 beside M3.1 Flash, DeepSeek V4.1 Flash on all four tiers, H3 video on Explore and Build, harness guides
+- https://platform.minimax.io/docs/token-plan/faq - Subscription Key mechanics, production guidance, peak-hour rate limiting, and the current FAQ's silence on refunds
+- https://github.com/MiniMax-AI/MiniMax-M2.7/issues/47 - critical billing-bug report: passive quota drain, unverifiable cache discount, $20 Plus in June 2026 (open at 5 comments as of 2027-01-01)
+- https://news.aibase.com/news/28699 - the June 2, 2026 apology, compensation package, and Coding Plan to Token Plan switch
+- https://eu.36kr.com/en/p/3993817731234817 - the developer backlash around the June 2026 billing switch
+- https://github.com/MiniMax-AI/MiniMax-M4 - the M4 flagship repository grounding the M4 release date (2026-12-03) in What it is
+- https://platform.minimax.io/docs/m-plan/off-peak-offer.md - the off-peak offers: 50% subscription-quota discount on MiniMax language models in MiniMax Code (7:00 AM to 5:00 PM PST daily) and DeepSeek V4.1 Flash at 50% off in DeepSeek's off-peak hours

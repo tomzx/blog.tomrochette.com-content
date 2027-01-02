@@ -1,7 +1,7 @@
 ---
 title: Paolo Perrone (The AI Engineer)
 created: 2026-12-24
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, newsletter, education]
 readability: 3
@@ -20,10 +20,8 @@ The about page names its gap explicitly: between "what is ChatGPT?" posts and ar
 
 ## Status
 
-Active as of 2026-12-31.
-The newest piece is "How to Debug From Logs With a Coding Agent" (2026-12-30), and the feed shows fourteen posts between November 12 and December 30, 2026, twice weekly as promised.
-The 2026 output is this section's subject matter at explainer register: running coding agents overnight with budgets and logs, running them in parallel with one file each, making agents prove their own work, what spec-driven development is, and what a software factory is ("how to trust a change nobody read").
-The verification thread runs through the December pieces: scripts judge every change, agents break their own code, and tests run before trust.
+**Active.**
+The newest piece is "How to Debug From Logs With a Coding Agent", published 2026-12-30.
 
 ## Strengths
 
@@ -33,7 +31,7 @@ The verification thread runs through the December pieces: scripts judge every ch
 
 ## Cautions
 
-- The bio's impressive list (NVIDIA, Google, LangChain, YC, 150K+ LinkedIn) is self-stated and unchecked by any independent coverage this run: HN searches found nothing substantive on him or the newsletter.
+- The bio's impressive list (NVIDIA, Google, LangChain, YC, 150K+ LinkedIn) is self-stated and unchecked by any independent coverage: HN searches found nothing substantive on him or the newsletter.
 - Explainers stop at intro-to-intermediate depth by design (8-to-10-minute reads), so they are an on-ramp, not a reference.
 - The free content funnels to paid tutorials and courses, so the free feed doubles as the marketing layer.
 
@@ -71,6 +69,7 @@ Not for experts seeking benchmarks or novel technique; the register is the struc
 
 - 2026-12-24 - Created from the alternbits/awesome-ai-newsletters wiring run's handoff after the named-voice check passed (Paolo Perrone signs the about page and every post), admitted on twice-weekly cadence (twelve posts November 12 to December 24, 2026).
 - 2026-12-31 - Newest piece moved to "How to Debug From Logs With a Coding Agent" (2026-12-30), fourteen posts November 12 to December 30; the homepage's paid tiers became readable ($19 a month, $185 a year) and Price history is seeded; Top 5's first entry moved to the new piece.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -83,9 +82,8 @@ Not for experts seeking benchmarks or novel technique; the register is the struc
 - https://theaiengineer.substack.com/ - the homepage, grounding the positioning, the byline, the over-34,000-subscriber count as of 2026-12-24, and the $19/$185 paid tiers as of 2026-12-31
 - https://theaiengineer.substack.com/p/how-to-debug-from-logs-with-a-coding - the newest piece (2026-12-30)
 - https://theaiengineer.substack.com/about - the about page grounding Perrone's bio, the Tuesday/Friday format, and the free-plus-paid structure
-- https://theaiengineer.substack.com/feed - the RSS feed grounding the fourteen posts between November 12 and December 30, 2026
+- https://theaiengineer.substack.com/feed - the RSS feed grounding the post dates and the twice-weekly cadence
 - https://theaiengineer.substack.com/p/how-to-run-a-coding-agent-overnight - the newest piece (2026-12-24)
 - https://theaiengineer.substack.com/p/how-to-run-coding-agents-in-parallel - the parallel-agents explainer (2026-12-09)
 - https://theaiengineer.substack.com/p/make-coding-agents-prove-their-work - the verification essay (2026-12-07)
 - https://theaiengineer.substack.com/p/what-is-spec-driven-development - the spec-driven-development explainer (2026-12-04)
-- https://theaiengineer.substack.com/p/what-is-a-software-factory - the software-factory explainer (2026-12-12)

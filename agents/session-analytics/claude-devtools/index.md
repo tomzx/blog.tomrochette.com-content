@@ -1,9 +1,9 @@
 ---
 title: claude-devtools
 created: 2026-10-06
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, observability, claude-code, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, llm=deepseek-v4.1-flash, session-analytics, observability, claude-code, open-source]
 readability: 3
 audience_notes: >
   Engineers who want to see everything a Claude Code session actually did, from token sources to tool payloads, after the fact.
@@ -24,18 +24,15 @@ Made by matt1398, MIT-licensed, with docs at claude-dev.tools.
 
 ## Status
 
-Young: 3,971 stars (the dated baseline), 318 forks, 34 open issues, created 2026-02-07, pushed 2026-12-19, as of 2026-12-26.
+**Active.**
+Pushed 2026-12-19, with 34 open issues and 23 open pull requests as of 2026-12-30.
+Latest release v0.6.0, published 2026-12-19.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=matt1398/claude-devtools&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=matt1398/claude-devtools&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=matt1398/claude-devtools&type=date&legend=top-left" />
 </picture>
-
-Its Show HN reached 69 points on 2026-02-13, two days after the 1,085-point "Claude Code is being dumbed down?" thread that motivated it.
-The release line returned to v0.6.0 on 2026-12-19 (recorded below) after being quiet since v0.5.0 on 2026-05-13, so read the commit log rather than the releases page for current state.
-Two pull requests merged on 2026-11-28, the first default-branch commits since 2026-09-26: the parser treats the Agent tool as a subagent spawn (Claude Code 2.1.63 renamed Task, PR 238), and the `pnpm test:*` scripts point at existing files again (PR 247).
-**The deepest tool in the category for one harness, born from a specific grievance, still pre-1.0 with a release cadence measured in months (v0.6.0 the first release since 2026-05-13).**
 
 ## Strengths
 
@@ -83,6 +80,8 @@ Not for multi-harness coverage, live observation, or anyone who needs a maintain
 - 2026-12-20 - Recorded v0.6.0 (2026-12-19, published 08:46 UTC after the morning pass: session reading gaining copied tool results and intermediate assistant messages straight from the transcript, AI response groups staying expanded when opening a session or following live output, subagent following extended to the newer `Agent` tool beside older `Task` calls, optional local retention for desktop session copies, RPM builds on Ubuntu 24.04, and the Docker config persistence fix); open issues 55 to 54, forks unchanged at 317, the pushed date moved to 2026-12-19.
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched and live (the two chart URLs answered 403 in the batch and 200 on solo retry, the known transient); the release line still at v0.6.0 (2026-12-19) read from the per_page=100 releases feed, the pushed date unchanged; forks 317 to 318, open issues 54 to 34 through the issues-only search with the repos endpoint reading 55, the difference 21 open pull requests per the count ruling.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live (the docs site still presenting itself free and open source under MIT); no release after v0.6.0 (2026-12-19, read from the per_page=100 releases feed) and no default-branch commit after it, the pushed date unchanged at 2026-12-19; forks 318 to 321, open issues unchanged at 34 through the issues-only search with the repos endpoint reading 57 (23 open pull requests, the difference named per the count ruling); the Compared-to agentsview figure moved from 75 to the current 79 listed session sources.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [agents-observe](../agents-observe/index.md) - the live counterpart for the same harness
@@ -93,12 +92,8 @@ Not for multi-harness coverage, live observation, or anyone who needs a maintain
 
 ## References
 
-- https://github.com/matt1398/claude-devtools - repository, 3,960 stars and 305 forks as of 2026-10-06, MIT license, created 2026-02-07 (re-fetched 2026-12-09)
+- https://github.com/matt1398/claude-devtools - repository: pushed 2026-12-19, 34 open issues and 23 open pull requests as of 2026-12-30, MIT license, created 2026-02-07
 - https://raw.githubusercontent.com/matt1398/claude-devtools/main/README.md - the feature set, install paths, and the v2.1.20 grievance framing (re-fetched 2026-12-09)
 - https://claude-dev.tools - the docs site, whose structured data lists a $0 offer (re-fetched 2026-12-09)
-- https://api.github.com/repos/matt1398/claude-devtools/releases - v0.5.0 (2026-05-13) as the newest tagged release, the quiet release line (re-fetched 2026-12-09)
-- https://hn.algolia.com/api/v1/items/47004712 - the 69-point Show HN of 2026-02-13 (re-fetched 2026-12-09)
-- https://hn.algolia.com/api/v1/items/46978710 - the 1,085-point "Claude Code is being dumbed down?" thread the tool answers (re-fetched 2026-12-09)
-- https://symmetrybreak.ing/blog/claude-code-is-being-dumbed-down/ - the blog post that started the backlash (re-fetched 2026-12-09)
-- https://api.github.com/repos/matt1398/claude-devtools/pulls/238 - the parser fix that treats the Agent tool as a subagent spawn, merged 2026-11-28
-- https://api.github.com/repos/matt1398/claude-devtools/pulls/247 - the test-script repair, merged 2026-11-28
+- https://api.github.com/repos/matt1398/claude-devtools/releases - the release line, newest v0.6.0 (2026-12-19)
+- https://symmetrybreak.ing/blog/claude-code-is-being-dumbed-down/ - the blog post that started the v2.1.20 grievance the tool answers

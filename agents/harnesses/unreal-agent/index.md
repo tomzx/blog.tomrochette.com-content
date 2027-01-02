@@ -1,7 +1,7 @@
 ---
 title: Unreal Agent
 created: 2026-09-25
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, harness, coding-agent, go, async, llm=glm-5.4]
 readability: 3
@@ -21,17 +21,15 @@ Unreal Labs says it was founded by engineers from CERN, Meta, Snap, Bloomberg, a
 
 ## Status
 
-Active and five weeks old.
-The repo was created 2026-09-21, the launch thread landed 2026-09-22 at 247 points as of 2026-12-12 (122 comments as of 2026-09-25), and the repo stood at 2,187 stars and 125 forks with its default branch last committed 2026-10-06 (the repository-level pushed date last moved to 2026-12-21 on side branches, GitHub, as of 2026-12-25).
+**Active.**
+The default branch has been quiet since 2026-10-06, with repository-level pushes on side branches to 2026-12-21 (GitHub, as of 2026-12-25).
+Latest release v0.3.1, published 2026-10-06.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=unreallabsai/unreal-agent&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=unreallabsai/unreal-agent&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=unreallabsai/unreal-agent&type=date&legend=top-left" />
 </picture>
-
-Four releases are published: v0.1.0 and v0.1.1 on launch day, v0.2.0 on 2026-09-23, and v0.3.1 on 2026-10-06, which moved distribution to GoReleaser with a Homebrew tap and updated the README's runner and TUI documentation (the tag list holds a fifth entry, v0.3.0, tagged the same October 6 as v0.3.1 and never given a release).
-That traction at day three was exo-class: exo entered this index at 1,919 stars on a 169-point thread.
 
 ## Strengths
 
@@ -81,6 +79,7 @@ The plain summary is that its one claim, async tool calls cut harness token over
 - 2026-12-19 - Rotation re-verification, re-fetching every cited reference (all live): the vendor blog's Harbor-linked figures (57.9 percent at 1.73M input tokens on Terminal-Bench 4.0 against Pi's 55.0 at 2.83M, on GPT-6 Astra xhigh), the company backing line, the cited HarnessTax study, and the launch thread (still 247 points) all re-confirmed, with the default branch quiet since 2026-10-06, four releases over five tags with v0.3.1 still the newest, and the repository-level pushed date still 2026-12-07 on side branches, against the GitHub API.
 - 2026-12-25 - Rotation re-verification, re-fetching every cited reference (all live): the vendor blog's Harbor-linked figures (57.9 percent at 1.73M input tokens on Terminal-Bench 4.0 against Pi's 55.0 at 2.83M, on GPT-6 Astra xhigh), the company backing line, and the launch thread (still 247 points) re-confirmed, with the default branch quiet since 2026-10-06, v0.3.1 still the newest release, and the repository-level pushed date moved to 2026-12-21 on side branches, against the GitHub API and the fetched pages.
 - 2026-12-29 - Rotation re-verification, re-fetching every cited reference (all live): the vendor blog's Harbor-linked figures (57.9 percent at 1.73M input tokens on Terminal-Bench 4.0 against Pi's 55.0 at 2.83M, on GPT-6 Astra xhigh), the company backing line, and the launch thread (still 247 points) re-confirmed, with the default branch quiet since 2026-10-06, v0.3.1 still the newest release, and the repository-level pushed date still 2026-12-21 on side branches, against the GitHub API and the fetched pages.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -92,8 +91,8 @@ The plain summary is that its one claim, async tool calls cut harness token over
 
 ## References
 
-- https://github.com/unreallabsai/unreal-agent - the repo, MIT license, releases, and star and fork counts as of 2026-10-20
+- https://github.com/unreallabsai/unreal-agent - the repo, MIT license, and releases as of 2026-10-20
 - https://unreallabs.ai/blog/unreal-agent/ - the architecture, async tool-call model, Harbor-linked benchmark tables, and company backing
-- https://news.ycombinator.com/item?id=49805748 - the launch thread (242 points and 122 comments as of 2026-09-25, re-read at 247 points as of 2026-11-13) and the baseline-mismatch critique
+- https://news.ycombinator.com/item?id=49805748 - the launch thread and the baseline-mismatch critique
 - https://unreallabs.ai/ - the company positioning and the Sequoia and First Round backing line
 - https://arena.ai/blog/coding-agents-harness-tax - the HarnessTax study the announcement cites as its framing reference

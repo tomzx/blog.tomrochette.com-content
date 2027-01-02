@@ -1,7 +1,7 @@
 ---
 title: Gas Town
 created: 2026-08-27
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, orchestration, multi-agent, git-worktrees, open-source, tmux]
 readability: 3
@@ -23,21 +23,16 @@ Claude Code is the default runtime with Codex, Copilot, Gemini, and Cursor confi
 
 ## Status
 
-**Shut down: Yegge killed the project in September 2026 and admitted he never successfully built anything with it, so the category's most famous experiment is now a death record that stays because deaths are information.**
-Per [Latent Space's AINews roundup](https://www.latent.space/p/ainews-reality-checks-on-ai-news) (2026-09-17), citing Dan Luu's 2026-09-15 post on X, Yegge shut Gas Town down despite spending many thousands a month on coding agent subscriptions.
-As of 2026-10-11: 18,323 stars, 1,686 forks, 507 open issues, created 2025-12-16, latest release v1.2.1 on 2026-06-06.
-As of 2026-12-20 main pushed 2026-12-18 with v1.2.1 (2026-06-06) still the latest release (GitHub API).
-The repository is not entirely frozen: security-fix commits for a Go toolchain CVE and a git CVE landed on the default branch on 2026-11-12 (GitHub API), with the release line unmoved since v1.2.1, so the repo is a maintained archive rather than an abandoned one.
+**Dead.**
+Pushed 2026-12-18 (GitHub API, as of 2026-12-20).
+507 open issues as of 2026-10-11 (GitHub API).
+Latest release v1.2.1, published 2026-06-06.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=gastownhall/gastown&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=gastownhall/gastown&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=gastownhall/gastown&type=date&legend=top-left" />
 </picture>
-
-The repo remains public and nominally maintained: dependency-security upkeep has continued past the 2026-10-20 Go build fix, with four advisory-driven dependency bumps and a config fix landing 2026-10-24, the Dolt dependency pinned and then required at 2.6.0 on 2026-10-25, further advisory-driven Go dependency bumps on 2026-10-28, and a dependency fix (klauspost/compress 1.20.2, undici 7.30.2) landing 2026-11-10, but no release has shipped since June and nothing suggests a revival.
-**Its HN footprint dwarfs every tool in this section: the announcement thread (354 points), Maggie Appleton's field analysis (403 points), the v1.0 post (113 points), and the governance controversy (253 points).**
-That controversy, [issue #3649](https://github.com/gastownhall/gastown/issues/3649), asked whether the town improves itself using agents running on users' LLM credits, and Appleton's account records the texture: entirely vibecoded, thousands of dollars a month in API burn, and a $GAS meme coin the project did not authorize.
 
 ## Strengths
 
@@ -86,6 +81,7 @@ The disagreeable claim I will defend: strip the metaphors away and what remains 
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-11-14, not archived); the record stands unchanged, v1.2.1 still the latest release.
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-12-18, not archived); the record stands unchanged, v1.2.1 (2026-06-06) still the latest release.
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched (repo state through gh api: pushed 2026-12-18, not archived); the record stands unchanged, v1.2.1 (2026-06-06) still the latest release, and Maggie Appleton's analysis re-read still carrying the vibecoded, API-burn, and $GAS meme-coin record.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -97,7 +93,7 @@ The disagreeable claim I will defend: strip the metaphors away and what remains 
 ## References
 
 - https://github.com/gastownhall/gastown - README: architecture, concepts, installation, prerequisites
-- https://api.github.com/repos/gastownhall/gastown - stars, forks, issues, push dates as of 2026-09-26
+- https://api.github.com/repos/gastownhall/gastown - issues, push dates as of 2026-09-26
 - https://maggieappleton.com/gastown - the 403-point field analysis: patterns, bottlenecks, costs, the meme coin
 - https://www.latent.space/p/ainews-reality-checks-on-ai-news - the AINews issue (2026-09-17) reporting Yegge's shutdown of Gas Town, citing Dan Luu
 - https://news.ycombinator.com/item?id=46458936 - the 354-point announcement thread (Welcome to Gas Town)

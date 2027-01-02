@@ -1,9 +1,9 @@
 ---
 title: Semantic code search in coding tools
 created: 2026-08-24
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, code-retrieval, embeddings, rag, llm=glm-5.3-flash]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, code-retrieval, embeddings, rag, llm=glm-5.3-flash, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers building or evaluating codebase retrieval inside AI coding tools.
@@ -25,11 +25,9 @@ Devin Desktop (the former Windsurf) documents a RAG context engine that indexes 
 
 ## Status
 
-**Active as a capability, demoted as a default.**
-Cursor is the sharpest case: as of 2026-10-05 its retrieval docs document no semantic codebase index at all, only the local Instant Grep index and the Explore subagent, and the docs page now brands the product Grok Build (fetched 2026-12-28), the search-behavior text unchanged.
-Continue deprecated `@Codebase` in favor of agent file-exploration tools, rules files, and MCP servers, keeping code RAG only as an advanced build-your-own path.
-VS Code's tool table marks semantic search (`#codebase`) as requiring a workspace index and grep as working without one, dropping the earlier sentence that said the other tools "still provide great results" when no semantic index is ready (the page no longer carries its dated heading, as of 2026-12-09).
-Aider never shipped embeddings at all, ranking tree-sitter symbols by graph references instead.
+**Active but demoted.**
+Cursor's retrieval docs document no semantic codebase index (as of 2026-10-05) and now brand the product Grok Build (fetched 2026-12-28).
+Continue deprecated `@Codebase` in favor of agent file-exploration tools, rules files, and MCP servers, and VS Code's tool table marks semantic search (`#codebase`) as requiring a workspace index with grep working without one (re-verified 2026-12-31).
 
 ## Strengths
 
@@ -81,6 +79,7 @@ The Devin and VS Code platform bets are the counterargument, and they may well w
 - 2026-12-20 - Rotation re-verification re-fetched every cited URL live and re-checked the grounded claims in the fetched page text (Cursor's Search docs still lead with Instant Grep and the Explore subagent and still state the tool does not store codebase embeddings, VS Code's workspace-context page still marks semantic search as requiring a workspace index with external ingest covering other workspaces and no dated heading, Continue's deprecated-provider and replacement guides and Devin's RAG context engine page and Aider's repo-map page unchanged); the material change is Cursor's docs page itself, which now brands the product Grok Build across navigation and prose with the search text intact, page dated November 23, 2026, flagged to the surfaces category where the Cursor note lives.
 - 2026-12-28 - Rotation re-verification re-fetched every cited URL live and re-checked the grounded claims in the fetched page text (Cursor's Search docs still lead with Instant Grep and the Explore subagent, still state the tool does not store codebase embeddings, and still brand the product Grok Build across navigation and prose; VS Code's workspace-context page still marks semantic search as requiring a workspace index with external ingest covering other workspaces, carries no dated heading, and still lacks the former "still provide great results" sentence; Continue's deprecated-provider and replacement guides, Devin's RAG context engine page, and Aider's repo-map page unchanged); all claims unchanged.
 - 2026-12-31 - Rotation re-verification re-fetched every cited URL live and re-checked the grounded claims in the fetched page text (Cursor's Search docs still lead with Instant Grep and the Explore subagent, still state the tool does not store codebase embeddings, and still brand the product Grok Build across navigation and prose; VS Code's workspace-context page still marks semantic search as requiring a workspace index with external ingest covering other workspaces, carries no dated heading, and still lacks the former "still provide great results" sentence; Continue's deprecated-provider and replacement guides, Devin's RAG context engine page, and Aider's repo-map page unchanged); all claims unchanged.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

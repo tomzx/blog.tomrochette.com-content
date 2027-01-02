@@ -1,7 +1,7 @@
 ---
 title: EverOS
 created: 2026-10-09
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, memory, agent-memory, markdown, local-first]
 readability: 3
@@ -27,34 +27,15 @@ EverMind also sells EverOS Cloud, a managed deployment of the same engine, and p
 
 ## Status
 
-**Young, fast-moving, and vendor-led, with the section's familiar thin public footprint.**
-13,444 stars and 941 forks as of 2026-10-28, created 2025-10-28, default branch pushed 2026-12-28 (the default branch moved November 30 to December 27 past the v1.8.0 release commit of 2026-11-25; GitHub API, re-checked 2026-12-28).
+**Active.**
+Pushed 2026-12-31 (GitHub API), with PRs still landing, the latest #919.
+Latest product release v1.8.0, published 2026-11-25.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=EverMind-AI/EverOS&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=EverMind-AI/EverOS&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=EverMind-AI/EverOS&type=date&legend=top-left" />
 </picture>
-
-The v1.7.1 record (2026-11-20, PyPI in sync at 1.7.1, a 1.x line that reached 1.7 within a year of creation; the later v1.8.0 is recorded below): the pending 1.6.0 contract-and-refactor line shipped (the everalgo pinned algorithm packages, the MemoryService, KnowledgeService, and OpsService composition-root refactor, and the breaking settings changes recorded on 2026-10-31) alongside the Cloud-aligned memory deletion endpoints (deletion by `user_id`/`agent_id`, by session, or one owner's session, answering with the matched filters and a count, refusing with `SESSION_BUSY` while a session is still being memorized, and everos-mcp's `forget_session` now working against a self-hosted server), recovery improvements when writes, background tasks, and file updates overlap, safeguards for large search workloads, and unused vectors kept out of query results; v1.5.0 (October 21) had added async ingestion (an `/add` with `async_mode` answers in milliseconds and extracts on a durable background queue, matching the cloud API's contract), configurable embedding dimensions, and startup validation that refuses an index the configured model cannot have produced, and v1.5.1 (October 22) raised the default query-embedding concurrency from 4 to 16, lifting sustained hybrid search from about 9 to a held 10 requests a second.
-The tracked 1.7.0 line shipped on November 13: the pending line's breaking everalgo 2026-11 contract with per-task LLM and profile building from episodes (every profile item cites the conversation it comes from) plus the online purge API (`POST /api/v2/memory/purge` with a confirm step and a job-status endpoint, clearing a whole memory root, one app, or one project while the server keeps serving).
-The pending line grew again (November 16, breaking): one EpisodeExtracted record per memcell with episode summaries built offline, still unreleased on GitHub and PyPI (both at v1.7.0/1.7.0).
-The pending line grew again (November 18 to 19, breaking): search rebuilt as three-lane hybrid ranking with agentic facts capped, then body-vector agentic search with bounded recall pools; the whole pending line shipped as v1.7.1 (November 20, PyPI in sync at 1.7.1) with additions on top: a language-naming call before each conversation's episode is written (the episode, its summary, its atomic facts, and its first profile follow the named language), a memcell's atomic facts and clustering embedding computed once for all of its owners, a new `POST /memory/device/add` route giving one hardware device separate memory per person it hears, and Foresight removed (off by default since 1.2.3, with its data dropped on first start), the breaking points being `hybrid` search's `top_k` now counting episodes at one atomic fact each and the Python pipeline and EpisodeStore APIs.
-The vendor's site claims SOTA numbers (LoCoMo 93.05, LongMemEval 83.00, HaluMem 93.04) from its own reproducible benchmark harness, and the system does not appear among the published commercial leaders of the independent Agent Memory Leaderboard's first cycle (August 2026).
-The pending line extended (November 20 to 24, no release after v1.7.1): an opt-in raw input log for `/add` whose entries can be deleted with their memories, smartcomment execution tracing in memtrace, NVIDIA NIM documented as an `[llm]` endpoint, a LoCoMo results page, LLM replies repaired for code fences and trailing commas with a 503 on an unusable reply, clusters re-discovered under the deletion lock, and files removed mid-read treated as absent.
-
-The pending line shipped as v1.8.0 (November 25, PyPI in sync at 1.8.0): every route refuses a request carrying another site's `Origin` or arriving under a public domain name, `file://` content items are refused until a directory is allowed, keyword search reads its table once per query, vector search uses a 1-bit index re-ranked on the stored vectors, a search waits for open-file headroom instead of failing (so concurrent searches no longer run the server out of file descriptors), every accepted `/memory/add` is kept in a raw input log that is now on by default, and MemTrace execution tracing ships as an optional extra; on a 4-core, 8 GB server holding 169k memories `hybrid` search sustains 14 to 16 requests per second against under 4 in 1.7.1 and `keyword` 120 to 140 against 70, and the upgrade needs a setting for a web UI on another origin, a forwarding reverse proxy, or `file://` clients, rebuilds the vector index once, and wants a store indexed with the `nltk` tokenizer rebuilt.
-The pending line grew again (December 3 to 4, no release after v1.8.0): embeddings route through named providers (#678) shared across chat tasks (#674), the memory root is private to its owner (#652), skill filters use one array-intersection predicate with agent filters resolved through case lineage (#689, #680), upstream errors are classified and returned with their detail (#679), kana tokens keep character bigrams in the tokenizer (#662), configured credentials stay out of output (#677), and a memory lifecycle invariants and test map document landed (#639).
-The pending line grew after v1.8.0 (November 30 to December 3, no release): private-address URI fetches blocked and knowledge ids scoped, the input log kept private to its owner with retention applied to idle scopes at startup and session input cleared before memory deletion, deleted owners redacted from the input log and device-add requests audited in it, a portable memory export, verify, and import in the CLI (#655), erased traces and deferred export in memtrace, site-local `fec0::/10` addresses refused in URI fetches, named providers shared across chat tasks, the whole purge attempt counted toward the run budget, and configured credentials kept out of output (#677, the default branch's HEAD commit of 2026-12-03).
-
-I found no Hacker News thread through 2026-10-09 searches, so the 13k stars rest on the vendor's channels and plugin ecosystems, the same stars-ahead-of-discussion pattern this section has flagged on Supermemory, Cabinet, and memU.
-
-The pending December 7 batch (unreleased as of 2026-12-07, no release after v1.8.0): unfinished memcell extraction resumed (#668), the system database private on POSIX (#670), and Hangul tokens kept with character bigrams (#657).
-
-The pending batch extended again (December 19 to 23, no release after v1.8.0, 130 commits past the tag): an NVIDIA NeMo Relay memory worker plugin (#830) matching the Relay 1.0 CLI install and headers (#831), the MCP server reporting queued memory flushes as pending (#810), requiring the user turn for personal memory saves (#782), rejecting unconfirmed memory API responses (#783), and honoring the requested agent memory kind during recall (#781), Hermes server env and active profile isolation (#792), and benchmark tables linking their sources (#829), beside the README's unified hero and 10-language translation wave recorded December 20 and the December 23 additions: cascade honoring the caller's scan and maintenance intervals (#767), README curl-quoting fixes with NeMo Relay release setup docs (#847), and skill lineage refreshed after source case edits (#842).
-
-The plugin train published its release objects beside the frozen product line (no product release after v1.8.0, PyPI in sync at 1.8.0 as of 2026-12-26): nemo-relay-v0.1.0 (December 22), the NeMo Relay worker's first cut (the official Python gRPC worker bundle for NeMo Relay 1.x), and dsh-plugin-v0.2.0 (December 24), the DeepSeek Harness plugin's prebuilt npm tarball cut. The pending batch extended to 146 commits past the tag (December 23-to-26: a Python SDK with `wrap_openai` and add, search, and status CLI commands (#883), a built-in `/mcp` HTTP endpoint exposing the server with agent skills (#886), OME queued runs recovered after a restart (#874), MCP gateway writes guarded against unconfirmed retries (#871), Codex function calls and results retained in captured turns (#865), a turn whose text was cut inside an emoji kept whole (#872) with new captures staying pending after a late flush (#864), and Antigravity using serverUrl with MCP Registry CI added (#869)). The plugin train published a third cut (December 28): mcp-v0.2.1, the standalone EverOS MCP server's patch release (PyPI in sync at 0.2.1), shipping the recorded MCP-batch items and adding pending-flush recovery cleared after confirmed session deletion including a zero-count deletion (#892), queued saves reported as pending with duplicate writes discouraged (#783, #810, #871), and personal saves requiring a user message with stale profiles skipped and the requested agent memory kind honored (#782, #845, #781); the pending batch extended to 147 commits past the tag (December 27: the pending-flush clearing #892 the plugin cut ships).
-## Strengths
 
 ## Strengths
 
@@ -123,6 +104,7 @@ Not for teams needing published hosted pricing, independent benchmark evidence, 
 - 2026-12-29 - Volatile re-verification: no release object after mcp-v0.2.1 on the plugin train and none past v1.8.0 on the product line; the pending batch grew from 147 to 151 commits past the tag (December 29: docs and MCP-registry listing commits #913, #914, #917); the push date refreshed to 2026-12-29.
 - 2026-12-30 - Volatile re-verification: no release after mcp-v0.2.1 on the plugin train and none past v1.8.0 on the product line; the pending batch extended from 151 to 152 commits past the tag (December 29: heavy core checks routed by changed paths in CI #918); the push date refreshed to 2026-12-30.
 - 2026-12-31 - Volatile re-verification: no release after mcp-v0.2.1 and no product release after v1.8.0; the pending batch extended from 152 to 153 commits past the tag (December 30-to-31: the MCP Registry listing everos-mcp 0.2.1 #914 and the README slimming with the SDK quickstart folded in #919); the push date refreshed to 2026-12-31.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -134,12 +116,12 @@ Not for teams needing published hosted pricing, independent benchmark evidence, 
 
 ## References
 
-- https://github.com/EverMind-AI/EverOS - repository, 13,400 stars, forks, activity, description, as of 2026-10-11
+- https://github.com/EverMind-AI/EverOS - repository, activity, description, pushed 2026-12-31
 - https://raw.githubusercontent.com/EverMind-AI/EverOS/main/README.md - the markdown-plus-SQLite-plus-LanceDB stack, the two tracks, scoping ids, reflection, and the integration table
 - https://api.github.com/repos/EverMind-AI/EverOS/license - the Apache-2.0 license file, verified through the GitHub API
-- https://api.github.com/repos/EverMind-AI/EverOS/releases - the v1.4.x release train, as of 2026-10-09
-- https://pypi.org/pypi/everos/json - everos 1.4.2, in sync with the GitHub tag (re-verified 2026-10-19)
+- https://api.github.com/repos/EverMind-AI/EverOS/releases - the release train, latest product release v1.8.0 (2026-11-25)
+- https://pypi.org/pypi/everos/json - everos on PyPI, 1.8.0 in sync with the GitHub tag
 - https://docs.evermind.ai - the documentation root: EverOS Cloud, open-source, and API reference surfaces
 - https://evermind.ai - the vendor site: SOTA claims, the EverCore research line, the product family, and the missing published pricing
 - https://hn.algolia.com/api/v1/search?query=everos&tags=story - the footprint scan finding no thread (2026-10-09), the thin-discussion record
-- https://agentmemoryleaderboard.ai/ - the independent academic-consortium leaderboard whose published first-cycle commercial leaders do not include this system (the site returned 522, origin unreachable, at fetch time on 2026-10-11)
+- https://agentmemoryleaderboard.ai/ - the independent academic-consortium leaderboard whose published first-cycle commercial leaders do not include this system

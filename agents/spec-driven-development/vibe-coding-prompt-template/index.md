@@ -1,9 +1,9 @@
 ---
 title: Vibe Coding Prompt Template
 created: 2026-10-07
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, prompts, workflow, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, prompts, workflow, open-source, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers and non-engineers choosing a spec-first workflow and wondering whether the discipline really needs a CLI.
@@ -23,17 +23,15 @@ A small npm CLI (`npx vibeworkflow`, v0.4.0) wraps the same flow for people who 
 
 ## Status
 
-Active, solo-maintained, and adopted without the front page.
-As of 2026-10-14: 3,139 stars and 386 forks since creation on 2025-04-14, MIT, solo author (Alp Yalay, the KhazP account); as of 2026-12-31, pushed 2026-11-17 with release v3.2.0 (2026-11-17, The Fresh-Chat Release) still the newest of nine: Parts 1-3 now work in a fresh chat, carrying their question sets, A/B/C templates, and exact save/attach/next-step instructions so the earlier conversation is no longer needed, Part 4 bundles its AGENTS.md, MEMORY.md, REVIEW-CHECKLIST.md, and agent_docs templates with CI drift-checking them against the repository's own templates, the planning skills gained a Quick, Guided, and Deep router handing off explicitly to vibe-change, vibe-debug, and vibe-verify with one reporting format, vibe-verify can record `npx e2e run` results as behavior evidence, and the CLI ships as vibeworkflow 0.4.0 (doctor checking only the PRD and tech design's JSON metadata for unfilled placeholders).
+**Dormant.**
+Pushed 2026-11-17.
+Latest release v3.2.0, published 2026-11-17.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=KhazP/vibe-coding-prompt-template&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=KhazP/vibe-coding-prompt-template&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=KhazP/vibe-coding-prompt-template&type=date&legend=top-left" />
 </picture>
-
-**Its Hacker News footprint is two tiny threads (6 points in April 2025, 2 points in January 2026), so the 3.1k stars accumulated without any front-page moment, and the npm CLI it grew into records only 524 downloads last month (the 2026-12-01 to 2026-12-30 window, re-read 2026-12-31), which says almost everyone uses the raw prompts.**
-It entered this category's scan as a Specification Tools entry on the Engineering4AI awesome list.
 
 ## Strengths
 
@@ -81,6 +79,7 @@ The disagreeable claim I will defend: four markdown files out-starring several e
 - 2026-12-23 - Rotation re-verification of every cited source (all alive: the README's fresh-chat framing and Alp Yalay credit, the PRD prompt's audience self-selection and Handoff Context, vibeworkflow 0.4.0 on npm, both HN threads, and the awesome-list entry unchanged, the repository still pushed 2026-11-17 with v3.2.0 the newest of nine releases); the npm CLI figure moved to 387 downloads last month (2026-11-22 to 2026-12-21) and the raw-prompts conclusion stands.
 - 2026-12-28 - Rotation re-verification of every cited source (all alive: the README's fresh-chat framing and Alp Yalay credit, the PRD prompt's audience self-selection and Handoff Context, vibeworkflow 0.4.0 on npm, both HN threads, and the awesome-list entry unchanged, the repository still pushed 2026-11-17 with v3.2.0 the newest of nine releases); the npm CLI figure moved to 485 downloads last month (2026-11-28 to 2026-12-27) and the raw-prompts conclusion stands.
 - 2026-12-31 - Rotation re-verification of every cited source (all alive: the README's fresh-chat framing and Alp Yalay credit, the PRD prompt's audience self-selection and Handoff Context, vibeworkflow 0.4.0 on npm, both HN threads, and the awesome-list entry unchanged, the repository still pushed 2026-11-17 with v3.2.0 the newest of nine releases); the npm CLI figure moved to 524 downloads last month (2026-12-01 to 2026-12-30) and the raw-prompts conclusion stands.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -95,6 +94,5 @@ The disagreeable claim I will defend: four markdown files out-starring several e
 - https://raw.githubusercontent.com/KhazP/vibe-coding-prompt-template/main/README.md - the five-step workflow table, artifact paths, the Alp Yalay creator credit, the optional bundled skills, and the no-install framing
 - https://raw.githubusercontent.com/KhazP/vibe-coding-prompt-template/main/part2-prd-mvp.md - the PRD prompt: audience self-selection, Handoff Context, must-have boundaries
 - https://registry.npmjs.org/vibeworkflow - the CLI wrapper: v0.4.0, MIT, description
-- https://api.npmjs.org/downloads/point/last-month/vibeworkflow - 524 downloads last month (2026-12-01 to 2026-12-30 window), fetched 2026-12-31
 - https://hn.algolia.com/api/v1/search?query=vibe-coding-prompt-template&tags=story - the thin HN footprint, re-checked 2026-12-31
 - https://github.com/Engineering4AI/awesome-spec-driven-development - the curated source that surfaced the candidate

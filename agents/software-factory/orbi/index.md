@@ -1,7 +1,7 @@
 ---
 title: Orbi
 created: 2026-12-26
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, software-factory, github-native, agpl]
 readability: 3
@@ -21,10 +21,9 @@ Self-hosting runs on a user scheduler timer (systemd on Linux, launchd on macOS,
 
 ## Status
 
-Active and pushed daily: the repository was created 2026-08-24 and last pushed 2026-12-28, with 275 stars as of 2026-12-26.
-The engine's release train is well past v0.5 (the README's recorded loops cite v0.5.x deliveries and the community Paseo plugin targets engine v0.7.48).
-The community footprint is thin by design of its youth: zero Hacker News stories under both the repository name and the orbi.build domain as of 2026-12-31, so the evidence is the repository ledger itself, three fixes Orbi wrote into foreign projects that their maintainers merged (brig, LLMVault, pyinfra), and a read-only third-party Paseo plugin.
-It was rejected here on 2026-10-11 at 213 stars on that same zero-coverage line; this category's 2026-12-26 pass admitted it as growth and recorded delivery evidence accumulated, reversing that holding.
+**Active.**
+Pushed 2026-12-28 (GitHub API, as of 2026-12-31).
+Last release v0.7.95 (2026-12-25).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=orbi-build/orbi&type=date&theme=dark&legend=top-left" />
@@ -52,7 +51,7 @@ It was rejected here on 2026-10-11 at 213 stars on that same zero-coverage line;
 
 Self-hosted is free under AGPL-3.0.
 Orbi Cloud is hosted delivery on the same GitHub-native line, with a 14-day trial that needs no credit card: Solo at US$14.50 per month (list US$29 struck, 400M tokens of model usage a month, about 80 to 210 merged deliveries) and Pro at US$39.50 per month (list US$79 struck, 1.2B tokens a month), yearly at US$145 and US$395 respectively.
-Founding members take 50% off for life while places last (5 of the 6 places left as of 2026-12-29 and 2026-12-31), applied at checkout, and there is no per-token overage billing (prices re-read unchanged 2026-12-29 and 2026-12-31).
+Founding members take 50% off for life while places last (5 of the 6 places left as of 2026-12-31), applied at checkout, and there is no per-token overage billing.
 
 ## Price history
 
@@ -77,6 +76,7 @@ Not for GitLab or other forges, teams that need per-node harness choice, or anyo
 - 2026-12-26 - Created.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched (repository via the API, README, LICENSE, the site, the pricing page, the docs, the pyinfra upstream merge, and both HN searches) with no dead source and all claims re-read holding (the Issue-to-PR loop text, the GitHub-only state store, the review and merge gates, and the recorded loop unchanged); the pricing page re-read with Solo US$14.50 and Pro US$39.50 monthly, the 400M and 1.2B token allowances, the yearly figures, and the no-overage line unchanged, the founding discount now showing 5 of 6 places left; the README gained a Trust Audited Open Source badge (2026-12-28) with the loop text it frames unchanged; the zero-coverage searches re-run and holding; pushed date refreshed to 2026-12-28.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched (repository via the API, README, LICENSE, the site, the pricing page, the docs, the pyinfra upstream merge, and both HN searches) with no dead source; the README, site, and pricing claims re-read holding (the label-an-Issue opening, the Pi-bound loop, the Trust Audited badge, and the lights-out site title unchanged; Solo US$14.50 and Pro US$39.50 monthly, the 400M and 1.2B allowances, the yearly figures, the no-overage line, and the founding discount still showing 5 of 6 places left), the docs and LICENSE re-fetched answering; the zero-coverage searches re-run and holding (0 hits under both the repository name and the domain); pushed date holding at 2026-12-28 with v0.7.95 (2026-12-25) still the newest release; no material change.
+- 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner Status ruling, removing the star figure and the footprint and admission-history commentary, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -87,10 +87,10 @@ Not for GitLab or other forges, teams that need per-node harness choice, or anyo
 
 ## References
 
-- https://api.github.com/repos/orbi-build/orbi - stars, license, creation and push dates as of 2026-12-26.
+- https://api.github.com/repos/orbi-build/orbi - license, creation and push dates as of 2026-12-26.
 - https://raw.githubusercontent.com/orbi-build/orbi/main/README.md - the loop, the GitHub-only state store claim, review and merge gates, quick start requirements, upstream merges, and the Paseo plugin.
 - https://orbi.build - positioning, the Cloud trial, and the recorded-loop evidence.
-- https://orbi.build/pricing - Cloud plans, token allowances, founding discount, and trial terms as of 2026-12-26, re-read unchanged 2026-12-29 and 2026-12-31.
+- https://orbi.build/pricing - Cloud plans, token allowances, founding discount, and trial terms as of 2026-12-26.
 - https://orbi.build/docs - Cloud documentation landing (resolves to cloud-docs.orbi.build), the ai-ready and ai-release workflow.
 - https://raw.githubusercontent.com/orbi-build/orbi/main/LICENSE - the AGPL-3.0 license text.
 - https://github.com/pyinfra-dev/pyinfra/pull/1977 - one upstream fix verified in the foreign repository's own merged PR.

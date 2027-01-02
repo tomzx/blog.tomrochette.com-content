@@ -1,7 +1,7 @@
 ---
 title: Junie
 created: 2026-08-22
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, jetbrains, byok]
 readability: 3
@@ -26,18 +26,14 @@ BYOK covers Anthropic, OpenAI, Google, xAI, OpenRouter, Copilot, and local model
 ## Status
 
 **Active.**
-Junie started as an IDE agent in January 2025 (53.6% on SWE-bench Verified at announcement), went GA in April 2025, and the LLM-agnostic CLI followed into beta and beyond.
-The GitHub repository (installer and release channels: release, EAP, nightly, experimental) shows 478 stars as of 2026-10-15.
+The releases feed still publishes installer builds (as of 2026-12-29).
+Latest release 4433.1, published December 23, 2026.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=JetBrains/junie&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=JetBrains/junie&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=JetBrains/junie&type=date&legend=top-left" />
 </picture>
-
-In August 2026 JetBrains launched Junie Local, a free on-device build for M5 Macs that runs a bundled, tuned model entirely locally with no registration, subscription, or credits ([launch post](https://blog.jetbrains.com/junie/2026/08/junie-local-launch/)).
-In October 2026 Junie Local widened past the Mac: it runs on NVIDIA RTX Spark machines (Windows on Arm) from day one of that platform, Windows support on RTX cards with at least 24 GB of VRAM moved from experimental to stable, and the local model is now a choice of Qwen3.6-27B or the merged Qwen3.8-3.6-27B-blend ([RTX Spark post](https://blog.jetbrains.com/junie/2026/10/junie-local-rtx-spark/)).
-The client is proprietary under JetBrains AI terms: the repository's `LICENSE.md` reserves all rights to JetBrains s.r.o. and makes use subject to the JetBrains AI Service Terms of Service (read 2026-12-01), so the repo is distribution, not source.
 
 ## Strengths
 
@@ -118,6 +114,7 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - 2026-12-23 - Recorded the installer train reaching 4428.1 (published December 22) past the recorded 4414.1, with 4415.1, 4416.1, 4418.1, 4419.1, 4422.1, 4424.1, and 4426.1 (all published December 22) between and 4417.1 absent from the feed, bodies still empty, sixteen commits across the 4414.1...4428.1 compare, against the GitHub releases API and the compare endpoint.
 - 2026-12-25 - Recorded the installer train reaching 4433.1 (published December 23) past the recorded 4428.1, with 4429.1 and 4430.1 (both published December 23) between, and the 4327.12 and 4327.13 backports (both published December 23) riding the old 4327 train, against the GitHub releases API.
 - 2026-12-29 - Rotation re-verification, re-fetching every cited reference (all live except the three blog posts, which answered 202 to the plain fetcher this run and were re-confirmed present on the blog's RSS feed): 4433.1 (published December 23) still the newest installer tag with the 4327 backport train unmoved, and the JetBrains AI store page re-read at AI Pro US $100.00 and AI Ultimate US $300.00 per user per year on yearly billing, against the GitHub API and the fetched pages.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -128,15 +125,12 @@ Not for anyone who needs an open client or a large community ecosystem today.
 
 ## References
 
-- https://junie.jetbrains.com/ - features and BYOK providers, re-fetched 2026-10-31 (the page leads the free tier with Junie Lite and keeps the same plan prices; $8.33 and $25 confirmed on the page again 2026-10-31)
+- https://junie.jetbrains.com/ - features and BYOK providers; the page leads the free tier with Junie Lite
 - https://junie.jetbrains.com/blog/junie-lite/ - the October 2, 2026 Junie Lite announcement: a free model tier in every JetBrains account, virtually unlimited, in Air and the CLI
 - https://blog.jetbrains.com/junie/2026/08/junie-local-launch/ - the Junie Local on-device launch, free with no credits
 - https://blog.jetbrains.com/junie/2026/10/junie-local-rtx-spark/ - the October 2026 widening: NVIDIA RTX Spark support and stable Windows on 24 GB RTX cards
-- https://github.com/JetBrains/junie - install channels, GitHub Action, license terms, 475 stars as of 2026-10-11; the LICENSE.md reserves all rights and makes use subject to the JetBrains AI Service Terms of Service (read 2026-12-01, reported by GitHub as NOASSERTION) <!-- preflight-license: unknown -->
+- https://github.com/JetBrains/junie - install channels, releases, GitHub Action, license terms; the LICENSE.md reserves all rights and makes use subject to the JetBrains AI Service Terms of Service (reported by GitHub as NOASSERTION) <!-- preflight-license: unknown -->
 - https://www.jetbrains.com/junie/ - the product page, which now redirects to junie.jetbrains.com
 - https://www.jetbrains.com/store/ai/?section=personal&billing=yearly - the JetBrains AI store page the home page's pricing links open: AI Pro US $100.00 and AI Ultimate US $300.00 per user per year on yearly billing (rendered read 2026-12-03) - the product entry point
 - https://blog.jetbrains.com/junie/2025/01/meet-junie-your-coding-agent-by-jetbrains/ - the January 2025 launch and original benchmark claim
 - https://www.devclass.com/ai-ml/2025/04/16/jetbrains-goes-live-with-junie-ai-agent-updates-ai-assistant-adds-free-tier/1620745 - independent GA coverage with reviewer sentiment
-- https://github.com/JetBrains/junie/compare/4328.1...4329.1 - compare read December 11, 2026 for the empty December 10 release bodies (installer URL canonicalization, JUNIE-5106, and version-registry bumps)
-- https://github.com/JetBrains/junie/compare/4329.1...4331.1 - compare read December 11, 2026 for the empty 4331.1 body (version-registry bumps)
-- https://github.com/JetBrains/junie/compare/4347.1...4356.1 - compare read December 16, 2026 for the empty 4352.1 and 4356.1 bodies (version-registry and update-info bumps beside 12 GB VRAM GPU support and a Qwen4 35B A3B model addition, the junie-pi registry files moved to JetBrains/junie-pi-releases)

@@ -1,9 +1,9 @@
 ---
 title: Greptile
 created: 2026-08-24
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, code-review, code-retrieval, developer-tools]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, llm=deepseek-v4.1-flash, code-review, code-retrieval, developer-tools]
 readability: 3
 audience_notes: >
   Engineers evaluating an AI code reviewer with full-codebase context, or a codebase-understanding API.
@@ -26,11 +26,9 @@ Behind it is Tabnam, Inc., a YC W24 company founded in 2023 by three Georgia Tec
 
 ## Status
 
-**Active, well-funded, and shipping.**
-The homepage claims 22,000+ teams and names Nvidia, Brex, Substack, PostHog, Zapier, and Retool as users (vendor claim as of 2026-10-24), and its FAQ now claims Greptile reviews 2 percent of all pull requests on GitHub every day (vendor claim as of 2026-12-26, up from the Series B announcement's more-than-1-percent).
-Funding: $4M seed led by Initialized Capital (June 2024), a $25M Series A led by Benchmark Capital (September 23, 2025) alongside YC and Initialized, then a $50M Series B led by Menlo Ventures announced October 19, 2026, valuing the company at $750M ($79M total raised), with Jump Trading, Wing, Operator Collective, Benchmark, YC, Browder Capital, and Initialized participating and Menlo's Deedy Das joining the board; the announcement claims Greptile now reviews and tests more than 1 percent of all pull requests opened on GitHub daily, with Nvidia, Coinbase, Decagon, and Vanta named as users.
-The YC directory lists a team of about 35.
-The release cadence is steady: v3 rewrite (September 2025), TREX (June 2026), v5 (August 5, 2026), with the Series A post citing 500M+ lines reviewed that September month, and on November 9, 2026 it launched a PR inbox that brings merge checks (CI status, conflicts, required approvals, and the Greptile review in one place), a code tour over grouped edits, per-PR chat, and bulk approve and merge, moving the vendor from review comments into the review workflow itself. On December 23, 2026 it launched Greptile v6, a rebuilt reviewer that combines multiple frontier models per review to catch bugs any single model might miss, alongside Validation Bench v0.1, a benchmark of 1,046 verified bugs across 168 pull requests from 36 open-source repositories whose dataset, graders, and evaluation harness the vendor published on GitHub, with v6 Apex reading 83.3 percent recall on critical and severe bugs at 81.5 percent precision and v6 Base 69.8 percent at $1 per review, live for a subset of customers and rolling out to everyone over the following weeks.
+**Active.**
+The vendor blog's newest post is the Greptile v6 launch, posted 2026-12-23.
+Latest release: v6, announced 2026-12-23 alongside Validation Bench v0.1.
 
 ## Strengths
 
@@ -94,6 +92,7 @@ My disagreeable claim: the graph index everyone credits Greptile for is the leas
 - 2026-12-26 - See also gained the Validation Bench link after the evaluation-review category admitted the benchmark the same day.
 - 2026-12-26 - Rotation re-verification: recorded Greptile v6 (December 23, 2026, a rebuilt reviewer combining multiple frontier models per review) and Validation Bench v0.1 (1,046 verified bugs across 168 pull requests from 36 open-source repositories, dataset, graders, and harness published on GitHub, v6 Apex 83.3 percent recall at 81.5 percent precision, v6 Base 69.8 percent at $1 per review) in Status, alongside the homepage FAQ's new 2-percent-of-GitHub-pull-requests claim, and the pricing restructure (Starter retired, Core added at $100/month with unlimited Lite reviews, both paid plans starting with 100 free credits valid two weeks, Lite and Auto credit tiers, the startup program's 20-or-fewer-employees condition) in Pricing with a Price history row; every cited URL re-fetched live, the 22,000-plus-teams claim, the Enterprise forge row, the YC record (35 employees, Active), and both HN threads (253 and 17 points) standing.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched live; prices unchanged (Pro $1 per credit, Core $100/month with unlimited Lite reviews, both starting with 100 free credits, the startup program's condition, the Perforce forge row), the homepage's 22,000-plus-teams and 2-percent-of-GitHub-pull-requests claims still displayed, the YC record (35 employees, Active) standing, and both HN threads unchanged (253 and 17 points); recorded the new sign-in-with-ChatGPT discount (80 percent off eligible credit costs on Pro or Core, pricing page as of 2026-12-30).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -106,15 +105,12 @@ My disagreeable claim: the graph index everyone credits Greptile for is the leas
 
 ## References
 
-- https://greptile.com/ - product surface, customer list, team count, and pricing FAQ as claimed by the vendor, re-fetched 2026-10-24, 2026-11-01, 2026-11-08, 2026-11-15, 2026-11-22, 2026-12-05, 2026-12-13, and 2026-12-20 (22,000+ teams still displayed); re-fetched 2026-12-26 (the page now carries the v6 announcement, the price-per-review Validation Bench chart, and the FAQ's 2-percent claim); re-fetched 2026-12-30 (22,000+ and the 2-percent claim standing on the www redirect target, beside the new ChatGPT sign-in discount)
-- https://www.greptile.com/pricing - the plan table and the Base (1), Plus (3), Apex (10) credit FAQ, re-fetched 2026-10-24, 2026-11-01, 2026-11-08, 2026-11-15, 2026-11-22, 2026-12-05, 2026-12-13, and 2026-12-20: Pro still $1 per credit with no seat fees, the $30/seat price gone, the startup program's 500 free credits standing, and the Enterprise row naming GitHub Enterprise Server and Cloud, GitLab Self-Managed, Bitbucket Data Center, Gitea, and Perforce P4; re-fetched 2026-12-26 (Core $100/month added, Starter gone, both paid plans starting with 100 free credits valid 2 weeks, Lite 0.25 and Auto about 1.5 tiers, the startup program's 20-or-fewer-employees condition, the Enterprise forge row standing); re-fetched 2026-12-30 (all plans and allowances standing, plus the sign-in-with-ChatGPT 80-percent-off-credit offer)
-- https://www.greptile.com/blog/series-b - the October 19, 2026 Series B post: $50M led by Menlo Ventures, $750M valuation, participant list, Deedy Das joining the board, the 1-percent-of-GitHub-PRs claim and the Coinbase, Decagon, and Vanta customer names, fetched 2026-10-24, re-fetched unchanged 2026-11-01, 2026-11-08, 2026-11-15, 2026-11-22, 2026-12-05, 2026-12-13, 2026-12-20, and 2026-12-26, re-fetched unchanged 2026-12-30
-- https://www.greptile.com/blog/greptile-v6 - the December 23, 2026 v6 launch post: a rebuilt reviewer combining multiple frontier models per review, Validation Bench v0.1 (1,046 verified bugs across 168 pull requests from 36 open-source repositories, dataset, graders, and evaluation harness published on GitHub, bugs only Greptile found excluded), v6 Apex at 83.3 percent recall with 81.5 percent precision and v6 Base at 69.8 percent for $1 per review, live for a subset of customers, fetched 2026-12-26, re-fetched 2026-12-30 (live)
-- https://www.greptile.com/blog/code-review-is-evolving - the November 9, 2026 PR-inbox launch post: merge checks (CI status, conflicts, required approvals, and the Greptile review in one place), the code tour, per-PR chat, and bulk approve and merge, fetched 2026-11-15, re-fetched unchanged 2026-11-22, 2026-12-05, 2026-12-20, and 2026-12-26, re-fetched unchanged 2026-12-30
-- https://www.greptile.com/blog/introducing-plus-and-apex - the September 25, 2026 review-depth-tier launch post, re-fetched 2026-10-24 and unchanged 2026-11-01, 2026-11-08, 2026-11-15, 2026-11-22, 2026-12-05, 2026-12-13, 2026-12-20, and 2026-12-26, re-fetched unchanged 2026-12-30
-- https://www.greptile.com/blog/series-a - $25M Series A led by Benchmark, v3 claims, 500M+ lines reviewed, re-fetched unchanged 2026-11-01, 2026-11-08, 2026-11-15, 2026-11-22, 2026-12-05, 2026-12-13, 2026-12-20, and 2026-12-26, re-fetched unchanged 2026-12-30
-- https://www.ycombinator.com/companies/greptile - YC W24 batch, founding year, founders, team size (35 employees, Active), re-fetched 2026-11-01, 2026-11-08, 2026-11-15, 2026-11-22, 2026-12-05, 2026-12-13, 2026-12-20, and 2026-12-26, re-fetched 2026-12-30 (the same fields standing)
-- https://techcrunch.com/2024/06/06/greptile-raises-4m-to-build-an-ai-code-base-expert/ - $4M seed, API-first origin, customer counts at seed, re-fetched 2026-11-01, 2026-11-08, 2026-11-15, 2026-11-22, 2026-12-05, 2026-12-13, 2026-12-20, and 2026-12-26, re-fetched 2026-12-30 (live)
-- https://news.ycombinator.com/item?id=39604961 - launch thread: AST parsing, docstring embeddings, agentic search, and early criticism, re-fetched 2026-11-01, 2026-11-08, 2026-11-15, 2026-11-22, 2026-12-05, 2026-12-13, 2026-12-20, and 2026-12-26 (253 points); re-fetched 2026-12-30 (253 points)
-- https://news.ycombinator.com/item?id=47966075 - the critical "predatory pricing" thread and OSS-billing allegations, re-fetched 2026-11-01, 2026-11-08, 2026-11-15, 2026-11-22, 2026-12-05, 2026-12-13, 2026-12-20, and 2026-12-26 (17 points, April 30, 2026); re-fetched 2026-12-30 (17 points)
-- https://www.greptile.com/blog - the vendor blog listing, fetched 2026-12-05 and re-fetched 2026-12-13, 2026-12-20, and 2026-12-26: the newest post is now the December 23, 2026 v6 launch, after the November 19, 2026 computer-use benchmark piece and the November 9, 2026 PR inbox; re-fetched 2026-12-30 (the v6 launch still the newest post)
+- https://greptile.com/ - product surface, customer claims, and the pricing FAQ
+- https://www.greptile.com/pricing - the plan table: Pro at $1 per credit with no seat fees, Core at $100 per month with unlimited Lite reviews, 100 free credits on both paid plans, the Lite and Auto review tiers, the startup program, and the Enterprise forge row
+- https://www.greptile.com/blog/greptile-v6 - the December 23, 2026 v6 launch post: a rebuilt reviewer combining multiple frontier models per review, and Validation Bench v0.1 with its dataset, graders, and harness published on GitHub
+- https://www.greptile.com/blog/introducing-plus-and-apex - the September 25, 2026 review-depth-tier launch post grounding the Price history row
+- https://www.greptile.com/blog/series-a - the Series A post grounding the 180,000-plus bugs-prevented claim in Strengths
+- https://www.ycombinator.com/companies/greptile - YC W24 batch, founding year, founders, and team size
+- https://news.ycombinator.com/item?id=39604961 - the launch thread: the AST-parse, docstring-embedding, agentic-search pipeline and the early criticism
+- https://news.ycombinator.com/item?id=47966075 - the critical "predatory pricing" thread and OSS-billing allegations
+- https://www.greptile.com/blog - the vendor blog listing, the newest post the December 23, 2026 v6 launch

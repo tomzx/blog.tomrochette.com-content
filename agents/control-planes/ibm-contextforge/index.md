@@ -1,9 +1,9 @@
 ---
 title: IBM ContextForge
 created: 2026-10-11
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, gateway, mcp, governance, open-source, ibm, llm=glm-5.4]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, gateway, mcp, governance, open-source, ibm, llm=glm-5.4, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Platform engineers who want one governed, authenticated door in front of the MCP servers, A2A agents, and REST APIs their agents call, and who can run the supporting infrastructure themselves.
@@ -24,17 +24,16 @@ IBM announced it as the ContextForge MCP Gateway 1.0.0 Beta on December 15, 2025
 
 ## Status
 
-Active and heavily adopted: 4,623 stars and 924 forks as of 2026-10-18, with 1,189 open issues and pull requests (839 issues and 350 pull requests by the search API) as of 2027-01-01 (1,179 with 829 issues and 350 pull requests on 2026-12-27, 1,174 with 829 issues and 345 pull requests on 2026-12-26, 1,172 with 828 issues and 344 pull requests on 2026-12-25) and the default branch's newest commit the Release/1.1.4 merge (#8006) of 2026-12-22, the 2026-12-24 and 2026-12-31 repository pushes landing off it, after the auth-cache eviction when a session token is revoked, #7989 of 2026-12-21, after the two A2A fixes honoring nested agent visibility (#7825) and returning per-state task counts on the task list (#7910) of 2026-12-18, after the 2026-12-15 chore follow-up for the #7915 work, #7937, beside the A2A OAuth create fix requiring client_id and client_secret for OAuth agents, #7673, and an NPM quarantine exception cleanup, #7900, with the 2026-12-16 repository push landing off it, after the 2026-12-14 commits A2A task access scoped to the task creator, #7838, the agent endpoint_url column aligned with its validated length, #7655, and a visibility check before attaching tools, resources, and prompts, #7708, after the 2026-12-11 internal merges #7908 and #7804 and the fix reporting A2A agent reachability from observed calls, #7751, after the 2026-12-09 v1.1.3 release merge, #7883, and the 2026-12-08 fix hardening cross-owner tool authorization, #7860), created 2025-05-08, with v1.1.4 (2026-12-22: A2A tasks scoped to their creators with per-state task counts and typed task responses, virtual-server component visibility and completion scoping tightened, session-token revocation hardened with cache eviction, and outbound connection pinning strengthened) published on GitHub and PyPI in step at 1.1.4, following v1.1.3 (2026-12-09: A2A Agent Card refresh gaining pending, apply, and reject steps, role management gated behind an admin.user_management permission, restricted tokens barred from platform administration, tools bound to a gateway now requiring gateway ownership, and API token lifecycle rules hardened) and v1.1.2 (2026-11-25) and v1.1.1 (2026-11-10) and v1.1.0 (2026-10-20).
-v1.1.0 moves MCP protocol negotiation to the modern protocol by default, ships a redesigned web UI, federated completions, catalog pagination, and MCP Origin/Host transport security enforcement, consolidating 69 pull requests; v1.1.1 adds token exchange delegation with Admin UI support, CEL tool validation policies, A2A /v1 task and agent card routes, and upstream progress plus security hardening; v1.1.2 covers 78 pull requests: MCP `subscriptions/listen` streams for catalog and resource changes, A2A Agent Card fetch and storage with task follow-ups and an agent test endpoint, AWS Signature V4 signing for gateway and REST tool requests, Redis Cluster support, tool response filters moved to CEL, administrator approval for virtual-server OAuth, and the Rust MCP and A2A runtime sidecars removed in a deprecation.
+**Active.**
+The default branch's newest commit is the Release/1.1.4 merge (#8006) of 2026-12-22, with the 2026-12-31 repository push landing off it.
+839 open issues and 350 open pull requests as of 2027-01-01 by the search API.
+Latest release v1.1.4, published 2026-12-22.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ibm/mcp-context-forge&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ibm/mcp-context-forge&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ibm/mcp-context-forge&type=date&legend=top-left" />
 </picture>
-
-**The adoption is unusually organic for this category: 4,623 stars and 924 forks put it third here behind Paperclip and the Microsoft toolkit, and fetched third-party comparisons already treat it as the standing self-hosted MCP gateway rather than a curiosity.**
-The open-issue backlog is the largest of any gateway in this category by an order of magnitude (1,001 open issues and pull requests as of 2026-11-08, against a next-largest in the dozens), which reads as day-to-day use at scale colliding with limited maintainer triage, not as abandonment.
 
 ## Strengths
 
@@ -89,6 +88,7 @@ Not for model-cost governance, not for built-in policy verdicts without plugin w
 - 2026-12-23 - Release train moved to v1.1.4 (2026-12-22, PyPI in step at 1.1.4): A2A task scoping to creators with per-state task counts and typed responses, virtual-server component visibility and completion scoping tightened, session-token revocation backed by cache eviction, and outbound connection pinning hardened; the counters refreshed by type (822 open issues and 343 open pull requests as of 2026-12-23) with the default branch's newest commit the Release/1.1.4 merge (#8006) of 2026-12-22.
 - 2026-12-27 - Volatile refresh: the counters refreshed by type (829 open issues, 350 open pull requests as of 2026-12-27) with the default branch holding at the Release/1.1.4 merge (#8006) and the 2026-12-24 repository push landing off it.
 - 2027-01-01 - Volatile refresh: the counters refreshed by type (839 open issues, 350 open pull requests as of 2027-01-01) with the default branch holding at the Release/1.1.4 merge (#8006) and the 2026-12-31 repository push landing off it.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures, the release-train narratives, and the adoption commentary, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -103,7 +103,7 @@ Not for model-cost governance, not for built-in policy verdicts without plugin w
 - https://github.com/IBM/mcp-context-forge - README: federation scope, deployment paths, security defaults, arm64 note, maintainers
 - https://ibm.github.io/mcp-context-forge/latest/ - official documentation: RBAC, teams, SSO providers, OAuth, audit trails, plugins, multitenancy
 - https://developer.ibm.com/blogs/context-forge-mcp-gateway-now-available/ - the December 15, 2025 launch post: 1.0.0 beta, 35-plus guardrail plugins, multi-tenant workspaces, IBM Elite Support with a 2-hour SLA
-- https://api.github.com/repos/IBM/mcp-context-forge - stars, forks, issues, creation and push dates as of 2026-10-17
+- https://api.github.com/repos/IBM/mcp-context-forge - repository API: creation and push dates, read through 2027-01-01, and the open issue and pull request counts
 - https://api.github.com/repos/IBM/mcp-context-forge/releases - v1.1.4, published 2026-12-22
 - https://pypi.org/pypi/mcp-contextforge-gateway/json - mcp-contextforge-gateway 1.1.4, uploaded 2026-12-22
 - https://www.truefoundry.com/blog/ibm-contextforge-vs-truefoundry - the critical third-party comparison: guardrails not built in, no LLM routing, operational weight (a competitor's framing, read as positioning)

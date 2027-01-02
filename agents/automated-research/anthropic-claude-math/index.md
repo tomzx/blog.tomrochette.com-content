@@ -1,7 +1,7 @@
 ---
 title: Anthropic Claude mathematical research
 created: 2026-09-13
-updated: 2026-12-27
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, anthropic, mathematics, formal-verification]
 readability: 3
@@ -30,30 +30,15 @@ His note calls the argument a descendant of Stepanov's function-field proof that
 
 ## Status
 
-Very active and widening, as of 2026-12-03.
-**The Riemann claim is machine-checked and not yet understood: the Lean FRO and the Mathlib Initiative certified on November 21 that Alpöge's library compiles, that the theorem it proves is exactly Mathlib's `RiemannHypothesis` statement (confirmed by two independent comparison tools, comparator and con-leche), and that the exported proof passes Lean's kernel, the nanoda and con-leche checkers, and several third-party checkers, and Andrew Sutherland's MIT verification page records the same results as of November 23 with one end-to-end comparator run still in progress.**
-The proof now lives at leanprover-community/riemann-hypothesis, a community cleanup effort whose `original` branch preserves Alpöge's release.
-The human side is unsettled: hours after the post Ravi Vakil published a rival, all-human preprint by Alessandro Maria Masullo, Andrew Granville told Nature the released document is garbled and should have had a clearer write-up, James Maynard suspects the proof will turn out correct, and Anthropic did not comment to Nature or The Verge.
-The timing is part of the record: the post came a day after Anthropic's initial public offering on November 19, which Nature reports initially valued the company at $1.5 trillion before its valuation dropped, and Alpöge's note says he asked Dario Amodei about announcing and that the obvious cynical view of the timing is false.
-Under the Clay institute's rules a proposed solution must be published and withstand at least two years of scrutiny before it can be considered for the prize.
-September alone brought the nine-loop amplitude in N=4 super Yang-Mills (September 25, guest-posted by the physicist who issued the challenge) and, beyond mathematics, a new life-sciences laboratory whose agents discovered a novel CRISPR-like enzyme system (September 23).
-The models are unreleased research versions, so that loop is not reproducible by outsiders, while the Riemann work ran on Claude with a mathematician at the controls.
-The artifacts are public and machine-checkable: the formal-math repository (297 stars as of 2026-10-11) is Apache-2.0 with pinned toolchains and CI that builds with no `sorry` outside trusted statement files, on October 6 it absorbed a new formalization of a 3SUM/APSP algorithms-paper result (truly subquadratic 3SUM via triangles in sparse lopsided graphs), on October 27 it added a second algorithms-paper formalization, a Lean 4 rendering of the 2^o(n)-time 3-SAT algorithm, widening the artifact chain beyond pure mathematics, and on November 23 it added `vp-vnp`, a paper by Claude with its Lean 4 proof that VP ≠ VNP over every field (circuits for the Hamiltonian cycle polynomial, and for the permanent outside characteristic 2, need more than m^(c (log m)^(1/3)) gates), 73,324 added lines whose merge passed the from-scratch CI build and comparator check.
-OpenAI released its own manuscript *VP and VNP are different* the same day: its pull request merged at 01:30 UTC on November 24, three hours and 47 minutes after the vp-vnp merge, and the openai/math history dates it November 23 and says the result was obtained on November 6; two papers of a November 24 family of seven subsume it, and the family names as witnesses both the state sum on an n×n square grid and the same Hamiltonian cycle and permanent polynomials, and OpenAI's README defers credit, precedence, and concurrent work to the math community, so neither lab's account makes its release a response to the other's (as of 2026-12-03).
-Pull request #66 merged 2026-11-30 adds a lattices area, four papers with their Lean formalization, and pull request #72 merged 2026-12-02 adds `isp-hilbert-spaces`: a bounded operator on l^2 whose only closed invariant subspaces are {0} and the whole space, a negative answer to the invariant subspace problem, as a paper by Claude with its Lean 4 formalization (4,486 added lines across 29 files).
-The folder README says an internal Claude research model discovered the result and wrote the formalization, that Anthropic researchers read and confirmed the paper's argument, and that Lean checks the proofs while no machine checks that the statement says what the paper says (as of 2026-12-03).
+**Active.**
+Last pushed 2026-12-02 (the formal-math artifact, as of 2026-12-27), with pull requests still landing, the latest #72 (merged December 2).
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=anthropics/formal-math&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=anthropics/formal-math&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=anthropics/formal-math&type=date&legend=top-left" />
 </picture>
-
-Community footprint is strong, with the zeta result drawing a 282-point Hacker News discussion, and the vp-vnp folder drawing a Hacker News thread opened 26 minutes after its merge (184 points and 140 comments as of 2026-11-24), whose critical comments call it proof by slop and note that no human mathematician is credited.
-A three-person experiment formalized Vinogradov's three primes theorem in three days on consumer Claude Max plans, and the October 1 Claude-shaped science post documents the loop's most copyable instance yet: 36 manuscripts in 18 fields in three months, driven through Claude Code sessions on cloud VMs and an open-source harness (BootLoops), with human collaborators supplying taste and expert review.
-The widening continued on October 8 with the first complete UV map of the sky, built by Johns Hopkins astrophysicist and Anthropic researcher Brice Ménard with Claude Science: merged GALEX-era datasets, cross-wavelength inpainting for the never-observed third of the sky, and over 100 million Gaia-inferred stars.
-The loop has also escaped the vendor: Nobel laureate Giorgio Parisi and Francesco Zamponi proved the decade-old jamming identity a + b = 1 through interaction with Claude (Sonnet 4.6 and Opus 4.7, per the abstract) and verified the proof themselves (arXiv 2606.03300, submitted June 2, 2026), and Tom Verhoeff's proof of Lehmer's permutation conjecture (arXiv 2610.01240, submitted October 1) reports Claude Opus 5.5 autonomously finding two core concepts that cut a 150-page human-AI proof under 30 pages.
-Independent human follow-up has started too: Youness Lamzouri re-derived the 67.2 percent zeta bound with a simpler argument drawn from the same prior work, added a corollary (at most 11 percent of zeros neither simple nor on the line), and James Maynard held up the episode as the positive path for AI-assisted mathematics.
 
 ## Strengths
 
@@ -112,6 +97,8 @@ Not for anyone expecting to rerun the exact research-model loops, since the mode
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live, no push since December 2, and the README's project table and the vp-vnp and isp-hilbert-spaces disclosure cautions standing.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the formal-math light star-history chart's batched 403 answered 200 on a solo re-attempt), no push on formal-math since December 2, the community riemann-hypothesis cleanup repository still moving (pushed December 22) with its recorded description standing, and Nature's November 20 report answering 503 to scripted and browser-user-agent clients, the wall recorded on its citation line.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Automated Research Feature Matrix](../automated-research-feature-matrix/index.md) - the category comparison this note joins
@@ -126,30 +113,28 @@ Not for anyone expecting to rerun the exact research-model loops, since the mode
 - https://www.anthropic.com/research/riemann-zeta - the zeta zero bound result, subagent methodology, validation chain, and the Jacobian footnote
 - https://www.anthropic.com/research/formalizing-fermats-last-theorem - the FLT formalization, Prove2Me DAG platform, token costs, and Buzzard review
 - https://github.com/anthropics/formal-math - the public Apache-2.0 Lean formalizations, Palomar/comparator CI, and the Alpöge-Furman arXiv reference
-- https://api.github.com/repos/anthropics/formal-math - the star count, the October 6 3sum-apsp commit behind the status line, and the October 27 commit adding the 3-SAT algorithm paper's Lean formalization (fetched 200, 2026-10-28)
-- https://mashable.com/tech/anthropic-fable-5-disproves-jacobian-conjecture - press account of the Jacobian disproof and Blumberg's skeptical read (fetched 200, 2026-10-12 and 2026-11-24)
-- https://hn.algolia.com/api/v1/search?query=Anthropic%20mathematics&tags=story&hitsPerPage=20 - the community footprint, including the 282-point zeta discussion
+- https://api.github.com/repos/anthropics/formal-math - the repository API behind the activity and push-date readings (fetched 200, 2026-10-28)
+- https://mashable.com/tech/anthropic-fable-5-disproves-jacobian-conjecture - press account of the Jacobian disproof and Blumberg's skeptical read (fetched 200, 2026-11-24)
 - https://www.anthropic.com/research/yes-claude-can-do-nine-loops - the nine-loop challenge and solve: budgets, Dixon's validation, and the concurrent GPT-6-assisted human result (fetched 200, 2026-10-05)
 - https://www.anthropic.com/research/claude-shaped-science - the BootLoops campaign: 36 manuscripts in 18 fields, the coordination setup, and the failure-mode catalog (fetched 200, 2026-10-05)
 - https://www.anthropic.com/news/claude-discovers-novel-enzyme-system - the life-sciences lab and the ART discovery, about 950 agents over 21 hours (fetched 200, 2026-10-05)
 - https://www.anthropic.com/research/the-missing-map-of-the-sky - the October 8 UV map: GALEX-era merge, cross-wavelength inpainting, and the Gaia star layer (fetched 200, 2026-10-12)
 - https://www.livescience.com/technology/artificial-intelligence/this-is-what-happened-with-claude-and-me-ais-failed-attempt-to-crack-the-riemann-hypothesis-led-mathematician-to-a-breakthrough - Lamzouri's re-derivation of the zeta bound and Maynard's assessment (fetched 200, 2026-10-12)
-- https://arxiv.org/abs/2606.03300 - the Parisi-Zamponi paper "A proof of an identity for the critical exponents of jamming": the a + b = 1 statement, the abstract's account of a proof obtained through interaction with Claude (Sonnet 4.6 and Opus 4.7) and verified by the authors, and the June 2 2026 submission as its only version (fetched 200, 2026-12-07); it replaces a hypothesiswire article on the pair's transcript, reported dead by the preflight on 2026-12-03 and 2026-12-07 while scripted re-fetches answered 200
+- https://arxiv.org/abs/2606.03300 - the Parisi-Zamponi paper "A proof of an identity for the critical exponents of jamming": the a + b = 1 statement, the abstract's account of a proof obtained through interaction with Claude (Sonnet 4.6 and Opus 4.7) and verified by the authors, and the June 2 2026 submission as its only version (fetched 200, 2026-12-07)
 - https://arxiv.org/abs/2610.01240 - Verhoeff's proof of Lehmer's permutation conjecture (fetched 200, 2026-10-12)
 - https://alpo.ge/remark.pdf - Alpöge's November 20, 2026 note: the claim, the Generalized Riemann Hypothesis extension, the October 6 to November 16 timeline, the decision to present only Lean, and the timing footnote (fetched 200, 2026-11-24)
 - https://leanprover-community.github.io/blog/posts/riemann-hypothesis/ - the Lean FRO and Mathlib Initiative joint statement of November 21, 2026: 17 million lines, the four satisfied criteria, and the independent checkers (fetched 200, 2026-11-24)
 - https://math.mit.edu/~drew/grh/ - Andrew Sutherland's verification page: the check-by-check results as of November 23, 2026, with the lake comparator run still in progress (fetched 200, 2026-11-24)
 - https://github.com/leanprover-community/riemann-hypothesis - the community cleanup repository: the five theorem statements, the comparator setup, and the `original` branch preserving Alpöge's release (fetched 200, 2026-11-24)
-- https://www.nature.com/articles/d41586-026-03812-7 - Nature's November 20, 2026 report (updated November 23): Masullo's rival preprint, Granville's and Maynard's assessments, the $1.5 trillion IPO valuation, and Anthropic's non-response (fetched 200, 2026-11-24; 503 to scripted and browser-user-agent clients on 2026-12-27, the wall recorded and the facts kept in the prose)
+- https://www.nature.com/articles/d41586-026-03812-7 - Nature's November 20, 2026 report (updated November 23): Masullo's rival preprint, Granville's and Maynard's assessments, the $1.5 trillion IPO valuation, and Anthropic's non-response (fetched 200, 2026-11-24)
 - https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/ - Scientific American's November 20, 2026 report: Sutherland's independent compilation and the Pasten and Pagano reactions (fetched 200, 2026-11-24)
 - https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem - The Verge's November 20, 2026 report: the Thursday IPO, Anthropic's non-involvement, and the Clay two-year rule (fetched 200, 2026-11-24)
 - https://github.com/anthropics/formal-math/tree/main/vp-vnp - the vp-vnp README: the VP ≠ VNP statement, the internal-research-model discovery, the no-human-check disclosure, and the build and comparator instructions (fetched 200, 2026-11-24)
 - https://raw.githubusercontent.com/anthropics/formal-math/main/vp-vnp/paper.pdf - the vp-vnp paper by Claude: the m^(c (log m)^(1/3)) lower bound, the flat and contracting cases, and Appendix Q's statement-fidelity disclosure (fetched 200, 2026-11-24)
 - https://github.com/anthropics/formal-math/pull/54/files - the November 26-27 README pull request adding the vp-vnp project-table row and dropping its review note (fetched 200 through the GitHub API, 2026-11-29)
 - https://raw.githubusercontent.com/anthropics/formal-math/main/vp-vnp/README.md - the disclosure re-check: written by AI models, no human mathematician has checked the proof (fetched 200, 2026-11-29)
-- https://github.com/anthropics/formal-math/pull/51 - the November 23, 2026 merge adding vp-vnp (333 files, 73,324 lines) (fetched 200, 2026-11-24; the 21:43 UTC merge time re-read through the API, 2026-12-03)
+- https://github.com/anthropics/formal-math/pull/51 - the November 23, 2026 merge adding vp-vnp (333 files, 73,324 lines) (fetched 200, 2026-11-24)
 - https://raw.githubusercontent.com/openai/math/main/history.md - OpenAI's concurrent release: the November 23 *VP and VNP are different* entry (obtained November 6) and the November 24 entry whose hierarchy and circuit lower bound papers subsume it (fetched 200, 2026-12-03)
 - https://github.com/anthropics/formal-math/actions/runs/45272623486 - the from-scratch CI run on the merge commit: 9,032 build jobs, `sorry` only in Challenge.lean, and the comparator's acceptance (fetched 200, 2026-11-24)
-- https://hn.algolia.com/api/v1/items/50620102 - the Hacker News thread on vp-vnp, 184 points and 140 comments as of 2026-11-24 (fetched 200, 2026-11-24)
-- https://github.com/anthropics/formal-math/pull/72 - the December 2, 2026 merge adding isp-hilbert-spaces: the paper, the Lean 4 formalization layout, the 4,486 added lines across 29 files, and the README table row (fetched 200 through the GitHub API, 2026-12-03; the merge's Lean projects CI run completed successfully, https://github.com/anthropics/formal-math/actions/runs/46938503872)
+- https://github.com/anthropics/formal-math/pull/72 - the December 2, 2026 merge adding isp-hilbert-spaces: the paper, the Lean 4 formalization layout, the 4,486 added lines across 29 files, and the README table row (fetched 200 through the GitHub API, 2026-12-03)
 - https://raw.githubusercontent.com/anthropics/formal-math/main/isp-hilbert-spaces/README.md - the isp-hilbert-spaces README: the counterexample statement, the internal Claude research model discovery disclosure, the Anthropic researcher confirmation, and the no-machine-check of the statement's fidelity (fetched 200, 2026-12-03)

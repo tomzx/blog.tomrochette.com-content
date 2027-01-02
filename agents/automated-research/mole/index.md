@@ -1,7 +1,7 @@
 ---
 title: Mole
 created: 2026-10-12
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, deep-research, budget-enforcement, open-source]
 readability: 3
@@ -23,17 +23,15 @@ The privacy boundary covers local data too: point it at a CSV or a folder and th
 
 ## Status
 
-Active and young: 314 stars, 20 forks, created 2026-08-01, last pushed 2026-11-08 (the report batch v0.3.0 has since shipped: the report now leads with the correction of the headline figure and a new rule forbids ratios, multiples, and orders of magnitude no finding states, a figure inside the other claim's range is downgraded from contradiction to neither, follow-ups order by their share of the question's subject terms, `mole report <session> --save` stores a rewritten report on the session, an optional report role runs with its own provider, mole talks to OpenAI's API directly with gpt-6.1-sol priced, `--print-prompt` and `--body-file` serve writers outside mole, and a receipt fix checks quotes against the stored source text), on top of the November 1 doctor test-hygiene PR and the six-PR batch merged October 31 that the same release shipped (the planner now traces its headline figure to its origin and stops on evidence rather than claim count, the miner extracts corrections and caveats outside the per-source claim cap, every call is bounded by the session deadline and a deadline-cut lead no longer reads as a failure, the run fails fast when the model or search provider refuses the account, leads search with short keyword queries, and verifier concurrency became tunable, on top of the earlier verifier work judging contradictions from the quote with same-quantity-first ordering and treating competing estimates of one quantity as contradictions), releases v0.1.0 (2026-08-13), v0.2.0 (2026-10-10), and v0.3.0 (2026-11-24) the latest, with no commit on main since November 8, as of 2026-11-25.
+**Active.**
+Last pushed 2026-11-08, quiet through the 2026-12-30 re-verification.
+Latest release v0.3.0, published 2026-11-24.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=lajosdeme/mole&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=lajosdeme/mole&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=lajosdeme/mole&type=date&legend=top-left" />
 </picture>
-
-The Show HN thread reached 100 points with 14 comments on 2026-08-14, strong for the deep-research tier where GPT Researcher's own launch thread drew 4 points.
-The README publishes the loop's weak spots alongside the wins in a dedicated table: contradiction precision of 51 percent on a single judgement (70 percent when two agree), against 98 and 67 percent recall, next to a measured 0 percent budget overshoot.
-The v0.2.1 release note of 2026-10-13 discloses a pricing bug that table could not see: the ledger had recorded 143 of 185 calls in a sampled run at $0.00 because pricing was attached to whichever part built the call rather than consulted in the ledger, so a `--usd` ceiling could not bind on the phase that makes most of them, and the release asks anyone enforcing a dollar budget to re-check it against a single run.
 
 ## Strengths
 
@@ -79,6 +77,7 @@ Not for anyone needing a mature, independently evaluated tool: the project is on
 - 2026-12-15 - Rotation re-verification: status unchanged (main's newest commit still 2026-11-08, v0.3.0 still the latest release); every cited URL re-fetched, all live.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, main still quiet since November 8 with v0.3.0 the latest release; no drift.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live, main still quiet since November 8 with v0.3.0 the latest release; no drift.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -89,11 +88,9 @@ Not for anyone needing a mature, independently evaluated tool: the project is on
 
 ## References
 
-- https://github.com/lajosdeme/mole - repository, Apache-2.0, 314 stars as of 2026-10-15, last push 2026-11-06 (push and release train re-checked via the API 2026-11-07)
+- https://github.com/lajosdeme/mole - repository, Apache-2.0, and the push date behind the Status line (re-checked via the API, 2026-11-07)
 - https://raw.githubusercontent.com/lajosdeme/mole/main/README.md - the loop, the reserve-settle ledger, the verbatim-quote gate, the privacy boundary, and the numbers table with its own failure rates (fetched 200, 2026-10-15)
-- https://news.ycombinator.com/item?id=49303046 - the 100-point, 14-comment launch thread with the rename calls and the budget-enforcement question (fetched via the Algolia API, 2026-10-12)
-- https://api.github.com/repos/lajosdeme/mole/releases - the release train through v0.2.1 (2026-10-13) at the 2026-11-07 fetch, superseded by v0.3.0 on 2026-11-24, whose note discloses the ledger pricing fix (fetched 200, 2026-11-07)
-- https://api.github.com/repos/lajosdeme/mole/commits?since=2026-11-01T00:00:00Z&per_page=20 - the November 6 report-corrections batch behind that refresh: correction-first report openings with no derived arithmetic, range-aware contradiction downgrades, question-relevant follow-up ordering, and the report --save rewrite command (fetched 200, 2026-11-07)
-- https://api.github.com/repos/lajosdeme/mole/commits?since=2026-11-07T00:00:00Z&per_page=20 - the November 8 report-role, OpenAI-support, and receipt fixes behind this refresh (fetched 200, 2026-11-11)
+- https://news.ycombinator.com/item?id=49303046 - the launch thread behind the rename-caution's top replies (fetched via the Algolia API, 2026-10-12)
+- https://api.github.com/repos/lajosdeme/mole/releases - the release listing behind the latest-release Status line, whose v0.3.0 note carries the upgrade caution and the release train corrected the v0.2.1-disclosed accounting (fetched 200, 2026-11-07)
 - https://github.com/lajosdeme/mole/commit/00b9f4e - the phase-review commit recording that the toolkit budget originally bounded nothing (fetched 200 via the API, 2026-10-12)
 - https://api.github.com/repos/lajosdeme/mole/releases/tags/v0.3.0 - the v0.3.0 release notes (published 2026-11-24 09:11 UTC): the research, contradiction, report, integrity, and upgrade sections (fetched 200 through the GitHub API, 2026-11-25)

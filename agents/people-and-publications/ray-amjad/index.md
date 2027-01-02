@@ -1,7 +1,7 @@
 ---
 title: Ray Amjad
 created: 2026-09-24
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, youtube, claude-code, agentic-coding, verification, llm=glm-5.4]
 readability: 3
@@ -23,11 +23,8 @@ The funnel is agenticcoding.school: a two-week cohort (the December run of "The 
 
 ## Status
 
-Active and growing as of 2026-12-10.
-The channel was created 2019-08-09 and its about page reads 53.9K subscribers as of 2026-12-10 (the count that refused to render to either fetch mode through 2026-11-21 now serves, up from the 50K figure as of 2026-10-04; the page refused again on 2026-12-28); the RSS feed (refetched 2026-12-28) carries the December upload and now grounds 25 uploads between 2026-04-09 and 2026-12-26, two to three per month in that window with bursts around Anthropic releases.
-The newest upload is "How Anthropic Works Today Is How You'll Code in 2027" (2026-12-26, 16,508 views within two days of upload, on Anthropic's December agent-architecture material and METR's 2026-12-22 alignment assessment), after "Anthropic's Rust Rewrite is a Masterclass in Agentic Engineering." (2026-11-27, 17,948 views as of 2026-12-28) and "The Biggest Debate in Agentic Coding Right Now" (2026-11-25), which follows "Anthropic Says Your Agents Need a Verification Layer" (2026-11-23, 24,368 views as of 2026-12-28), "Code Mode Makes Claude Code Smarter & Cheaper" (2026-11-16), "OpenAI and Anthropic Agree on What Comes After Loops" (2026-11-04), and "Anthropic's New Subagent Rules Will Change How You Build" (2026-10-26, on Anthropic's guidance for when to fold subagents back into the main loop).
-Reach is concentrated and rising: "Code Mode Makes Claude Code Smarter & Cheaper" counted 229,716 views as of 2026-12-28, his biggest video, taking the record from the Jev video ("How to Use Jev + Claude Code", 2026-09-18, retitled from "Jev + Claude Code = The Cheapest Agentic Coding Loop Yet", 172,522 as of 2026-10-29), and the four newest uploads count 16,508 to 229,716 views per the feed's counters.
-His cohort page claims 5,000+ engineers taught (up from 4,000+ earlier in the fall), self-reported figures I found nowhere else.
+**Active.**
+The newest upload is "How Anthropic Works Today Is How You'll Code in 2027", posted 2026-12-26.
 
 ## Strengths
 
@@ -45,7 +42,7 @@ His cohort page claims 5,000+ engineers taught (up from 4,000+ earlier in the fa
 
 ## Pricing
 
-The videos are free and he states he has never accepted a sponsor; revenue comes from agenticcoding.school (paid cohort, evergreen classes, company training, and consulting) and his own products (Impello AI, AgentStack, HyperWhisper). No prices are published on the public pages fetched for this note.
+The videos are free and he states he has never accepted a sponsor; revenue comes from agenticcoding.school (paid cohort, evergreen classes, company training, and consulting) and his own products (Impello AI, AgentStack, HyperWhisper). No prices are published on the public pages.
 
 ## Compared to
 
@@ -78,6 +75,7 @@ Not for someone who wants vendor-agnostic coverage, or who minds that the demos 
 - 2026-12-10 - Rotation re-verification, every cited URL re-fetched and live: two new uploads ("The Biggest Debate in Agentic Coding Right Now" 2026-11-25 and "Anthropic's Rust Rewrite is a Masterclass in Agentic Engineering." 2026-11-27, now 24 uploads between April 9 and November 27), the channel's about page now renders the subscriber count it refused in November, reading 53.9K (the 50K figure's as-of moves from 2026-10-04 to this read), the Code Mode video reached 228,700 views, and the cohort page's condensed text no longer surfaces the 185-lesson count and price-rise line, so both keep their 2026-11-21 as-of with the December run (2026-12-07 to 12-18) underway.
 - 2026-12-19 - Rotation re-verification, every cited URL re-fetched and live: no upload since "Anthropic's Rust Rewrite is a Masterclass in Agentic Engineering." (2026-11-27, the feed still serving 24 uploads), the December cohort run filled and concluded with the feed now pointing to a waitlist, and the cohort page moved to the next run (2027-01-11 to 2027-01-22) under a New Year banner at 31% off until 2027-01-08 with still no price figure in its text; the about page answered empty this run so the 53.9K figure keeps its 2026-12-10 as-of.
 - 2026-12-28 - Rotation re-verification, every cited URL re-fetched and live: a new upload, "How Anthropic Works Today Is How You'll Code in 2027" (2026-12-26, 16,508 views within two days), making 25 uploads between April 9 and December 26, with the November view counts moved per the feed (Rust Rewrite 17,948, Verification Layer 24,368, Code Mode 229,716 as of 2026-12-28), the about page refusing to render again so the 53.9K figure keeps its 2026-12-10 as-of, and the cohort banner deepened from 31% to 42% off until 2027-01-08 with still no price figure in its text.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -89,9 +87,8 @@ Not for someone who wants vendor-agnostic coverage, or who minds that the demos 
 ## References
 
 - https://www.youtube.com/watch?v=XUOJmBQdM5E - "How Anthropic Works Today Is How You'll Code in 2027" (2026-12-26), the newest upload, on Anthropic's agent-architecture material and METR's 2026-12-22 alignment assessment
-- https://www.youtube.com/watch?v=SfzT8cR8aek - "Anthropic's Rust Rewrite is a Masterclass in Agentic Engineering." (2026-11-27)
 - https://www.youtube.com/@RAmjad - the channel: identity and 50K subscribers as of 2026-10-04
-- https://www.youtube.com/feeds/videos.xml?channel_id=UCLA7cJBnqr0nLF2bQBD9uUg - the RSS feed that grounds cadence, titles, dates, view counts, the no-sponsor statement, and the 2019-08-09 channel creation (it 404ed on 2026-10-04 and serves again since 2026-10-05; refetched 2026-12-28, carrying 25 uploads through 2026-12-26)
+- https://www.youtube.com/feeds/videos.xml?channel_id=UCLA7cJBnqr0nLF2bQBD9uUg - the RSS feed that grounds cadence, titles, dates, the no-sponsor statement, and the 2019-08-09 channel creation
 - https://www.rayamjad.com/ - the personal site: 21 Dreams studio, consulting, and company registration
 - https://github.com/ray-amjad - the GitHub profile (Tokyo) whose pinned repos match the video-description links, closing the identity loop
 - https://www.agenticcoding.school/cohort - the cohort page: positioning claims, syllabus, products, and the commercial model; it now sells the 2027-01-11 to 01-22 run under a 42%-off-until-2027-01-08 banner with no price figure in its text

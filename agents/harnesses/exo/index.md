@@ -1,7 +1,7 @@
 ---
 title: "Exo"
 created: 2026-09-05
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agent, self-improvement, agent-hosting, rust, llm=glm-5.4]
 readability: 3
@@ -22,18 +22,15 @@ The first-year product, the self-modifying harness with an append-only event log
 
 ## Status
 
-**Pivoted: the self-modifying harness the note first profiled is archived as "Earlier Exo", and the active project is a harness-agnostic agent hosting runtime.**
-The docs' archive section records the self-evolution harness as a previous iteration, and the commit stream since the pivot is infrastructure work: Firecracker snapshot budgets and the 1.18.0 bump, typed sandbox failures, opt-in egress redirect policies, a configurable process-bridge stdin, shared OAuth refresh for provider vaults, a unified Firecracker memory-overhead policy, sandbox definitions separated from network permissions, a pinned Firecracker bundle, CLI cancellation preserved across turn setup, SmolVM snapshot-budget and checkpoint-restore work, fractional CPU sizing, and the Firecracker 1.19.0 upgrade (GitHub API, as of 2026-12-23, on a repo created 2026-05-20, the default branch's latest commit dated 2026-12-31 (commits API, re-checked 2027-01-01) and the repository pushed 2027-01-01 (GitHub API, as of 2027-01-01), with 1,505 stars at the 2026-10-15 baseline and 132 forks).
-Still no tagged releases as of 2027-01-01.
+**Pivoted.**
+Active: the repository was pushed 2027-01-01, with the default branch's latest commit dated 2026-12-31 (GitHub API, as of 2027-01-01).
+No releases as of 2027-01-01.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=exoharness/exo&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=exoharness/exo&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=exoharness/exo&type=date&legend=top-left" />
 </picture>
-
-**The independent FrontierHarness Eval measured the archived self-modification harness near the bottom of nine harnesses on pass rate but first on cost: 53.3 percent pass at a $1.05 median cost per task, against Claude Code's $18.34 on the same model and tasks; the board's v1.1 layout re-read unchanged on 2026-11-16 (the August 22 run, scored on Kimi K3).**
-The community footprint is thin, a 3-point and a 2-point Hacker News thread, so the eval and the repository are nearly the whole evidence base as of 2026-10-04.
 
 ## Strengths
 
@@ -92,6 +89,7 @@ I read the pivot as the market's verdict on self-modifying harnesses: the infras
 - 2026-12-25 - Refreshed the push date to 2026-12-25 (GitHub API), with the default branch's latest commit dated 2026-12-24 and the releases feed still empty.
 - 2026-12-27 - Refreshed the pushed date to 2026-12-27 (GitHub API, side branches, the default branch's latest commit still December 24 on the commits API), with the releases feed still empty and the FrontierHarness board re-read with its rows unchanged (codex still leading at 66.7 percent pass and $3.47 per pass, exo still the cheapest effective cost at $1.05 on 53.3 percent), against the GitHub API and the board data.
 - 2027-01-01 - Rotation re-verification, re-fetching every cited reference (all live; both star-history chart variants answered the sweep's 403 while sibling charts answered 200 the same minute, transient rate limiting): the releases feed still empty, the docs' under-construction banner and hosting-runtime pitch re-confirmed, the FrontierHarness board re-read with its rows unchanged (codex still leading at 66.7 percent pass and $3.47 per pass, exo still the cheapest effective cost at $1.05 on 53.3 percent, board generated 2026-08-22), the default branch's latest commit now dated 2026-12-31, and the repository pushed 2027-01-01, against the GitHub API, the docs, and the board data.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -106,5 +104,4 @@ I read the pivot as the market's verdict on self-modifying harnesses: the infras
 - https://exoharness.ai/docs - the docs pitching the hosting runtime, the markdown agent model, the Omnigent comparison, and the "Earlier Exo" archive section naming the self-evolution harness a previous iteration (fetched 2026-12-10)
 - https://github.com/exoharness/exo/blob/main/examples/self-improving-agent/docs/RSI.md - the recursive self improvement design document of the archived iteration (moved from docs/ in the repository restructure)
 - https://frontierharness.org - the independent cost and pass-rate measurements
-- https://frontierharness.org/leaderboard/eval-data.json - the board data re-read 2026-11-16, 2026-12-10, 2026-12-18, 2026-12-23, and 2026-12-27: exo at 53.3 percent pass and $1.05 effective cost per pass, no longer first of the field at the 2026-12-23 re-read with codex leading at 66.7 percent pass and $3.47 per pass and the DeepSeek harness rows and claude-code at 63.3 percent above it, still the cheapest effective cost per pass, against Claude Code's $18.34 (the 2026-08-22 run, Kimi K3, nine harnesses)
-- https://hn.algolia.com/api/v1/items/49430143 - the larger of the two HN threads, cited as the thin-footprint signal
+- https://frontierharness.org/leaderboard/eval-data.json - the board data: exo at 53.3 percent pass and $1.05 effective cost per pass, the cheapest of nine harnesses on the 2026-08-22 run (Kimi K3), against Claude Code's $18.34

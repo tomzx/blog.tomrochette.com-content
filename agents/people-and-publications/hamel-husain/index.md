@@ -1,7 +1,7 @@
 ---
 title: Hamel Husain
 created: 2026-08-29
-updated: 2026-12-27
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, evals, applied-ai, llm-practitioner, llm=glm-5.4]
 readability: 3
@@ -22,11 +22,8 @@ The [A Field Guide to Rapidly Improving AI Products](https://hamel.dev/blog/post
 
 ## Status
 
-Active and influential as of 2026-12-18, with a 2026-12-17 post ending a seven-week posting quiet.
-The blog resumes posting with "Lies, Damned Lies, and AI Benchmarks" ([2026-12-17](https://hamel.dev/blog/posts/benchmarks/), co-written with Antaripa Saha, his case against choosing models on somebody else's benchmark scores, with trace-read examples of graders that contradict what a benchmark claims to measure, fail valid answers, overwrite agent work, or get gamed by answer-key lookups), ahead of "How To Use Decision Models for Evals" (2026-10-20), ahead of "Claude's new auto eval tool" (2026-09-30), his review of Anthropic's first-party eval plugin for Claude Code (the claude-api plugin's build_eval and hill-climb commands), where he names what the tool gets wrong, starting an eval before looking at data and asking you to validate judgments without enough context, and ahead of "AI Evals: Everything You Need to Know" (2026-09-18), "AI Product Engineering Notes" (2026-08-12), and "Do Automated Evals Work?" (2026-07-11).
-He co-teaches the [AI Evals for Engineers and PMs](https://maven.com/parlance-labs/evals) course with Shreya Shankar, reporting over 5,000 engineers and PMs from teams like OpenAI, Google, Meta, Amazon, and Microsoft as of 2026-12-10.
-The course page lists $4,500 (raised from $4,200) with a single open cohort, Cohort 8 from January 30 to March 27, 2027, after the October 10 cohort ended on 2026-11-21, as of 2026-12-18.
-He is co-author of the O'Reilly book [Evals for AI Engineers](https://www.oreilly.com/library/view/evals-for-ai/9798341660717/), out as of 2026-12-18 per Shreya Shankar's homepage (the O'Reilly page itself serves a 403 bot wall to scripted fetchers).
+**Active.**
+Last post 2026-12-17, "Lies, Damned Lies, and AI Benchmarks".
 
 ## Strengths
 
@@ -88,6 +85,7 @@ Not for someone looking for survey-level breadth or for a tool recommendation; i
 - 2026-12-10 - Rotation re-verification, every cited URL re-fetched and live (the O'Reilly page keeps its 403 bot wall): his site now states he works on Applied Evals at OpenAI, ending the independent-consultant framing (opening and What-it-is updated), the newest post is still "How To Use Decision Models for Evals" (2026-10-20), and the Maven page holds Cohort 8 (January 30 to March 27, 2027) at an unchanged $4,500.
 - 2026-12-18 - Rotation re-verification, every cited URL re-fetched and live (the O'Reilly page keeps its 403 bot wall): "Lies, Damned Lies, and AI Benchmarks" (2026-12-17, co-written with Antaripa Saha) ends the seven-week posting quiet and leads the blog, added to Status and References (URL fetched this run); the O'Reilly book moved from forthcoming to out per Shreya Shankar's homepage (read this run); the Maven page holds Cohort 8 (January 30 to March 27, 2027) at an unchanged $4,500.
 - 2026-12-27 - Rotation re-verification, every cited URL re-fetched and live (the O'Reilly page keeps its 403 bot wall): the blog still leads with "Lies, Damned Lies, and AI Benchmarks" (2026-12-17), and the Maven page holds Cohort 8 (January 30 to March 27, 2027) at an unchanged $4,500.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -101,7 +99,6 @@ Not for someone looking for survey-level breadth or for a tool recommendation; i
 - https://hamel.dev/ - the blog and the evals focus, background and current posts
 - https://hamel.dev/blog/posts/field-guide/ - the Field Guide, the canonical error-analysis-driven method
 - https://hamel.dev/blog/posts/evals/ - "Your AI Product Needs Evals", the framing post
-- https://maven.com/parlance-labs/evals - the course with subscriber and student counts
+- https://maven.com/parlance-labs/evals - the course page grounding the price and cohort facts in Pricing and Price history
 - https://arize.com/blog/rise-of-the-ai-engineer-why-ai-evals-fail-before-the-evaluation-begins/ - a critical look at why evals fail, featuring his views
-- https://hamel.dev/blog/posts/claude-auto-evals/ - his 2026-09-30 review of Anthropic's first-party eval plugin for Claude Code
 - https://hamel.dev/blog/posts/benchmarks/ - "Lies, Damned Lies, and AI Benchmarks" (2026-12-17, with Antaripa Saha), the current newest-post anchor

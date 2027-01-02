@@ -1,7 +1,7 @@
 ---
 title: ZeroClaw
 created: 2026-08-27
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, personal-assistants, rust, open-source]
 readability: 3
@@ -22,20 +22,15 @@ An Android port ([ZeroClaw-Android](https://github.com/Natfii/ZeroClaw-Android),
 
 ## Status
 
-Active and large, but quietly so.
-32,977 stars and 4,976 forks as of 2026-10-14 since creation on 2026-02-13, last committed on 2027-01-01 with 1,063 open issues and pull requests (677 of them issues) as of 2027-01-01, Apache-2.0/MIT dual licensed.
+**Active.**
+Last committed 2027-01-01, with 1,063 open issues and pull requests (677 of them issues) as of 2027-01-01.
+Latest release v0.9.1, published 2026-12-13.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=zeroclaw-labs/zeroclaw&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=zeroclaw-labs/zeroclaw&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=zeroclaw-labs/zeroclaw&type=date&legend=top-left" />
 </picture>
-
-v0.8.6 (2026-10-18) ended the v0.8.5 hold from 2026-09-05: 573 commits whose headline is a WebAssembly plugin host (the 64-bit binaries grow about 24 percent) alongside a batch of fail-closed security defaults, longer admin-gated pairing codes, authenticated remote connections, browser automation becoming a separate opt-in, and filesystem and Git tools confined to allowed roots.
-v0.8.7 followed on 2026-10-27 (81 commits, 19 contributors), a security and maintenance follow-up: the plugin host moves to patched Wasmtime 48.0.7 against published RustSEC advisories, TLS certificate verification moves to maintained rustls-webpki roots, the container images rebuild with CA bundles that no longer trust the distrusted emSign chains, and five of v0.8.6's plugin known issues get fixed, with precompiled plugins required to rebuild for the new Wasmtime.
-v0.9.0 landed 2026-11-12 (117 commits, 22 contributors), the first release where people other than the operator can sign in: dashboard sign-in through your own OpenID Connect provider, non-administrator accounts getting their own scoped chat bounded by permission profiles, the dashboard servable through a ZeroRelay, a CLI-only server build that installs without the dashboard, and the configuration moving to schema version 4 with breaking changes flagged in the release notes.
-v0.9.1 landed 2026-12-13 (533 commits, 77 contributors): turn steering in ZeroCode, Telegram group trust, and eight new model and web search providers, alongside a shell path-check security fix (GHSA-c465-588p-7gpc) with tightened checks for tools, webhooks, and unattended runs, and three breaking changes: the Gemini CLI provider and tool removed, IRC and Twitch moved to plugins, and the certificate ledger upgraded from version 2 to 4.
-**Its HN footprint is nearly empty (threads at 2 to 8 points), so the star growth ran through Discord and word of mouth, a missing community discussion record that is itself the signal to verify before relying on it.**
 
 ## Strengths
 
@@ -96,6 +91,7 @@ The disagreeable claim I will defend: an assistant you cannot read is safer as a
 - 2026-12-29 - Refreshed the open issue count and the last push date (v0.9.1 still the latest release, the default branch's last commit moved to 2026-12-29).
 - 2026-12-30 - Refreshed the open issue count and the last push date (the default branch's last commit moved to 2026-12-30, v0.9.1 still the latest release).
 - 2027-01-01 - Refreshed the open issue count and the last-committed date (v0.9.1 still the latest release).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -107,9 +103,9 @@ The disagreeable claim I will defend: an assistant you cannot read is safer as a
 ## References
 
 - https://github.com/zeroclaw-labs/zeroclaw - README: runtime model, providers, channels, tools
-- https://api.github.com/repos/zeroclaw-labs/zeroclaw - stars, forks, issues as of 2026-10-10
-- https://api.github.com/repos/zeroclaw-labs/zeroclaw/releases - v0.9.0 (2026-11-12, the first non-operator sign-in release), v0.8.7 (2026-10-27, the security follow-up), v0.8.6 (2026-10-18), and v0.8.5 (2026-09-05, the 43-day hold v0.8.6 ended)
-- https://api.github.com/repos/zeroclaw-labs/zeroclaw/releases/latest - v0.9.1 (2026-12-13: ZeroCode turn steering, Telegram group trust, eight new model and web search providers, the GHSA-c465-588p-7gpc shell path-check fix, and the breaking changes: Gemini CLI provider and tool removed, IRC and Twitch moved to plugins, certificate ledger upgraded from version 2 to 4)
+- https://api.github.com/repos/zeroclaw-labs/zeroclaw - issues as of 2026-10-10
+- https://api.github.com/repos/zeroclaw-labs/zeroclaw/releases - the release history, v0.9.1 (2026-12-13) the latest
+- https://api.github.com/repos/zeroclaw-labs/zeroclaw/releases/latest - v0.9.1 (2026-12-13) the latest release
 - https://docs.zeroclaw.com/master/en/introduction.html - the documentation book
 - https://github.com/Natfii/ZeroClaw-Android - the Android port, archived read-only in March 2026 (305 stars)
 - https://news.ycombinator.com/item?id=47047192 - the launch-era thread (6 points, the thin-footprint evidence)

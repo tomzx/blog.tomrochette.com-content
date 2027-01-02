@@ -1,7 +1,7 @@
 ---
 title: Sim
 created: 2026-09-29
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, workflow, low-code]
 readability: 3
@@ -22,39 +22,15 @@ The repo sits at 29,812 stars with 3,853 forks, Apache-2.0, created 2025-01-05, 
 
 ## Status
 
-Active: last push 2026-12-01, releases v0.9.15 through v0.9.71 (2026-11-30), a train that opened with v0.9.15 through v0.9.25 from 2026-10-08 to 2026-10-16 plus v0.9.26 on 2026-10-17 (library templates and expanded Databricks API coverage), v0.9.27 on 2026-10-19 (a Harvest connection over a customer-owned API credential), v0.9.28 on 2026-10-20 (comparison-guide library entries naming Retool, Dust, and Flowise alternatives), and v0.9.29 through v0.9.31 on 2026-10-20 through 2026-10-22, with v0.9.32 following on 2026-10-23, v0.9.33 on 2026-10-25, and v0.9.34 on 2026-10-27 (expanded Tailscale API operations and a Trigger.dev token-sealing backfill task), with v0.9.35 and v0.9.36 on 2026-10-28 (library guides for drafting social-media posts and customer-onboarding agents) and v0.9.37 through v0.9.39 closing the month, v0.9.40 on 2026-11-01, v0.9.41 and v0.9.42 on 2026-11-03, v0.9.43 on 2026-11-04, v0.9.44 on 2026-11-05, v0.9.45 and v0.9.46 on 2026-11-06, v0.9.47 on 2026-11-07, v0.9.48 on 2026-11-08, then v0.9.49 through v0.9.54 daily through 2026-11-12 and v0.9.56 through v0.9.63 on 2026-11-13 through 2026-11-19 alongside near-daily helm-chart tags (v0.9.59 library guides on enterprise agent identity and audit trails, v0.9.60 GitLab group sources with per-project permissions, v0.9.62 Zapier-cost and governed-Workday library guides, v0.9.63 bounded chunked imports of large permission snapshots), then v0.9.65 and v0.9.66 on 2026-11-23 (GitHub API, as of 2026-11-24) and v0.9.67 on 2026-11-27, v0.9.68 and v0.9.69 on 2026-11-28, v0.9.70 on 2026-11-29, and v0.9.71 on 2026-11-30 (GitHub API, as of 2026-12-01), the newest run mostly library guides with a 1Password item-patch fix and a trial-reminder fix in v0.9.70, the newest five of the earlier run adding project-files public sharing and cross-owner transfers, scoped note-access authorization, and library guides.
-As of 2026-12-14 the train stands at v0.9.80 (2026-12-14), the v0.9.7x line and v0.9.80 having run past the v0.9.71 recorded here, per the GitHub releases feed.
-As of 2026-12-16 the train stands at v0.9.81 (2026-12-15), per the GitHub releases feed.
-As of 2026-12-17 the train stands at v0.9.82 (2026-12-17), per the GitHub releases feed.
-As of 2026-12-18 the train stands at v0.9.83 (2026-12-17, Glean content import, meeting recordings read and titled through the public API, Jev 1.16 and 1.14 providers, and per-member billing overrides), the default branch pushed 2026-12-18, per the GitHub releases feed.
-v0.9.15 (October 8) added SSO administration and credential-sharing APIs, current frontier models, a Nebius Token Factory provider, and desktop background-executor chats bound to a device registry, and v0.9.16 (October 8) patched a sharp librsvg CVE and an MCP SDK OAuth issuer binding while adding GitHub MCP server library entries.
-v0.9.17 (October 10) added a workspace changelog of releases, workflow tests as a workspace resource, expanded Shopify operations, and a Checkr integration (GitHub releases).
-v0.9.18 (October 11) added library templates for HubSpot lead-enrichment and Pipedrive deal-follow-up agents, moved project membership to the workspace column, and shipped a performance pass (keyset table paging, non-blocking auth timestamp writes, concurrent Lucid page fetches) (GitHub releases).
-v0.9.19 (October 12) published the Nebius model update in the workspace changelog and added library templates for Stripe billing and failed-payment agents, HubSpot lead-enrichment and Confluence guides, and an agent version-control and rollback checklist (GitHub releases).
-v0.9.11 (October 2) tightened audit rules across console, helper, render-path, persist, and deployment-flag checks, v0.9.12 (October 3) added last-synced deployment comparison for forks and a You.com integration, v0.9.13 (October 4) added library templates while fixing webhook path-owner claims and hosted-key usage-limit enforcement, and v0.9.14 (October 5) preserved workflow identity in background confirmations and kept file lineage through binary exports and extraction.
-Three HN launches mark the trajectory: 196 points for the first Show HN (2025-04-28), 55 points for the YC Launch HN (2025-05-21), and 240 points for "Sim, Apache-2.0 n8n alternative" (2025-12-11).
-v0.9.65 (2026-11-23) added workflows and the workspace as code, replaced the Monaco editor and the diff view with Pierre's editor and diffs, turned MCP code mode on for every caller, widened computer use to calendar events, contacts, and reminders, and made Redis a hard requirement by removing the no-Redis fallbacks; v0.9.66 the same day fixed the PII concurrency settings (GitHub releases).
-Pre-1.0 (v0.9.x) despite the scale, so the API surface is still moving.
+**Active.**
+Pushed 2026-12-25 (repo-level, GitHub API).
+Latest release v0.9.92, published 2026-12-28.
 
-As of 2026-12-09 Sim's release line stands at v0.9.76 (2026-12-09), per the GitHub releases feed.
-As of 2026-12-19 the train stands at v0.9.85 (2026-12-18) past v0.9.84 (2026-12-18), with the default branch pushed 2026-12-18 (GitHub API), per the GitHub releases feed.
-As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 2026-12-18 (side branches) with v0.9.85 (2026-12-18) still the latest release (GitHub API), per the GitHub releases feed.
-As of 2026-12-22 the latest release is v0.9.88 (2026-12-22) after v0.9.87 (2026-12-21) and v0.9.86 (2026-12-20), per the GitHub releases feed.
-As of 2026-12-23 the train stands at v0.9.90 (2026-12-23) past v0.9.88 and v0.9.89, per the GitHub releases feed.
-
-As of 2026-12-29 the train stands at v0.9.92 (2026-12-28) past v0.9.91 (2026-12-23), per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=simstudioai/sim&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=simstudioai/sim&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=simstudioai/sim&type=date&legend=top-left" />
 </picture>
-
-As of 2026-12-03 the train stands at v0.9.72 (2026-12-03, integration tool calls recorded through the v2 API and Sim MCP, quoting and replying to parts of a chat message, a Splunk HTTP Event Collector destination, first-class MiniMax and Qwen providers, and Sim and the mothership running in AWS GovCloud), per the GitHub releases feed.
-As of 2026-12-05 the train stands at v0.9.74 (2026-12-05, credential groups with workflow connect links and connection requests, emails when two-factor settings change, and the model pages moved into the docs) after v0.9.73 (2026-12-03, read-only integration tool calls recorded in the audit log and a self-hosted Kubernetes sandbox provider), per the GitHub releases feed.
-As of 2026-12-07 the latest release is v0.9.75 (2026-12-05, an authenticated self-check and a Helm test proving a self-hosted install works, with sim-setup update adopting a manually installed compose file).
-As of 2026-12-10 the latest release is v0.9.79 (2026-12-10, the desktop app shipping on Windows and initial JS cut by lazy-loading off-first-paint surfaces) after v0.9.76 (2026-12-09, the advance the 2026-12-09 refresh recorded only in its Changes bullet), per the GitHub releases feed.
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.9.91 (2026-12-23) the train head past v0.9.90 (2026-12-23), the v0.9.8x and v0.9.9x releases having run past the v0.9.79 last recorded here (GitHub API).
 
 ## Strengths
 
@@ -133,6 +109,7 @@ Not for coding-agent orchestration, and not for anyone needing long-term API sta
 - 2026-12-23 - Volatile refresh: recorded the train at v0.9.90 (2026-12-23).
 - 2026-12-25 - Volatile refresh: recorded v0.9.91 (2026-12-23) as the train head with the push refreshed to 2026-12-25 (repo-level, GitHub API); the Status prose had lagged the cell's v0.9.90.
 - 2026-12-29 - Volatile refresh: recorded the train moving to v0.9.92 (2026-12-28).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -145,9 +122,9 @@ Not for coding-agent orchestration, and not for anyone needing long-term API sta
 
 - https://api.github.com/repos/simstudioai/sim - GitHub API (200): 29,749 stars, 3,847 forks, Apache-2.0, pushed 2026-09-29, created 2025-01-05 (as of 2026-09-29)
 - https://sim.ai - official site (200): workspace products (workflows, knowledge base, tables, logs, enterprise)
-- https://sim.ai/pricing - pricing page (200): Free $0, Pro $25/user/month, Max $100/user/month, re-fetched unchanged 2026-11-24
+- https://sim.ai/pricing - pricing page: Free $0, Pro $25/user/month, Max $100/user/month
 - https://docs.sim.ai - official documentation, live (200)
-- https://api.github.com/repos/simstudioai/sim/releases/latest - releases API (200): v0.9.5, published 2026-09-29 (re-fetched 2026-11-24 reading v0.9.66, published 2026-11-23)
+- https://api.github.com/repos/simstudioai/sim/releases/latest - releases API, grounding the latest release (v0.9.92, published 2026-12-28)
 - https://hn.algolia.com/api/v1/items/46234186 - "Sim, Apache-2.0 n8n alternative" thread (200): 240 points, 61 comments, 2025-12-11
 - https://hn.algolia.com/api/v1/items/43823096 - first Show HN (200): 196 points, 58 comments, 2025-04-28
 - https://hn.algolia.com/api/v1/items/44052766 - Launch HN: Sim Studio, YC X25 (200): 55 points, 32 comments, 2025-05-21

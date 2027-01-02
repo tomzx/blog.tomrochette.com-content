@@ -1,9 +1,9 @@
 ---
 title: OpenDesign
 created: 2026-12-02
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, design, open-source, agent-workspace]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, surfaces, ai-editors, design, open-source, agent-workspace]
 readability: 3
 audience_notes: >
   Engineers and technical leads who want the coding-agent CLI they already run to produce design artifacts (prototypes, decks, images, motion) instead of adopting another agent product, and anyone tracking the agent workspaces that wrap the CLIs you already pay for.
@@ -24,19 +24,15 @@ Projects run locally or in your own deployment, and cloud model and OpenDesign C
 
 ## Status
 
-**Active, seven months old, and already past 110,000 stars, which is the number to argue with.**
-The repository was created 2026-04-28 and shows 110,664 stars, 12,472 forks, and 1,501 open issues as of 2026-12-02, with a push the same day; the organization behind it was created 2026-02-24 and describes itself as "the open-source stack for your design system".
-The release train runs on a desktop line: v0.25.0 (October 15), v0.26.0 (October 20) and v0.26.1 (October 22), then v0.27.0 (November 4), v0.27.1 (November 10), v0.27.2 (November 19, a reliability patch for quota-reset and failure signals), and v0.27.3 (December 2, all nine Cloud image models in the picker including Seedream 5.5, Seedream 5.0 Flash, and the GPT Image 2.6 Flare and Sunburst pair, a larger Cloud image and video catalog, previews restored in the design library, and desktop sign-in and quitting fixes), then open-design-v0.27.4 (December 9, a stable-channel build whose release body carries the signed macOS and Windows packaging metadata and an E2E report while pointing at the changelog, whose unreleased section at that tag records the owner-sharing publication polish and the retirement of the official Nix flake and Home Manager/NixOS modules) as the latest, with a new OpenDesign desktop beta train opening beside it on December 25: OpenDesign 1.0.0-beta.1 and beta.2 (both December 25, a new Mac-only OpenDesign desktop app requiring macOS 13, the beta.2 body carrying the DMG install steps), 1.0.0-beta.3 (December 26, the first Windows beta, tested on virtual machines only so far, with downloads waiting to finish on quit or account switch and session-expiry project recovery), and 1.0.0-beta.4 (December 27, projects opening in separate windows with New Window, Continue Last Project reopening the last project after an access check, and the Mac app keeping downloads running in the background when the last window closes), then 1.0.0-beta.5 (December 29, better groundwork for Windows updates with the restart-to-install flow changed) and 1.0.0-beta.6 (December 29, crash and stability reports optional and off by default with sharing behind an explicit opt-in), then desktop-next 1.0.0-beta.10 (December 31, the OpenDesign logo shown while Studio loads on Windows instead of a blank window, and draft-saved checks before a window closes, the app quits, the account switches, or a restart for an update, with attachments and half-typed text included) above desktop-next 1.0.0-beta.7 (December 30, Continue Last Project reopening the latest chat, Design, or TV project after a restart, Windows returning the app to the front after browser sign-in with the taskbar flashing when blocked, new Windows windows opening offset from the one they came from, an interrupted-sign-in notice when the work changed during confirmation, and Save As dialogs titled in the interface language), beside a Desktop Next Updates release entry (December 27) whose body says its files are for automatic updates and points installation at the separate desktop beta release; the `od` CLI on npm is versioned separately (6.0.2).
+**Active.**
+Pushed 2027-01-01, with 1,501 open issues as of 2026-12-02.
+Latest release desktop-next 1.0.0-beta.10, published 2026-12-31, above stable open-design-v0.27.4 (2026-12-09).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nexu-io/open-design&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=nexu-io/open-design&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=nexu-io/open-design&type=date&legend=top-left" />
 </picture>
-
-Independent coverage exists and splits two ways.
-Hacker News carried "Open Design: Use Your Coding Agent as a Design Engine" at 232 points and 92 comments on 2026-05-02, four days after the repository was created, and its top comments bracket the skepticism: one reader calls the README's voice "Claude-salesman style", and another notes the repository had 14,000 stars within a week and was gaining about 1,400 a day.
-A follow-up question thread, "Viable open source Claude Design alternative?", drew 26 points and 7 comments on 2026-05-14, where the asker found the output "nowhere near the same level of polish or consistency as Claude Design" on GPT-5.5, a second reader agreed it was decent but less polished, and the recommendations went to Google Stitch; a 1-point link post on 2026-10-13 is the only other story as of 2026-12-02.
 
 ## Strengths
 
@@ -96,6 +92,7 @@ Not for Linux desktop users, anyone who needs a write-capable agent surface for 
 - 2026-12-29 - Volatile re-verification on the pushed signal, recorded desktop betas 1.0.0-beta.5 (December 29, the Windows update restart flow changed) and 1.0.0-beta.6 (December 29, crash and stability reports optional and off by default with sharing behind an explicit opt-in) above beta.4 as the beta train's head; the stable channel unchanged at open-design-v0.27.4 (December 9).
 - 2026-12-31 - Volatile re-verification on the pushed signal, recorded desktop-next 1.0.0-beta.7 (December 30, Continue Last Project reopening after a restart, Windows sign-in focus fixes, and Save As dialogs in the interface language) as the beta train's new head above beta.6; the stable channel unchanged at open-design-v0.27.4.
 - 2027-01-01 - Volatile re-verification on the pushed and released signals, recorded desktop-next 1.0.0-beta.10 (December 31, the OpenDesign logo shown while Studio loads on Windows instead of a blank window, and draft-saved checks before close, quit, account switch, or update restart, attachments included) as the beta train's new head above beta.7; the stable channel unchanged at open-design-v0.27.4 and the repository pushed January 1, 2027 (Apache-2.0, not archived).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -106,7 +103,7 @@ Not for Linux desktop users, anyone who needs a write-capable agent surface for 
 
 ## References
 
-- https://api.github.com/repos/nexu-io/open-design - repository metadata: Apache-2.0, created 2026-04-28, 110,664 stars, 12,472 forks, 1,501 open issues, pushed 2026-12-02, not archived
+- https://api.github.com/repos/nexu-io/open-design - repository metadata: Apache-2.0, created 2026-04-28, 1,501 open issues, pushed 2026-12-02, not archived
 - https://raw.githubusercontent.com/nexu-io/open-design/main/README.md - the positioning, platform table, agent compatibility table, `od mcp install`, BYOK proxy presets, security model, lineage, and license note
 - https://raw.githubusercontent.com/nexu-io/open-design/main/LICENSE - the Apache License 2.0 text
 - https://api.github.com/repos/nexu-io/open-design/releases - the v0.25 to v0.27.2 release line with dates
@@ -116,5 +113,4 @@ Not for Linux desktop users, anyone who needs a write-capable agent surface for 
 - https://open-design.ai/ - the site's positioning and the 100K-stars Go promotion
 - https://registry.npmjs.org/od/latest - the `od` CLI package, version 6.0.2
 - https://hn.algolia.com/api/v1/search?query=open-design.ai&tags=story - the story record, fetched 2026-12-02
-- https://news.ycombinator.com/item?id=47985750 - the 232-point launch thread and its top comments
-- https://news.ycombinator.com/item?id=48140859 - the skeptical "Viable open source Claude Design alternative?" question thread
+- https://news.ycombinator.com/item?id=47985750 - the launch thread whose top comments ground the star-velocity caution

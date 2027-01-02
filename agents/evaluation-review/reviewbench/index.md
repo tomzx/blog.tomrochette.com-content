@@ -1,9 +1,9 @@
 ---
 title: ReviewBench
 created: 2026-10-07
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, benchmark, evaluation, code-review, ai-review-agents]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, benchmark, evaluation, code-review, ai-review-agents, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers choosing among AI code-review agents who want to know what the public numbers can and cannot tell them.
@@ -24,25 +24,16 @@ Submission is self-serve: sign in with GitHub, register a container image and yo
 
 ## Status
 
-A research preview launched 2026-10-05: the repository (review-bench/ReviewBench) was created 2026-09-04 and sits at 52 stars as of 2026-10-13 and 6 open issues as of 2026-10-26, last pushed 2026-12-29 (a repository-level side-branch push; the default branch last moved 2026-12-28 with the Qodo onboarding merge, PR 143, after 2026-12-20 with the lox-reviewbot-to-Quince leaderboard rename, PR 149, after 2026-12-19 with the Review Maximus onboarding merge, PR 139, after 2026-12-18 with lox-reviewbot's onboarding merge, PR 144, the maintainer-review requirement for files synced from upstream merged, PR 132, and the README and guides noting final runs are paused until ReviewBench 1.0, PR 148, after 2026-12-15 with the cr-review onboarding merge, PR 141, and the OpenQodex onboarding merge, PR 129, after 2026-12-12 with four onboarding merges: CheckVibe, PR 137, MegaLens.ai, PR 136, Laborant, PR 130, and Aira, PR 124, after 2026-12-09 with the Aethel and Rectifier by Imbik onboarding merges, PRs 126 and 116, after 2026-12-07 with 26 golden findings relabelled that had been judged against a later diff, PR 135, after the 2026-12-01 side-branch push), with the 2026-11-23 documentation corrections (PR 120, saying the leaderboard's default view ranks by grounded F1 on high-severity findings, and PR 121, a credentials form per configuration and the edit-or-new-build path for a new image) after the 2026-11-19 judge-side robustness fix that reads JavaScript-style escapes in judge JSON answers (PR 117), after the 2026-11-16 culls (the Open Code Review registration removed again, PR 115, and 83 same-file duplicate golden findings across 47 corpus PRs culled under the existing deduplication policy, PR 107), which followed the twenty-fourth reviewer onboarding (Open Code Review, PR 110) and the twenty-third (ncoder-sonnet-5-5, PR 113) plus the merge saying submitters can pick which configurations the leaderboard shows (PR 112) on 2026-11-12.
-The first independent entrants arrived through the self-service portal in the benchmark's first week: five third-party reviewers (Hermes Reviewer on 2026-10-07, then HeyDeer, mesrai, pr-review-agent, and DeepSeek Harness Reviewer on 2026-10-08) merged onboarding registrations, and eighteen more followed (Klaussy and Sourceant on 2026-10-12, block/review and Laude RevEngine on 2026-10-13, intent-review-agent on 2026-10-14, diffox on 2026-10-15, emirtuncer-claude and diffox ultra on 2026-10-16, and opswiki, alma-reviewer, and OhMyBug on 2026-10-19, TraceHound on 2026-10-22, Fletcher on 2026-10-26, OCR and diffox spark on 2026-10-27, and aka-code-reviewer and Zeroshot Code Review on 2026-11-06, and ncoder-sonnet-5-5 on 2026-11-12, and Open Code Review on 2026-11-14, whose registration was then removed on 2026-11-16, and Aethel and Rectifier by Imbik onboarding on 2026-12-09, and OpenQodex and cr-review on 2026-12-15, and Qodo (the qodo-merge vendor itself, self-submitted through review-bench.ai) on 2026-12-28), so thirty-five have onboarded in total and thirty-four registrations stand (Qodo joining 2026-12-28, Review Maximus joining 2026-12-19, then lox-reviewbot joining 2026-12-18 and renamed to Quince on the leaderboard on 2026-12-20), and the submission pipeline works well beyond GitHub's own pre-ran entries, with third-party scores now published on the board (OhMyBug tops it and intent-review-agent holds #2 and #3 as of 2026-11-21), though none had published as of 2026-10-11.
-On 2026-10-17 the benchmark also gained a Harbor path: the 219 pull requests ship as a frozen, content-addressed Harbor dataset (review-bench/reviewbench-public@v1) with a separate verifier reusing the same matcher, classifier, and scoring under Claude Opus 5 as judge, runnable through the reviewbench-harbor runtime with no checkout of this repository and, per the merge, no Copilot adapter in the public package.
-The repository documented an offline evaluation path on 2026-10-10: run the reviewer image with try-agent.sh, then judge the findings locally, no registration required, and a 2026-10-13 commit additionally discloses the golden set's composition by producer while registration now documents its per-PR timeout (default 1,800 seconds).
-A 2026-10-20 merge turned that producer disclosure into a scoring control: an `--exclude-producer` flag judges leave-producer-out runs against the golden set.
-Its guide discloses the answer-leakage test behind the container boundary: golden findings come partly from public review threads, one test reviewer fetched them through the unauthenticated GitHub API, and a Codex reviewer restricted to its model host still read upstream review comments through the hosted GitHub connector on about half the pull requests, a path an egress allowlist cannot block.
+**Active.**
+Pushed 2026-12-29 on a repository-level side-branch push, with the default branch last moving 2026-12-28.
+6 open issues as of 2026-10-26, with PRs still landing (the Qodo onboarding merge, PR 143, 2026-12-28).
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=review-bench/ReviewBench&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=review-bench/ReviewBench&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=review-bench/ReviewBench&type=date&legend=top-left" />
 </picture>
-
-Validation is the strongest published number: senior engineers who did not build the dataset re-labeled every ground-truth finding and agreed with it 96.6 percent of the time, with 47 findings manually corrected, and GitHub reports the benchmark's offline movement has anticipated production A/B directions for Copilot code review (the lite-tier ensemble experiment: addressed rate up 8.0 percent, recall up 13.6 percent, cost per review down 8.0 percent).
-**The inaugural leaderboard's top entry was GitHub's own Copilot code review at 40.1 grounded F1 in its Balanced configuration as of 2026-10-06, and the Hacker News footprint is a 4-point, zero-comment thread from launch day, so the benchmark's reach so far is press and vendor channels, not community debate.**
-The live leaderboard page, a client-rendered shell to fetchers at every earlier check, returned a full ranked table on 2026-11-21: third-party OhMyBug tops it at 83.0 grounded F1 (92.0 precision, 75.6 recall, run dated 2026-10-25), intent-review-agent sits second at 82.2, and GitHub's own Copilot entries have slipped to #4 (Max, 75.7) and #6 (Balanced, 72.7), so the publisher's reviewer no longer holds the top it launched with.
-The table held on 2026-11-24 and again on 2026-12-03, and the page's caption states what the default view ranks: AI code review agents on high-severity issues, by grounded F1, the ranking the methodology file was corrected to describe on 2026-11-23 (PR 120).
-The board's scale sits far above the launch figures, which the reworked golden set behind the 2026-11-16 duplicate cull plausibly rebased; the site states no re-scoring, so that reading is inference from the two scales, and the ratchet-up publication gate still applies to every entry.
-Seven further onboarding pull requests sat unmerged as of 2026-12-03 (Aira opened 2026-11-23, then Amp Review, Aethel, cr-agent-bench, and Super Review on 2026-11-28, and OpenQodex and Laborant on 2026-11-29); Aethel (PR 126) and Rectifier by Imbik (PR 116, a submission that count had not listed) merged on 2026-12-09, and Aira (PR 124) and Laborant (PR 130) followed on 2026-12-12, OpenQodex (PR 129) merged on 2026-12-15 alongside cr-review, leaving three of that queue unmerged (Amp Review, cr-agent-bench, and Super Review), beside PR 132 (opened 2026-12-01, merged 2026-12-18) requiring maintainer review for files synced from upstream, so the board's next entrants queue behind the same maintainers the publication gate names.
 
 ## Strengths
 
@@ -106,6 +97,7 @@ Not for CI gating, and not as an unbiased tiebreaker while the publisher runs th
 - 2026-12-20 - Recorded the Review Maximus onboarding (PR 139, 2026-12-19, lifting the count to thirty-four onboarded and thirty-three standing registrations) and the lox-reviewbot-to-Quince leaderboard rename (PR 149, 2026-12-20); the live board re-confirmed unchanged (OhMyBug 83.0 grounded F1 on top).
 - 2026-12-27 - Refreshed the activity line: pushed moved to 2026-12-26 as a repository-level side-branch push, the default branch still at the 2026-12-20 Quince rename.
 - 2026-12-29 - Recorded the Qodo onboarding: the qodo-merge vendor itself self-submitted through review-bench.ai and merged 2026-12-28 (PR 143, a public pinned image, its own model API endpoint, and a 3,600-second per-PR timeout), lifting the count to thirty-five onboarded and thirty-four standing registrations; the activity line moved to the 2026-12-29 repository-level side-branch push.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the no-release fact per the owner Status ruling, removing the star figure, the onboarding and leaderboard narratives, and the validation prose, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -119,10 +111,9 @@ Not for CI gating, and not as an unbiased tiebreaker while the publisher runs th
 - https://github.blog/ai-and-ml/github-copilot/reviewbench-an-open-benchmark-for-ai-code-review - the announcement: corpus, golden set, judge, metrics, submission flow, and the publication gate
 - https://github.com/review-bench/ReviewBench - the repository: corpus, mirrors, agent contract, methodology, MIT license
 - https://raw.githubusercontent.com/review-bench/ReviewBench/main/README.md - corpus composition, test-set tables, mirrors, and the self-serve surface
-- https://api.github.com/repos/review-bench/ReviewBench - stars, issues, creation and push dates as of 2026-10-13
+- https://api.github.com/repos/review-bench/ReviewBench - issues, creation and push dates (as of 2026-10-13)
 - https://raw.githubusercontent.com/review-bench/ReviewBench/main/docs/OFFLINE_EVAL.md - the offline-evaluation guide and its answer-leakage limits section
 - https://github.com/review-bench/ReviewBench/pull/51 - the Harbor runner merge: the frozen public dataset, the separate Claude Opus 5 verifier, and the no-Copilot-adapter note
-- https://api.github.com/repos/review-bench/ReviewBench/pulls?state=closed&per_page=100 - the merged pull-request list behind the onboarding count: twenty third-party entries between 2026-10-07 and 2026-10-27, alongside GitHub's own test and pre-ran registrations (as of 2026-10-28)
-- https://review-bench.ai/ - the leaderboard site, now returning a full ranked table to fetchers (OhMyBug 83.0 grounded F1 on top as of 2026-11-21, re-fetched 2026-11-24 with the table unchanged and the caption naming the high-severity grounded F1 default ranking)
+- https://api.github.com/repos/review-bench/ReviewBench/pulls?state=closed&per_page=100 - the merged pull-request list grounding the PR evidence in Status (as of 2026-10-28)
+- https://review-bench.ai/ - the leaderboard site: the full ranked table to fetchers, OhMyBug 83.0 grounded F1 on top (as of 2026-11-21)
 - https://thenewstack.io/github-reviewbench-code-review - the critical read: GitHub pre-ran the rival entries, test dates differ, and Copilot's 40.1 grounded F1 leads
-- https://hn.algolia.com/api/v1/items/49967574 - the 4-point, zero-comment launch-day thread, the thin-footprint signal

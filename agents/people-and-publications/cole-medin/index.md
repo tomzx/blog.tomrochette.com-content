@@ -1,7 +1,7 @@
 ---
 title: Cole Medin
 created: 2026-10-15
-updated: 2026-12-25
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, video, agentic-engineering, tutorials]
 readability: 3
@@ -23,10 +23,8 @@ His stated upload schedule is at least weekly, Wednesdays on the channel descrip
 
 ## Status
 
-Active at high cadence as of 2026-12-16.
-The Archon repository shows 23,687 stars under the MIT license (as of 2026-10-15) and its README still reports Archon runs built 363 of the 524 pull requests merged into the repository between October 1 and 19, 2026, with the repository pushed 2026-12-15 (fetched 2026-12-16), so the tool side is under daily development.
-The channel is his publication of record: there is no blog or newsletter, and his written record lives in repository documentation and video descriptions.
-His agent-domain breakout, the Archon build-in-public series, first surfaced in March 2025, inside this section's coverage window, which is why he qualifies as a new voice rather than an established one pivoting in.
+**Active.**
+His Archon repository was pushed 2026-12-23 (as of the 2026-12-25 re-verification).
 
 ## Strengths
 
@@ -75,6 +73,7 @@ Not for anyone evaluating harnesses or model choices, where his register is tuto
 - 2026-12-09 - Rotation re-verification: the channel surface reads about 234,000 subscribers and 351 videos as of 2026-12-09 (was about 233,000 and 343 as of 2026-11-22, fetched with hl=en per the 2026-12-05 ruling); Archon's README keeps the factory-builder framing and the 363-of-524 claim with the repository pushed the day of this check, ottomator-agents remains the 2025-11-09 snapshot, the weekly-Wednesday schedule claim holds, and every cited URL re-fetched live.
 - 2026-12-16 - Rotation re-verification: the channel about page reads 235K subscribers and 356 videos as of 2026-12-16 (was 234K and 351 as of 2026-12-09, fetched with hl=en per the 2026-12-05 ruling); Archon keeps the factory-builder framing and the 363-of-524 claim with the repository pushed 2026-12-15, ottomator-agents remains the 2025-11-09 snapshot, the weekly-Wednesday schedule claim holds, and every cited URL re-fetched live.
 - 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live: the channel about page served only a JavaScript shell this run, so its counts keep their 2026-12-16 as-of read; Archon keeps the factory-builder framing and the 363-of-524 claim with the repository pushed 2026-12-23, ottomator-agents remains the 2025-11-09 snapshot, and no claim moved.
+- 2027-01-02 - Reduced the Status section to the activity verdict and the repository-push evidence per the owner Status ruling, removing the star and pull-request figures and the breakout commentary, and trimmed the References to match.
 
 ## See also
 
@@ -85,8 +84,8 @@ Not for anyone evaluating harnesses or model choices, where his register is tuto
 
 ## References
 
-- https://www.youtube.com/@colemedin - the channel: stated weekly schedule, video archive, and the about-235,000-subscriber footprint (as of 2026-12-16, read from the rendered about page with hl=en per the 2026-11-18 browser-UA and 2026-12-05 rulings)
-- https://github.com/coleam00/Archon - Archon: 23,687 stars, MIT, pushed 2026-12-15 (fetched 2026-12-16), grounding the active status
+- https://www.youtube.com/@colemedin - the channel: stated weekly schedule, video archive, and the about-235,000-subscriber and 356-video footprint as of 2026-12-16
+- https://github.com/coleam00/Archon - Archon: 23,687 stars (as of 2026-10-15), MIT, pushed 2026-12-23 (as of the 2026-12-25 re-verification), grounding the active status
 - https://github.com/coleam00/ottomator-agents - the reference-agents repository: 5,790 stars, MIT, last push 2025-11-09, grounding the snapshot caution
 - https://www.youtube.com/watch?v=DMXyDpnzNpY - the Archon guide video, grounding the tutorial format and the sponsor-segment caution
 - https://www.youtube.com/watch?v=GjR5UsVGE60 - the 2025-03-03 Archon introduction, grounding the in-window breakout date

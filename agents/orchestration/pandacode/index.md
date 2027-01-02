@@ -1,7 +1,7 @@
 ---
 title: PandaCode
 created: 2026-11-07
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, coding-agents, desktop-app, tauri, model-routing]
 readability: 3
@@ -24,28 +24,9 @@ Data stays local in SQLite, provider keys live in a user-readable 0600 file rath
 
 ## Status
 
-**Active and very young: three weeks old, shipping daily, growing fast, and carrying no independent measurement yet.**
-As of 2026-12-14 the train stands at v0.3.192 (2026-12-14), the v0.3.19x releases having run past the v0.3.188 last recorded here, per the GitHub releases feed.
-As of 2026-12-17 the train stands at v0.3.194 (2026-12-17), the v0.3.19x releases having run past the v0.3.192 last recorded here, per the GitHub releases feed.
-As of 2026-12-18 the default branch pushed 2026-12-18, v0.3.194 (2026-12-17) still the newest release with npm matching at 0.3.194 across 147 versions, per the GitHub API and the npm registry.
-As of 2026-12-13 the train stands at v0.3.188 (2026-12-13, the desktop composer keeping draft and tools on one sheet with a more compact sidebar), the v0.3.18x releases having run past the v0.3.184 last recorded here, per the GitHub releases feed.
-The repository was created 2026-10-18 and stood at 1,109 stars with 204 forks and 85 open issues as of 2026-11-07, up from the 400 stars the cnblogs walkthrough counted on 2026-10-22, four days in.
-The release train runs daily: eleven releases between v0.3.91 (2026-11-02) and v0.3.102 (2026-11-08), then nine more through v0.3.111 (2026-11-11), then nine more through v0.3.123 (2026-11-13), then v0.3.125 and v0.3.126 on 2026-11-14 (v0.3.125 bringing Cursor CLI into the agent lineup through the Agent Client Protocol), then v0.3.128 appearing and being withdrawn, and v0.3.129 on 2026-11-16 carrying 0.3.126's code under a higher number (the project never updates to a lower version, so copies that installed the withdrawn 0.3.128 can move off it; 0.3.128's warm-spare and idle-CPU changes are pulled until a later release), and v0.3.130 on 2026-11-18 (embedded model cards for Claude Fable 5.2, GPT-6.2 Sol and Astra, and Gemini 4 Carbon and Hydrogen, with automatic worker routing able to select models an installed harness advertises, the cards' capability scores self-described as routing estimates rather than verified benchmarks), then v0.3.133 on 2026-11-19 (workspace restore overlapping the installed-tool version fill so a task can open during startup), v0.3.134 withdrawn, and v0.3.135 on 2026-11-20 re-issuing 0.3.133 under a higher number so installs of the withdrawn build can move off it, the second time the train has re-issued code past a withdrawn tag, and v0.3.136 on 2026-11-22 (ZCode 3.18.2 working again: the release finds the file that ZCode version moved, restoring model lists and runs, with a clearer failure path that shows an early-exiting ZCode's exit status and message with credentials removed and no longer lets stray output block model discovery), then v0.3.137 and v0.3.138 on 2026-11-22 (Panda Router preferring newer models when they cost the same or less, and its Gemini 4 Neon card moved to independent Artificial Analysis benchmark data), v0.3.139 and v0.3.140 on 2026-11-23 (turn cards kept self-contained with queued steering reaching team leads at once, and Antigravity tasks starting only in the approval mode you picked, Standard and Plan refusing to start when their mode is missing), and v0.3.142 on 2026-11-23 (a left-side thread scroll rail with a tick per turn), v0.3.141 skipped, then v0.3.144 on 2026-11-24 (the Google Colab runtime fix sending `Content-Length: 0` on empty POST requests, with 0.3.143's unified typography shipped inside it because 0.3.143 was never published separately), v0.3.145 on 2026-11-24 (thread scrolling that no longer snaps back to the bottom on macOS), and v0.3.146 on 2026-11-25 (the live session served in any browser over HTTP and WebSocket from a `--port` flag or the Web access setting), the npm installer has published 112 versions since 2026-10-22 (npm, as of 2026-11-24), latest at 0.3.146 (npm, as of 2026-11-25), and the default branch was pushed 2026-11-25 (GitHub API, as of 2026-11-25).
-As of 2026-12-01 the train has run on to v0.3.167 (2026-12-01, nine new Panda Router model cards and verified Devin model aliases) past v0.3.165 (2026-11-30, desktop notifications, Solid surfaces, Council on the phone, and safer SQLite recovery) and v0.3.164 (2026-11-28) past v0.3.161 (2026-11-27, project removal from the switcher, Codex pool failover, Web and Tailscale settings, draft attachments, debug bundles) past v0.3.151 (2026-11-26, host-owned queue holds), v0.3.157 (2026-11-27, OpenCode v2.4+ model and effort discovery restored), and v0.3.158 (2026-11-27, Colab HTTPS recovery), per the GitHub releases feed.
-As of 2026-12-12 the train has run to v0.3.184 (2026-12-11, opt-in custom stylesheets, model limits, and secret env vars), the daily line having run past the v0.3.167 last recorded here, per the GitHub releases feed.
-As of 2026-12-03 the train has run on to v0.3.171 (2026-12-02, five new harnesses over ACP starting with Goose and Qwen Code, retries for failed turns, and AI commit messages) after v0.3.168 (2026-12-01, more reliable Google Colab connections) and v0.3.170 (2026-12-02, recovery from a lost Claude Code session), per the GitHub releases feed.
-As of 2026-12-05 the train has run on to v0.3.172 (2026-12-04, more reliable database upgrades and saved task reads, with the release noting it is not faster than v0.3.171 and listing the slower cases), per the GitHub releases feed.
-As of 2026-12-07 the latest release is v0.3.173 (2026-12-06, a persistent switch hiding unused harnesses and plans from the model picker, a context counter, display names, and reliability fixes).
-As of 2026-12-10 the latest release is v0.3.180 (2026-12-09, agents starting again without Bambooed connected: 0.3.179 had failed every agent start with an approval-catalog error unless Bambooed was connected) after v0.3.175 (2026-12-08, the advance the 2026-12-09 refresh recorded only in its Changes bullet), per the GitHub releases feed.
-The owner accounts for 768 of the top ten contributors' commits against 52 for the next contributor (GitHub API, as of 2026-11-24), and Hacker News carries no story on the project at all.
-The coverage footprint is two third-party writeups plus directory listings: MindStudio's editorial review of 2026-10-21 and wflynn's technical cnblogs walkthrough of 2026-10-22, an EveryDev.ai tools listing, and the creator's own launch video, with Chinese GitHub-trending coverage in the cnblogs piece's own series.
-
-As of 2026-12-09 PandaCode's release line stands at v0.3.175 (2026-12-08), per the GitHub releases feed.
-As of 2026-12-19 the train stands at v0.3.196 (2026-12-19), the v0.3.19x releases having run past the v0.3.194 last recorded here, with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
-As of 2026-12-20 the train stands at v0.3.198 (2026-12-20), the v0.3.19x releases having run past the v0.3.196 last recorded here, with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
-As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) with v0.3.199 (2026-12-24) the train head past v0.3.198 (GitHub API).
-As of 2026-12-30 the train stands at v0.3.200 (2026-12-29) past v0.3.199 (2026-12-24), per the GitHub releases feed.
-As of 2027-01-01 the train stands at v0.3.200 (2026-12-29), the v0.3.19x releases having run past the v0.3.194 last recorded here, with the default branch pushed 2026-12-29 (GitHub API).
+**Active.**
+Pushed 2026-12-29 (default branch, GitHub API), with 85 open issues as of 2026-11-07.
+Latest release v0.3.200, published 2026-12-29.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=aicodeking/pandacode&type=date&theme=dark&legend=top-left" />
@@ -116,6 +97,7 @@ Not for teams that need an OSI license to build a derivative product, a signed a
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through `gh api`); the default branch pushed 2026-12-18, v0.3.194 still the newest release with npm matching across 147 versions.
 - 2026-12-20 - Volatile refresh: recorded the train at v0.3.198 (2026-12-20).
 - 2026-12-25 - Volatile refresh: recorded v0.3.199 (2026-12-24) as the train head with the push refreshed to 2026-12-24 (repo-level, GitHub API).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -126,16 +108,16 @@ Not for teams that need an OSI license to build a derivative product, a signed a
 
 ## References
 
-- https://api.github.com/repos/aicodeking/pandacode - repository metadata: created 2026-10-18, Rust, 1,109 stars, 204 forks, 85 open issues, license detected NOASSERTION, as of 2026-11-07.
+- https://api.github.com/repos/aicodeking/pandacode - repository metadata: created 2026-10-18, Rust, 85 open issues, license detected NOASSERTION, as of 2026-11-07.
 - https://raw.githubusercontent.com/aicodeking/pandacode/main/README.md - the nineteen-engine list, worktree merge guard, team model routing, privacy table, unsigned-install instructions, and the kingcode.sqlite3 legacy name.
 - https://raw.githubusercontent.com/aicodeking/pandacode/main/LICENSE - the PandaCode License terms, MIT plus the fork-attribution clause. <!-- preflight-license: unknown -->
-- https://api.github.com/repos/aicodeking/pandacode/releases?per_page=10 - the release feed, v0.3.101 (2026-11-07) and the daily train from 2026-11-02; re-fetched 2026-11-24 through v0.3.142 (2026-11-23) and 2026-11-25 through v0.3.146 (2026-11-25).
+- https://api.github.com/repos/aicodeking/pandacode/releases?per_page=10 - the release feed, v0.3.200 (2026-12-29) the train head.
 - https://api.github.com/repos/aicodeking/pandacode/releases/tags/v0.3.146 - the v0.3.146 release notes (2026-11-25): the live session served on any port, with the v0.3.144 and v0.3.145 notes (fetched 2026-11-25)
 - https://www.mindstudio.ai/blog/panda-code-desktop-ai-coding-agent-gui - MindStudio's 2026-10-21 review, the creator-benchmark caveat, the unsigned-build friction, and the early team caps.
 - https://www.cnblogs.com/wflynn/p/23397823 - wflynn's 2026-10-22 walkthrough, 400 stars four days in, the module architecture, and the approval-gap, docs-gap, and cap cautions.
 - https://www.youtube.com/watch?v=cCFAIrbt_s8 - the creator's launch video, "I built the fastest & lightest AI coding agent GUI", verified through its oEmbed metadata.
 - https://www.everydev.ai/tools/pandacode - the EveryDev.ai directory listing, confirmed through search results because the site serves a Vercel bot-check wall to unauthenticated fetches.
 - https://api.github.com/users/aicodeking/repos - the creator's repositories, including k3code (T3 Code fork, 2026-10-09), the PandaOrchestrator router, and the homebrew tap.
-- https://api.github.com/repos/aicodeking/pandacode/contributors - the single-dominant-author split (460 commits against 38 for the next contributor; 768 against 52 on the 2026-11-24 re-fetch).
-- https://registry.npmjs.org/pandacode - the npx installer, 80 versions since 2026-10-22, latest 0.3.101; 112 versions with latest 0.3.142 on the 2026-11-24 re-fetch.
+- https://api.github.com/repos/aicodeking/pandacode/contributors - the single-dominant-author split.
+- https://registry.npmjs.org/pandacode - the npx installer and its version history.
 - https://hn.algolia.com/api/v1/search?query=PandaCode&hitsPerPage=10 - the empty Hacker News footprint (fuzzy matches only).

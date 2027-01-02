@@ -1,7 +1,7 @@
 ---
 title: Eigent
 created: 2026-08-30
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, assistant-runtimes, cowork, multi-agent, open-source]
 readability: 3
@@ -24,20 +24,15 @@ By Eigent AI (EIGENT UK LTD), founded by Guohao Li, who also founded CAMEL-AI; f
 
 ## Status
 
-Active and maturing: 15,523 stars and 1,855 forks as of 2026-10-14, created 2025-07-29, 288 open issues and pull requests (182 of them issues) with the last push on 2027-01-01 as of 2027-01-01, v1.0.15 (2026-12-31) the latest release.
+**Active.**
+Pushed 2027-01-01, with 288 open issues and pull requests (182 of them issues) as of 2027-01-01.
+Latest release v1.0.15, published 2026-12-31.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eigent-ai/eigent&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=eigent-ai/eigent&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=eigent-ai/eigent&type=date&legend=top-left" />
 </picture>
-
-v1.0.8 rebuilt the app's navigation around a slim left rail with Home, pinned Spaces, Settings, and the account, made Home the list of every Space and its Sessions with search across everything, and made the new conversation timeline the default, the agent's work presented as a readable task log, alongside a batch of community-reported bug fixes.
-v1.0.9 followed on 2026-11-30 as a system performance upgrade with no feature notes.
-v1.0.10 followed on 2026-12-10 as a dependability release: the Windows installer dropping from about 1.09 GB to about 500 MB by shipping the bundled Python runtime once instead of twice, first launches of a new version preparing that runtime in the background so the window keeps responding and sign-in works straight away, and update checks running while the app stays open.
-v1.0.11 followed on 2026-12-18 as the terminal release: the new `eigent` command starting, following, and steering Tasks from a shell (`eigent status`, `eigent tasks`, `eigent follow`, `eigent answer`, `eigent approve`, `eigent deny`, `eigent stop`), with a Task started there following the permissions chosen in Desktop, beside Codex models picked from a list, several ChatGPT accounts switched between, attached files shown inline in the chat input, and a single title bar on Windows.
-v1.0.12 followed on 2026-12-22 (the Get started checklist landing on Home, chat-input shortcuts, and Models and Connectors moving into the left rail, Always allow staying allowed, the first Workforce Task starting without the long pause, and user-chosen fonts). v1.0.13 followed on 2026-12-29 (images sent and produced showing as thumbnails that open in a viewer with zoom and download, formulas rendering as math instead of raw TeX, and agents reading files attached from outside the Space), and v1.0.14 followed the same afternoon (an approval answer reaching the step that asked so the Task carries on right away instead of waiting out the request, the app moving to Electron 45, and a dead login returning you to sign-in). v1.0.15 followed on 2026-12-31 (agents getting Eigent's own Python in the terminal instead of the computer's, Windows terminal output restored, each Space's Tasks staying on the computer that holds its files, and downloads up to 55 MB smaller).
-**The smallest community of the Cowork trio, and the launch thread matters: the "ranked top 1 on GAIA benchmark" claim referred to the predecessor project OWL, the founder acknowledged it, and 1-karma accounts posted praise.**
 
 ## Strengths
 
@@ -55,7 +50,7 @@ v1.0.12 followed on 2026-12-22 (the Get started checklist landing on Home, chat-
 
 ## Pricing
 
-Free: BYOK and local models, with the Free card's highlight now a 16-supported-models line as of 2026-11-24 (Eigent, GPT-6 Astra, GPT-6 Sol, GPT-6 Luna, Gemini 3.8 Flash, Gemini 3.1 Pro Preview, Muse Spark 1.3, DeepSeek V4 Pro, DeepSeek V4 Flash, MiniMax M3, Hy3, GLM 5.3, GLM 5.3 Flash, Ling 2.6 1T, Qwen3.8 Max, and Kimi K3) in place of the 1,000-registration-credits bonus it stated on 2026-11-18, that bonus text surviving only in the page's embedded data, and the paused-credits notice still absent.
+Free: BYOK and local models, with the Free card's highlight a 16-supported-models line as of 2026-11-24 (Eigent, GPT-6 Astra, GPT-6 Sol, GPT-6 Luna, Gemini 3.8 Flash, Gemini 3.1 Pro Preview, Muse Spark 1.3, DeepSeek V4 Pro, DeepSeek V4 Flash, MiniMax M3, Hy3, GLM 5.3, GLM 5.3 Flash, Ling 2.6 1T, Qwen3.8 Max, and Kimi K3).
 Plus $19.99/month (2,000 task credits) and Pro $99.99/month (10,000 credits), each after a 7-day free trial shown on the pricing page, with annual billing options now shown (Plus $199.90/year, Pro $999.90/year, both marked 2 months free), Teams coming soon, Enterprise custom with local deployment. As re-read 2026-12-28 the paid cards lead with a $0-today promotional framing (Then $19.99/month, Then $99.99/month) beside the standing 7-day free trial.
 Ten percent of subscriptions is pledged to CAMEL-AI.org.
 
@@ -74,7 +69,7 @@ Ten percent of subscriptions is pledged to CAMEL-AI.org.
 
 - [OpenWork](../openwork/index.md): the larger, OpenCode-based Cowork alternative with an MCP portability story; choose Eigent for true multi-agent workforces and the permissive license, OpenWork for ecosystem and skills portability.
 - [OpenClaw](../openclaw/index.md): the messaging-first always-on assistant; choose OpenClaw for phone-driven personal assistance, Eigent for desktop-supervised work on files and tasks.
-- Claude Cowork: polished, sandboxed, subscription-tied, and as of 2026-09-16 merging into Claude chat itself, so the baseline is now Claude the app (Anthropic's product page billed the product as "Claude Cowork is now just Claude" on the 2026-12-04 read and as "Cowork is now part of Claude" on the 2026-12-28 re-read, rolling out to Pro, Max, and Ultra first, and its help center describes the new Claude experience that combines chat and Cowork); choose it for turnkey managed assistance, Eigent for model freedom, local deployment, and parallel agent teams.
+- Claude Cowork: polished, sandboxed, subscription-tied, and as of 2026-09-16 merging into Claude chat itself, so the baseline is now Claude the app (Anthropic's product page billed the product as "Cowork is now part of Claude" on the 2026-12-28 re-read, rolling out to Pro, Max, and Ultra first, and its help center describes the new Claude experience that combines chat and Cowork); choose it for turnkey managed assistance, Eigent for model freedom, local deployment, and parallel agent teams.
 
 ## Bottom line
 
@@ -113,6 +108,7 @@ Not for buyers who need vendor accountability history, and not for the quick-sta
 - 2026-12-29 - Refreshed the open issue count and the last push date (v1.0.12 still the latest release).
 - 2026-12-30 - Repair: v1.0.13 (published 2026-12-29 13:24 UTC: image thumbnails opening in a viewer with zoom and download, formulas rendering as math instead of raw TeX, and agents reading files attached from outside the Space) and v1.0.14 (published 2026-12-29 15:18 UTC: an approval answer reaching the step that asked so the Task carries on right away instead of waiting out the request, the app moving to Electron 45, and a dead login returning to sign-in) shipped after the 2026-12-29 volatile pass recorded v1.0.12 still the latest release and are recorded here with the Status chain extended, with the open issue count and the last push date refreshed.
 - 2027-01-01 - Recorded v1.0.15 (2026-12-31: Eigent's own Python in agent terminals, Windows terminal output restored, per-Space Tasks kept on the computer holding the Space's files, downloads up to 55 MB smaller), with the open issue count and the last push date refreshed.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -123,10 +119,10 @@ Not for buyers who need vendor accountability history, and not for the quick-sta
 
 ## References
 
-- https://github.com/eigent-ai/eigent - repository, stack, license, adoption numbers (re-checked 2026-12-12 via the repo API, releases included)
+- https://github.com/eigent-ai/eigent - repository, stack, license, and releases
 - https://raw.githubusercontent.com/eigent-ai/eigent/HEAD/README.md - features and deployment paths
 - https://www.eigent.ai/pricing - the tiers and credits for the pricing rows
 - https://www.eigent.ai/about - the company and CAMEL-AI relationship
 - https://news.ycombinator.com/item?id=44736010 - the corrected GAIA claim and astroturfing flag, the critical source
-- https://claude.com/product/cowork - the Cowork comparison baseline, its latest-news banner stating "Claude Cowork is now just Claude" when read 2026-12-04 and "Cowork is now part of Claude" when re-read 2026-12-28, rolling out to Pro, Max, and Ultra with more plans to follow
+- https://claude.com/product/cowork - the Cowork comparison baseline, its latest-news banner stating "Cowork is now part of Claude" when re-read 2026-12-28, rolling out to Pro, Max, and Ultra with more plans to follow
 - https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork - Anthropic's help center describing the new Claude experience that combines chat and Cowork, rolling out to Pro, Max, and Ultra plans

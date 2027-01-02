@@ -1,7 +1,7 @@
 ---
 title: TinyASR
 created: 2027-01-01
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, assistant-runtimes, speech-recognition, on-device, rust, apache-2]
 readability: 3
@@ -22,23 +22,19 @@ Recognition runs in two stages: live streaming with interim updates while you sp
 The output pipeline includes punctuation, capitalization, word timestamps, paragraph splitting (a 700 KB `tinypar` model), built-in Silero VAD, end-of-turn detection, and spoken language identification (`tinylid`, 78 languages, about 4 MiB).
 Compile targets are Android and iOS through Rust cross-compilation, the browser through a WebAssembly demo that runs in the page with no audio leaving the device, and desktop natively, with SIMD kernels for ARM, x86_64, and WASM.
 License: Apache-2.0 including the model files; training data is primarily YODAS v3 (ESPnet, CC BY 3.0, a corpus of Creative Commons-licensed YouTube audio), and the voice activity detection is Silero VAD (MIT).
-The models are published under the TelegramMessenger org on Hugging Face, while the code repository sits on the author dkaraush's personal GitHub account (see Status for what that affiliation does and does not document).
+The models are published under the TelegramMessenger org on Hugging Face, while the code repository sits on the author dkaraush's personal GitHub account (see Cautions for what that affiliation does and does not document).
 
 ## Status
 
-Active and fast-moving.
-15,090 stars and 1,624 forks as of 2027-01-01 since creation on 2026-11-09, Apache-2.0, pushed 2027-01-01, with 117 open issues and pull requests.
-There are no tagged releases and no registry packages as of 2027-01-01: consumers build the Rust library from source and pin models through the version field in `models.json` on Hugging Face.
+**Active.**
+Pushed 2027-01-01, with 117 open issues and pull requests as of 2027-01-01.
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=dkaraush/tinyasr&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=dkaraush/tinyasr&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=dkaraush/tinyasr&type=date&legend=top-left" />
 </picture>
-
-The affiliation with Telegram rests on the model org, and I state it plainly: the weights are published under the TelegramMessenger org on Hugging Face, which is Telegram Messenger's verified company account (telegram.org linked, about 1.4k followers), and dkaraush, the author behind the GitHub repository, is the account pushing the model updates there.
-Neither the README nor the model card documents dkaraush's relationship to Telegram, and the code repository sits on a personal account, so the "Telegram's speech recognition" framing is an inference from that org badge rather than a documented corporate project.
-The community footprint is modest, and I state that too: one 8-point launch thread on Hacker News (2026-12-29) with a single comment, a 3-point Show HN ESP32-S31 port (2026-12-31), and five related submissions at 1 to 3 points each (the repo reposted twice, an iOS dictation keyboard, two browser demo sites, and a WisperFlow alternative).
 
 ## Strengths
 
@@ -74,6 +70,7 @@ The disagreeable claim I will defend: the "Telegram's speech recognition" framin
 ## Changes
 
 - 2027-01-01 - Created when the coordinator routed the dkaraush/tinyasr admission candidate through this scope, on the local-first and edge-deployment precedent beside LiveKit Agents and PicoClaw.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -84,7 +81,7 @@ The disagreeable claim I will defend: the "Telegram's speech recognition" framin
 
 ## References
 
-- https://github.com/dkaraush/tinyasr - the repository: README features, benchmark table, license, attribution, and the repo metadata (stars, forks, issues, dates) as of 2027-01-01
+- https://github.com/dkaraush/tinyasr - the repository: README features, benchmark table, license, attribution, and repo metadata as of 2027-01-01
 - https://raw.githubusercontent.com/dkaraush/tinyasr/HEAD/INTEGRATION.md - the Android, iOS, and browser build targets and the models.json version pinning
 - https://dkaraush.github.io/tinyasr/ - the project page mirroring the README
 - https://dkaraush.github.io/tinyasr/web/ - the WebAssembly demo, no audio leaves the device
@@ -93,4 +90,3 @@ The disagreeable claim I will defend: the "Telegram's speech recognition" framin
 - https://huggingface.co/TelegramMessenger - the verified Telegram Messenger company org, the affiliation's basis
 - https://hn.algolia.com/api/v1/items/51107582 - the 8-point launch thread (2026-12-29) and its single comment
 - https://hn.algolia.com/api/v1/search?query=tinyasr&tags=story - the footprint search behind the modest-footprint finding
-- https://github.com/Brisk4t/TinyASR-Mosaico - the Show HN ESP32-S31 port (2026-12-31): 1 star, created 2026-12-31, Apache-2.0

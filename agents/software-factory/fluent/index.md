@@ -1,7 +1,7 @@
 ---
 title: "Fluent"
 created: 2026-08-29
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, software-factory, self-improving, autonomous-agents]
 readability: 3
@@ -20,21 +20,15 @@ Each run of a Work Item is an Attempt that a Writer, parallel Reviewers, a deter
 
 ## Status
 
-Active and shipping: 112 stars and 11 forks since creation on 2026-07-10, v0.8.0 released 2026-11-11 with v0.7.0 (2026-11-01) ten days before it, pushed 2026-12-04 with no push or release past it, per the GitHub API as of 2026-12-30.
+**Active.**
+Pushed 2026-12-04 (GitHub API, as of 2026-12-30).
+Last release v0.8.0 (2026-11-11).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mrinalwadhwa/fluent&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=mrinalwadhwa/fluent&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=mrinalwadhwa/fluent&type=date&legend=top-left" />
 </picture>
-
-v0.6.0 (2026-10-11) is a source-only release candidate preparing the move from local Work to a shared service: it binds Writer inputs to the exact bytes a provider read, binds Tester, review, and landing evidence to the current candidate and its accepted baseline, and its notes state there is no rehearsed rollback to v0.5.0 once the newer binary writes Work or publication state.
-v0.7.0 (2026-11-01) fixes the two failures that release cycle exposed, a Claude Writer losing its conversation after its first commit (issue #4) and a reviewed change unable to land after a branch change, and gives Writers and Testers access to npm and npx inside the macOS sandbox; once v0.7.0 has written to a Work Item, older binaries refuse to change it.
-v0.8.0 (2026-11-11) expands the dashboard into a place to inspect Work, watch workers, and run supported local actions, keeps navigation responsive during source reads, and adds explicit approval for Tester commands that need access to the macOS process table.
-v0.5.0 tightens the evidence a candidate needs to advance: verification now tracks each required command and its accepted proof through correction, targeted review, and the final Tester, and interrupted Writer and recovery paths preserve their original evidence across retries.
-v0.4.0 had clarified which role owns each required action, and v0.3.0 (2026-08-31) added durable Slack collaboration for planning, approvals, and candidate handoff.
-It is a focused single-author project with a Discord community behind it, and v0.5.0 keeps the verified workflow local-macOS-only, with Fargate execution outside the release's readiness claim.
-The governance and self-improvement loop are unusually detailed for the category, which is the design bet the note weighs.
 
 ## Strengths
 
@@ -90,6 +84,7 @@ Not for the one-off feature, which a simpler pipeline or a single agent handles 
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched (the repository, fluent.computer, the Discord invite, agentskills.io, and the seven release-notes documents, the v0.7.0 document answering 429 once and 200 on retry) with no dead source and all claims confirmed against the repository state, v0.8.0 still the newest release with no push since 2026-12-04; the Status as-of date refreshed to 2026-12-22; no material change.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched (the repository, the seven release-notes documents from v0.2.0 through v0.8.0, fluent.computer, the Discord invite via the invite API, and agentskills.io) with no dead source and all claims confirmed, including v0.8.0 still the newest release with no push since 2026-12-04, the README's self-improving-factory definition line unchanged, and the live Software Factories Discord (invite valid, the guild name confirmed, no member count reported); the fork count refreshed to 10 and the Status as-of date refreshed to 2026-12-27; no material change.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched (the repository, the seven release-notes documents from v0.2.0 through v0.8.0, the v0.3.0 document answering 429 once and 200 on retry, fluent.computer still a 307 to the repository, the Discord invite via the invite API, and agentskills.io) with no dead source and all claims confirmed, including v0.8.0 still the newest release with no push since 2026-12-04, the README's self-improving-factory definition line unchanged, and the live Software Factories Discord (invite valid, the guild name confirmed, no member count reported); the fork count refreshed to 11 and the Status as-of date refreshed to 2026-12-30; no material change.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the last-activity date, and the last release per the owner Status ruling, removing the star and fork figures and the release-train narrative, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -102,13 +97,7 @@ Not for the one-off feature, which a simpler pipeline or a single agent handles 
 ## References
 
 - https://github.com/mrinalwadhwa/fluent - the repo, the Observer-to-Merge-Candidate loop, and the expertise model
-- https://github.com/mrinalwadhwa/fluent/blob/main/documentation/releases/v0.6.0.md - the v0.6.0 release notes, the shared-service transition candidate, evidence binding, and the no-rollback state
-- https://github.com/mrinalwadhwa/fluent/blob/main/documentation/releases/v0.7.0.md - the v0.7.0 release notes, the Claude conversation-resume fix, the landing fix, and npm and npx inside the sandbox
-- https://github.com/mrinalwadhwa/fluent/blob/main/documentation/releases/v0.8.0.md - the v0.8.0 release notes, the dashboard expansion, and the explicit process-table approval flow
-- https://github.com/mrinalwadhwa/fluent/blob/main/documentation/releases/v0.5.0.md - the v0.5.0 release notes, evidence-based candidate advancement and recovery
-- https://github.com/mrinalwadhwa/fluent/blob/main/documentation/releases/v0.4.0.md - the v0.4.0 release notes, action ownership and safer resumes
-- https://github.com/mrinalwadhwa/fluent/blob/main/documentation/releases/v0.3.0.md - the v0.3.0 release notes, Slack collaboration and recovery changes
-- https://github.com/mrinalwadhwa/fluent/blob/main/documentation/releases/v0.2.0.md - the v0.2.0 release notes and behavior changes
+- https://github.com/mrinalwadhwa/fluent/blob/main/documentation/releases/v0.8.0.md - the v0.8.0 release notes, grounding the last release (2026-11-11)
 - https://fluent.computer - the brand domain, now a 307 redirect to the GitHub repository as of 2026-10-06
 - https://discord.gg/dygEVzG3gf - the software-factory builder community
 - https://agentskills.io - the skill standard Fluent installs through, grounding its skill-based delivery

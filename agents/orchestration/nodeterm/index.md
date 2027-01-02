@@ -1,7 +1,7 @@
 ---
 title: nodeterm
 created: 2026-11-01
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, terminal, canvas, kanban]
 readability: 3
@@ -24,24 +24,15 @@ By Enes Kirca as an indie project, repository created 2026-06-15, BUSL-1.1 licen
 
 ## Status
 
-Active: 2,287 stars, 264 forks, and 55 open issues and pull requests as of 2026-11-01 (GitHub API), pushed 2026-11-30 with no commit past v0.5.3 on main, releases through v0.5.3 (2026-11-23, a stable release that quotes selected text from an agent's conversation or terminal into its message box as a Markdown quote, opens a Claude subagent's transcript as a conversation that stays open while it works, and lists subagents under their session in the sidebar) after the v0.5.2 prerelease (2026-11-17, quote-to-chat into a subagent conversation) and v0.5.1 (2026-11-06), and a Trendshift listing on the README.
-The installer download badge reads 21.8k across all releases as of 2026-12-07, up from 21.1k on 2026-12-01, 20.1k on 2026-11-24, and 18.8k on 2026-11-15.
-  As of 2026-12-15 the installer badge reads 22.6k and the default branch's last commit stands at 2026-12-10 with v0.5.3 (2026-11-23) still the release head (the repository-level pushed timestamp reads 2026-12-14).
-  As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 2026-12-16 (side branches) with v0.5.3 (2026-11-23) still the release head (GitHub API).
-  As of 2026-12-23 the repository reads pushed 2026-12-23 with main's head commit 2026-12-16 (side branches) with v0.5.3 (2026-11-23) still the release head (GitHub API).
-
-As of 2026-12-29 the release head is v0.5.4 (2026-12-28) past v0.5.3 (2026-11-23), per the GitHub releases feed.
-As of 2026-12-31 the release head reads v0.5.5 (2026-12-30) past v0.5.4 (2026-12-28) recorded here, with the repository pushed 2026-12-31 (repo-level) (GitHub releases feed).
+**Active.**
+Pushed 2026-12-31 (repo-level, GitHub API), with 55 open issues and pull requests as of 2026-11-01.
+Latest release v0.5.5, published 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=eneskirca/nodeterm&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=eneskirca/nodeterm&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=eneskirca/nodeterm&type=date&legend=top-left" />
 </picture>
-
-Zero Hacker News stories found as of 2026-11-01; the footprint is the repository, the download badge, and the nodeterm.dev docs.
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -96,6 +87,7 @@ Not for teams needing PR-centric review surfaces, and not for anyone requiring a
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-29 - Volatile refresh: recorded v0.5.4 (2026-12-28) as the release head past v0.5.3.
 - 2026-12-31 - Recorded the release head moving to v0.5.5 (2026-12-30) past v0.5.4 (GitHub releases feed).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -106,12 +98,9 @@ Not for teams needing PR-centric review surfaces, and not for anyone requiring a
 
 ## References
 
-- https://api.github.com/repos/eneskirca/nodeterm - stars, license, and activity as of 2026-11-01
+- https://api.github.com/repos/eneskirca/nodeterm - license, activity, and the 55 open issues and pull requests as of 2026-11-01
 - https://raw.githubusercontent.com/eneskirca/nodeterm/HEAD/README.md - the canvas model, node kinds, Server Edition, sponsor tier, and license terms
 - https://raw.githubusercontent.com/eneskirca/nodeterm/HEAD/LICENSE - the BUSL-1.1 terms and the four-year MIT conversion <!-- preflight-license: unknown -->
-- https://api.github.com/repos/eneskirca/nodeterm/releases?per_page=100 - the 70-release train through v0.4.5 (2026-10-24)
-- https://api.github.com/repos/eneskirca/nodeterm/releases?per_page=6 - the train through v0.5.3 (2026-11-23), the v0.5.2 prerelease empty-bodied on this fetch (as of 2026-11-24)
-- https://raw.githubusercontent.com/eneskirca/nodeterm/badges/downloads.json - the installer-download badge, 18.8k as of 2026-11-15, 20.1k as of 2026-11-24, 21.1k as of 2026-12-01, and 21.8k as of 2026-12-07
+- https://api.github.com/repos/eneskirca/nodeterm/releases?per_page=100 - the release list, v0.5.5 (2026-12-30) the head per the GitHub releases feed
 - https://nodeterm.dev/ - the product site
 - https://nodeterm.dev/docs - the documentation home
-- https://hn.algolia.com/api/v1/search?query=%22nodeterm%22&tags=(story,show_hn)&hitsPerPage=5 - the zero-story Hacker News footprint as of 2026-11-01

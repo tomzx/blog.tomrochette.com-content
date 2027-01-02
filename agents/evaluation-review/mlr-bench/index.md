@@ -1,9 +1,9 @@
 ---
 title: MLR-Bench
 created: 2026-10-14
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, benchmark, evaluation, research-agents, llm-as-judge]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, benchmark, evaluation, research-agents, llm-as-judge, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers building or choosing AI research agents who need a yardstick for open-ended research quality and a judge they can rerun.
@@ -23,11 +23,9 @@ The authors are academic (NUS with UCSB and SUTD, Hui Chen, Miao Xiong, Bryan Ho
 
 ## Status
 
-Published and peer-reviewed, then quiet: v1 landed 2025-05-26, v3 on 2025-10-22 (49 pages), and the NeurIPS 2025 D&B poster record exists on both neurips.cc and OpenReview.
-The repository holds 37 stars and 5 forks as of 2026-10-14, was created 2025-05-14, and was last pushed 2026-09-08, and its one open issue (2026-10-15) is an invitation from a survey team to review MLR-Bench in their AI auto-research collection rather than a bug report.
-Adoption is citation-shaped rather than usage-shaped: the dataset shows 182 downloads over the last month and 3 likes as of 2026-12-29 (a rolling-window figure that swings both ways), an HN search for the exact name returns zero hits as of 2026-12-13, and the citations that exist come from successor benchmarks and surveys rather than from people running it.
-The most substantial third-party use is the twenty-author 2026 auto-research survey, which repeats the 80 percent fabrication figure as evidence the field has become reliability-limited.
-The OpenReview review thread was unreachable to the 2026-11-13 re-fetch (a browser-verification challenge), so reviewer sentiment beyond the acceptance is unverified; the venue acceptance re-verified this run through both the OpenReview search API (the NeurIPS 2025 D&B poster record) and the neurips.cc poster page itself, which served 200 again when re-fetched 2026-11-20 after serving 500s site-wide on 2026-11-13 (poster, search, and domain root were all affected then), timed out to scripted fetches again on 2026-11-29, and answered 200 again on 2026-12-09 and 2026-12-13.
+**Dormant.**
+The repository was last pushed 2026-09-08, with the paper's newest version v3 posted 2025-10-22 and the NeurIPS 2025 D&B poster record standing on both neurips.cc and OpenReview.
+One open issue (2026-10-15), a survey-team review invitation rather than a bug report.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=chchenhui/mlrbench&type=date&theme=dark&legend=top-left" />
@@ -78,6 +76,7 @@ Not for anyone shopping a maintained leaderboard or a supported tool: the artifa
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live including the NeurIPS poster page and the OpenReview venue record (both 200 again this run), the Hugging Face download figure refreshed (148 to 153 over the last month), and the zero-hit HN search, zero-push, and one-issue records re-confirmed.
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched and live including the NeurIPS poster page and the OpenReview venue record (both 200 again this run), the Hugging Face download figure refreshed (153 to 163 over the last month), and the zero-hit HN search, zero-push, and one-issue records re-confirmed.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live including the NeurIPS poster page and the OpenReview venue record (both 200 again this run), the Hugging Face download figure refreshed (163 to 182 over the last month), and the zero-hit HN search, zero-push, and one-issue records re-confirmed.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the paper's newest version per the owner Status ruling, removing the star figures, the download counts, the adoption commentary, and the re-fetch trail, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -93,10 +92,9 @@ Not for anyone shopping a maintained leaderboard or a supported tool: the artifa
 - https://raw.githubusercontent.com/chchenhui/mlrbench/main/README.md - the README: task table by year, judge entry points, API-key setup
 - https://arxiv.org/abs/2505.19955 - the paper: abstract, version history, NeurIPS 2025 D&B acceptance
 - https://arxiv.org/html/2505.19955v3 - the full text: judge design and validation, the 8-of-10 fabrication finding, stepwise score tables, per-paper costs
-- https://huggingface.co/datasets/chchenhui/mlrbench-tasks - the 201-row dataset: MIT license, 42 downloads last month, the self-documented curation TODOs
+- https://huggingface.co/datasets/chchenhui/mlrbench-tasks - the 201-row dataset: MIT license, the self-documented curation TODOs
 - https://chchenhui.github.io/mlrbench/ - the project page, a README mirror with no leaderboard
 - https://neurips.cc/virtual/2025/poster/121719 - the NeurIPS 2025 poster record and its OpenReview link
 - https://api2.openreview.net/notes/search?term=MLR-Bench&content=all&group=all&source=all&limit=10 - the OpenReview venue record (NeurIPS 2025 D&B poster)
-- https://api.github.com/repos/chchenhui/mlrbench - stars, forks, creation and push dates as of 2026-10-14
+- https://api.github.com/repos/chchenhui/mlrbench - creation and push dates (as of 2026-10-14)
 - https://alphasignalai.substack.com/p/the-5-principles-every-ai-research - the critical third-party read: the 80 percent figure reused, the reliability-limited framing, and the prefer-execution-grounded-evaluation rule aimed at LLM-as-judge designs
-- https://hn.algolia.com/api/v1/search?query=%22MLR-Bench%22 - the zero-hit HN search, the thin-community-footprint evidence

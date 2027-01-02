@@ -1,9 +1,9 @@
 ---
 title: K-Dense BYOK
 created: 2026-12-05
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, automated-research, research-workbench, provenance-log]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, automated-research, research-workbench, provenance-log, llm=glm-5.3-flash]
 readability: 3
 audience_notes: >
   Scientists and engineers weighing a local, bring-your-own-key research assistant whose record of what ran is written by the application rather than by the agent.
@@ -26,10 +26,10 @@ The same vendor sells K-Dense Web, Faraday, and K-Dense Enterprise beside this f
 
 ## Status
 
-Active but quiet for nine weeks: 1,500 stars and 200 forks as of 2026-12-05, created 2026-03-19, last pushed 2026-10-16 with a dependency upgrade after an October 4 batch that added a verifier agent and research references and delegation in the composer, 19 open issues and pull requests by the repository API (14 issues and 5 pull requests by the search API, against 18 on 2026-12-07, as of 2026-12-23), and a release train of 78 releases from v0.1.0 (March 20, 2026) to v0.15.0 (October 1), the latest, with notes generated from the release configuration.
-The README labels the app beta, and one author holds nearly all the commits: timothykassis at 456 among six contributors.
-The footprint is the maker's own: zero Hacker News stories on three Algolia searches (the two-point stories under the vendor's name link its blog posts, not the repository), and a web search on 2026-12-05 returned Timothy Kassis's LinkedIn and X posts and one directory page.
-The paper (arXiv 2610.00074, submitted 2026-09-04, by Brueckner, Patel, He, and Kassis) and both benchmark readings come from the vendor's own team.
+**Dormant.**
+Last pushed 2026-10-16, quiet through the 2026-12-30 re-verification.
+19 open issues and pull requests by the repository API, as of 2026-12-23.
+Latest release v0.15.0, published 2026-10-01.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=K-Dense-AI/k-dense-byok&type=date&theme=dark&legend=top-left" />
@@ -76,6 +76,7 @@ The provider charges are yours, through a prepaid OpenRouter balance, a supporte
 - 2026-12-16 - Rotation re-verification: status unchanged (the repository still quiet since the October 16 dependency upgrade, v0.15.0 still the latest release); every cited URL re-fetched, all live.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, v0.15.0 still the latest release with main quiet since 2026-10-16, and the open counts restated (19 by the repository API, 14 issues and 5 pull requests by the search API, against 18 on 2026-12-07).
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live, v0.15.0 still the latest release with main quiet since 2026-10-16, and the open counts unchanged (19 by the repository API); no drift.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -86,10 +87,10 @@ The provider charges are yours, through a prepaid OpenRouter balance, a supporte
 
 ## References
 
-- https://api.github.com/repos/K-Dense-AI/k-dense-byok - repository: 1,500 stars, 200 forks, 18 open issues and pull requests (14 issues, 4 pull requests, read 2026-12-07), created 2026-03-19, pushed 2026-10-16, MIT, TypeScript, not archived, default branch main (fetched 200 through the authenticated API, 2026-12-05 and 2026-12-07)
+- https://api.github.com/repos/K-Dense-AI/k-dense-byok - repository: created 2026-03-19, pushed 2026-10-16, MIT, TypeScript, not archived, default branch main; 19 open issues and pull requests by the repository API, as of 2026-12-23 (fetched 200 through the authenticated API, 2026-12-05 through 2026-12-23)
 - https://api.github.com/repos/K-Dense-AI/k-dense-byok/readme - the README: Kady's four up-front claims, the CompBioBench and internal benchmark tables, the toolkit counts, the research record, and the platform list (fetched 200 through the authenticated API, 2026-12-05)
-- https://api.github.com/repos/K-Dense-AI/k-dense-byok/releases?per_page=100 - 78 releases from v0.1.0 (2026-03-20) to v0.15.0 (2026-10-01), the latest, with notes generated from the release configuration (fetched 200 through the authenticated API, 2026-12-05)
-- https://api.github.com/repos/K-Dense-AI/k-dense-byok/commits?per_page=3 - the newest commits: the October 16 dependency upgrade and the October 4 verifier agent and composer changes (fetched 200 through the authenticated API, 2026-12-05)
+- https://api.github.com/repos/K-Dense-AI/k-dense-byok/releases?per_page=100 - releases from v0.1.0 (2026-03-20) to v0.15.0 (2026-10-01), the latest, with notes generated from the release configuration (fetched 200 through the authenticated API, 2026-12-05)
+- https://api.github.com/repos/K-Dense-AI/k-dense-byok/commits?per_page=3 - the newest commits behind the 2026-10-16 push date (fetched 200 through the authenticated API, 2026-12-05)
 - https://raw.githubusercontent.com/K-Dense-AI/k-dense-byok/main/docs/provenance.md - the provenance doc behind the current, stale, and unverified file states: current bytes match a recorded write-time identity, stale bytes differ from it, and unverified means the identity is missing, retrospective, or could not be checked (fetched 200, 2026-12-07)
 - https://api.github.com/repos/K-Dense-AI/k-dense-byok/contents/LICENSE - the MIT license text, Copyright (c) 2026 K-Dense (fetched 200 through the authenticated API, 2026-12-05)
 - https://api.github.com/repos/K-Dense-AI/k-dense-byok/contributors?per_page=100 - six contributors: timothykassis at 456 commits, ahuserious at 11 (fetched 200 through the authenticated API, 2026-12-05)

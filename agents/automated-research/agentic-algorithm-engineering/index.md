@@ -1,9 +1,9 @@
 ---
 title: Agentic Algorithm Engineering
 created: 2026-12-05
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, automated-research, hypothesis-driven-optimization, performance-engineering]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, hypothesis-driven-optimization, performance-engineering]
 readability: 3
 audience_notes: >
   Engineers with a benchmark and correctness checks who want an agent to grind through performance work on established code and leave an auditable record.
@@ -24,11 +24,10 @@ The repository is CHSZLab/AgenticAlgorithmEngineering, created 2026-03-21, MIT, 
 
 ## Status
 
-Active: 184 stars and 16 forks as of 2026-12-05, created 2026-03-21, last pushed 2027-01-01 with the events feed's newest push the December 31 size-zero events on the same kb/056-exact-ilp-graph-partitioning-bound side branch (23:37 UTC, no main push since the December 28 release window, the branch-traffic reading per the pushed_at precedents), the December 28 default-branch work released as v1.18, the open count re-read at 1 by the repository API as of 2027-01-01 (zero issues and one pull request by the search API, against zero and zero on December 29), 202 commits on the default branch topping at the December 28 knowledge-base-condense commit, and 21 releases from v1.0 (March 21, 2026) to v1.18 (December 28, 2026), the latest: v1.18 (December 28 12:33 UTC) adds hooks that run the user's own commands at five loop events (on_experiment_start, on_experiment_end, on_report_built, on_session_end, and on_error, observe-only, #67), makes checking the agreed assertions a step of its own after the commit and before the benchmark with a failed assertion skipping the benchmark and logging a crash (#66), adds eight knowledge-base entries (056 to 063), and runs the report generator on Python before 3.12 beside code font and unicode diff template work (#65); before it, v1.15 (December 13 12:07 UTC) has build_report.py always write a self-contained HTML report beside the PDF, so sessions without a LaTeX distribution still get a complete report, and v1.16 (12:17 UTC) and v1.17 (12:26 UTC) rework the plugin directory edition, which stops bundling the knowledge base (about 400 KB to 48 KB in five files, the skill reading it on GitHub when the session can read web pages), ships no icon, states the git, benchmark, and LaTeX steps as instructions instead of shell commands per the plugin directory's rules, and drops its own README; before it, v1.14 (December 7, 2026) added thirteen knowledge-base entries (041 to 055: KaHIP nested dissection, IPS4o samplesort, bucket-placement MPHF, grid Dijkstra and grid placement, CSR5 and merge-based SpMV, a browser time-series DSL interpreter, KaMinPar multilevel partitioning, and buffered streaming hypergraph partitioning) with the plugin and CITATION.cff bumped to 1.14 and no functional changes since v1.13.1, which added a README section on why not just use Claude Code's `/goal`, with one later commit the same day linking a 4.5-minute explainer video in the README (#39).
-Two contributors appear in the list, schulzchristian holding 101 commits.
-The community footprint is one thread that carries the project: a self-submitted Show HN of 2026-11-23 at 138 points with 15 comments, beside a 1-point Show HN at launch; the submitter's text opens with "I am a professor in algorithm engineering" and he answers twice in the thread, while thirteen other commenters reply, three of them skeptically (whether the falsifier moves after the result is seen, that a "for all inputs" claim is not falsifiable by execution, and a request for controls against a plain prompt).
-A web search on 2026-12-05 found no third-party write-up beyond the thread.
-The paper's own measurements are the project's evidence: on the README's table every kept change was checked against the original output (VieCut 8.9 times faster on one thread with every cut unchanged, KaHIP's kaffpa 3.9 times faster in total time with partition quality unchanged, Hochbaum's pseudoflow 3.0 times faster with the flow value verified on 164 instances), and the kaffpa session logged 122 experiments, 69 hypotheses (41 kept, 28 discarded), and 41 patches.
+**Active.**
+Pushed 2027-01-01.
+One pull request open and no open issues as of 2027-01-01.
+Latest release v1.18, published 2026-12-28.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=CHSZLab/AgenticAlgorithmEngineering&type=date&theme=dark&legend=top-left" />
@@ -84,6 +83,8 @@ A session costs your own coding-agent usage, with no paid tier, so pricing does 
 - 2026-12-29 - Volatile re-verification: the 2026-12-29 pushed_at read as branch traffic with no push event behind it (the events feed's newest push the December 28 kb/056 events beside a size-zero main push inside the release window), and the December 28 default-branch work recorded as the v1.18 release (12:33 UTC December 28: hooks at five loop events #67, the assertion step before the benchmark #66, knowledge-base entries 056 to 063, the report generator on Python before 3.12), the open count restated at 0 (zero issues and zero pull requests by the search API, against zero and twelve on December 28), the commit count moved to 202, and 21 releases from v1.0 to v1.18 the latest.
 - 2027-01-01 - Volatile re-verification: the 2027-01-01 pushed_at read as branch traffic again (the events feed's newest push the December 31 size-zero events on the kb/056 side branch, no main push since the December 28 release window), and the open count restated at 1 (zero issues and one pull request by the search API, against zero and zero on December 29).
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Karpathy Autoresearch](../karpathy-autoresearch/index.md) - the founding keep-or-revert loop that this methodology disciplines with hypotheses
@@ -93,15 +94,12 @@ A session costs your own coding-agent usage, with no paid tier, so pricing does 
 
 ## References
 
-- https://api.github.com/repos/CHSZLab/AgenticAlgorithmEngineering - repository: 184 stars, 16 forks, 11 open issues and pull requests on 2026-12-07 (8 on 2026-12-05), created 2026-03-21, pushed 2026-12-04, MIT, Python, not archived, default branch main (fetched 200 through the authenticated API, 2026-12-05 and 2026-12-07)
-- https://api.github.com/repos/CHSZLab/AgenticAlgorithmEngineering/events?per_page=30 - the 2026-12-17 pushed_at read as the kb/056-exact-ilp-graph-partitioning side-branch create and push with no default-branch event (fetched 200 through the authenticated API, 2026-12-17)
-- https://api.github.com/repos/CHSZLab/AgenticAlgorithmEngineering/events?per_page=60 - the 2026-12-18 pushed_at re-read: no events newer than December 17's four kb/056 pushes in the feed, with the commit list since December 16 still empty (fetched 200 through the authenticated API, 2026-12-18)
+- https://api.github.com/repos/CHSZLab/AgenticAlgorithmEngineering - repository: created 2026-03-21, MIT, Python, default branch main; the pushed-at and open-count readings across the volatile passes ran through this API (fetched 200 through the authenticated API, 2026-12-05 and 2026-12-07)
 - https://api.github.com/repos/CHSZLab/AgenticAlgorithmEngineering/readme - the README: the program definition, the results table on established codes, the kaffpa session counts, the quick start, the Zenodo DOI, and the /goal section (fetched 200 through the authenticated API, 2026-12-05)
-- https://api.github.com/repos/CHSZLab/AgenticAlgorithmEngineering/releases?per_page=100 - 16 releases from v1.0 (2026-03-21) to v1.13.1 (2026-12-04) (fetched 200 through the authenticated API, 2026-12-05)
-- https://api.github.com/repos/CHSZLab/AgenticAlgorithmEngineering/commits?per_page=100 - the hundred newest default-branch commits, from 2026-03-25 to 2026-12-04 (fetched 200 through the authenticated API, 2026-12-05)
+- https://api.github.com/repos/CHSZLab/AgenticAlgorithmEngineering/releases?per_page=100 - the release list from v1.0 (2026-03-21) onward, grounding the latest-release line (fetched 200 through the authenticated API, 2026-12-05)
 - https://api.github.com/repos/CHSZLab/AgenticAlgorithmEngineering/contents/LICENSE - the MIT license text, Copyright (c) 2026 Christian Schulz and contributors (fetched 200 through the authenticated API, 2026-12-05)
 - https://api.github.com/repos/CHSZLab/AgenticAlgorithmEngineering/contributors?per_page=100 - two contributors: schulzchristian at 101 commits (fetched 200 through the authenticated API, 2026-12-05)
 - https://arxiv.org/abs/2609.07204 - the paper's abstract page: submitted 2026-09-07, six authors, and the VieCut solver the methodology improves (fetched 200, 2026-12-05)
 - https://chszlab.github.io/AgenticAlgorithmEngineering/ - the project page: the four rules, the Heidelberg group, the results table, and the DIMACS 2027 venue (fetched 200, 2026-12-05)
-- https://hn.algolia.com/api/v1/items/50611593 - the Show HN thread: 138 points, the submitter's text, and the fifteen comments (fetched 200, 2026-12-05)
-- https://hn.algolia.com/api/v1/search?tags=comment,story_50611593&hitsPerPage=60 - the thread's fifteen comments by author: two by the submitter, thirteen by others (fetched 200, 2026-12-05)
+- https://hn.algolia.com/api/v1/items/50611593 - the Show HN thread carrying the project's independent discussion (fetched 200, 2026-12-05)
+- https://hn.algolia.com/api/v1/search?tags=comment,story_50611593&hitsPerPage=60 - the thread's comments, including the skeptical replies behind the controls caution (fetched 200, 2026-12-05)

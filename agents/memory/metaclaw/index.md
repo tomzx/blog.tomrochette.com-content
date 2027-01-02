@@ -1,7 +1,7 @@
 ---
 title: MetaClaw
 created: 2026-10-02
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, meta-learning, skill-evolution, assistant-runtime]
 readability: 3
@@ -23,16 +23,15 @@ The memory side persists cross-session context per user and project (facts, pref
 
 ## Status
 
-Dormant-leaning: v0.4.1 released 2026-04-11 and no repository push since 2026-06-07 as of 2026-10-24, roughly four and a half months quiet.
-**The attention record is unusual: first place on Hugging Face Daily Papers and 3,459 stars, but no Hacker News discussion at all, so the buzz came from the paper ranking rather than user adoption.**
+**Dormant.**
+Pushed 2026-06-07 (GitHub API, as of 2026-10-24), untouched through the 2027-01-01 re-verification.
+Latest release v0.4.1, published 2026-04-11.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=aiming-lab/MetaClaw&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=aiming-lab/MetaClaw&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=aiming-lab/MetaClaw&type=date&legend=top-left" />
 </picture>
-
-A research artifact with a real feature history through April, then silence; treat it as a promising experiment on pause, not maintained infrastructure.
 
 ## Strengths
 
@@ -83,6 +82,8 @@ Not for production assistants (the project is dormant and unaudited), or anyone 
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live (repository API, arXiv report, Hugging Face papers page, releases API, README), no facts changed; the dormancy record holds (no push since 2026-06-07, v0.4.1 still the newest tagged release).
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (repository API, arXiv report, Hugging Face papers page, releases API, README), no facts changed; the dormancy record holds (no push since 2026-06-07, v0.4.1 still the newest tagged release); the stray blank line inside Changes collapsed.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Memory Feature Matrix](../memory-feature-matrix/index.md) - the category comparison this note joins
@@ -95,6 +96,6 @@ Not for production assistants (the project is dormant and unaudited), or anyone 
 
 - https://github.com/aiming-lab/MetaClaw - repository, MIT license, modes, multi-claw support, memory layer, and the push record as of 2026-10-08
 - https://arxiv.org/abs/2603.17187 - the technical report "MetaClaw: Just Talk" grounding the meta-learning and RL-scheduling claims
-- https://huggingface.co/papers/2603.17187 - the Hugging Face Daily Papers ranking (first place, March 2026) behind the attention claim
+- https://huggingface.co/papers/2603.17187 - the Hugging Face Daily Papers ranking (first place, March 2026)
 - https://github.com/aiming-lab/MetaClaw/releases - the v0.4.1 release (2026-04-11) anchoring the version and dormancy timeline
 - https://github.com/aiming-lab/MetaClaw/blob/main/README.md - the mode documentation, incremental-memory changelog, and OpenClaw plugin path

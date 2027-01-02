@@ -1,7 +1,7 @@
 ---
 title: oh-my-agent
 created: 2026-11-29
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, agent-skills, hooks, claude-code, codex, open-source]
 readability: 3
@@ -23,42 +23,16 @@ It ships as the `oma` CLI on npm and in homebrew-core, is written in TypeScript,
 
 ## Status
 
-Active and fast: 1,490 stars and 162 forks as of 2026-11-29, created 2026-01-30, pushed 2026-12-01, with cli-v25.0.8 released 2026-12-01 after cli-v24.0.0 and cli-v25.0.0 on 2026-11-29, cli-v23.0.0 on 2026-11-28, cli-v22.0.0 on 2026-11-26, and cli-v21.0.0 on 2026-11-18, five CLI majors in thirteen days, beside web-v16.0.1 (2026-11-29) after web-v15.0.0 and web-v16.0.0 the same day and web-v14.0.2 (2026-11-28), the 24.0.0 and 25.0.0 majors breaking on YAML-only configuration and OMA-managed Serena integrations requiring Serena v2 (GitHub API, as of 2026-12-01).
-As of 2026-12-03 the train stands at cli-v25.1.3 (2026-12-02) after cli-v25.1.0 (2026-12-01, a design reviewer agent, with web-v16.1.0 the same day) and cli-v25.1.1 and cli-v25.1.2 (both 2026-12-02, bug fixes for Windows path canonicalization and rapid backup preservation), per the GitHub releases feed.
-As of 2026-12-05 the CLI line has run past cli-v25.1.6 to cli-v25.2.0 (2026-12-04, a copy review the release names unslop), cli-v25.2.1 (2026-12-04, persistent schedules and global link sources preserved), and cli-v25.3.0, cli-v25.4.0, and cli-v25.4.1 (all 2026-12-05, merge-result invariants enforced, a folder-trust check and fix for Qwen, and a gate for those invariants on Windows without a checkout), with web-v16.3.0 and web-v16.3.1 (both 2026-12-04) on the web line, per the GitHub releases feed.
-As of 2026-12-11 the CLI line stands at cli-v27.1.6 (2026-12-11, a fix keeping Windows merge invariants inside their budget), the v26 and v27 trains having run past the v25 line last recorded here, per the GitHub releases feed.
-As of 2026-12-07 the latest CLI release is cli-v25.5.0 (2026-12-07, adding the oma-mode judge gate and a test-smells check to verify).
-As of 2026-12-10 the latest CLI release is cli-v27.1.5 (2026-12-10, hook manifests hashed over line-ending-normalized content), the CLI line having run through the v26 and v27 majors since cli-v25.5.0, per the GitHub releases feed.
-The web line stands at web-v16.4.0 (2026-12-07) per the same releases feed, and the npm window 2026-10-30 to 2026-11-29 answered 23,744 downloads on 2026-12-07 against 22,840 on 2026-11-29 (a dated third-party count that keeps moving for a closed window).
-As of 2026-12-17 the CLI line stands at cli-v27.3.0 (2026-12-17) past cli-v27.2.0 the same day, and the web line at web-v18.3.0 (2026-12-17), the v17 and v18 trains having run past the v16 line last recorded, per the GitHub releases feed.
-As of 2026-12-09 the train stands at cli-v25.8.0 (2026-12-09, an oma-monid skill wrapping the Monid CLI through bunx) after cli-v25.7.0 (2026-12-09, role install presets), cli-v25.6.1 (2026-12-09, native Windows hook commands for Codex), and cli-v25.6.0 (2026-12-08, Claude feedbackDrafts set off in user settings), with web-v16.6.0 (2026-12-09, the same oma-monid skill) after web-v16.5.0 (2026-12-09, role install presets), per the GitHub releases feed.
-Adoption reaches past GitHub: the npm package shows 22,840 downloads from 2026-10-30 to 2026-11-29 across 597 versions since 2026-03-13, and a homebrew-core formula is bottled at 23.0.1 (npm registry and download API, formulae.brew.sh, as of 2026-11-29).
-Author concentration is the maintenance fact: 2,190 of the roughly 2,400 non-bot commits are the author's, beside 184 from a second contributor, in a repository of 4,566 commits that the release bot fills with 2,165 of its own (GitHub API, as of 2026-11-29).
-Issues are enabled and empty: all 45 are closed, 43 as completed and 2 as not planned, several within a day (GitHub search API, as of 2026-11-29).
-
-As of 2026-12-19 the CLI line stands at cli-v27.6.1 (2026-12-19) and the web line at web-v18.5.1 (2026-12-19), the two trains having run past the cli-v27.3.0 and web-v18.3.0 pair recorded here, per the GitHub releases feed.
-As of 2026-12-20 the CLI line stands at cli-v27.7.1 (2026-12-20) after cli-v27.7.0 (2026-12-19), and the web line at web-v18.6.0 (2026-12-19), per the GitHub releases feed.
-As of 2026-12-22 the CLI line stands at cli-v27.10.5 (2026-12-22) and the web line at web-v18.9.4 (2026-12-22), both trains having run past the cli-v27.7.1 and web-v18.6.0 pair recorded here, per the GitHub releases feed.
-As of 2026-12-23 the CLI line stands at cli-v28.0.9 (2026-12-23), the v28 train having opened with cli-v28.0.6 through cli-v28.0.8 the same day past the cli-v27.10.5 recorded here, with the web line still at web-v18.9.4 (2026-12-22), per the GitHub releases feed.
-
-As of 2026-12-29 the CLI line stands at cli-v29.22.1 (2026-12-29), a second major past the cli-v28.0.9 recorded here, the web line at web-v20.12.2 (2026-12-29) past the web-v18.9.4 recorded here, and an oma-code train has opened at oma-code-v0.3.5 (2026-12-29), per the GitHub releases feed.
-As of 2026-12-31 the train heads read cli-v29.23.1 and oma-code-v0.3.6 (both 2026-12-30) with web-v20.12.2 (2026-12-29) standing, past the cli-v29.22.2 recorded here (GitHub releases feed).
+**Active.**
+Pushed 2026-12-25 (repo-level, GitHub API).
+Issues are enabled and empty: all 45 closed as of 2026-11-29, several within a day (GitHub search API).
+Latest release cli-v29.23.1, published 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=first-fluke/oh-my-agent&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=first-fluke/oh-my-agent&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=first-fluke/oh-my-agent&type=date&legend=top-left" />
 </picture>
-
-The footprint is the maker's: two self-submitted 3-point Show HN threads (2026-02-02 and 2026-03-17, one comment between them) and dev.to posts under the author's own account.
-The one independent assessment I found is FollowAgents' source review of 2026-11-08, which scores it 60 of 100 with Trust at 13 of 29 and Verifiability at 4 of 8, on evidence it rates low-confidence.
-A French write-up that reads as a hands-on test of the Stop hook names the author's own linuxfr.org diary as its source, so it is not independent coverage.
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with cli-v29.0.1 and web-v20.0.1 (both 2026-12-25) the train heads, the web line having jumped from the v18.9.x run to v19.x and v20.0.x the same day (GitHub API).
-As of 2026-12-26 the train heads read cli-v29.6.0 and web-v20.5.0 (both 2026-12-26) (GitHub API).
-As of 2026-12-27 the train heads read cli-v29.16.5 and web-v20.10.6 (both 2026-12-27), having run past the cli-v29.6.0 and web-v20.5.0 recorded here (GitHub releases feed).
-As of 2026-12-28 the train heads read cli-v29.18.0 and web-v20.11.1 (both 2026-12-28), having run past the cli-v29.16.5 and web-v20.10.6 recorded here (GitHub releases feed).
-As of 2026-12-30 the train heads read cli-v29.22.2 (2026-12-30) and web-v20.12.2 (2026-12-29), with oma-code-v0.3.5 (2026-12-29) on its line, having run past the cli-v29.18.0 and web-v20.11.1 recorded here (GitHub releases feed).
 
 ## Strengths
 
@@ -114,6 +88,7 @@ Not for anyone who runs installers unread, who needs hooks on Kiro, Copilot, Her
 - 2026-12-28 - Volatile refresh: recorded cli-v29.18.0 and web-v20.11.1 (both 2026-12-28) as the train heads (GitHub releases feed).
 - 2026-12-29 - Volatile refresh: recorded the CLI line at cli-v29.22.1, the web line at web-v20.12.2 (both 2026-12-29), and the oma-code train opening at oma-code-v0.3.5.
 - 2026-12-31 - Recorded the cli head at cli-v29.23.1 and oma-code-v0.3.6 (both 2026-12-30) (GitHub releases feed).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -124,22 +99,14 @@ Not for anyone who runs installers unread, who needs hooks on Kiro, Copilot, Her
 
 ## References
 
-- https://api.github.com/repos/first-fluke/oh-my-agent - stars, forks, creation and push dates, as of 2026-11-29 <!-- preflight-license: unknown -->
+- https://api.github.com/repos/first-fluke/oh-my-agent - creation and push dates, as of 2026-11-29 <!-- preflight-license: unknown -->
 - https://api.github.com/repos/first-fluke/oh-my-agent/license - the LICENSE file's MIT + NO CLAUDE License (MITNC-1.0) text: the MIT grant with the Anthropic exclusion, flow-down, and termination terms, read 2026-12-20
 - https://github.com/first-fluke/oh-my-agent - the README: the roles, workflows, and skills counts, the 14 installer targets, the installer's default writes and attribution changes, the hook table, and the host-differences matrix
 - https://api.github.com/repos/first-fluke/oh-my-agent/contents/docs/SUPPORTED_AGENTS.md - the per-runtime skill paths, the hook-event matrix, and the subagent-spawning table
-- https://api.github.com/repos/first-fluke/oh-my-agent/releases?per_page=30 - the cli and web release trains ending at cli-v25.0.8 (2026-12-01) and web-v16.0.1 (2026-11-29), as of 2026-12-01
-- https://api.github.com/repos/first-fluke/oh-my-agent/contributors?per_page=15&anon=1 - the commit distribution across the author, the release bot, and the second contributor, as of 2026-11-29
+- https://api.github.com/repos/first-fluke/oh-my-agent/releases?per_page=30 - the GitHub releases feed grounding the latest release in Status
 - https://api.github.com/search/issues?q=repo:first-fluke/oh-my-agent+type:issue+state:closed&per_page=50 - the 45 closed issues and their state reasons, as of 2026-11-29
-- https://api.npmjs.org/downloads/point/2026-10-30:2026-11-29/oh-my-agent - the 22,840 downloads in the trailing month, fetched 2026-11-29
 - https://registry.npmjs.org/oh-my-agent - the 597 versions since 2026-03-13 and the latest package, 23.0.2 under MIT
 - https://formulae.brew.sh/api/formula/oh-my-agent.json - the homebrew-core formula at stable 23.0.1, bottled
-- https://hn.algolia.com/api/v1/items/46855664 - the self-submitted 3-point Show HN of 2026-02-02 under the earlier oh-my-ag name
-- https://hn.algolia.com/api/v1/items/47412156 - the self-submitted 3-point Show HN of 2026-03-17 with its one comment
-- https://hn.algolia.com/api/v1/users/otti-sister - the submitter's profile naming the submitter as the creator
-- https://dev.to/gracefullight/oh-my-agent-is-now-official-on-homebrew-core-a-new-milestone-for-multi-agent-orchestration-406d - the author's 2026-04-16 post on the homebrew-core merge
-- https://followagents.com/en/agents/oh-my-agent - the 2026-11-08 source review at 60 of 100 with the Trust, Reliability, and Verifiability findings
-- https://www.hfrance.fr/garder-son-agent-de-code-sous-controle-et-verifier-son-travail-le-retour-dexperience-doma.html - the 2026-10-04 French write-up that names the author's linuxfr.org diary as its source
 - https://firstfluke.com/oh-my-agent/docs/getting-started/benchmarks/ - the one-build-per-harness benchmark, its scoreboard, run economics, and caveats
 - https://firstfluke.com/oh-my-agent/docs/getting-started/important-defaults/ - the defaults page: provider defaults, the code-search guard, the telemetry opt-out, and the recovery paths
 - https://api.github.com/repos/first-fluke/oh-my-agent/contents/SECURITY.md - the code-equivalent configuration warning

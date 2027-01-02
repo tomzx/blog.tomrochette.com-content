@@ -1,9 +1,9 @@
 ---
 title: System1-Arena
 created: 2026-10-17
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, hybrid-execution, system-one-models, decision-models, benchmark]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, hybrid-execution, system-one-models, decision-models, benchmark, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers choosing or building a System One decision model who want the broadest like-for-like reading against generative LLMs answering the same questions.
@@ -23,17 +23,15 @@ Thirty models sit on the leaderboard: 10 System One models, 7 closed LLMs, and 1
 
 ## Status
 
-Eleven weeks old and quiet since launch week, as of 2026-12-29: the arXiv paper was submitted 2026-10-15, the repository was created 2026-10-14 and last pushed 2026-10-16 (Apache-2.0, zero stars as of 2026-10-17), and the Hugging Face dataset was last modified 2026-10-16 with 638 downloads as of 2026-12-29.
+**Dormant.**
+Created 2026-10-14 and last pushed 2026-10-16, the arXiv paper submitted 2026-10-15.
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=TianyuCodings/S1-Arena&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=TianyuCodings/S1-Arena&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=TianyuCodings/S1-Arena&type=date&legend=top-left" />
 </picture>
-
-The headline board (non-agentic tasks, as of 2026-10-31) puts Claude Opus 5.5 first at 81.1 percent accuracy and GPT-6 Astra second at 80.1, with the System One tier led by Decision-2.0-Vega-27B at 73.0 and Jev 1.13 at 72.6 (321 ms, $0.05 per 1,000 requests), and a fast open LLM (Gemma-4-31B, 73.9 at 60 ms) splitting the tiers.
-The paper's own findings frame the trade: the largest System One models match or exceed fast closed LLMs on non-agentic accuracy with better-calibrated probabilities at one-quarter the latency, a reasoning LLM is the most accurate system at roughly 70 times the cost of a fast LLM, and in closed loops large open LLMs succeed most often (up to 32.9 percent) while small System One models rarely succeed.
-There is still no independent coverage or third-party reading; the benchmark's community footprint remains its own announcement in the NanoJev README, with the dataset's 580 downloads (as of 2026-12-23, the rolling window swinging both ways) the only traction signal.
 
 ## Strengths
 
@@ -79,6 +77,7 @@ The disagreeable claim I will defend: a benchmark whose authors include a wave m
 - 2026-12-16 - Rotation re-verification, every cited URL re-fetched and live: repository unchanged (last push 2026-10-16), the leaderboard site re-read with its embedded rows carrying the same headline models in the same order (Claude Opus 5.5 at 81.1, GPT-6 Astra at 80.1, Decision-2.0-Vega-27B at 73.0, Gemma-4-31B at 73.9), the HN footprint still zero for both spellings, and the only movement the dataset's download count (465 to 576 as of 2026-12-16, last modified still 2026-10-16, the rolling window swinging both ways, no trend read).
 - 2026-12-23 - Rotation re-verification, every cited URL re-fetched and live: repository unchanged (last push 2026-10-16), the leaderboard site re-read with the same headline models present (Claude Opus 5.5, GPT-6 Astra, Decision-2.0-Vega-27B, Gemma-4-31B), the HN footprint still zero for both spellings, and the only movement the dataset's download count (576 to 580 as of 2026-12-23, last modified still 2026-10-16, the rolling window swinging both ways, no trend read).
 - 2026-12-29 - Rotation re-verification, every cited URL re-fetched and live: repository unchanged (last push 2026-10-16), the leaderboard site re-read with the same headline models present (Claude Opus 5.5, GPT-6 Astra, Decision-2.0-Vega-27B, Jev 1.13, Gemma-4-31B), the HN footprint still zero for both spellings, and the only movement the dataset's download count (580 to 638 as of 2026-12-29, last modified still 2026-10-16, the rolling window swinging both ways, no trend read).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -91,7 +90,7 @@ The disagreeable claim I will defend: a benchmark whose authors include a wave m
 ## References
 
 - https://arxiv.org/abs/2610.21244 - the paper: 92k questions, 105 tasks, 268 sources, 138 closed-loop environments, 30 models, and the headline findings (fetched 2026-10-17; re-fetched 2026-12-10)
-- https://tianyucodings.github.io/S1-Arena/ - the leaderboard site and its add-a-model adapter procedure (fetched 2026-10-17; re-fetched 2026-12-10 with the headline rows unchanged; re-fetched 2026-12-29, the headline models present)
-- https://github.com/TianyuCodings/S1-Arena - the Apache-2.0 harness: task table, leaderboard rows, sweep and scoring CLI (GitHub API and README, as of 2026-10-17; re-fetched 2026-12-10 with the push date unchanged; re-fetched 2026-12-29, the push date unchanged)
-- https://huggingface.co/datasets/C-Tianyu/S1-Arena - the public dataset (last modified 2026-10-16, 638 downloads as of 2026-12-29, Hugging Face API; re-fetched 2026-12-23 at 580 downloads; re-fetched 2026-12-29)
-- https://raw.githubusercontent.com/TianyuCodings/NanoJev/main/README.md - the member announcement linking the paper, leaderboard, and dataset (fetched 2026-10-17; re-fetched 2026-12-10)
+- https://tianyucodings.github.io/S1-Arena/ - the leaderboard site and its add-a-model adapter procedure (re-fetched 2026-12-29, the headline models present)
+- https://github.com/TianyuCodings/S1-Arena - the Apache-2.0 harness: task table, leaderboard rows, sweep and scoring CLI (GitHub API and README, re-fetched 2026-12-29, the push date unchanged)
+- https://huggingface.co/datasets/C-Tianyu/S1-Arena - the public dataset, last modified 2026-10-16 (Hugging Face API)
+- https://raw.githubusercontent.com/TianyuCodings/NanoJev/main/README.md - the member announcement linking the paper, leaderboard, and dataset (re-fetched 2026-12-10)

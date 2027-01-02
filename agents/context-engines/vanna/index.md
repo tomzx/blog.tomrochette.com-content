@@ -1,9 +1,9 @@
 ---
 title: Vanna
 created: 2026-10-11
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, text-to-sql, rag]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, text-to-sql, rag, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers evaluating text-to-SQL context engines or inheriting a Vanna deployment who need the archive status and what it implies.
@@ -21,10 +21,10 @@ The context mechanism is Tool Memory: every successful interaction is saved, and
 
 ## Status
 
-Archived upstream, alive commercially: the repository banner reads "This repository was archived by the owner on Mar 29, 2026. It is now read-only", and the API reports archived true with 23,823 stars as of 2026-10-13, 2,554 forks and 288 open issues and pull requests as of 2027-01-01, last pushed 2026-02-02.
-The last PyPI release is 2.0.2 on 2026-02-02 (2.0.0 shipped 2025-11-20; 78 releases total), and issues and discussions are frozen, so bug reports route through the docs and support channels.
-The company side is active: vanna.ai and the three-tier pricing page fetched unchanged again on 2027-01-01, selling hosted admin features (access control, hosted vector memory, observability, audit logs) on top of the frozen core; the docs portal answers 200 but now serves a client-rendered shell that scripted fetches read as empty, so the Tool Memory documentation claim stands on the 2026-12-27 read.
-The community footprint is dated but large: a 547-point launch thread on 2024-01-14 and 232 comments made it the reference text-to-SQL-RAG project, and nothing since.
+**Dead.**
+Archived by the owner 2026-03-29 and read-only, last pushed 2026-02-02.
+Issues and discussions frozen with the archive; 288 open issues and pull requests as of 2027-01-01.
+Last release 2.0.2, published 2026-02-02.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=vanna-ai/vanna&type=date&theme=dark&legend=top-left" />
@@ -85,6 +85,7 @@ The archive is the information: the framework that defined text-to-SQL RAG is no
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and intact (the pricing page with Explorer $50, Team $500, and Enterprise custom unchanged, the docs portal, the README, PyPI at 2.0.2 across 78 releases, both HN items, the plans of record unchanged, and the scmagazine CVE page fetched intact through the scworld redirect for the third run since the wall lifted, with the two api.github.com lines read through the authenticated API and the star-history light chart answered 200 on retry); forks refreshed to 2,554 with issues at 288 as of 2026-12-22; no claim changed.
 - 2026-12-27 - Rotation re-verification: every reachable cited URL re-fetched and intact (the archive banner still on the repository page, the slimmed README still without a Tool Memory mention, PyPI at 2.0.2 across 78 releases with 2026-02-02 the last upload, the docs portal still carrying Tool Memory, the commercial site, the three pricing tiers unchanged with Explorer $50 and Team $500 on the live page, the 547-point launch thread, the scmagazine CVE page fetched intact through the scworld redirect); forks refreshed to 2,553 with issues at 288 as of 2026-12-27; no claim changed.
 - 2027-01-01 - Rotation re-verification: every reachable cited URL re-fetched and intact (the archive banner still on the repository page, the slimmed README still without a Tool Memory mention, PyPI at 2.0.2 across 78 releases with 2026-02-02 the last upload, the commercial site, the three pricing tiers unchanged with Explorer $50 and Team $500 on the live page, the 547-point launch thread, the scmagazine CVE page fetched intact through the scworld redirect); the docs portal now answers 200 with a client-rendered shell scripted fetches read as empty, so the Tool Memory claim stands on the 2026-12-27 read; forks refreshed to 2,554 with issues at 288 as of 2027-01-01; no claim changed.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures, the commercial-alive and fetch-trail sentences, and the community-footprint commentary, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -96,11 +97,10 @@ The archive is the information: the framework that defined text-to-SQL RAG is no
 ## References
 
 - https://github.com/vanna-ai/vanna - the archive banner, "archived by the owner on Mar 29, 2026", on the repository page
-- https://api.github.com/repos/vanna-ai/vanna - forks, issues, archived flag, and last push as of 2026-12-27 (stars kept at the 2026-10-13 baseline)
+- https://api.github.com/repos/vanna-ai/vanna - archived flag, last push, and open issues and pull requests
 - https://raw.githubusercontent.com/vanna-ai/vanna/main/README.md - the Vanna 2.0 README as re-fetched 2026-10-22: the slimmed marketing page (user-aware permissions, vanna-chat, enterprise security, MIT); Tool Memory and the agent architecture now live only in the docs
 - https://pypi.org/pypi/vanna/json - 78 releases with 2.0.2 on 2026-02-02 the last
 - https://vanna.ai/docs/ - the live docs: the Tool Memory mechanism and the 0.x migration path (answering 200 with a client-rendered shell to scripted fetches since the 2027-01-01 re-fetch; the Tool Memory claim standing on the 2026-12-27 read)
 - https://vanna.ai - the commercial site: Cloud and self-host, hosted admin features
 - https://vanna.ai/pricing - Explorer $50, Team $500, Enterprise custom, re-verified unchanged 2026-12-27
-- https://hn.algolia.com/api/v1/items/38992601 - the 547-point launch thread of 2024-01-14, the community footprint's peak
 - https://www.scmagazine.com/news/vanna-ai-prompt-injection-vulnerability-enables-rce - CVE-2024-5565 prompt-injection RCE coverage, the record's critical source (the URL 301-redirects to scworld.com since the domain's rebrand; re-fetched intact through the redirect 2026-12-10, the scripted-fetch 403 wall lifted)

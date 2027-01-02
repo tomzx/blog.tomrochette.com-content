@@ -1,7 +1,7 @@
 ---
 title: Claude Code hooks
 created: 2026-08-24
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, executions, claude-code, hooks]
 readability: 3
@@ -37,17 +37,15 @@ The same hook events fire in the terminal, IDE extensions, the desktop app, and 
 
 ## Status
 
-**Active and heavily invested in.**
-The feature ships in the proprietary CLI tracked by the `anthropics/claude-code` repository (about 150.7k stars as of 2026-10-13, roughly 12.9k open issues as of 2026-12-30), whose LICENSE.md reserves all rights (Anthropic PBC) and makes use subject to Anthropic's Commercial Terms of Service, so no open-source license applies.
+**Active.**
+The host CLI was pushed 2026-12-30 (GitHub API), with roughly 12.9k open issues as of 2026-12-30.
+Latest release v2.1.358, published 2026-12-24.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=anthropics/claude-code&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=anthropics/claude-code&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=anthropics/claude-code&type=date&legend=top-left" />
 </picture>
-
-A third-party ecosystem exists: an HN search surfaces several hundred stories mentioning Claude Code hooks as of 2026-11-01, including dedicated tooling like Graft, whose August 2026 launch thread drew 44 comments.
-Anthropic's own security-guidance plugin is built entirely on hooks (SessionStart, UserPromptSubmit, PostToolUse, Stop), which signals production commitment.
 
 ## Strengths
 
@@ -117,6 +115,7 @@ I would go further: a team that relies on prompt instructions instead of PreTool
 - 2026-12-25 - Volatile re-verification after the v2.1.358 release (2026-12-24): the entry recorded as a Windows auto-mode `rm`-check improvement with no hooks content and no new hook event, both named events (`PreSkillShellCommand`, `Interrupt`) re-confirmed on the 35-event reference table through the re-fetched docs page, and the open-issue counter refreshed to roughly 12.7k.
 - 2026-12-29 - Volatile re-verification after the 2026-12-29 push: no release and no changelog entry after v2.1.358 (2026-12-24 still the newest), both named events (`PreSkillShellCommand`, `Interrupt`) re-confirmed on the 35-event reference table through the re-fetched docs page, and the open-issue counter refreshed to roughly 12.8k.
 - 2026-12-30 - Volatile re-verification after the 2026-12-29 and 2026-12-30 pushes: the default branch took mods/ chore commits only, with no release and no changelog entry after v2.1.358 (the 2026-12-24 entry still the newest heading on a re-fetched changelog), both named events (`PreSkillShellCommand`, `Interrupt`) re-confirmed on the 35-event reference table through the re-fetched docs page, and the open-issue counter refreshed to roughly 12.9k.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -127,10 +126,8 @@ I would go further: a team that relies on prompt instructions instead of PreTool
 
 ## References
 
-- https://code.claude.com/docs/en/hooks - event reference, handler types, matcher semantics, fail-open caution (re-fetched 2026-12-11 through the page's markdown form; the summary table now 35 events with `PreSkillShellCommand` and `Interrupt`, the five handler types, and the v2.1.267 and v2.1.295 matcher and `onFailure` gates all still present; re-fetched 2026-12-18 with both named events still listed; re-fetched 2026-12-19, 2026-12-23, 2026-12-25, 2026-12-29, and 2026-12-30, both still listed)
+- https://code.claude.com/docs/en/hooks - event reference, handler types, matcher semantics, fail-open caution (re-fetched 2026-12-30, both named events `PreSkillShellCommand` and `Interrupt` still listed)
 - https://code.claude.com/docs/en/hooks-guide - quickstart and deterministic-control framing (re-fetched 2026-12-18; the usage-cost clause the earlier reads cited is gone from the page)
 - https://code.claude.com/docs/en/security-guidance - the official plugin built entirely on hooks (Re-fetched 2026-12-18; the SessionStart, UserPromptSubmit, PostToolUse, Stop hook map and the one-review-call-per-turn estimate still present)
-- https://github.com/anthropics/claude-code - repository scale, as of 2026-12-05 (open-issue counter re-verified 2026-12-30)
-- https://raw.githubusercontent.com/anthropics/claude-code/main/LICENSE.md - the license file, two sentences reserving all rights (Anthropic PBC) and making use subject to Anthropic's Commercial Terms of Service, so GitHub reports no license (fetched 2026-12-02) <!-- preflight-license: unknown -->
-- https://news.ycombinator.com/item?id=49299985 - third-party hooks tooling (Graft) and community scrutiny of its benchmark claims (re-fetched 2026-12-18, 44 comments)
-- https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md - the v2.1.332 entry (2026-11-25) adding the `PreSkillShellCommand` hook event and its 2.1.331-and-older dialog note (fetched 2026-11-25); the v2.1.333 and v2.1.334 entries (2026-11-30 and 2026-12-01) with their hook fixes (a late-loading plugin's SessionStart hook, `/hooks` hiding matcher-gated plugin hooks, HTTP-hook `watchPaths` on `CwdChanged` and `FileChanged`, and an eight-wake cap on an `asyncRewake` exit loop; fetched 2026-12-02); the v2.1.335 entry (2026-12-03) announcing an `Interrupt` hook event absent from the reference table as of 2026-12-05, and the v2.1.336 entry (2026-12-03) adding hooks and a status line managed through Anthropic's Enterprise Admin Console and keeping an organization's `ANTHROPIC_BASE_URL` from managed hooks; the v2.1.337 entry (2026-12-04) adding `built_in` to the MCP server details hooks receive, set by Claude Desktop on its own servers, some of which run commands or control the computer (re-fetched 2026-12-05; the v2.1.339 entry (2026-12-07) fixing Stop hooks receiving an earlier turn's reply in `last_assistant_message`, changing how HTTP hooks are sent behind a company proxy with the Bash sandbox on, and adding the auto-mode warning for hooks that edit tool input, with v2.1.338 absent (no changelog heading and no release on 2026-12-08); the v2.1.340 entry (2026-12-08) fixing auto mode's refusal of hook-changed actions, HTTP hooks at `localhost`, SessionStart hooks' output after an edited earlier message, and Windows memory use and hook-start times (fetched 2026-12-09); the v2.1.341 entry (2026-12-09) fixing freezes for sessions where a turn changes thousands of files a `FileChanged` hook watches, beside scheduled-task and auto-mode fixes (fetched 2026-12-10); the v2.1.345 entry (2026-12-10) adding `model` and `context_window.context_window_size` to what tool, permission, and Stop hooks receive, surfacing failing background hooks (an `async` hook exiting with code 2 now gets its message to Claude), fixing `$CLAUDE_PROJECT_DIR` for project-settings hooks after `/cd`, and changing auto mode to ignore approvals from hooks of skills, commands, and agents (re-fetched 2026-12-11; the train carries no v2.1.342 to v2.1.344 headings; the v2.1.346 entry (2026-12-11) carries no new hook event but does carry hooks content (InstructionsLoaded hooks now fire for a subfolder's `AGENTS.md` after `/cd`, built-in commands such as `/plan` and `/goal` no longer run twice when a new message interrupts a `UserPromptSubmit` hook, and auto mode now checks Claude's edits to scripts that `PreToolUse` and `PermissionRequest` hooks run; re-fetched 2026-12-13; the v2.1.347 entry (2026-12-14) fixing SessionStart hooks' duplicate `CLAUDE_ENV_FILE` appends at every resume and compaction, SessionStart hook messages after `/clear`, plain text from `mcp_tool` hooks reaching Claude, plugin `InstructionsLoaded` hooks running as `claude -p` starts, and the `watchPaths` freeze on a huge folder, with mods' compaction-hook messages no longer returning on resume, and no new hook event (fetched 2026-12-15); the v2.1.349 entry (2026-12-16) fixing the `-p` and SDK loss of deferred tool calls, the `claude -p --resume` deferred-call error, and the `PostToolUse` output change for `sleep` commands moving to the background, with v2.1.350 and v2.1.351 (both 2026-12-16) generic bug-fix entries carrying no hooks content (fetched 2026-12-17); the v2.1.352 entry (2026-12-17) fixing built-in tool calls refused when a `PreToolUse` hook in managed settings returned `updatedInput` with a field the tool does not have, changing `PostToolUse` hooks to see an empty success with no output when their command moves to the background, and fixing WebFetch and prompt hooks on a model that refuses its `thinking`, with no new hook event (fetched 2026-12-18); the v2.1.353 entry (2026-12-18) carries hooks content the 2026-12-19 read past its head items had missed (its `SubagentStop`, `FileChanged`, auto-mode, and `mcp_tool` changes), a record the v2.1.354 revert and the 2026-12-22 pass corrected (fetched 2026-12-19, corrected 2026-12-22); the v2.1.356 and v2.1.357 entries (2026-12-22 and 2026-12-23) are generic bug-fix entries carrying no hooks content (fetched 2026-12-23); the v2.1.358 entry (2026-12-24) improves Windows auto mode's check of an `rm` in Git Bash whose target is not written out, with no hooks content and no new hook event (fetched 2026-12-25; re-fetched 2026-12-29 and again 2026-12-30, still topped by the v2.1.358 heading with no newer entry)
+- https://github.com/anthropics/claude-code - the host CLI repository: roughly 12.9k open issues as of 2026-12-30, pushed 2026-12-30
+- https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md - the hooks-related changelog entries through v2.1.358, with v2.1.358 (2026-12-24) still the newest heading

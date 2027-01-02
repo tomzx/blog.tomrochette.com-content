@@ -1,7 +1,7 @@
 ---
 title: AgentBox
 created: 2026-10-10
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, sandboxing, docker, cloud, checkpoints]
 readability: 3
@@ -23,13 +23,9 @@ MIT, solo-maintained by Marco D'Alia, distributed as the npm package @madarco/ag
 
 ## Status
 
-Active and early: 538 stars and 51 forks as of 2026-10-15 on a repository created 2026-05-12, npm latest 0.33.1 (2026-11-21), and the tray app at 0.4.6 (the rolling tray-latest tag, published 2026-12-03 after 0.4.5, with a 0.4.7 nightly prerelease cut 2026-12-05), after 0.4.4 (re-published 2026-11-21) and 0.4.3 (2026-09-21).
-  As of 2026-12-15 npm stands at 0.36.0 (published 2026-12-14, after 0.35.0 on 2026-12-03 and 0.34.0 on 2026-11-30) and the rolling tray-latest tag carries AgentBox 0.5.0 (re-published 2026-12-14), per the npm registry and the GitHub releases feed.
-As of 2026-12-17 the rolling tray-latest tag carries AgentBox 0.6.0 (re-published 2026-12-16, its notes reading Changes since v0.5.0), per the GitHub releases feed.
-The default branch's long quiet stretch ended on 2026-11-21, when the nightly merged into main for 0.33.1: boxes running non-root in-box Docker images via CAP_SYS_PTRACE, host-loopback model endpoints reachable from Docker boxes, a remote-Docker engine-host fix, box and host git no longer pruning each other's worktrees, Pi config portable into Docker and Remote Docker boxes, and --init reaping orphaned processes, after repository-level pushes through 2026-11-11 had sat on side branches over the default branch's 2026-09-23 docs commit.
-The Show HN thread from 2026-09-16, posted by the author, drew 4 points and one comment, so the independent footprint outside GitHub and npm is close to zero; the docs site at agent-box.sh, which returned 503 on both fetch attempts during the creation check, served again as of 2026-10-27.
-
-As of 2026-12-25 npm stands at 0.38.0 (published 2026-12-16, past 0.36.0 on 2026-12-14) while the rolling tray-latest tag still carries AgentBox 0.6.0 (re-published 2026-12-16), per the npm registry and the GitHub releases feed.
+**Active.**
+Pushed 2026-12-18 (GitHub API, as of 2026-12-29).
+npm latest 0.38.0 (2026-12-16), and the tray app's rolling release tag carries AgentBox 0.6.0 (2026-12-16).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=madarco/agentbox&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=madarco/agentbox&type=date&legend=top-left" />
@@ -81,6 +77,7 @@ My disagreeable claim: **if warm checkpoints work as advertised, the worktree is
 - 2026-12-17 - Recorded the rolling tray-latest tag re-published carrying AgentBox 0.6.0 (2026-12-16) past 0.5.0 (2026-12-14).
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); npm advanced to 0.38.0 (published 2026-12-16) past 0.36.0 while tray-latest still carries 0.6.0 (2026-12-16), the npm train moving beside the rolling tag.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through gh api behind the shared unauthenticated limit); npm still 0.38.0 and the rolling tray-latest tag still carrying AgentBox 0.6.0 (both 2026-12-16), the repository pushed 2026-12-18, no factual drift.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -92,9 +89,9 @@ My disagreeable claim: **if warm checkpoints work as advertised, the worktree is
 
 ## References
 
-- https://api.github.com/repos/madarco/agentbox - stars, forks, MIT license, creation and push dates, and topics, as of 2026-10-10
+- https://api.github.com/repos/madarco/agentbox - MIT license, creation and push dates, and topics, as of 2026-10-10
 - https://raw.githubusercontent.com/madarco/agentbox/main/README.md - the box model, provider table, checkpoint and credential claims, and requirements
-- https://api.github.com/repos/madarco/agentbox/releases?per_page=4 - the release feed: tray-latest at AgentBox 0.4.6 (published 2026-12-03) and the tray-nightly prerelease line, re-read 2026-12-05
-- https://registry.npmjs.org/@madarco/agentbox/latest - npm 0.33.1 (re-fetched 2026-11-22; 0.33.0 at creation), engines, and the sandbox provider workspace modules
+- https://api.github.com/repos/madarco/agentbox/releases?per_page=4 - the release feed: tray-latest at AgentBox 0.6.0 (2026-12-16)
+- https://registry.npmjs.org/@madarco/agentbox/latest - npm 0.38.0 (2026-12-16), engines, and the sandbox provider workspace modules
 - https://hn.algolia.com/api/v1/search?query=agentbox&hitsPerPage=8 - the thin HN footprint and the same-named collisions, queried 2026-10-10
 - https://news.ycombinator.com/item?id=49728120 - the author's Show HN description of the credential relay and the Firstmate drive flow

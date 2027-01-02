@@ -1,7 +1,7 @@
 ---
 title: Dify
 created: 2026-09-29
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, workflow, low-code]
 readability: 3
@@ -23,17 +23,9 @@ The repo sits at 158,517 stars with 25,044 forks, created 2023-04-12 (GitHub API
 
 ## Status
 
-Active: last push 2026-11-27, latest release 1.20.0 on 2026-11-18 (traces exporting to any OpenTelemetry collector with Langfuse kept working past its legacy ingestion endpoint retirement, malware scanning of uploaded knowledge files before indexing, chatflows showing Agent tool activity as it happens, and personal access tokens letting scripts and agents call the Dify OpenAPI) after 1.19.0 on 2026-11-04, 1.18.0 on 2026-10-23, and four months on 1.17.1 (2026-09-10) before that (GitHub API, as of 2026-11-19). Main, pushed 2026-11-27, carries an unreleased batch: a Continue agent session switch on Chatflow Agent nodes, hosted AI credit usage attributed to evaluation runs, and evaluation docs linked from the evaluation UI (GitHub API, as of 2026-11-25).
-As of 2026-11-27 the default branch's latest commit is 2026-11-27, 1.20.0 still the latest release, and main's unreleased batch reads: batched and cached hosted moderation, zero-credit hosted models kept available when credits run out, a Coachmark tour component (GitHub API).
-As of 2026-12-11 1.21.0 (2026-12-11, the workspace opening to personal agents and external A2A agents with tighter agent guardrails, and MCP hosts connecting straight to Dify's OpenAPI endpoints) is the latest release, per the GitHub releases feed.
-1.19.0 ships nested workflow tracing that follows executions into the Workflow Tools they call, Workflow Tools made portable inside `.ifpkg` app packages, batch agent file uploads, and workspace skill management through OpenAPI and the difyctl CLI (1.19.0 release notes, as of 2026-11-08).
-Its 2024 HN launch drew 185 points, and the community has kept growing since.
-The category context is the risk: Flowise's shutdown discussion argued that capable coding agents are eroding the rigid low-code workflow approach, and that argument applies to every member of the genre, Dify included.
-
-As of 2026-12-19 the default branch's latest commit is 2026-12-19 with 1.21.0 (2026-12-11) still the latest release (GitHub API).
-As of 2026-12-20 main pushed 2026-12-20 with 1.21.0 (2026-12-11) still the latest release (GitHub API).
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with 1.21.1 (2026-12-25) the latest release past 1.21.0 (GitHub API).
+**Active.**
+Pushed 2026-12-25 (GitHub API, as of 2026-12-25).
+Latest release 1.21.1, published 2026-12-25.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=langgenius/dify&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=langgenius/dify&type=date&legend=top-left" />
@@ -95,6 +87,7 @@ Not for coordinating parallel coding agents, and not for multi-tenant SaaS build
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; main pushed 2026-12-20 with 1.21.0 (2026-12-11) still the latest release (GitHub API).
 - 2026-12-25 - Volatile refresh: recorded 1.21.1 (2026-12-25) as the latest release with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository, docs); the pricing page re-read through the Chromium read per the 2026-12-03 ruling, Professional still $590 and Team still $1,590 per workspace per year annual billing beside Sandbox (Free), Community (Free), and Enterprise (Custom), the 2026-09-29 table unchanged; 1.21.1 (2026-12-25) still the latest release.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -110,6 +103,6 @@ Not for coordinating parallel coding agents, and not for multi-tenant SaaS build
 - https://dify.ai/pricing - pricing page (200): Professional $590 and Team $1590 per workspace per year, annual billing
 - https://docs.dify.ai - official documentation, live (200)
 - https://raw.githubusercontent.com/langgenius/dify/main/LICENSE - license text (200): modified Apache 2.0 with multi-tenant commercial conditions <!-- preflight-license: unknown -->
-- https://api.github.com/repos/langgenius/dify/releases/latest - releases API (200): 1.19.0, published 2026-11-04
+- https://api.github.com/repos/langgenius/dify/releases/latest - the releases API grounding the latest release, 1.21.1 published 2026-12-25 (as of 2026-12-25)
 - https://api.github.com/repos/langgenius/dify/releases/tags/1.19.0 - 1.19.0 release notes (200): nested workflow tracing, portable Workflow Tools (.ifpkg package format v2), batch agent file uploads, six difyctl skill commands
 - https://hn.algolia.com/api/v1/items/40121318 - launch thread (200): 185 points, 38 comments, 2024-04-22

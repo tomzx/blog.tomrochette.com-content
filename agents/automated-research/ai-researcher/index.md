@@ -1,7 +1,7 @@
 ---
 title: AI-Researcher
 created: 2026-10-11
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, paper-generation, hkuds, open-source]
 readability: 3
@@ -23,17 +23,9 @@ The GitHub description points to novix.science/chat as the production-ready vers
 
 ## Status
 
-Reopened after thirteen dormant months: 5,802 stars and 725 forks as of 2026-10-11, created 2025-03-11, last pushed 2027-01-01, as of 2027-01-01.
-The November 23 merge was the first commit on main since October 16, 2025, and it is maintenance rather than research: a collaborator who maintains the project's Docker image merged a pull request that restores the agent and benchmark imports, makes the writing templates work on Windows, fixes terminal output and the Docker defaults, and removes hardcoded credentials from the source, the examples, and the README, where an OpenAI key sat in plain text.
-Development resumed in earnest on December 18-19, 2026: pull request #104 added the MIT license file, a CI baseline, and repository hygiene, #105 fixed agent handoffs, command timeouts, and WebUI run state, and the repository's first GitHub release, v0.2.5, published on December 19 with TCP server flags unified, a search quality-gate, and completion guards.
-The reopening continues: #107 (December 21) modernizes dependencies and adds multi-provider LLM routing, #108 keeps the README News concise at release granularity, and #109 (December 22) adds multi-provider web and academic search fallback, and #113 (December 23) adds native research execution and hardens the Docker lifecycle.
-The December 24 continuation lands two more: #114 tracks LLM token usage and enforces run budgets, and #115 fixes the Web GUI startup and the end-to-end research workflows.
-The December 26 continuation adds one more: #118 adds a unified ai-researcher CLI and repairs the console entry points.
-v0.3.0 then shipped the reopening on December 27 (published 02:32 UTC), the repository's second release, its notes packaging the December 19-26 work: PEP 621 packaging with the heavy dependencies split into optional extras, provider presets that drop the hard OpenRouter, Bing, and Docker dependencies, real-time token and cost budget controls, a Gradio 5 Web GUI overhaul, and the unified ai-researcher CLI.
-The reopening continues past the release: #120 (December 28) adds a pluggable research agent harness, #122 (December 29) adds external CLI harness adapters, and #123 (December 30) adds a scientific MCP server and workflow skills, all unreleased past v0.3.0.
-The reopening continues past the release: #125 (December 31) orchestrates scientific workflows with research harnesses, and #126 to #128 (January 1) add durable research-workflow checkpoints with request replay, harden the Codex CLI harness beside MCP annotations, stage outputs, and WebUI streaming, and add external-harness LaTeX paper generation with compilation self-repair, all unreleased past v0.3.0.
-A responsible-disclosure report of that key had been open since March 14, 2026, and the November 23 cleanup says revocation remains tracked in that still-open report, as of 2026-11-24.
-No relevant Hacker News threads surfaced in this run's search; the footprint is GitHub-native, with a Trendshift badge and Slack and Discord communities.
+**Active.**
+Pushed 2027-01-01, with pull requests still landing, the latest #128 (January 1).
+Latest release v0.3.0, published 2026-12-27.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HKUDS/AI-Researcher&type=date&theme=dark&legend=top-left" />
@@ -91,6 +83,8 @@ Not yet for anyone needing a proven maintained system: the reopening has days, n
 - 2026-12-30 - Volatile re-verification: recorded #123's scientific MCP server and workflow skills (December 30), and the push date moved to December 30.
 - 2027-01-01 - Volatile re-verification: recorded #125's research-harness workflow orchestration (December 31) and #126 to #128 (January 1: durable workflow checkpoints with request replay, the Codex CLI harness hardening, and external-harness LaTeX paper generation with compilation self-repair), and the push date moved to January 1, all unreleased past v0.3.0.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Sakana AI Scientist](../sakana-ai-scientist/index.md) - the sub-family ancestor this system's benchmark joins
@@ -100,13 +94,12 @@ Not yet for anyone needing a proven maintained system: the reopening has days, n
 
 ## References
 
-- https://github.com/HKUDS/AI-Researcher - repository, 5,802 stars as of 2026-10-11, NeurIPS 2025 description; no license file through the 2026-12-05 re-read, MIT detected from the 2026-12-19 re-read (the LICENSE file added by pull request #104 on December 18, 2026), resolving the unknown-license marker
+- https://github.com/HKUDS/AI-Researcher - repository: 5,802 stars as of 2026-10-11, NeurIPS 2025 description, MIT license since the #104 merge of December 18, 2026
 - https://github.com/HKUDS/AI-Researcher/pull/104 - the December 18, 2026 merge that added the CI baseline, the MIT license, and repository hygiene, reopening development (fetched 200 via the API, 2026-12-19)
-- https://github.com/HKUDS/AI-Researcher/releases - the release list holding the single entry v0.2.5, published December 19, 2026 (fetched 200 via the API, 2026-12-19)
-- https://raw.githubusercontent.com/HKUDS/AI-Researcher/main/README.md - the two-level input design, the NeurIPS Spotlight news, and the communities; the production-version pointer sits in the repository description, not the README, at the 2026-12-05 re-read (fetched 200, 2026-10-11 and 2026-12-05)
-- https://arxiv.org/abs/2505.18705 - the paper: authors, pipeline scope, and Scientist-Bench (fetched 200 via the arXiv API, 2026-10-11 and 2026-12-05)
-- https://autoresearcher.github.io - the HKU team, the May 11 2025 open-source release, and the Scientist-Bench leaderboard (fetched 200, 2026-10-11 and 2026-12-05)
-- https://api.github.com/repos/HKUDS/AI-Researcher/contents/ - the root file listing confirming no LICENSE file (fetched 200, 2026-10-11 and 2026-12-05)
-- https://hn.algolia.com/api/v1/search?query=%22AI-Researcher%22 - the search returning no relevant threads (fetched 200, 2026-10-11 and 2026-12-05)
-- https://github.com/HKUDS/AI-Researcher/pull/103 - the November 23, 2026 maintenance merge: the startup, Windows, terminal, and Docker fixes and the credential removal (fetched 200, 2026-11-24 and 2026-12-05)
-- https://github.com/HKUDS/AI-Researcher/issues/85 - the March 14, 2026 responsible-disclosure report of the exposed key, still open (fetched 200, 2026-11-24 and 2026-12-05)
+- https://github.com/HKUDS/AI-Researcher/releases - the release list grounding the v0.2.5 (December 19, 2026) and v0.3.0 (December 27, 2026) releases (fetched 200 via the API, 2026-12-19)
+- https://raw.githubusercontent.com/HKUDS/AI-Researcher/main/README.md - the two-level input design, the NeurIPS Spotlight news, and the communities (fetched 200, 2026-12-05)
+- https://arxiv.org/abs/2505.18705 - the paper: authors, pipeline scope, and Scientist-Bench (fetched 200 via the arXiv API, 2026-12-05)
+- https://autoresearcher.github.io - the HKU team, the May 11 2025 open-source release, and the Scientist-Bench leaderboard (fetched 200, 2026-12-05)
+- https://hn.algolia.com/api/v1/search?query=%22AI-Researcher%22 - the search returning no relevant threads (fetched 200, 2026-12-05)
+- https://github.com/HKUDS/AI-Researcher/pull/103 - the November 23, 2026 maintenance merge: the startup, Windows, terminal, and Docker fixes and the credential removal (fetched 200, 2026-12-05)
+- https://github.com/HKUDS/AI-Researcher/issues/85 - the March 14, 2026 responsible-disclosure report of the exposed key, still open (fetched 200, 2026-12-05)

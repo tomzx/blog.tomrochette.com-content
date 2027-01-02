@@ -1,7 +1,7 @@
 ---
 title: Raven
 created: 2026-10-06
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, dag-planning, host-agent, self-hosted, benchmarking]
 readability: 3
@@ -23,26 +23,15 @@ Apache-2.0, self-hosted, by EverMind-AI, with a technical report released as its
 
 ## Status
 
-Active and very early: 5,450 stars and 168 forks as of 2026-10-15, created 2026-05-21, with 35 contributors, a push on 2026-11-27 (GitHub API, as of 2026-11-27), and v0.2.8 (2026-11-17, OpenShell sandboxing and network permissions, DAG replanning that carries unfinished work forward, and task delegation as the host default) the latest release after v0.2.7 (2026-11-03) after v0.2.6 (2026-10-27), which followed five releases in September; v0.2.6 made the compacting history strategy the default for long conversations, reads portable Agent Plugins packages, and ships an EverOS Cloud memory plugin, after v0.2.5 (2026-10-20) added remote agent execution on registered machines, conditional branches in DAG workflows, native Windows support improvements, and an opened trajectory view. Main, pushed 2026-11-27, carries an unreleased batch: subagent cancellation and early replies, the default compaction retain ratio lowered to 0.10, and URL judgment moved off the event loop as a security fix (GitHub API, as of 2026-11-27).
-As of 2026-11-27 v0.2.8 still the latest release per the GitHub releases feed, with the push date refreshed to 2026-11-27 and main's unreleased batch recorded (skills, tools, MCP, and plugins moved to a dedicated page, the CLI reading the agent home without loading the whole config, redirect hops judged before the ppt engine follows them, the context breakdown's Session row renamed to Messages).
-As of 2026-12-03 v0.2.9 (2026-12-01, a patch release whose highlights include a Task Board that recalls completed work and long-running work bounded by wall-clock time) is the latest release, per the GitHub releases feed.
-As of 2026-12-11 the repository was last pushed 2026-12-11 with v0.2.9 still the latest release (GitHub API).
-As of 2026-12-16 v0.2.10 (2026-12-15) is the latest release, per the GitHub releases feed.
-
-As of 2026-12-19 the repository was pushed 2026-12-19 while the default branch's last commit is 2026-12-17, with v0.2.10 (2026-12-15) still the release head (GitHub API).
-As of 2026-12-20 main pushed 2026-12-20 with v0.2.10 (2026-12-15) still the release head (GitHub API).
-As of 2026-12-31 the release head reads v0.2.11 (2026-12-30) past v0.2.10 (2026-12-15) recorded here, with the repository pushed 2026-12-31 (repo-level) (GitHub releases feed).
+**Active.**
+Pushed 2026-12-31 (repo-level), with 92 open issues as of 2026-10-05.
+Latest release v0.2.11, published 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=EverMind-AI/Raven&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=EverMind-AI/Raven&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=EverMind-AI/Raven&type=date&legend=top-left" />
 </picture>
-
-The Show HN thread from 2026-09-29 drew 55 points and about 51 comments, and it is where the launch went wrong: dang, Hacker News's moderator, asked the authors to stop posting AI-generated or AI-edited comments, which site rules prohibit.
-The same thread produced the sharpest one-line critique of the positioning: "it is loops", with no weight updates anywhere in the system.
-
-As of 2026-12-30 the repository reads pushed 2026-12-30 (repo-level) with v0.2.10 (2026-12-15) still the release head (GitHub API).
 
 ## Strengths
 
@@ -91,6 +80,7 @@ Not for anyone who needs a clean provenance story today or stable APIs before 1.
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-12-25, not archived); the push refreshed, v0.2.10 (2026-12-15) still the release head.
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api: pushed 2026-12-30, repo-level, not archived); v0.2.10 (2026-12-15) still the release head, and the README re-read still carrying the harness-of-harnesses framing, the built-in agents beside Claude Code, Evolver, and the ArtifactsBench claims.
 - 2026-12-31 - Recorded the release head moving to v0.2.11 (2026-12-30) past v0.2.10 (GitHub releases feed).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -102,9 +92,9 @@ Not for anyone who needs a clean provenance story today or stable APIs before 1.
 
 ## References
 
-- https://api.github.com/repos/EverMind-AI/Raven - stars, forks, Apache-2.0 license, creation date, and push date as of 2026-10-05
+- https://api.github.com/repos/EverMind-AI/Raven - Apache-2.0 license, creation date, and push date as of 2026-10-05
 - https://raw.githubusercontent.com/EverMind-AI/Raven/main/README.md - the DAG host agent, built-in agents, Evolver, and the benchmark claims
 - https://evermind-ai.github.io/Raven/ - the documentation site
-- https://api.github.com/repos/EverMind-AI/Raven/releases - v0.2.4 (2026-10-03), the September cadence, and tech-report-v1 (2026-09-27)
+- https://api.github.com/repos/EverMind-AI/Raven/releases - the release list and tech-report-v1 (2026-09-27)
 - https://raven.evermind.ai - the "harness of harnesses, built for RSI" positioning
 - https://news.ycombinator.com/item?id=49890647 - the Show HN thread, dang's AI-comments warning, and the loops critique

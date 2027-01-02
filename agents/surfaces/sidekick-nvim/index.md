@@ -1,9 +1,9 @@
 ---
 title: sidekick.nvim
 created: 2026-12-05
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, neovim, agent-hosts]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, surfaces, ai-editors, neovim, agent-hosts, llm=glm-5.3-flash]
 readability: 3
 audience_notes: >
   Neovim users who want coding agent CLIs and Copilot's next-edit suggestions inside the editor.
@@ -23,9 +23,10 @@ A plugin API lets other plugins integrate with it and build custom workflows.
 
 ## Status
 
-**Its footprint is thin for its size: 2,834 stars as of 2026-12-05 against two Hacker News stories of 9 and 2 points, and no release since March 2026.**
-Maintained but intermittent: created 2025-09-26, the latest release v2.3.0 on March 20, 2026 (a `ctrl+x` blur change, a CLI range fix closing two issues, and a docs update), the last push on December 21, 2026 (a `--mode` to `--renderer` flag rename in the Zaly support work), following the December 8 Neovim URI API fix that ended a three-month quiet stretch, 182 forks, and 61 open issues and pull requests as of 2026-12-05.
-The third-party Hacker News post of October 1, 2025 (item 45442168) drew 9 points and one comment, and the post of September 29, 2025 drew 2 points.
+**Active.**
+Pushed December 21, 2026, per the 2026-12-29 rotation read.
+61 open issues and pull requests as of 2026-12-05.
+Latest release v2.3.0, published March 20, 2026.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=folke/sidekick.nvim&type=date&theme=dark&legend=top-left" />
@@ -72,6 +73,7 @@ Not for anyone who wants structured agent output in the editor or a plugin on a 
 - 2026-12-17 - Rotation re-verification with every cited URL re-fetched live (5 answering 200, the api.github.com URL answering 403 to the batched fetch while the authenticated gh api reads it, so no dead source): the README re-read with the NES and terminal feature set standing, the release list still headed by v2.3.0 (March 20, 2026) above v2.2.0 and v2.1.0, open issues re-read at 60, the HN footprint re-read at 9 points and 1 comment, and the repository pushed December 13, 2026 (Apache-2.0, not archived).
 - 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 21, 2026 (a `--mode` to `--renderer` flag rename in the Zaly support work, Apache-2.0, not archived), the release train unchanged at v2.3.0 (March 20).
 - 2026-12-29 - Rotation re-verification, every cited URL re-fetched live: the repository unchanged since the December 21 push (Apache-2.0, not archived), the release train still headed by v2.3.0 (March 20, 2026), the README and release pages standing on the recorded feature set, and the two-thread HN footprint standing.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star and fork figures and the adoption commentary, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -87,6 +89,6 @@ Not for anyone who wants structured agent output in the editor or a plugin on a 
 - https://github.com/folke/sidekick.nvim/blob/main/LICENSE - the Apache License 2.0 text
 - https://github.com/folke/sidekick.nvim/releases/tag/v2.3.0 - the March 20, 2026 release notes
 - https://github.com/folke/sidekick.nvim/releases - the release list (v2.2.0 of March 20 and v2.1.0 of October 23, 2025 below it)
-- https://api.github.com/repos/folke/sidekick.nvim - stars, forks, creation date, license, and the last push, read 2026-12-05
+- https://api.github.com/repos/folke/sidekick.nvim - creation date, license, and the last push, read 2026-12-05
 - https://hn.algolia.com/api/v1/search?query=sidekick.nvim&tags=story - the two stories found (9 points with one comment, and 2 points), fetched 2026-12-05
 - https://hn.algolia.com/api/v1/items/45442168 - the third-party post and its single comment, fetched 2026-12-05

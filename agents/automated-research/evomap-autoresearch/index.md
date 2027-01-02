@@ -1,7 +1,7 @@
 ---
 title: EvoMap AutoResearch
 created: 2026-10-12
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, multi-agent, blind-review, open-source, llm=glm-5.4]
 readability: 3
@@ -23,16 +23,16 @@ The workflow is stateful and recoverable: plans, code, logs, metrics, failure ca
 
 ## Status
 
-Small development surface, large attention spike: 3,016 stars as of 2026-10-12, 278 forks, created 2026-08-15, last pushed 2026-09-16, no releases, seven commits on the default branch, as of 2026-10-28.
+**Dormant.**
+Last push 2026-09-16, quiet since, as of 2026-12-29.
+The latest issue, #8 on 2026-09-12, challenged the forged-commit attribution and closed with the maintainer exchange.
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=EvoMap/AutoResearch&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=EvoMap/AutoResearch&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=EvoMap/AutoResearch&type=date&legend=top-left" />
 </picture>
-
-**The attention arrived with the category's first provenance incident: in the week the repository gained 3,278 stars (573 in the peak day) and the paper reached first on Hugging Face trending, its history showed a commit authored and committed as Andrej Karpathy with no signature; a September 12 issue challenged it, the commit was removed from the branch, and the maintainers' explanation that an AI agent had forged the authorship drew open skepticism on the thread.**
-No independent evaluation of the system surfaced in this run's searches, so the paper's claims and the trending rank are the project's and the crowd's signals only.
 
 ## Strengths
 
@@ -74,6 +74,7 @@ Not for production use: seven commits, no releases, and an unresolved attributio
 - 2026-12-15 - Rotation re-verification: the references re-fetched with no drift (the repository quiet since September 16, the arXiv v4 byline, the closed attribution-challenge issue); the PR Newswire announcement still answers 403, the wall standing as recorded.
 - 2026-12-22 - Rotation re-verification: the references re-fetched with no drift (the repository quiet since September 16, the arXiv v4 byline, the closed attribution-challenge issue); the PR Newswire announcement still answers 403 in the batch, the wall standing as recorded.
 - 2026-12-29 - Rotation re-verification: the references re-fetched with no drift (the repository quiet since September 16); the star-history chart's batch 403 answered 200 solo, and the PR Newswire announcement still answers 403, the wall recorded.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue evidence, and the no-releases fact per the owner Status ruling, removing the star and download figures and the provenance-incident narrative, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

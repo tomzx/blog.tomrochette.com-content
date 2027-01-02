@@ -1,7 +1,7 @@
 ---
 title: Agent Teams
 created: 2026-10-07
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, desktop, kanban, multi-cli, agpl]
 readability: 3
@@ -21,23 +21,15 @@ It connects Claude Code, Codex, OpenCode, Cursor, SuperGrok, GitHub Copilot, Z.A
 
 ## Status
 
-Active and young: 2,254 stars, a push on 2026-11-25, and release v2.18.7 on 2026-11-11 after v2.18.6 (2026-11-05) as of 2026-11-25 (GitHub API), with a v2.19.0 tag cut on main on 2026-11-24 (a notification-channels batch: safe custom webhooks, Telegram onboarding, delivery diagnostics, and an atomic handoff after a clarification answer) that has no published GitHub release yet, a v2.18 line that followed v2.17.10 (2026-10-09, nine releases after v2.17.1 (2026-09-28)), on a repository created 2026-02-21.
-As of 2026-11-27 that v2.19.0 tag carries a published release dated 2026-11-25 (GitHub releases API), so v2.19.0 is the latest release and v2.18.7 the one before it.
-
-As of 2026-12-19 the default branch's latest commit is 2026-12-16, the repository reads pushed 2026-12-19, and v2.19.0 (2026-11-25) is still the latest release (GitHub API).
-As of 2026-12-20 main pushed 2026-12-20 with v2.19.0 (2026-11-25) still the latest release (GitHub API).
+**Active.**
+Pushed 2026-12-28 (GitHub API, as of 2026-12-28).
+Latest release v2.19.0, published 2026-11-25.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=777genius/agent-teams-ai&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=777genius/agent-teams-ai&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=777genius/agent-teams-ai&type=date&legend=top-left" />
 </picture>
-
-**The independent record is empty so far: I found no Hacker News thread, no press coverage, and no third-party review this run, which makes 2.2k stars in eight months a bottom-up adoption signal that nothing yet corroborates.**
-The screenshots document the feature set honestly (kanban with team messages, execution logs with tool calls, token and budget analytics, code review with file-level and hunk-level controls), and the product screenshots are the only evidence besides the repo itself.
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
-As of 2026-12-28 the repository reads pushed 2026-12-28 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -84,6 +76,7 @@ Not for teams that need vendor accountability or a permissive license.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; main pushed 2026-12-20, v2.19.0 (2026-11-25) still the latest release (GitHub API).
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-28 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the push refreshed to 2026-12-28 (repo-level) with v2.19.0 (2026-11-25) still the latest release.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -94,8 +87,8 @@ Not for teams that need vendor accountability or a permissive license.
 
 ## References
 
-- https://github.com/777genius/agent-teams-ai - the repository, README provider list, stars, license, and releases.
+- https://github.com/777genius/agent-teams-ai - the repository, README provider list, license, and releases.
 - https://agentteams.live/ - the product site and download page.
 - https://agentteams.live/docs - the documentation site.
-- https://github.com/777genius/agent-teams-ai/releases - the release list, v2.19.0 (2026-11-25) latest, then v2.18.7 (2026-11-11) (re-fetched 2026-11-27; on 2026-11-25 the v2.19.0 tag had no published release).
-- https://raw.githubusercontent.com/777genius/agent-teams-ai/main/README.md - the README's provider list and feature screenshots as fetched this run.
+- https://github.com/777genius/agent-teams-ai/releases - the release list, v2.19.0 (2026-11-25) latest, then v2.18.7 (2026-11-11).
+- https://raw.githubusercontent.com/777genius/agent-teams-ai/main/README.md - the README's provider list and feature screenshots.

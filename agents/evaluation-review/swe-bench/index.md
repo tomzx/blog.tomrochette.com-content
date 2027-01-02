@@ -1,9 +1,9 @@
 ---
 title: SWE-bench
 created: 2026-11-18
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, benchmark, evaluation, coding-agents]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, benchmark, evaluation, coding-agents, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers choosing a coding-agent harness or model who need to know what the industry's default resolved-issue yardstick measures, and where it misleads.
@@ -22,15 +22,15 @@ The family has grown around the core: SWE-bench Lite (300 tasks), SWE-bench Veri
 
 ## Status
 
-Mature and the field's default scoreboard: 6,215 stars, MIT, created 2023-10-04, pushed 2026-09-18 (the dataset is stable, so the repository moves slowly; the leaderboards and the task family carry the activity), ICLR 2024 oral, as of 2026-11-18.
+**Active.**
+Pushed 2026-09-18 (as of 2026-12-28); the dataset is stable, so the repository moves slowly while the leaderboards and the task family carry the activity.
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SWE-bench/SWE-bench&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=SWE-bench/SWE-bench&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=SWE-bench/SWE-bench&type=date&legend=top-left" />
 </picture>
-
-**The footprint is the largest in this category's orbit, and so is the criticism: a 466-point Hacker News thread traced score skew to Git history leaking into task context (filed as the project's own issue 465), a 343-point 2026-04 thread declared SWE-bench Verified no longer able to separate frontier systems, and a 278-point thread found many passing patches that human reviewers would not merge.**
 
 ## Strengths
 
@@ -69,6 +69,7 @@ Not as a frontier-capability separator (Verified has stopped separating them), a
 - 2026-12-14 - Rotation re-verification: every cited URL re-fetched and live, and everything re-confirmed unchanged (still pushed 2026-09-18 with no GitHub releases; swebench.com still serves the five leaderboards and the sb-cli submission path).
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live, and everything re-confirmed unchanged (still pushed 2026-09-18 with no GitHub releases; the 466, 343, and 278-point threads re-confirmed on the footprint scan, which now also surfaces a 350-point critical-issues thread and a 275-point Real-SWE thread).
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live (the dark-theme chart URL answered 403 in the batch and 200 image/svg+xml on a solo retry, the repository unmoved), and everything re-confirmed unchanged (still pushed 2026-09-18 with no GitHub releases; the footprint scan re-confirmed the same five leading threads).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

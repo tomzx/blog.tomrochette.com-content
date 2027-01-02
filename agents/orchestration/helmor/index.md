@@ -1,7 +1,7 @@
 ---
 title: Helmor
 created: 2026-09-27
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, orchestration, worktrees, local-first, desktop]
 readability: 3
@@ -23,16 +23,15 @@ macOS (Apple Silicon and Intel) and Windows x64 are the supported desktop platfo
 
 ## Status
 
-Active but cooling: about 1,310 stars and 119 forks as of 2026-10-11, created 2026-04-02, with 1,831 commits.
+**Dormant.**
+Last default-branch commit 2026-07-24, with the repository-level push at 2026-08-22 on a side branch (GitHub API, re-checked 2026-11-03).
+Latest release v0.46.0, published 2026-07-24.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=dohooo/helmor&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=dohooo/helmor&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=dohooo/helmor&type=date&legend=top-left" />
 </picture>
-
-The latest release, v0.46.0 (which added Codex 1.0 and Claude Code 2.0 support), landed 2026-07-24, and the last default-branch commit was 2026-07-24 (the repository-level pushed_at moved to 2026-08-22 on a side branch, so the earlier 08-22 dormancy read was off), so as of this 2026-11-03 re-check the quiet spell is over three months long and momentum has slowed even as the feature set matured.
-**For a tool still advertising forthcoming plan mode and Slack and GitHub context, a two-month quiet spell is the first data point to watch between now and the next release.**
 
 ## Strengths
 
@@ -81,6 +80,7 @@ Not for Linux users, and not for anyone who needs fleet-scale orchestration or a
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched live; the hysenlabs page again served Cloudflare 522, the state its 2026-12-13 marker records, with v0.46.0 (2026-07-24) still the latest release and the repository quiet since 2026-08-22.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the hysenlabs page again served Cloudflare 522, the state its 2026-12-13 marker records, with v0.46.0 (2026-07-24) still the latest release and the repository quiet since 2026-08-22.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the hysenlabs page again served Cloudflare 522, the state its 2026-12-13 marker records, with v0.46.0 (2026-07-24) still the latest release and the repository quiet since 2026-08-22.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -92,7 +92,7 @@ Not for Linux users, and not for anyone who needs fleet-scale orchestration or a
 
 ## References
 
-- https://github.com/dohooo/helmor - repository, feature set, license, stars, and last-commit date
+- https://github.com/dohooo/helmor - repository, feature set, license, and last-commit date
 - https://helmor.ai/ - product positioning, current version, and download platforms
 - https://raw.githubusercontent.com/dohooo/helmor/HEAD/README.md - workspaces, agents, review and ship features, CLI, and MCP server
 - https://github.com/dohooo/helmor/releases - release cadence and v0.46.0 notes

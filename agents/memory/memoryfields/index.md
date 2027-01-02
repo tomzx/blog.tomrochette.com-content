@@ -1,7 +1,7 @@
 ---
 title: Memoryfields
 created: 2026-09-04
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, file-format]
 readability: 3
@@ -23,17 +23,15 @@ Tooling is minimal: memoryfield-tool, a Python CLI (AGPL-3.0, 42 stars), and mem
 
 ## Status
 
-**One high-traction essay, thin tooling adoption, draft spec.**
-The launch essay hit 191 points on Hacker News on 2026-08-31, while all three repositories together hold 102 stars as of 2026-10-16.
+**Dormant.**
+The spec repository has been quiet since 2026-09-17, the tool repository since its 2026-11-08 push, and the skill repository since 2026-08-28.
+No releases beyond memoryfield-tool's v0.0.1 and v0.5.0 (both August 2026), with the spec frozen at draft v0.3 (2026-09).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=calpaterson/memoryfield-spec&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=calpaterson/memoryfield-spec&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=calpaterson/memoryfield-spec&type=date&legend=top-left" />
 </picture>
-
-The gap is the record: the format's traction is attention to its argument, not adoption of its artifacts.
-The spec is explicitly a draft soliciting review, and I found no independent implementation of it yet.
 
 ## Strengths
 
@@ -86,6 +84,8 @@ My disagreeable claim: the tooling does not matter yet, and adopting it now buys
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched live, no facts changed (the spec repository still pushed 2026-09-17 with v0.3 still the newest tagged release, and the tool and skill repositories, the essay, and the SPEC unchanged).
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (the spec repository, SPEC.md, the skill and tool repositories, and the essay), no facts changed (v0.3 still the newest tagged release and the spec repository still quiet since 2026-09-17).
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the spec repository and SPEC.md, the tool and skill repositories, and the essay's HN thread), no facts changed (the spec frozen at v0.3 since September 17, the tool quiet since November 8); the spec's push date re-check refreshed to 2026-09-17.
+
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

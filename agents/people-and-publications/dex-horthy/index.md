@@ -1,7 +1,7 @@
 ---
 title: Dex Horthy
 created: 2026-09-24
-updated: 2026-12-26
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, people, publications, developer, agents, context-engineering]
 readability: 3
@@ -26,13 +26,9 @@ CodeLayer is an old inner name rather than a new pivot: PR #356, merged 2025-07-
 
 ## Status
 
-Active on a talk-first cadence.
-AI That Works ran #85 (AI Coding for Normies) on its 2026-12-15 slot with a recording and a code link in the show repo, after #84 (Property Testing and Formal Verification for UIs, with Oskar Wickstrom, aired 2026-12-08), #83 (Agentic Backpressure at Scale, aired 2026-12-01), #82 (No Vibes Allowed: Shipping in the Opus 5.5 Era, aired 2026-11-24), #81 (Emergent Behaviors with Gabe Orlanski, creator of SlopCodeBench, aired 2026-11-17), and #80 (Using AI for Writing, aired 2026-11-10), each with a recording and a code link in the show repo, and the repo lists nothing beyond #85 as of 2026-12-26.
-So 85 aired numbered episodes stand as of 2026-12-26, and the dependable publication is the weekly recorded conversation.
-The 12-factor repo has been dormant since 2025-09-21: 273 commits with the newest on that date and none in the roughly fifteen months since as of 2026-12-26, and 2026 re-posts of it on HN drew 1 to 3 points, indicating maintenance-mode mindshare after the April 2025 spike (the original Show HN took 475 points and 78 comments).
-The commercial product is gone: HumanLayer joined Factory (announced 2026-11-04) and hosted HumanLayer shut down on 2026-12-04, while the open-source monorepo stays active under Apache-2.0 with its newest commit on 2026-12-20 and the release marked latest still pro-0.20.0, titled codelayer-0.20.0 (re-read 2026-12-26).
-His own show bio still reads: founder at HumanLayer, 10+ years building devops tools at Replicated, Sprout Social, and JPL, "coiner of the term Context Engineering".
-I read the trajectory as: methodology in 2025, product in 2026, product absorbed into Factory by December 2026, with the methodology and the show as the durable publication and the open-source stack as the artifact that outlives the hosted service.
+**Active.**
+AI That Works' latest episode #85 aired 2026-12-15, and the open-source monorepo's newest commit is 2026-12-20 (both as of 2026-12-26).
+The monorepo's release marked latest is still codelayer-0.20.0 (tag pro-0.20.0, as of 2026-12-26).
 
 ## Strengths
 
@@ -95,6 +91,7 @@ Not for people who want regular written analysis, model research, or a neutral s
 - 2026-12-14 - Rotation re-verification, every cited URL re-fetched and live: #83 (Agentic Backpressure at Scale) aired 2026-12-01 per the show repo's episode list, which still lists #84 (Property Testing and Formal Verification for UIs, with Oskar Wickstrom) as upcoming on its 2026-12-08 slot, so the aired count moves to 83; the product repo's last push re-read as 2026-12-06 and the HumanLayer pricing re-read unchanged (Starter free for teams of up to three with 200 sessions a month, Pro $100/user/month); the 12-factor repo's newest commit re-read as 2025-09-21 through the GitHub API, so the dormancy claim stands.
 - 2026-12-17 - Rotation re-verification, every cited URL re-fetched and live: #84 aired 2026-12-08 per the show repo's episode list, so the aired count moves to 84, while #85 (AI Coding for Normies) still lists only a register link two days past its 2026-12-15 slot; the 12-factor repo's newest commit re-read as 2025-09-21, the product repo's last push re-read as 2026-12-06 with the release marked latest still codelayer-0.20.0, the 2026 HN re-post range re-read as 1 to 3 points, and the HumanLayer pricing re-read unchanged (Starter free for teams of up to three with 200 sessions a month, Pro $100/user/month).
 - 2026-12-26 - Rotation re-verification, every cited URL re-fetched and live: HumanLayer joined Factory (announced 2026-11-04) and hosted HumanLayer shut down on 2026-12-04, with billing off, paid subscriptions cancelled with 3+ month refunds, new signups closed, and customer data deleted by end of year, so the thesis, What it is, Cautions, Pricing, and Price history were rewritten around the acquisition and shutdown; #85 (AI Coding for Normies) confirmed aired 2026-12-15 with nothing beyond it listed, so the aired count moves to 85; the 12-factor repo's newest commit re-read as 2025-09-21, the monorepo's newest commit re-read as 2026-12-20, the release marked latest re-read as still pro-0.20.0, the Tauri names re-read as HumanLayer, and the HN re-post range re-read as 1 to 3 points.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the last-activity evidence, and the last release per the owner Status ruling, removing the episode train, the Hacker News point counts, the 12-factor dormancy detail, and the acquisition-and-shutdown clause already carried in Cautions, and trimmed the References to match.
 
 ## See also
 
@@ -110,16 +107,15 @@ Not for people who want regular written analysis, model research, or a neutral s
 - https://humanlayer.dev/blog/humanlayer-joins-factory - the 2026-11-04 acquisition announcement by Dex & Kyle
 - https://humanlayer.dev/shutdown - the shutdown page: hosted shutdown effective 2026-12-04, billing off with 3+ month refunds, data deletion by end of year, and the self-host path
 - https://factory.com/news/humanlayer - Factory's own announcement of the acquisition
-- https://hn.algolia.com/api/v1/search?query=%22humanlayer%22%20factory&tags=story - the acquisition's HN footprint ("Factory Acquires HumanLayer", 6 points, 2026-11-04)
+- https://hn.algolia.com/api/v1/search?query=%22humanlayer%22%20factory&tags=story - the acquisition's Hacker News footprint
 - https://github.com/ai-that-works/ai-that-works - the weekly show: episode list #1 through #85 with dates, hosts' bios, per-episode code, and a toolkit table that lists CodeLayer as an agentic coding tool
-- https://news.ycombinator.com/item?id=43699271 - the April 2025 Show HN (475 points, 78 comments) with his in-thread responses to critics
+- https://news.ycombinator.com/item?id=43699271 - the April 2025 Show HN thread with his in-thread responses to critics
 - https://theouterloop.substack.com/about - his Substack exists, its topic line, and its roughly two-year launch age
 - https://simonwillison.net/tags/context-engineering/ - the community record of how the term spread (Lutke tweet, Karpathy amplification), used to weigh the coiner claim
-- https://hn.algolia.com/api/v1/search?query=%2212-factor+agents%22&tags=story - 2026 re-posts of the guide drawing minimal traction, evidence on current mindshare (re-read 2026-12-26)
 - https://raw.githubusercontent.com/humanlayer/humanlayer/99abe673498cf8bdcd5f989aebe9406a27185b3b/README.md - the June 2026 to October 2026 repo README declaring the open-source code "pretty much all deprecated" in favor of the rebuild
 - https://github.com/humanlayer/humanlayer/commit/d8197bab07 - the 2026-10-22 pivot commit: the rebuilt workspace replaces the earlier open-source code, which stays on the legacy branch and the legacy-final tag
-- https://github.com/humanlayer/humanlayer - the rebuilt open-source monorepo (Apache-2.0, 12.8k stars and 1.1k forks as of 2026-11-05) and its current workspace README, whose self-hosting section calls the infrastructure copy "a reference, not a supported install"
-- https://github.com/humanlayer/humanlayer/releases - the release list: the release marked latest is tagged pro-0.20.0 and titled codelayer-0.20.0 (re-read 2026-12-26), and the 2026-02 nightly builds carry the codelayer-0.1.0 prefix
+- https://github.com/humanlayer/humanlayer - the rebuilt open-source monorepo (Apache-2.0, 12.8k stars and 1.1k forks as of 2026-11-05, newest commit 2026-12-20) and its current workspace README, whose self-hosting section calls the infrastructure copy "a reference, not a supported install"
+- https://github.com/humanlayer/humanlayer/releases - the release list: the release marked latest is tagged pro-0.20.0 and titled codelayer-0.20.0 (as of 2026-12-26)
 - https://github.com/humanlayer/humanlayer/tree/main/apps/riptide-daemon/src/agents - the daemon's agent directories (claudecode, codelayer, shared)
 - https://github.com/humanlayer/humanlayer/commit/ee6c5763ef - the earliest commit whose message names CodeLayer (July 2025), inside PR #356
 - https://github.com/humanlayer/humanlayer/commit/c61b96c4d6 - the 2025-07-27 merge commit of PR #356, "Change Tauri app name to CodeLayer and update icons"

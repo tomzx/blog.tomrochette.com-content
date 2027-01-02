@@ -1,9 +1,9 @@
 ---
 title: Kortix
 created: 2026-11-24
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-platform, event-driven, elastic-license]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, agent-platform, event-driven, elastic-license]
 readability: 3
 audience_notes: >
   Engineers and team leads evaluating a self-hostable agent platform for always-on company agents, who
@@ -28,36 +28,9 @@ The stack is TypeScript with a `dev` default branch, the license is Elastic Lice
 
 ## Status
 
-Active and shipping several releases a week on a 0.16.x train: v0.16.5 on 2026-11-25 (agents signing in to websites with a login the person fills in and the sandbox browser types, dictation on web, desktop, and mobile billed per second of audio in credits, artifact folders, stateless sandboxes the default on every deployment, and Kortix in Chrome and Network-Enforced Secrets on in every workspace) after v0.16.4 on 2026-11-22 (Kortix in Chrome public on the Chrome Web Store, configuration commits naming their author) after v0.16.2 (2026-11-20), v0.16.1 (2026-11-19), and v0.16.0 (2026-11-18), with the default branch pushed 2026-11-27 (GitHub API, as of 2026-11-25).
-As of 2026-12-15 the train stands at v0.18.15 (2026-12-15), per the GitHub releases feed.
-As of 2026-12-16 the train stands at v0.18.16 (2026-12-16), per the GitHub releases feed.
-As of 2026-12-17 the train stands at v0.18.17 (2026-12-17), per the GitHub releases feed.
-  As of 2026-12-14 the train stands at v0.18.13 (2026-12-14), the 0.18.x line having run past the v0.18.8 recorded here, per the GitHub releases feed.
-As of 2026-12-13 the train stands at v0.18.8 (2026-12-13, paid-plan upgrade during a free trial, the trial credits shown apart from the plan monthly credits), per the GitHub releases feed.
-As of 2026-12-01 v0.16.9 (2026-12-01, custom model providers holding up to 500 models with `--import-models` reading the endpoint's own model list) after v0.16.8 (2026-11-30, Environments: `kortix.yaml` describing the machine each agent works on in one place) are the latest releases, and the default branch's unreleased batch reads: Kimi never the default model unless someone picks it and a failed request never falling back to it, agents never picking a stronger model for a hand-off on their own, and the working run of steps opening while it works (GitHub API).
-As of 2026-12-12 the train has run to v0.18.7 (2026-12-11, one file browser across files, users, drives, and repos, with session cloud computers resizable through the CLI, SDK, or API), the 0.17.x and 0.18.x releases having run past the v0.16.9 last recorded here, per the GitHub releases feed.
-As of 2026-12-03 v0.16.10 (2026-12-02, `@` and `+` mentions of files, agents, and connectors in the composer, voice dictation across the whole composer row, agent questions as short cards answerable in chat, and delivery failures notified to workspace managers) is the latest release, per the GitHub releases feed; the list's top entry is the mutable dev-latest build first published 2026-05-31.
-As of 2026-12-05 the train has left 0.16.x, with v0.16.12 (2026-12-03) landing after v0.16.10 and then v0.17.0 (2026-12-04, Kortix Bot teammates with one shared chat per bot in early access, every trigger recast as an event with its own Events page, and one library for apps and artifacts) and v0.17.1 (2026-12-05, a managed workspace repository movable to your own GitHub, GitLab, or Bitbucket account with its history, reverting a merged change request, and spend shown per member and model), per the GitHub releases feed.
-As of 2026-12-07 the latest release is v0.18.1 (2026-12-06, a security fix letting the master key rotate without losing stored credentials, tokens, session secret handles, or running Apps).
-As of 2026-12-10 the train stands at v0.18.3 (2026-12-10, connectors per agent: the Connectors settings list every connector the workspace added, with its accounts, tools, the agents that have access, and status) after v0.18.2 (2026-12-07), per the GitHub releases feed; the matrix cell carried v0.18.2 while this prose still ended at v0.18.1, and this line repairs the lag.
-The repository was created 2024-10-05 and stands at 20,789 stars with 3,477 forks and 80 open issues as of 2026-11-24.
-Its top contributor is the founder's account at 8,756 commits, beside an `agent-kortix` account at 2,403 and one other person above 3,000 (GitHub API, as of 2026-12-05).
-**The identity is two pivots old in eighteen months: it launched in April 2025 as Suna, a generalist open-source agent, and became Kortix CompanyOS through pull request #11093, merged 2026-10-29.**
-The old `kortix-ai/suna` path now resolves to the CompanyOS repository.
-An earlier rebrand to "the open-source AI Operating System" landed on 2026-10-04 and was reverted the same day, per the v0.13.51 release notes.
-The v0.14.0 release of 2026-10-16 replaced per-seat plans with one credits plan and made Enterprise a feature layer, so the commercial model moved twice in the same month as the name.
-The independent record is thin: Hacker News carries six stories naming it, none above 4 points (Suna's 2025-04-22 submission, a 2025-05-22 Show HN at 1 point, a company post of 2025-05-27 and a job ad of 2025-06-21 at 1 point each, a 2025-06-29 post at 4 points, and a 2-point "Kortix" story on 2026-07-08), the 2025-11-18 relaunch announcement is a company press release carried on Yahoo Finance, and the rest is directory listings.
-
-As of 2026-12-09 Kortix's release line stands at v0.18.2 (2026-12-07), per the GitHub releases feed.
-As of 2026-12-19 the train stands at v0.18.19 (2026-12-18) past v0.18.18 (2026-12-18), with the default branch pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
-As of 2026-12-20 the train stands at v0.18.21 (2026-12-20), having run past the v0.18.19 last recorded here, with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
-As of 2026-12-22 the train stands at v0.18.24 (2026-12-22), per the GitHub releases feed.
-As of 2026-12-23 the train stands at v0.18.26 (2026-12-22) past v0.18.24 and v0.18.25 (both 2026-12-22), per the GitHub releases feed.
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.18.28 (2026-12-24) the train head past v0.18.26 (GitHub API).
-As of 2026-12-26 the train head reads v0.18.29 (2026-12-26) (GitHub API).
-As of 2026-12-30 the train stands at v0.18.32 (2026-12-29) past v0.18.31 (2026-12-29) and v0.18.29 (2026-12-26), per the GitHub releases feed.
-As of 2026-12-31 the train stands at v0.18.33 (2026-12-30) past v0.18.32 (2026-12-29), with the repository pushed 2026-12-31 (repo-level) (GitHub releases feed).
+**Active.**
+Pushed 2026-12-31 (repo-level, GitHub API, as of 2026-12-31), with 80 open issues as of 2026-11-24.
+Latest release v0.18.33, published 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kortix-ai/CompanyOS&type=date&theme=dark&legend=top-left" />
@@ -141,6 +114,7 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 - 2026-12-25 - Volatile refresh: recorded v0.18.28 (2026-12-24) as the train head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v0.18.29 (2026-12-26) as the train head (GitHub API).
 - 2026-12-31 - Recorded the train head moving to v0.18.33 (2026-12-30) (GitHub releases feed).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -152,12 +126,11 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 
 ## References
 
-- https://api.github.com/repos/kortix-ai/CompanyOS - repository metadata: created 2024-10-05, default branch dev, pushed 2026-11-24, 20,789 stars, 3,477 forks, 80 open issues, license detected NOASSERTION, as of 2026-11-24.
+- https://api.github.com/repos/kortix-ai/CompanyOS - repository metadata: created 2024-10-05, default branch dev, push dates, 80 open issues, license detected NOASSERTION, as of 2026-11-24.
 - https://raw.githubusercontent.com/kortix-ai/CompanyOS/dev/README.md - the cloud-native agent harness pitch, the session, trigger, swarm, and outcome model, the connector and reach tables, self-hosting with Platinum sandboxes, the security and SOC 2 line, and the white-label condition.
 - https://raw.githubusercontent.com/kortix-ai/CompanyOS/dev/LICENSE - the Elastic License 2.0 terms, hosted-service and license-key limits included. <!-- preflight-license: unknown -->
 - https://kortix.com/docs/guide - the Outcomes guide: a separate verifier session that did none of the work decides each criterion, only Kortix can change a goal's record, and goals are experimental and off by default under a Workspace feature flag.
 - https://api.github.com/repos/kortix-ai/CompanyOS/releases?per_page=8 - the release feed, v0.16.5 (2026-11-25) back to v0.15.11 (2026-11-14); re-fetched 2026-11-25.
-- https://api.github.com/repos/kortix-ai/CompanyOS/contributors?per_page=10 - the contributor split (markokraemer 8,756, Ino-Bagaric 3,714, agent-kortix 2,403, as of 2026-12-05).
 - https://api.github.com/repos/kortix-ai/CompanyOS/pulls/11093 - the Kortix CompanyOS rebrand pull request, merged 2026-10-29.
 - https://api.github.com/repos/kortix-ai/suna - the old repository path, which resolves to kortix-ai/CompanyOS.
 - https://kortix.com/changelog/releases/page/5 - the release history page now holding the v0.14.0 notes of 2026-10-16 (one credits plan, Enterprise as a feature layer, trials gone) above the v0.13.51 notes of 2026-10-06, which list the 2026-10-04 AI Operating System rename and its same-day revert.
@@ -166,7 +139,6 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 - https://kortix.com/security - the vendor's security page: one isolated machine per session, merge deny-by-default for agents, SAML 2.0 and SCIM, and SOC 2 Type I with no other certification claimed.
 - https://finance.yahoo.com/news/kortix-relaunches-bring-open-source-180000954.html - the 2025-11-18 relaunch press release naming the founders and the April 2025 launch of Suna.
 - https://theindependentai.com/tool/kortix - the third-party directory assessment: Elastic License 2.0 reading, the white-label condition, approval rules off until set, and no hands-on test, checked 2026-11-13.
-- https://hn.algolia.com/api/v1/search?query=Kortix&hitsPerPage=20 - the six Hacker News stories naming Suna or Kortix on the 2026-12-05 re-read, none above 4 points.
 - https://kortix.com - the home page banner for Loopmaxxing, read 2026-12-05
 - https://loopmaxxing.sh/ - the Loopmaxxing page that kortix.com/loopmaxxing redirects to: agents set up by one prompt on Claude Code, Codex, Cursor, OpenCode, or pi and started by triggers, read 2026-12-05
 - https://api.github.com/repos/kortix-ai/software-factory - the reference-loop template repository: 2 stars, no license, created 2026-11-10, as of 2026-12-05

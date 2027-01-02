@@ -1,9 +1,9 @@
 ---
 title: Jeeves
 created: 2026-10-06
-updated: 2026-12-27
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, hybrid-execution, structured-outputs, system-one-models, decision-models, reasoning, open-weights]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, hybrid-execution, structured-outputs, system-one-models, decision-models, reasoning, open-weights, llm=glm-5.4]
 readability: 3
 audience_notes: >
   Engineers who followed the Jev wave and want to know whether letting a decision model think briefly before deciding closes the accuracy gap to the hosted original.
@@ -22,21 +22,15 @@ Latency is the trade: about 20 ms per request without thinking, a 1.2 s median w
 
 ## Status
 
-**Ten weeks old and a research result, not a product.**
-The repository was created 2026-09-29, pushed 2026-12-02 on branch activity (a docs-only commit asking for reviews through the PostHog stamp, #12; the default branch still at its 2026-10-16 head), with 419 stars as of 2026-10-10 and 26 forks as of 2026-12-16.
+**Active.**
+Pushed 2026-12-02 on branch activity (a docs-only commit, #12), the default branch still at its 2026-10-16 head, as of 2026-12-27.
+No releases on record; the v2 checkpoint shipped with the 2026-10-16 push.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=PostHog/jeeves&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=PostHog/jeeves&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=PostHog/jeeves&type=date&legend=top-left" />
 </picture>
-
-The launch thread (2026-09-29) reached 242 points (re-read 2026-12-16), and Hugging Face shows 71 downloads and 9 likes as of 2026-12-22 (the rolling window, which swings both ways).
-Every benchmark in the README is self-run: on its held-out test split the v1 checkpoint scored 0.889 against Kev-9B's published 0.822 and Jev's published 0.857, and 0.935 against Jev's 0.866 on JevBench's 231 public items, while Jev kept the transfer lead (0.800 against 0.746 on MMLU-Pro and buried state) and the same checkpoint without thinking dropped to 0.804.
-The 2026-10-16 push shipped v2: rebuilt public data, an SFT rerun on short (1,024-token cap) finished reasoning chains with CISPO dropped after it failed to improve v2, two fitted temperatures stored with the checkpoint (1.52 for direct answers, 5.42 after reasoning), and a confidence gate where both versions answer directly at calibrated confidence 0.9 or higher and reason otherwise.
-V2 lifts the test split to 0.905 (39 percent of questions reasoned) and narrows the transfer gap to 0.780 against Jev's 0.800, but lands at 0.896 on the JevBench public items against v1's 0.913, a regression the README attributes to v2 skipping reasoning on some long-policy and multi-hop items where it is overconfident.
-The v2 SFT chains are not published yet, and a JevK5 (v0.3) column the authors ran themselves rounds out the table at 0.802 test.
-JevBench's own board does not list Jeeves, so the public-tier numbers remain author-run.
 
 ## Strengths
 
@@ -85,6 +79,7 @@ The disagreeable claim I will defend: if brief reasoning generalizes across the 
 - 2026-12-16 - Rotation re-verification, every cited URL re-fetched and holding (repository unchanged since the 2026-12-02 push, the default branch still at its 2026-10-16 head): the README's v2 tables re-read carrying the same figures, the thread re-read at 242 points, the weights re-read at 85 downloads and 9 likes (window drift), forks re-read at 26, and Ollaya's library re-read with the jeeves:9b row live at its unchanged 0.756 accuracy and 182 ms; nothing else changed.
 - 2026-12-22 - Rotation re-verification, every cited URL re-fetched and holding (repository unchanged since the 2026-12-02 push, the default branch still at its 2026-10-16 head): the README's v2 tables re-read carrying the same figures, the thread re-read at 242 points, the weights re-read at 71 downloads and 9 likes (window drift), forks re-read unchanged at 26, and Ollaya's library re-read with the jeeves:9b row live at its unchanged 0.756 accuracy and 182 ms; nothing else changed.
 - 2026-12-27 - Rotation re-verification, every cited URL re-fetched and holding (repository unchanged since the 2026-12-02 push, the default branch still at its 2026-10-16 head): the README's v2 tables re-read carrying the same figures (0.905 test, 0.896 on the JevBench public items, the fp8 weights repository named), the thread re-read at 242 points, the weights re-read at 66 downloads and 9 likes (window drift), forks re-read unchanged at 26, and Ollaya's library re-checked with the jeeves:9b row live (Jeeves v2, the entry data-updated 2026-10-16, the same row the 2026-12-16 read held at 0.756 accuracy and 182 ms); nothing else changed.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -97,7 +92,7 @@ The disagreeable claim I will defend: if brief reasoning generalizes across the 
 ## References
 
 - https://github.com/PostHog/jeeves - repository: MIT, created 2026-09-29, 429 stars, 26 forks, pushed 2026-12-02 on a docs-only branch commit with the default branch still at its 2026-10-16 head (GitHub API, as of 2026-12-16)
-- https://raw.githubusercontent.com/PostHog/jeeves/master/README.md - the benchmark tables, the LoRA-plus-pointer-head-plus-drafter architecture, CISPO training, the v2 latency table (20 ms direct, 1.2 s median gated, 1.9 s full thinking), the jeeves-fp8 weights repository, and the citation block (re-fetched 2026-12-10)
-- https://news.ycombinator.com/item?id=49891290 - the launch thread (242 points as of 2026-10-06, re-read 2026-12-10, 2026-09-29), including the copycat and social-media skepticism
+- https://raw.githubusercontent.com/PostHog/jeeves/master/README.md - the benchmark tables, the LoRA-plus-pointer-head-plus-drafter architecture, CISPO training, the v2 latency table (20 ms direct, 1.2 s median gated, 1.9 s full thinking), the jeeves-fp8 weights repository, and the citation block
+- https://news.ycombinator.com/item?id=49891290 - the launch thread (2026-09-29, 242 points), including the copycat and social-media skepticism
 - https://huggingface.co/PostHog/jeeves - weights: Apache-2.0, created 2026-09-29, 71 downloads and 9 likes as of 2026-12-22 (Hugging Face API)
-- https://ollaya.dev/ - third-party adoption: jeeves:9b in the Ollaya library and its accuracy table (re-fetched 2026-12-10, the row holds at 0.756 accuracy and 182 ms, served on Jeeves v2)
+- https://ollaya.dev/ - third-party adoption: jeeves:9b in the Ollaya library and its accuracy table (0.756 accuracy and 182 ms, served on Jeeves v2)

@@ -1,9 +1,9 @@
 ---
 title: Sourcery
 created: 2026-08-30
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, code-review, ai-review, developer-tools]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=deepseek-v4.1-flash, code-review, ai-review, developer-tools]
 readability: 3
 audience_notes: >
   Engineers evaluating AI reviewers for GitHub or GitLab who also care about the tool's
@@ -16,23 +16,20 @@ Sourcery is a hosted AI code reviewer for GitHub and GitLab (with IDE plugins an
 
 **One brand, two products: the repo you star is the MIT-licensed Python refactoring lineage, the product you install is the proprietary review app.**
 The reviewer summarizes every pull request, adds line-by-line suggestions, auto-approves low-risk PRs, and now runs security scanners with findings triage, repository risk profiles, and an agent-assisted fix path per the docs.
-Reviews run on OpenAI and Anthropic models, and the README commits to code not being stored beyond 30 days and never used for model training; the homepage states SOC 2 Type II compliance (as of 2026-10-25, re-read standing 2026-12-10).
+Reviews run on OpenAI and Anthropic models, and the README commits to code not being stored beyond 30 days and never used for model training; the homepage states SOC 2 Type II compliance as of 2026-10-25.
 IDE surfaces cover PyCharm, VS Code, Sublime, and Vim, a wider editor spread than most reviewers in this category bother with.
 
 ## Status
 
-**Old by category standards (repo since July 2019), active on the product side, and mid-size: 1,875 stars as of 2026-10-11; the repo itself had quieted after September 17, 2026, with the pushes recorded after that (October 20, October 22, November 5, November 10) all landing on side branches, until main moved again on December 30 with the 1.47.0 version bump and PyPI shipped 1.47.0 the same day (a housekeeping release, the only commit between v1.46.0 and main being the bump), while the 1.46.1 beta series, through v1.46.1b54, never shipped to PyPI.**
+**Active.**
+Main's latest commit and push landed 2026-12-30, the 1.47.0 version bump (GitHub API, as of 2026-12-31).
+Latest release: 1.47.0 on PyPI, shipped 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sourcery-ai/sourcery&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=sourcery-ai/sourcery&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=sourcery-ai/sourcery&type=date&legend=top-left" />
 </picture>
-
-The PyPI package confirms the refactoring origin ("Magically refactor Python", 24 releases, now at 1.47.0).
-The homepage repositioned around "Perfectionist AI code review" as of 2026-10-25, claiming it "finds more issues than any other AI reviewer" (a vendor claim with no published method) and showing a wall of open-source catches (Presto, Nuitka, django CMS, kubevirt); the customer strip has since grown to eight logos, Red Hat and the Linux Foundation beside the U.S. Department of Justice, as of 2026-11-05.
-Funding: not verifiable from primary sources, and TechCrunch's only "Sourcery" rounds belong to the unrelated 2014/2016 restaurant startup, so I record none.
-The community footprint is modest: a 15-point Show HN for the refactoring era (27760608, July 7, 2021), a 3-point user comparison against Copilot (43944576, May 10, 2025), and a 1-point criticism thread (44224690, June 9, 2025) accusing the reviewer of being wrong and refusing to admit it.
 
 ## Strengths
 
@@ -93,6 +90,7 @@ My disagreeable take: free-for-open-source is the most underrated go-to-market w
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched live; prices, tiers, and line budgets unchanged (Team $24, Scale $48, Max $96, the 40,000/80,000/160,000 per-developer budgets, auto top-up $20 per 10,000 lines), the Perfectionist positioning and SOC 2 Type II statement standing with the eight-logo strip, the FAQ's five-re-review cap present in the skipped-PR answer and the diff-character budget still absent, PyPI at 1.46.0 with the beta tags still at v1.46.1b54, main quiet since September 17 with the last push still November 10, and the HN items unchanged (15, 3, and 1 points); no factual drift.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live; prices, tiers, and line budgets unchanged (Team $24, Scale $48, Max $96, the 40,000/80,000/160,000 per-developer budgets, auto top-up $20 per 10,000 lines), the Perfectionist positioning and SOC 2 Type II statement standing with the Department of Justice and Linux Foundation logos, the FAQ's five-re-review cap present and the diff-character budget still absent, PyPI at 1.46.0 with the beta tags still at v1.46.1b54, main quiet since September 17 with the last push still November 10, and the HN items unchanged (15, 3, and 1 points); no factual drift.
 - 2026-12-31 - Volatile re-verification plus a lifecycle correction: main moved from September 17 to December 30 with the 1.47.0 version bump and PyPI shipped 1.47.0 the same day (the 24th release, its GitHub release carrying no notes and the only commit between v1.46.0 and main being the bump), ending the main-quiet streak while the 1.46.1 beta series remains unreleased on PyPI; prices, tiers, and the other cited claims standing.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -104,11 +102,11 @@ My disagreeable take: free-for-open-source is the most underrated go-to-market w
 
 ## References
 
-- https://github.com/sourcery-ai/sourcery - repo, 1,875 stars, MIT, pushed_at November 10, 2026 on side branches, main's latest commit September 17, 2026, the 1.46.1 beta tags now running to v1.46.1b54 (GitHub API, as of 2026-10-11; re-checked 2026-10-20, 2026-10-22, 2026-10-25, 2026-11-05, 2026-11-11, 2026-11-18, 2026-12-02, 2026-12-10, 2026-12-16, and 2026-12-23, pushed_at still November 10 with the beta tags at v1.46.1b54; re-checked 2026-12-28, unchanged); queried 2026-12-31 through the authenticated API (main's latest commit the December 30 version bump, v1.47.0 latest, pushed_at December 30)
-- https://sourcery.ai/ - product page, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, 2026-12-02, and 2026-12-10 (the Perfectionist positioning and SOC 2 Type II statement stand, still displayed 2026-12-10; the customer strip grew to eight logos with Red Hat and the Linux Foundation on the later fetch, still displayed 2026-11-18; the homepage FAQ prices Team at $24 per seat per month on the 2026-12-10 read, all standing on the 2026-12-16 read; re-fetched 2026-12-23 (all standing); re-fetched 2026-12-28 (the Perfectionist positioning, the SOC 2 Type II statement, and the Department of Justice and Linux Foundation logos standing)
-- https://sourcery.ai/pricing/ - tiers as of 2026-10-11, re-fetched unchanged 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, and 2026-12-02; re-fetched 2026-12-10 with the tiers restructured (Pro $12 retired, Team the entry seat at $24, new Scale $48 and Max $96, per-developer line budgets with auto top-up at $20 per 10,000 lines); re-fetched 2026-12-16 (tiers unchanged); re-fetched 2026-12-23 (tiers unchanged: Team $24, Scale $48, Max $96, the per-developer line budgets, auto top-up $20 per 10,000 lines); re-fetched 2026-12-28 (unchanged)
-- https://docs.sourcery.ai/reference/faq/ - docs FAQ covering plans, security scanning, BYO LLM, self-hosting (the former Product/Plans page redirects here), re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, and 2026-12-02 (the diff-character budget and the five-re-review cap standing through that read); re-fetched 2026-12-10 with neither cap wording on the page; re-fetched 2026-12-23 (the five-re-review cap back in the skipped-PR answer, the diff-character budget still absent); re-fetched 2026-12-28 (unchanged)
-- https://pypi.org/pypi/sourcery/json - the Python refactoring package, "Magically refactor Python", 23 releases, still at 1.46.0 (September 17, 2026), re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, 2026-12-02, 2026-12-10, 2026-12-16, 2026-12-23, and 2026-12-28 (unchanged); re-fetched 2026-12-31 (1.47.0 shipped December 30, the 24th release, its only commit over v1.46.0 being the bump)
-- https://hn.algolia.com/api/v1/items/27760608 - Show HN for the refactoring era, 15 points, July 7, 2021, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, 2026-12-02, 2026-12-10, 2026-12-16, 2026-12-23, and 2026-12-28 (unchanged)
-- https://hn.algolia.com/api/v1/items/43944576 - user comparison of Sourcery vs Copilot, 3 points, May 10, 2025, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, 2026-12-02, 2026-12-10, 2026-12-16, 2026-12-23, and 2026-12-28 (unchanged)
-- https://hn.algolia.com/api/v1/items/44224690 - critical thread, 1 point, June 9, 2025, re-fetched 2026-10-17, 2026-10-25, 2026-11-05, 2026-11-18, 2026-12-02, 2026-12-10, 2026-12-16, 2026-12-23, and 2026-12-28 (unchanged)
+- https://github.com/sourcery-ai/sourcery - repo: MIT, main's latest commit and push the December 30 version bump, 1.47.0 latest (GitHub API, as of 2026-12-31)
+- https://sourcery.ai/ - the product page: the Perfectionist positioning, the SOC 2 Type II statement, and the customer strip
+- https://sourcery.ai/pricing/ - Team $24, Scale $48, Max $96 per developer per month annual, the per-developer line budgets, and auto top-up at $20 per 10,000 lines
+- https://docs.sourcery.ai/reference/faq/ - docs FAQ covering plans, security scanning, BYO LLM, and self-hosting, with the five-re-review cap in the skipped-PR answer
+- https://pypi.org/pypi/sourcery/json - the Python refactoring package, "Magically refactor Python", 24 releases with 1.47.0 shipped December 30, 2026
+- https://hn.algolia.com/api/v1/items/27760608 - Show HN for the refactoring era, 15 points, July 7, 2021, one of the modest-footprint signals behind the Cautions line
+- https://hn.algolia.com/api/v1/items/43944576 - user comparison of Sourcery vs Copilot, 3 points, May 10, 2025, one of the modest-footprint signals
+- https://hn.algolia.com/api/v1/items/44224690 - critical thread, 1 point, June 9, 2025, the reviewer confidently wrong and resistant to correction, grounding the Cautions line

@@ -1,7 +1,7 @@
 ---
 title: SWE-agent
 created: 2026-10-28
-updated: 2026-12-27
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, swebench, research, terminal, llm=glm-5.4]
 readability: 3
@@ -21,9 +21,9 @@ It is built and maintained by researchers from Princeton University and Stanford
 
 ## Status
 
-Maintenance-only by its own declaration, and still the category's most cited ancestor: 20,663 stars on a repository created April 2, 2024, with its default branch last committed July 16, 2026 (the repository-level pushed date moves on side branches, 2026-12-21 the latest, GitHub API, as of 2026-12-27, the default-branch quiet-since claim re-read through the commits API).
-The newest tagged release is v1.1.0 (May 22, 2025, a training-trajectories drop), and no release has followed in seventeen months, while the docs site and README now carry a standing banner: most development effort moved to mini-swe-agent, which "has superseded SWE-agent", and "SWE-agent is now in maintenance-only mode".
-The April 2, 2024 launch thread drew 307 points and 143 comments on Hacker News, and the paper's 12.5 percent SWE-bench pass@1 was the open-source state of the art at publication.
+**Dormant.**
+The default branch has been quiet since 2026-07-16, with repository-level pushes continuing on side branches to 2026-12-21 (GitHub API, as of 2026-12-27).
+Latest release v1.1.0, published 2025-05-22, with none since.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=SWE-agent/SWE-agent&type=date&theme=dark&legend=top-left" />
@@ -74,6 +74,7 @@ Not for daily production coding, where the project itself points you to mini-swe
 - 2026-12-16 - Rotation re-verification, re-fetching every cited reference (all live): the docs home still carrying the maintenance-only banner recommending mini-swe-agent, and the repository metadata re-read through the authenticated API (pushed 2026-12-14 on side branches, v1.1.0 still the newest release), against the GitHub API and the docs.
 - 2026-12-22 - Rotation re-verification, re-fetching every cited reference (all live in the category's 58-URL liveness sweep): the default branch still quiet since July 16, 2026 (commits API), the repository-level pushed date moved to 2026-12-21 on side branches, and v1.1.0 still the newest release, against the GitHub API and the docs.
 - 2026-12-27 - Rotation re-verification, re-fetching every cited reference (all live; the two api.github.com references answered the plain fetcher's 403 and were re-read through the authenticated API): the default branch still quiet since July 16, 2026 (commits API since query, zero commits), the repository-level pushed date still 2026-12-21 on side branches, and v1.1.0 still the newest release, against the GitHub API and the docs.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -84,7 +85,7 @@ Not for daily production coding, where the project itself points you to mini-swe
 
 ## References
 
-- https://api.github.com/repos/SWE-agent/SWE-agent - repository metadata: stars, license, push date, and creation date (as of 2026-11-19; re-read 2026-12-27 through the authenticated API, pushed 2026-12-21 on side branches, the default branch's last commit still July 16, 2026, v1.1.0 still the newest release)
+- https://api.github.com/repos/SWE-agent/SWE-agent - repository metadata: license, push date, and creation date (the default branch quiet since 2026-07-16, repository-level pushes on side branches to 2026-12-21; re-read through the authenticated API)
 - https://github.com/SWE-agent/SWE-agent - README: the supersession banner, feature claims, EnIGMA, and the sibling projects
 - https://swe-agent.com/latest/ - the documentation home: the maintenance-only banner, news, and doc structure
 - https://swe-agent.com/latest/config/models/ - litellm model routing, local models, Claude prompt caching, and key rotation
@@ -92,4 +93,3 @@ Not for daily production coding, where the project itself points you to mini-swe
 - https://swe-agent.com/latest/usage/adding_custom_tools/ - the tool-bundle structure behind the tools row
 - https://arxiv.org/abs/2405.15793 - the NeurIPS 2024 paper: the ACI thesis and the 12.5 percent SWE-bench result
 - https://arxiv.org/abs/2410.06992 - SWE-Bench+: the critical analysis of SWE-Agent+GPT-4 resolution rates, leakage, and weak tests
-- https://hn.algolia.com/api/v1/items/39907468 - the 307-point April 2, 2024 launch thread

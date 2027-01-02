@@ -1,7 +1,7 @@
 ---
 title: ClawTeam
 created: 2026-10-23
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, multi-agent, swarms, worktrees, tmux, python]
 readability: 3
@@ -25,18 +25,16 @@ TOML templates ship prebuilt teams, and the tool drives any CLI agent, with Clau
 
 ## Status
 
-Dormant with scale: 5,540 stars, 762 forks, 23 contributors, and 33 open issues and pull requests on a repository created 2026-03-17, last pushed 2026-05-09 (GitHub API, as of 2026-10-23).
-The release train lived five days: v0.1.2 on 2026-03-18 and v0.2.0 on 2026-03-23, with nothing since (GitHub releases), PyPI still serving the alpha-classified 0.2.0, and the README news log stopping in March 2026.
-The lab's agent attention demonstrably moved on: HKUDS's DeepCode pushed 2026-10-31 and RAG-Anything stays active on its own line (GitHub org search, as of 2026-10-31).
+**Dormant.**
+Last pushed 2026-05-09 (GitHub API, as of 2026-10-23).
+33 open issues and pull requests stood as of 2026-10-23 (GitHub API).
+Latest release v0.2.0, published 2026-03-23, with nothing since.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HKUDS/ClawTeam&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=HKUDS/ClawTeam&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=HKUDS/ClawTeam&type=date&legend=top-left" />
 </picture>
-
-I found no Hacker News story for the project (HN Algolia search, 2026-10-23), so the 5.5k stars arrived in the two months after launch through the lab's own channels and cross-promotion, the same uncorroborated-stars pattern this section flagged on Hive, Ruflo, and Yao.
-The absence of independent coverage is itself the signal I weight most here.
 
 ## Strengths
 
@@ -79,6 +77,7 @@ Not for production use, and not for anyone needing a maintained tool, because no
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-05-09, not archived); the dormant record stands unchanged, v0.2.0 still the latest release.
 - 2026-12-25 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-05-09, not archived); the dormant record stands unchanged, v0.2.0 still the latest release.
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository and releases through the authenticated client, README, org search, PyPI, the autoresearch results repo, the HN search); dormancy stands (pushed 2026-05-09, not archived).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

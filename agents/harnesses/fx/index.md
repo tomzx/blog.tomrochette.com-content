@@ -1,7 +1,7 @@
 ---
 title: fx
 created: 2026-08-29
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, zig, vercel, embedding]
 readability: 3
@@ -24,16 +24,14 @@ Permissions default to `auto`, which runs routine work without asking and sends 
 ## Status
 
 **Active and very young.**
-The repository was created August 11, 2026 and shows 3,446 stars and 380 forks as of 2026-10-15, with v0.0.21 the latest release (published December 18, 2026; 85% less memory on macOS over 100 file reads, `/resume` reopening 30 times faster on Linux across 10,000 saved chats, unsent prompts made durable, and a Holiday Builder Bundle giving eligible teams a first month of Pro and Token Pass for $10), after v0.0.20 (published December 9, 2026; Gemini through `fx login google` on the Google AI Ultra plan or a Gemini API key (`--api-key` or `GEMINI_API_KEY`) with `/provider` offering Google sign-in beside AI Gateway, long sessions using three times less memory, and subagents auto-recovering on resume), after v0.0.19 (published December 8, 2026; four built-in themes with light and dark variants that `/theme` switches beside your own in `~/.fx/themes`, automatic updates, auto-recovery from a crashed turn, the resume picker listing a large profile 19 times faster (0.40 s instead of 7.75 s), `fx login` asking which provider to sign in to, a `command` auth type drawing a custom model connection's token from a program you name, `/trust` approving the MCP servers in a folder's `.mcp.json`, shell commands running in a Vercel Sandbox with `experimental.sandbox_execution` on, personal keyboard shortcuts bound through `fx config set shortcuts...`, and `fx ask --stream-events` writing a JSON Lines event per turn, tool call, and result), on top of v0.0.18 (published November 25, 2026; subagents that report whether they failed, stopped, or wait for you, the main agent ending its turn once it hands work to a subagent and the subagent's report starting its next turn, provider-side compaction for long conversations with a compaction row that shows summary progress, one short row per tool call with file names in place of full paths, replies formatted word by word as they stream (the first word at a median 18.4 ms instead of 287.3 ms), shell commands 3.1 to 4.8 times faster with an MCP server configured, `shell` waiting up to 5 minutes for a command when the model asks, and long command output keeping its newest lines) on top of v0.0.17 (published November 14, 2026; subagents that work alongside the main agent, switchable from the agent list on Down or Ctrl+X to watch, message, or answer their prompts, nesting two levels deep with per-subagent model, effort, Fast mode, and permission mode, agent profiles in `~/.fx/agents` or `.fx/agents` with `fx --profile`, `/launch` and `fx --instances` running several fx instances in one window, `fx sessions --live` and per-subagent conversation reads with `--tail`, Vercel Token Pass as a first-class credential with `/credits` showing balance and reset date and Token Pass models heading the picker, a consolidated `toolbox` tool replacing `skill`, `capability_search`, and `mcp_select_tool` that cut built-in tool definitions 48.0 percent and lifted prompt-cache reads from 61.3 to 82.0 percent of later input in live tests across nine model families, `fx mcp call` running an MCP tool from a shell command, `fx config` and `fx ask --config`, shell completions for bash, zsh, and fish, and request retries through network drops, gateway errors, and rate limits) on top of v0.0.16 (published October 29, 2026; a token-and-size release claiming 41 percent fewer uncached input tokens across ten model families and an 87.5 percent reduction in broken prompt-prefix requests in the vendor's paired benchmark, a 2.8 percent smaller macOS arm64 CLI, libfx npm downloads about 60 percent lighter by installing the platform-native addon instead of every platform's binary with WebAssembly as the fallback, file edits up to 16 MiB, named skills sending their instructions only with the turn that invokes them, and edit diffs stored instead of full file copies) on top of v0.0.15 (published October 27, 2026; roughly 70 percent less peak memory on long conversations holding saved images in a vendor synthetic benchmark, model-catalog updates without a restart, a leaner session store with about 18 percent faster resumes, and `/fork` branching from an earlier prompt) on top of v0.0.14 (published October 16, 2026; durable libfx sessions that survive crashes, redeploys, and function timeouts with idempotent-marked tool reruns, multiple named libfx agents per app, `wakeHandler()` as one HTTP route for every agent, ChatGPT and Grok subscription sign-in for server-side agents, libfx custom OpenAI-compatible endpoints including local model servers, and a move to Zig 0.17) and pushes landing through January 1, 2027 (GitHub API, as of 2027-01-01).
+Created August 11, 2026, with pushes landing through January 1, 2027 (GitHub API, as of 2027-01-01).
+Latest release v0.0.21, published December 18, 2026.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=vercel-labs/fx&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=vercel-labs/fx&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=vercel-labs/fx&type=date&legend=top-left" />
 </picture>
-
-The launch thread drew 318 points on August 18, 2026 ([HN](https://news.ycombinator.com/item?id=49353339)).
-The README carries its own banner: "Status: Experimental. Use at your own risk."
 
 ## Strengths
 
@@ -99,6 +97,7 @@ Not for anyone who needs a stable release line today, or provider-key BYOK beyon
 - 2026-12-25 - Refreshed the push date to 2026-12-25 (GitHub API), with v0.0.21 (published December 18) still the newest release.
 - 2026-12-27 - Refreshed the push date to 2026-12-27 (GitHub API), with v0.0.21 (published December 18) still the newest release.
 - 2027-01-01 - Rotation re-verification, re-fetching every cited reference (all live): v0.0.21 (published December 18) still the newest release with pushes landing through January 1, 2027, and the site's binary-size claim moved from 7.62 to 7.54 MiB (What it is updated), against the GitHub API and the site.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -109,13 +108,12 @@ Not for anyone who needs a stable release line today, or provider-key BYOK beyon
 
 ## References
 
-- https://github.com/vercel-labs/fx - repository, Apache-2.0, scale and releases, as of 2026-10-17
+- https://github.com/vercel-labs/fx - repository, Apache-2.0, releases
 - https://fx.sh/ - product claims, 7.54 MiB binary size, Wasm demo, as of 2027-01-01
-- https://fx.sh/docs/getting-started/authentication - the four-credential provider model (AI Gateway, Google, Codex, Grok) and local token storage, re-read 2026-12-03
+- https://fx.sh/docs/getting-started/authentication - the four-credential provider model (AI Gateway, Google, Codex, Grok) and local token storage
 - https://fx.sh/docs/configure-fx/permissions - the default `auto` permission mode with `ask` and `full-access`, fetched 2026-12-03
 - https://fx.sh/docs/configure-fx/project-instructions - native AGENTS.md loading
 - https://fx.sh/docs/capabilities/subagents - the persistent-child subagent system
 - https://fx.sh/docs/using-fx/acp - the ACP server mode for editor hosting
 - https://fx.sh/docs/using-fx/usage-and-costs - the AI Gateway routing and local usage tracking
-- https://news.ycombinator.com/item?id=49353339 - the August 18, 2026 launch thread
 - https://vercel.com/oss - Vercel Labs stewardship

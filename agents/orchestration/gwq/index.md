@@ -1,7 +1,7 @@
 ---
 title: gwq
 created: 2026-10-21
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, git-worktrees, cli, tmux]
 readability: 3
@@ -25,19 +25,15 @@ The README's workflow section is blunt about the audience: create three worktree
 
 ## Status
 
-Active with a slow release train: 475 stars and 23 forks as of 2026-10-21, repository created 2025-05-26, default-branch push 2026-10-02, latest release v0.1.2 on 2026-10-02 after v0.1.1 in May (GitHub API and releases, as of 2026-10-21).
+**Active.**
+Pushed 2026-12-28 (GitHub API, as of 2026-12-28).
+Latest release v0.2.2, published 2026-12-27.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=d-kuro/gwq&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=d-kuro/gwq&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=d-kuro/gwq&type=date&legend=top-left" />
 </picture>
-
-The independent footprint exists but is small: a two-point HN submission from May 2026 with no comments, and a September 2026 post on shunk031.me building a ghq × gwq × fzf workflow around it.
-**Seventeen months of existence, a year of it before the agent boom, gives gwq the oldest creation date of any tool in its seat; the quiet release train is the trade.**
-
-As of 2026-12-25 the release line stands at v0.2.0 (2026-12-24, `gwq add --base` choosing a new branch's start point from a branch, tag, or commit), past the v0.1.x line that ended at v0.1.2 (2026-10-02), with the default branch pushed 2026-12-24, per the GitHub releases feed.
-As of 2026-12-28 the release line stands at v0.2.2 (2026-12-27) past v0.2.0 (2026-12-24), with the repository pushed 2026-12-28 (repo-level), per the GitHub releases feed.
 
 ## Strengths
 
@@ -84,6 +80,7 @@ Not for anyone expecting review, PR, or session management from the same tool.
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-10-02, not archived); the record stands unchanged, v0.1.2 still the latest release.
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api); recorded v0.2.0 (2026-12-24, gwq add --base) as the release head past v0.1.2 with the push refreshed to 2026-12-24.
 - 2026-12-28 - Volatile refresh: recorded v0.2.2 (2026-12-27) as the release head with the push refreshed to 2026-12-28 (repo-level, GitHub API).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -95,9 +92,9 @@ Not for anyone expecting review, PR, or session management from the same tool.
 
 ## References
 
-- https://api.github.com/repos/d-kuro/gwq - repository, license, counts, and dates (as of 2026-10-21)
+- https://api.github.com/repos/d-kuro/gwq - repository, license, and dates (as of 2026-10-21)
 - https://raw.githubusercontent.com/d-kuro/gwq/main/README.md - commands, the parallel-agent workflow section, install, and configuration
-- https://api.github.com/repos/d-kuro/gwq/releases - the v0.1.x release train through v0.1.2 and the v0.2.0 head (2026-12-24)
+- https://api.github.com/repos/d-kuro/gwq/releases - the release history grounding v0.2.2 (2026-12-27) as the latest
 - https://raw.githubusercontent.com/d-kuro/gwq/main/docs/release-notes/v0.1.2.md - recursive copy_files rules and the global-discovery speedup
 - https://shunk031.me/post/ghq-gwq-fzf-worktree/ - the third-party ghq × gwq × fzf workflow write-up
 - https://hn.algolia.com/api/v1/items/48034159 - the two-point, no-comment May 2026 HN footprint

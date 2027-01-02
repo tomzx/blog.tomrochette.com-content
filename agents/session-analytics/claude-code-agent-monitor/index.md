@@ -1,9 +1,9 @@
 ---
 title: Claude Code Agent Monitor
 created: 2026-10-10
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, claude-code, codex, cursor, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, claude-code, codex, cursor, open-source, llm=glm-5.4]
 readability: 3
 audience_notes: >
   Engineers running Claude Code, Codex, or Cursor who want one live local view over all of them, and anyone comparing live session-analytics mechanisms.
@@ -25,17 +25,16 @@ Made by hoangsonww under MIT, listed under Session Monitors in the awesome-claud
 
 ## Status
 
-Young and active: 1,061 stars (the dated baseline), 289 forks, 55 open issues, created 2026-03-05, pushed 2026-12-18 off the default branch (whose newest commit stays the 2026-12-07 release merge), latest release v2.5.1 on 2026-12-07 (published at 16:45 UTC, after this note's morning pass: a false Interrupted status prevented for hookless Codex sessions, each subagent's tool events read once instead of probed per call, Helm base URL subpaths supported, and a jsdom Storage test fix, with four first-time contributors), which shipped the interrupted-session, subagent tool-event, and deployment subpath merges that pass recorded as unreleased, after v2.5.0 on 2026-11-21, which shipped the two pull requests that had been pending: a session-folder launcher that opens a session's working folder in a configured editor (VS Code, VS Code Insiders, Cursor, Windsurf, or VSCodium, configured in Settings → Editors), and a Windows fix making the local test gate pass, after v2.4.6 on 2026-11-12, which shipped the Cursor and Claude config fixes plus more: session ownership preserved across local and remote history scans, complete remote history retained during interrupted transfers, statistics refreshed after imports, dashboard reads and session probes moved off the main thread, Codex reasoning counted within output with estimate coverage shown, exact totals maintained for growing event histories, `CLAUDE_CONFIG_DIR` honored with synced Claude setups protected, and compact Cursor snapshots with session-provider filtering, after v2.4.5 on 2026-10-23 (a release-tooling version bump with no feature changes), v2.4.4 on 2026-10-22, v2.4.0 on 2026-10-20, and v2.3.0 on 2026-10-10, as of 2026-12-18.
+**Active.**
+Pushed 2026-12-28 off the default branch, whose newest commit stays the 2026-12-07 release merge, as of 2026-12-30.
+26 open issues and 33 open pull requests as of 2026-12-30.
+Latest release v2.5.1, published 2026-12-07.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=hoangsonww/Claude-Code-Agent-Monitor&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=hoangsonww/Claude-Code-Agent-Monitor&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=hoangsonww/Claude-Code-Agent-Monitor&type=date&legend=top-left" />
 </picture>
-
-One maintainer writes almost all of it: hoangsonww has 1,101 commits against 106 for the next contributor (mostly-working), as of 2026-11-21.
-The community footprint is nearly empty: a single 1-point Hacker News thread from 2026-05-05 and no Reddit discussion I could find, so distribution runs through the directory listing and the star curve rather than through public argument.
-**A single-maintainer control room with genuine adoption signals and no independent scrutiny, so read its docs and issue tracker rather than its README claims before depending on it.**
 
 ## Strengths
 
@@ -92,6 +91,8 @@ Not for minimal-footprint audit tooling (ccusage and AgentTrace stay far smaller
 - 2026-12-27 - The Compared-to Token Monitor figure moved from 56 to the current 58 named tools (owed by the 2026-12-23 recount sweep).
 - 2026-12-30 - Volatile re-verification: repository state unchanged except counts (no release after v2.5.1, no default-branch commit after the 2026-12-07 release merge, the 2026-12-28 push landing off the default branch); forks 292 to 296, open issues unchanged at 26 through the issues-only search with open pull requests 32 to 33 (the repos endpoint's 59 agreeing), the pushed date moved to 2026-12-28.
 - 2027-01-01 - The Compared-to Token Monitor figure moved from 58 to the current 59 named tools (owed by the v0.118.0 release sweep).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [agents-observe](../agents-observe/index.md) - the lighter live-view member this tool broadens
@@ -103,8 +104,8 @@ Not for minimal-footprint audit tooling (ccusage and AgentTrace stay far smaller
 
 - https://raw.githubusercontent.com/hoangsonww/Claude-Code-Agent-Monitor/master/README.md - the product summary, deployment options, extension counts, and local-first security statements
 - https://raw.githubusercontent.com/hoangsonww/Claude-Code-Agent-Monitor/master/README-EN.md - the full feature reference: hooks and Cursor live events, history import, cost tracking, the MCP server, alerts, desktop apps, and the Run Claude controls
-- https://api.github.com/repos/hoangsonww/Claude-Code-Agent-Monitor - 1,058 stars, 245 forks, MIT license, created 2026-03-05, pushed 2026-10-10, as of 2026-10-10
-- https://api.github.com/repos/hoangsonww/Claude-Code-Agent-Monitor/releases - v2.5.0 (2026-11-21, the session-folder launcher and Windows test-gate fix), v2.4.6 (2026-11-12, the Cursor and Claude config fixes plus import, sync, cost, and count repairs), v2.4.5 (2026-10-23), v2.4.4 (2026-10-22), v2.4.3 (2026-10-21), v2.3.0 (2026-10-10), v2.2.6 and v2.2.5 (2026-10-04) (re-fetched 2026-11-22)
+- https://api.github.com/repos/hoangsonww/Claude-Code-Agent-Monitor - MIT license, created 2026-03-05, pushed 2026-12-28 (re-read 2026-12-30)
+- https://api.github.com/repos/hoangsonww/Claude-Code-Agent-Monitor/releases - v2.5.1 (2026-12-07) the latest release, above v2.5.0 (2026-11-21, the session-folder launcher and Windows test-gate fix) and v2.4.0 (2026-10-20, the remote-ingest endpoint)
 - https://api.github.com/repos/hoangsonww/Claude-Code-Agent-Monitor/contributors - the maintainer concentration behind the single-maintainer caution (re-fetched 2026-11-21)
 - https://hn.algolia.com/api/v1/search?query=Claude-Code-Agent-Monitor - the one 1-point thread behind the empty-community-footprint claim
 - https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/HEAD/README.md - the Session Monitors listing that grounds the distribution claim

@@ -1,7 +1,7 @@
 ---
 title: LiveKit Agents
 created: 2026-12-20
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, assistant-runtimes, voice-agents, python, apache-2, livekit]
 readability: 3
@@ -24,20 +24,15 @@ License: Apache-2.0 for the SDK, with the turn-detection models released separat
 
 ## Status
 
-Active and well-funded, with a fast release train.
-15,834 stars and 4,376 forks as of 2026-12-20 since creation on 2023-10-19, Apache-2.0, pushed 2027-01-01 with 1,496 open issues and pull requests as of 2027-01-01.
-The stable line moved v1.9.0 through v1.9.7 between 2026-11-25 and 2026-12-22 (roughly weekly) and livekit-agents@1.9.8 followed on 2026-12-31 (BreezeBlue TTS, Mistral Voxtral 3.1 TTS, and OpenAI Realtime TTS with gpt-realtime-2.1-mini, beside a threaded-job-logs fix keeping concurrent jobs' early logs in their own rooms), with a 2.0 beta line running beside it: 2.0.0b1 (2026-10-12), 2.0.0b2 (2026-11-18), and 2.0.0b3 (2026-12-19), and no 2.0 migration guide published as of 2026-12-20.
-The default turn detector since livekit-agents 1.8.12 is `inference.TurnDetector()`, a multimodal audio model (v1 hosted on LiveKit Inference, v1-mini local), covering 14 languages, with the older text-based model deprecated and slated for removal in 2.0.
+**Active.**
+Pushed 2027-01-01, with 1,496 open issues and pull requests as of 2027-01-01.
+Latest release livekit-agents@1.9.8, published 2026-12-31.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=livekit/agents&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=livekit/agents&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=livekit/agents&type=date&legend=top-left" />
 </picture>
-
-Independent scrutiny exists and is mixed: an FAUN scorecard rates it 83/100 with production deployment its strongest axis and cost of ownership its weakest, and AnchorTerminal grades it BB (76.5/100) while flagging the turn-detector license, a deprecated quickstart call, and the missing changelog.
-
-The community footprint is deep for a voice framework: a 266-point Show HN thread in October 2024 framed it as the open-source framework OpenAI uses for Advanced Voice Mode, the open-source turn-detector model story drew 8 points in December 2024, and third-party reviews and benchmarks (FAUN, AnchorTerminal, Open.cx, an Effloow latency benchmark, an agnost.dev Pipecat comparison) keep it the default comparison point for voice-agent stacks.
 
 ## Strengths
 
@@ -87,6 +82,7 @@ The disagreeable claim I will defend: the Apache-2.0 badge oversells the freedom
 - 2026-12-29 - Refreshed the open issue count and the last push date (livekit-agents@1.9.7 still the latest release, with the 2.0.0 beta line still at b3).
 - 2026-12-30 - Refreshed the open issue count and the last push date (livekit-agents@1.9.7 still the latest release).
 - 2027-01-01 - Recorded livekit-agents@1.9.8 (2026-12-31: BreezeBlue TTS, Mistral Voxtral 3.1 TTS, and OpenAI Realtime TTS plugins beside the threaded-job-logs security fix), with the open issue count and the last push date refreshed.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -97,8 +93,8 @@ The disagreeable claim I will defend: the Apache-2.0 badge oversells the freedom
 
 ## References
 
-- https://api.github.com/repos/livekit/agents - stars, forks, issues, license, and dates as of 2026-12-20
-- https://api.github.com/repos/livekit/agents/releases?per_page=8 - the v1.9.0 through v1.9.6 stable train and the 2.0.0b1 through 2.0.0b3 beta line
+- https://api.github.com/repos/livekit/agents - issues, license, and dates as of 2026-12-20
+- https://api.github.com/repos/livekit/agents/releases?per_page=8 - the releases list, livekit-agents@1.9.8 (2026-12-31) the newest, with the 2.0.0 beta line beside it
 - https://raw.githubusercontent.com/livekit/agents/HEAD/README.md - the framework's own feature framing (participants, dispatch, SIP, semantic turn detection, MCP, test framework)
 - https://raw.githubusercontent.com/livekit/agents/HEAD/LICENSE - the Apache-2.0 SDK license
 - https://docs.livekit.io/agents/ - the documentation structure (Build, Agent Frontends, Test and Evaluate, Telephony, Robotics)
@@ -106,5 +102,5 @@ The disagreeable claim I will defend: the Apache-2.0 badge oversells the freedom
 - https://huggingface.co/livekit/turn-detector - the turn-detector model card under license_name livekit-model-license
 - https://hn.algolia.com/api/v1/search?query=livekit%20agents&tags=story&hitsPerPage=15 - the Hacker News footprint search
 - https://hn.algolia.com/api/v1/items/41743327 - the 266-point Show HN launch thread (Open source framework OpenAI uses for Advanced Voice, 2024-10-04)
-- https://dev.to/shubhampalriwala/pipecat-vs-livekit-agents-2026-architecture-latency-telephony-and-production-readiness-5hmf - the agnost.dev Pipecat comparison (2026-12-15): the inference.TurnDetector default since 1.8.12, the v1 and v1-mini variants, the 14 languages, and the self-hosted per-request pricing
+- https://dev.to/shubhampalriwala/pipecat-vs-livekit-agents-2026-architecture-latency-telephony-and-production-readiness-5hmf - the agnost.dev Pipecat comparison (2026-12-15): the v1 and v1-mini turn-detector variants, the 14 languages, and the self-hosted per-request pricing
 - https://www.anchorterminal.com/tools/livekit-agents - the critical source: the proprietary turn-detector license, no changelog, no 2.0 migration guide, no tool-approval primitive, dev-mode audio streaming

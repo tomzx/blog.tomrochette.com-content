@@ -1,7 +1,7 @@
 ---
 title: ClawTrace
 created: 2026-09-27
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, session-analytics, observability, openclaw, cost-tracking]
 readability: 3
@@ -26,17 +26,15 @@ The repository is Apache-2.0, but the hosted cloud is the product and no self-ho
 
 ## Status
 
-Active but with the thinnest footprint in the category: 47 stars (the dated baseline), 12 forks, 3 open issues, created 2026-04-10, last pushed 2026-08-15, with the npm plugin at version 0.1.23 published 2026-04-16, unchanged and re-verified as of 2026-12-29.
+**Dormant.**
+Last pushed 2026-08-15, with 3 open issues and no open pull requests as of 2026-12-29.
+Latest release 0.1.23, the npm plugin, published 2026-04-16.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=epsilla-cloud/clawtrace&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=epsilla-cloud/clawtrace&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=epsilla-cloud/clawtrace&type=date&legend=top-left" />
 </picture>
-
-It launched on Hacker News twice in April 2026 (a 2-point post and a 1-point Show HN, neither with a comment beyond the author's own), and I found no Reddit discussion.
-It also carries a paper, "ClawTrace: Cost-Aware Tracing for LLM Agent Skill Distillation" (arXiv 2604.23853), which is unusually rigorous for a tool at this stage.
-**A hosted product from a small org with an academic paper and almost no community discussion, so treat the roadmap's self-evolving-agent promises as research rather than shipped features.**
 
 ## Strengths
 
@@ -94,6 +92,7 @@ Not for anyone who needs traces to stay local, multi-harness coverage, or a self
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (3 open issues, pushed 2026-08-15, not archived), the npm plugin still 0.1.23, and the billing page's credit packages re-read (100 free credits on sign-up, $10/1,000 through $400/50,000).
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the repository page, the raw README, the product and billing pages, the install and Tracy docs, the paper, and the 1-point Show HN); repository state unchanged (3 open issues through the issues-only search with the repos endpoint agreeing, pushed 2026-08-15, not archived, forks unchanged at 12), the npm plugin still 0.1.23, and the billing page's credit packages re-read unchanged (100 free credits on sign-up, $10/1,000 through $400/50,000, storage 1.35 credits/MB/day).
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (3 open issues through the issues-only search with the repos endpoint agreeing and no open pull requests, pushed 2026-08-15, not archived, forks unchanged at 12), the npm plugin still 0.1.23, and the billing page's credit packages re-read unchanged (100 free credits on sign-up, $10/1,000 through $400/50,000, storage 1.35 credits/MB/day).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -104,7 +103,7 @@ Not for anyone who needs traces to stay local, multi-harness coverage, or a self
 
 ## References
 
-- https://github.com/epsilla-cloud/clawtrace - the repository, Apache-2.0 license, stars, and forks as of 2026-09-27
+- https://github.com/epsilla-cloud/clawtrace - the repository, Apache-2.0 license, last pushed 2026-08-15
 - https://raw.githubusercontent.com/epsilla-cloud/clawtrace/main/README.md - the plugin, eight hooks, cloud pipeline, graph schema, pricing detail, self-evolve skill, and paper citation
 - https://www.clawtrace.ai/ - the product pitch, three views, and the headline claim of showing what failed and where spend leaked
 - https://www.clawtrace.ai/docs/billing/credits - the credit packages, consumption rates, free credits, and deficit state

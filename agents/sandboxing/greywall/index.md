@@ -1,9 +1,9 @@
 ---
 title: Greywall
 created: 2026-10-08
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, isolation, security, cli, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, isolation, security, cli, open-source, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers who want deny-by-default OS-native fencing around coding agents and would rather watch what the agent tries before restricting it.
@@ -23,24 +23,15 @@ Attribution is stated in the README: Greywall is a fork of Fence, created by JY 
 
 ## Status
 
-Launched in March 2026 and quiet since: 309 stars as of 2026-10-13, 40 forks and 31 open issues as of 2026-11-22, created 2026-03-04, pushed 2026-08-13, with v0.3.7 (2026-06-01) the last of an April-through-June release train.
+**Dormant.**
+Last commit to main 2026-08-13 (135 days quiet as of 2026-12-26), with 31 open issues as of 2026-12-26.
+Latest release v0.3.7, published 2026-06-01.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=GreyhavenHQ/greywall&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=GreyhavenHQ/greywall&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=GreyhavenHQ/greywall&type=date&legend=top-left" />
 </picture>
-
-**The launch got no help from Hacker News: a 7-point Show HN on 2026-03-13, a 1-pointer and a 3-point greyscan submission four days later, and one independent review since.**
-Fifty-nine days without a push as of 2026-10-11 leaves a small project with a complete docs site and a stalled train, and the companion greyproxy has been quiet since 2026-06-02.
-At one hundred one days without a commit to main as of 2026-11-22 (last push to main still 2026-08-13, the 2026-10-17 repo-level push pull-request activity) nothing in that reading changes.
-At one hundred eighteen days without a commit to main as of 2026-12-09 the reading stands, with greyproxy still quiet since 2026-06-02.
-At one hundred twenty-one days without a commit to main as of 2026-12-12 the reading stands, greyproxy still quiet since 2026-06-02, and the fork count refreshed to 41 with 31 open issues unchanged (the star figure untouched per the exemption).
-At one hundred twenty-five days without a commit to main as of 2026-12-16 the reading stands, greyproxy still quiet since 2026-06-02, v0.3.7 still the newest release, and open issues holding at 31.
-
-At one hundred thirty-one days without a commit to main as of 2026-12-22 the reading stands, greyproxy still quiet since 2026-06-02 (re-read this run), v0.3.7 still the newest release (releases list re-read), and open issues holding at 31.
-
-At one hundred thirty-five days without a commit to main as of 2026-12-26 the reading stands, greyproxy still quiet since 2026-06-02 (re-read this run), v0.3.7 still the newest release (releases list re-read), and open issues holding at 31.
 
 ## Strengths
 
@@ -92,6 +83,8 @@ Not for containing actively malicious code (its own docs say so), and not as the
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched and alive (repository data, greyproxy with its push still holding at 2026-06-02, the release record still ending at v0.3.7 (2026-06-01), the security-model, platform-support, and credential-protection docs, the site, the HN search still returning the near-zero footprint, the independent review); the quiet window extended to one hundred thirty-five days without a commit to main (last main-branch push still 2026-08-13), v0.3.7 remains the newest release, and open issues holding at 31 (the star figure untouched per the exemption).
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and alive (repository data, greyproxy with its push still holding at 2026-06-02, the release record still ending at v0.3.7 (2026-06-01), the security-model, platform-support, and credential-protection docs, the site, the HN search still returning the near-zero footprint, the independent review); the repository push date holds at 2026-10-17, v0.3.7 remains the newest release, and open issues hold at 31 (the star figure untouched per the exemption).
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Fence](../fence/index.md) - the parent project Greywall forked from
@@ -103,7 +96,7 @@ Not for containing actively malicious code (its own docs say so), and not as the
 ## References
 
 - https://github.com/GreyhavenHQ/greywall - repository, README, fork attribution, agent profiles, platform table
-- https://api.github.com/repos/GreyhavenHQ/greywall - stars, forks, issues, creation and push dates as of 2026-10-08
+- https://api.github.com/repos/GreyhavenHQ/greywall - issues, creation and push dates as of 2026-10-08
 - https://api.github.com/repos/GreyhavenHQ/greywall/releases - the v0.3.3 through v0.3.7 release record ending 2026-06-01
 - https://github.com/GreyhavenHQ/greyproxy - the companion proxy, MIT, the credential-substitution target
 - https://docs.greywall.io/greywall/security-model - the semi-trusted-code threat model statement
@@ -111,4 +104,3 @@ Not for containing actively malicious code (its own docs say so), and not as the
 - https://docs.greywall.io/greywall/credential-protection - the placeholder-substitution mechanism
 - https://greywall.io - the project site
 - https://hn.algolia.com/api/v1/search?query=greywall&tags=story - the near-zero Hacker News footprint (7, 1, and 3 points)
-- https://www.wshoffner.dev/blog/greywall - the one independent review, 2026-03-30

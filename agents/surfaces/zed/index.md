@@ -1,7 +1,7 @@
 ---
 title: Zed
 created: 2026-08-23
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, surfaces, ai-editors, zed-industries]
 readability: 3
@@ -22,16 +22,15 @@ The AI stack supports Zed-hosted models, BYOK across Anthropic, OpenAI, Google, 
 
 ## Status
 
-**Active and fast-moving.**
-About 92k GitHub stars (91,789) as of 2026-10-16, with commits landing daily.
+**Active.**
+Pushed December 29, 2026, not archived.
+Latest stable release v1.33.0, published December 16, 2026.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=zed-industries/zed&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=zed-industries/zed&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=zed-industries/zed&type=date&legend=top-left" />
 </picture>
-
-The engineering runs deep enough to swap graphics libraries mid-flight (the blade-to-wgpu switch, February 2026) without abandoning the product.
 
 ## Strengths
 
@@ -100,6 +99,7 @@ Not for teams needing enterprise identity plumbing or a turnkey agentic platform
 - 2026-12-23 - Volatile re-verification on the pushed signal: the repository pushed December 23, 2026 (not archived), the weekly train unchanged at stable v1.33.0 (December 16).
 - 2026-12-28 - Volatile re-verification on the pushed and released signals: the repository pushed December 27, 2026 (not archived), the weekly train shipped stable v1.34.0 (December 23, published after that day's pass, its release body reading v1.34.x stable) with v1.35.0-pre above it, no release tracked at note level per this note's convention.
 - 2026-12-30 - Correction on the released signal: the December 28 recording of stable v1.34.0 (December 23) and v1.35.0-pre is withdrawn, the releases/tags endpoint answering 404 for v1.34.0 and the releases list carrying neither tag, topping out at v1.34.0-pre (December 16) above stable v1.33.0 (December 16, the latest-release endpoint's answer), the weekly train unchanged at v1.33.0 with v1.34.0-pre above it, no release tracked at note level per this note's convention; the repository pushed December 29, 2026 (not archived).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star figure and the engineering commentary, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -116,5 +116,4 @@ Not for teams needing enterprise identity plumbing or a turnkey agentic platform
 - https://zed.dev/docs/ai/llm-providers - the BYOK provider list; the page routes provider setup through model-access paths (Zed-hosted models, API access, existing subscription, gateway, local model), re-verified 2026-12-05
 - https://zed.dev/docs/ai/mcp - MCP support for the Zed agent: Zed uses the Model Context Protocol to interact with context servers, Tools and Prompts supported, re-verified 2026-12-05
 - https://news.ycombinator.com/item?id=40902826 - the 2024 auto-download consent thread (Zed Editor automatically downloads binaries and NPM packages without consent, July 8, 2024, 239 points and 173 comments as of 2026-12-05, read through Algolia)
-- https://news.ycombinator.com/item?id=47002825 - the 2026 graphics-stack switch thread (Zed editor switching graphics lib from blade to wgpu, February 13, 2026, 317 points and 308 comments as of 2026-12-05, read through Algolia)
 - https://api.github.com/repos/zed-industries/zed/releases/tags/v1.33.0 - the December 16, 2026 release notes: the experimental npm download and command-run controls, macOS Quick Look in the Project Panel, terminal output in an editor tab, more Mermaid diagrams in preview, faster multibuffer editing, the agent terminal-output limit setting, the thread import command, and the prompt-import safeguards, read 2026-12-17

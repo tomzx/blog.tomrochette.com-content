@@ -1,7 +1,7 @@
 ---
 title: Nir Diamant (DiamantAI)
 created: 2026-12-24
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, rag, ai-agents, tutorials, education]
 readability: 3
@@ -20,10 +20,8 @@ The 2026 output connects the tutorials to daily practice, most directly "When Cl
 
 ## Status
 
-Active as of 2027-01-01.
-The newsletter's newest piece is "When Claude Code Subagents Help and When One Session Wins" (2026-11-17), on a monthly-ish cadence with ten 2026 posts in the RSS feed's window through that date (per the feed fetched this run).
-The homepage counter reads 41,000 subscribers as of 2027-01-01.
-His GitHub profile lists 83 public repositories and 6,205 followers as of 2027-01-01.
+**Active.**
+Newest piece "When Claude Code Subagents Help and When One Session Wins" (2026-11-17), on a monthly-ish cadence.
 
 ## Strengths
 
@@ -65,6 +63,7 @@ Not for release tracking or model analysis; the cadence and format are tutorial-
 
 - 2026-12-24 - Created from the alternbits/awesome-ai-newsletters wiring run's back-catalog walk, admitted on active monthly cadence (newest 2026-11-17) and a cleared citation bar.
 - 2027-01-01 - Rotation re-verification, every cited URL re-fetched and live, no claim moved: the feed still ends at the 2026-11-17 subagents piece, the homepage counter still reads 41,000 subscribers, and GitHub followers moved to 6,205 as of 2027-01-01.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -75,7 +74,7 @@ Not for release tracking or model analysis; the cadence and format are tutorial-
 
 ## References
 
-- https://newsletter.diamant-ai.com/ - the newsletter homepage, grounding positioning and the 41,000 subscriber counter as of 2026-12-24
+- https://newsletter.diamant-ai.com/ - the newsletter homepage, grounding the positioning
 - https://newsletter.diamant-ai.com/feed - the RSS feed grounding the newest post, its date, and the 2026 cadence
 - https://newsletter.diamant-ai.com/about - the about page grounding the publication's self-description
 - https://github.com/NirDiamant - his GitHub profile, grounding the bio line, 83 public repositories, and 6,205 followers as of 2027-01-01

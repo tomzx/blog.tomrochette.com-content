@@ -1,9 +1,9 @@
 ---
 title: AgentField
 created: 2026-10-13
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, governance, identity, policy-enforcement, receipts, open-source, llm=glm-5.4]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, governance, identity, policy-enforcement, receipts, open-source, llm=glm-5.4, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers who want to run fleets of agents as backend services with identity, policy, approvals, and audit built into the plane rather than bolted on, and who can accept a 0.1.x release train that only left release candidates in late October 2026.
@@ -24,17 +24,16 @@ The governance layer is the differentiator: tag-based access policies (function-
 
 ## Status
 
-Active and funded: 2,611 stars and 430 forks as of 2026-10-13, with 73 open issues and pull requests (39 issues and 34 pull requests by the search API) as of 2026-12-29 (72 with 39 issues and 33 pull requests on 2026-12-28, 70 with 38 issues and 32 pull requests on 2026-12-19) and the last default-branch push on 2026-12-21, unchanged on the 2026-12-28 re-read (the v0.1.148 candidate line running to rc.35 (2026-12-21), its newest default-branch commit the observability fix losing no webhook events while the receiver is down and redriving them automatically, #1341, after the factory-rules proof of a documentation-only change by checking its claims, #1337, and the older-exports mixed-signer docs, #1338; v0.1.147 published 2026-11-27 through the rc.12 candidate, with the Go SDK probing CodeAF for watched-run support and falling back to exec, and PyPI verified holding at 0.1.147 as of 2026-12-29), created 2025-11-05 (the company organization in March 2025).
+**Active.**
+The last default-branch push was 2026-12-21 (the observability fix #1341).
+39 open issues and 34 open pull requests as of 2026-12-29 by the search API.
+Latest stable release v0.1.147, published 2026-11-27.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Agent-Field/agentfield&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Agent-Field/agentfield&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Agent-Field/agentfield&type=date&legend=top-left" />
 </picture>
-
-The release train left release candidates on 2026-10-24: v0.1.143 is the first stable tag and PyPI published agentfield 0.1.143 the same day, after 0.1.142 (2026-10-19) had been its first non-rc upload and every prior tag an rc; it has since tagged v0.1.145 stable (2026-10-27, PyPI in step), kept the candidate line running through v0.1.146-rc.39, then tagged v0.1.146 stable (2026-11-18, PyPI publishing 0.1.146 the same day) before reopening the candidate line at v0.1.147-rc.1 (2026-11-19) and running it to rc.11 (2026-11-23), with v0.1.147 tagged stable 2026-11-27 and PyPI verified holding at 0.1.147.
-The founders are Oktay Goktas and Santosh Kumar Radha, the team behind Agnostiq (acquired by DataRobot in 2025) and Covalent, with Panache Ventures, Brightspark Ventures, and Drive Capital listed as partners, so this is a funded company's open-source product rather than a weekend project.
-**The community footprint is thin for the star count: a Hacker News search returns zero relevant threads, and the one independent writeup I found is a single Medium post, so the adoption evidence is the star count, the contributor count, and the vendor's own case studies (a 10,000-branch deep-research fan-out, a 250-agent security audit, both self-reported) rather than public technical debate.**
 
 ## Strengths
 
@@ -98,6 +97,7 @@ Not for governing agents built on other frameworks (ContextForge or the Microsof
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched, all live or answering their documented walls (the api.github.com endpoints 403 to the unauthenticated check and read through `gh`, the Medium writeup's standing 403), with PyPI verified in step at 0.1.147, the candidate line holding at v0.1.148-rc.35, the pricing.md one-tier statement and the policy docs re-read unchanged, the HN search still returning no relevant thread on the name (17 hits, all unrelated projects sharing the words), and the counters and push date holding (70 open issues and pull requests as of 2026-12-19, pushed 2026-12-21); no drift.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched, all live or answering their documented walls (the Medium writeup's standing 403), with PyPI verified holding at 0.1.147, the candidate line holding at v0.1.148-rc.35 and no new stable past v0.1.147, and the default branch holding at the 2026-12-21 observability fix (#1341); the counters refreshed by type (39 open issues, 34 open pull requests as of 2026-12-29); no drift beyond the counters.
 - 2026-12-30 - Volatile refresh: the README's harness-provider list dropped Oh My Pi and its routing-overhead admission (roughly 100 to 200 milliseconds per cross-agent hop), both kept at their 2026-12-29 read; no release past v0.1.147.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star, fork, and contributor figures and the release-train and adoption commentary, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -109,12 +109,11 @@ Not for governing agents built on other frameworks (ContextForge or the Microsof
 ## References
 
 - https://github.com/Agent-Field/agentfield - README: control-plane framing, governance pillars, scaling model, harness providers, telemetry default, self-reported case studies
-- https://api.github.com/repos/Agent-Field/agentfield - stars, forks, issues, contributors, creation and push dates as of 2026-10-13
-- https://api.github.com/repos/Agent-Field/agentfield/releases - the release-candidate train (rc.35 on 2026-12-21) with v0.1.147 published 2026-11-27 the newest stable, re-read 2026-12-29
-- https://pypi.org/pypi/agentfield/json - agentfield 0.1.147, re-read 2026-12-29 (the 2026-10-27 read held 0.1.145)
+- https://api.github.com/repos/Agent-Field/agentfield - repository API: creation and push dates, read through 2026-12-29, and the open issue and pull request counts
+- https://api.github.com/repos/Agent-Field/agentfield/releases - the release list: v0.1.147 published 2026-11-27 the newest stable, the candidate line at rc.35 beside it
+- https://pypi.org/pypi/agentfield/json - the agentfield package on PyPI at 0.1.147
 - https://agentfield.ai/ - homepage: the build-like-APIs framing and the control-plane language
 - https://agentfield.ai/docs/build/governance/policy - the access-policy documentation: tag ALLOW/DENY semantics, the fail-open no-match default, tag approval workflow, tag VCs, and DID revocations
-- https://agentfield.ai/about - founders (Agnostiq, acquired by DataRobot 2025; Covalent) and the partner list
 - https://agentfield.ai/pricing.md - one tier at $0, no paid plan, unlimited seats and usage
 - https://hn.algolia.com/api/v1/search?query=agentfield&tags=story - the zero-relevant-thread footprint check as of 2026-10-13
-- https://medium.com/open-intelligence/agentfield-the-control-plane-that-turns-ai-coding-agents-into-production-infrastructure-63de553e466c - the one independent writeup found (403 to fetchers; read via search excerpt this run)
+- https://medium.com/open-intelligence/agentfield-the-control-plane-that-turns-ai-coding-agents-into-production-infrastructure-63de553e466c - the one independent writeup found (403 to fetchers)

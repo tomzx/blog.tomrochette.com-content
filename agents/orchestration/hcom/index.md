@@ -1,7 +1,7 @@
 ---
 title: hcom
 created: 2026-10-07
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, cli, messaging, multi-agent, terminals]
 readability: 3
@@ -21,18 +21,15 @@ It occupies a niche none of this category's boards and platforms fill: coordinat
 
 ## Status
 
-Active and early: 572 stars, a push on 2026-11-28 (repo-level, GitHub API, as of 2026-12-10), release v0.7.31 on 2026-10-21, and `hcom` 0.7.31 on PyPI as of 2026-10-22, installable with uv or Homebrew, on a repository created 2025-07-21.
-v0.7.29 made relay settings read-only in `hcom config` (a breaking change, with `hcom relay new`, `connect`, `on`, and `off` the replacement paths) and added experimental native message delivery for Claude, where a bundled mod submits messages when the agent is idle instead of hcom typing into the terminal.
-As of 2026-12-30 v0.7.32 (2026-12-27) is the first release since v0.7.31 (2026-10-21) and the repository reads pushed 2026-12-28 (repo-level), the two-month quiet ended (GitHub API).
+**Active.**
+Pushed 2026-12-28 (repo-level, GitHub API, as of 2026-12-30).
+Latest release v0.7.32, published 2026-12-27.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=aannoo/hcom&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=aannoo/hcom&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=aannoo/hcom&type=date&legend=top-left" />
 </picture>
-
-**The independent footprint is one 2-point Hacker News thread from 2026-02-14, so every adoption signal beyond the star count is self-reported, and the README's own examples ("spawn 3x opencode, split work, collect results") are the best available evidence of the intended use.**
-Every agent runs in a terminal you can see, scroll, and interrupt, which is the design answer to the trust question the bigger platforms answer with audit logs.
 
 ## Strengths
 
@@ -75,6 +72,7 @@ Not for teams that need audit trails, review gates, or anything that survives th
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched live (repo state through gh api: pushed 2026-11-28, repo-level, not archived, PyPI still 0.7.31); the record stands unchanged, v0.7.31 still the latest release.
 - 2026-12-25 - Re-verified in rotation: every cited URL re-fetched live (repo state through gh api: pushed 2026-11-28, repo-level, not archived, PyPI still 0.7.31); the record stands unchanged, v0.7.31 still the latest release.
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api: pushed 2026-12-28, repo-level, not archived); v0.7.32 (2026-12-27) still the latest release with PyPI re-read at 0.7.32.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -85,8 +83,8 @@ Not for teams that need audit trails, review gates, or anything that survives th
 
 ## References
 
-- https://github.com/aannoo/hcom - the repository, README's CLI list and mechanism, stars, and license.
+- https://github.com/aannoo/hcom - the repository, README's CLI list and mechanism, and license.
 - https://pypi.org/project/hcom/ - the PyPI package and its current 0.7.32 version (re-read 2026-12-30).
 - https://github.com/aannoo/hcom/blob/main/SECURITY.md - the security model behind the shared auth token.
-- https://github.com/aannoo/hcom/releases - the release list, v0.7.31 (2026-10-21) latest at verification (re-fetched through the GitHub API 2026-11-08).
+- https://github.com/aannoo/hcom/releases - the release list, v0.7.32 (2026-12-27) the latest release.
 - https://news.ycombinator.com/item?id=47011053 - the 2-point February 2026 thread, the project's whole independent footprint.

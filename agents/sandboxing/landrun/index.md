@@ -1,9 +1,9 @@
 ---
 title: Landrun
 created: 2026-10-09
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, isolation, landlock, linux, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, isolation, landlock, linux, open-source, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers on Linux who want the kernel's own Landlock LSM around any command or coding agent and want to know what one primitive can and cannot enforce.
@@ -24,17 +24,15 @@ MIT, by Zouuup (Zoup on Hacker News), with no agent-specific features: it is a g
 
 ## Status
 
-Large footprint, development resumed: 2,316 stars as of 2026-10-13, 0 open issues as of 2026-12-05, created 2025-03-21, with v0.2.0 (2026-11-21, the ABI v10 UDP release) the newest after the long 0.1.x train.
+**Active.**
+Pushed 2026-12-23 (GitHub API), with 0 open issues as of 2026-12-05.
+Latest release v0.2.0, published 2026-11-21.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Zouuup/landrun&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Zouuup/landrun&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Zouuup/landrun&type=date&legend=top-left" />
 </picture>
-The Show HN of 2025-03-22, submitted by the author, drew 518 points, the largest community thread of any wrapper-class member of this category, and the same author publishes the project's sharpest caution himself.
-**After eighty-five quiet days the train resumed, and its work shipped: the ABI 10 UDP pull request committed 2026-10-10 and the port-range flags of 2026-10-16 became v0.2.0 on 2026-11-21, a breaking cut that restricts UDP by default (DNS resolvers typically need `--connect-udp 53`), validates port flags that v0.1.17 silently wrapped (an out-of-range 70000 bind landed on port 4464), and reports every restriction the kernel cannot enforce instead of degrading silently.**
-The quiet stretch read as a stable utility rather than a stalled project, and the resumed work supports that reading, but the wrapper slot around it stays crowded with maintained, agent-specific members, so the footprint remains a 2025 event the repo is only now following up.
-Main carried the next cut through 2026-12-23 unreleased: `--accept-unenforced` silencing the known unenforced-restriction warnings and `--env` values keeping their commas, with a 0.2.1 version bump on main and no v0.2.1 tag or release object as of 2026-12-25, v0.2.0 still the newest release.
 
 ## Strengths
 
@@ -85,6 +83,7 @@ Not as an agent boundary by itself: no egress policy, no audit trail, no profile
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and alive (repository data and the v0.2.0 release record through the GitHub API, the README flag reference, the 518-point Show HN thread, the author's binaries post); no push since 2026-11-21, v0.2.0 still the newest release, 0 open issues, and the Compared-to and See-also Fence entries updated for the parent's revival train reaching v0.1.70 (2026-12-12).
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and alive (repository data and the v0.2.0 release record through the GitHub API, the README flag reference, the 518-point Show HN thread, the author's binaries post); main's v0.2.1 work recorded unreleased (`--accept-unenforced` silencing the known unenforced-restriction warnings, `--env` values keeping their commas, the 0.2.1 version bump) with no v0.2.1 tag or release object, v0.2.0 still the newest release, 0 open issues, with the repository pushed 2026-12-23.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the README, the v0.2.0 release record, and the critical zoup.org piece); the GitHub API citations re-checked through the authenticated API (v0.2.0 of 2026-11-21 still the newest release, pushed 2026-12-23), with the recorded reading unchanged.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

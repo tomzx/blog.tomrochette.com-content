@@ -1,7 +1,7 @@
 ---
 title: abtop
 created: 2026-12-05
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, session-analytics, live-observation, token-usage, terminal, open-source]
 readability: 3
@@ -25,19 +25,15 @@ It installs through a release script or `cargo install abtop`, and Tae Hwan Jung
 
 ## Status
 
-**Quiet since its last release: v0.5.5 landed 2026-09-14 and main's newest commit is the same day.**
-3,902 stars (the dated baseline), 353 forks, 25 open issues, and 30 contributors counting anonymous ones, re-read 2026-12-13.
-The repository was created 2026-03-29 and published 19 crate versions between that day and 2026-09-14, with 536 crates.io downloads in the rolling 90-day window as of 2026-12-30 (the window starting 2026-10-02, the September launch days fully out of it).
-v0.5.5's release notes are install instructions only (the shell and PowerShell installers and the release binaries), with no changelog in the body.
+**Dormant.**
+No push since 2026-09-14, the date of main's newest commit, with 26 open issues and 19 open pull requests as of 2026-12-30.
+Latest release v0.5.5, published 2026-09-14.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=graykode/abtop&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=graykode/abtop&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=graykode/abtop&type=date&legend=top-left" />
 </picture>
-
-The Hacker News searches run on its name during this pass returned fuzzy matches led by unrelated news stories and none about the tool, so its stars come with no discussion thread I could read.
-The feature table and the read-only claim are the project's own word.
 
 ## Strengths
 
@@ -80,6 +76,8 @@ Not for anyone who needs a record of past sessions, since abtop keeps no history
 - 2026-12-27 - The Compared-to Tokscale figure moved from 66 to the current 69 named local sources (owed by the 2026-12-25 recount sweep).
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-09-14, v0.5.5 the newest release, no default-branch commit after it); forks 354 to 355, open issues unchanged at 26 through the issues-only search with the repos endpoint reading 45 (19 open pull requests per the count ruling), crates.io rolling-90-day downloads refreshed 606 to 536 (the window now starting 2026-10-02, the September launch days fully out), and the empty Hacker News footprint unchanged.
 - 2027-01-01 - The Compared-to Tokscale figure moved from 69 to the current 70 named local sources (owed by the 2026-12-31 recount sweep).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note joins
@@ -89,12 +87,10 @@ Not for anyone who needs a record of past sessions, since abtop keeps no history
 
 ## References
 
-- https://api.github.com/repos/graykode/abtop - 3,902 stars, 353 forks, MIT, created 2026-03-29, pushed 2026-09-14 (stars the dated baseline, counts re-read 2026-12-13)
+- https://api.github.com/repos/graykode/abtop - MIT, created 2026-03-29, pushed 2026-09-14 (re-read 2026-12-30)
 - https://api.github.com/repos/graykode/abtop/readme - the feature table, the read-only and no-auth claim, the install paths, `--once` and `--json`, the rate-limit hook, the themes, and the terminal jump
 - https://api.github.com/repos/graykode/abtop/license - the MIT text, Copyright (c) 2026 Tae Hwan Jung
 - https://api.github.com/repos/graykode/abtop/releases/latest - v0.5.5, published 2026-09-14
 - https://api.github.com/repos/graykode/abtop/commits - main's newest commit dated 2026-09-14
-- https://api.github.com/search/issues?q=repo:graykode/abtop+type:issue+state:open - 26 open issues as of 2026-12-22 (the repos endpoint's 44 including 18 open pull requests)
-- https://api.github.com/repos/graykode/abtop/contributors?per_page=100&anon=1 - 30 contributors
-- https://crates.io/api/v1/crates/abtop - 0.5.5 as the newest of 19 versions, created 2026-03-29, 3,164 downloads as of 2026-12-13
+- https://api.github.com/search/issues?q=repo:graykode/abtop+type:issue+state:open - 26 open issues as of 2026-12-30 (the repos endpoint's 45 including 19 open pull requests)
 - https://hn.algolia.com/api/v1/search?query=abtop&tags=story&hitsPerPage=4 - no story about the tool among the top hits

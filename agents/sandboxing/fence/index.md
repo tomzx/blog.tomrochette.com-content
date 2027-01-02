@@ -1,7 +1,7 @@
 ---
 title: Fence
 created: 2026-10-07
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, sandboxing, isolation, security, cli, open-source]
 readability: 3
@@ -25,17 +25,15 @@ Built by Tusk, the AI testing-agents company, which the README now names only in
 
 ## Status
 
-The September-to-December quiet ended on 2026-12-09: a maintainer commit (a shell-AST parse and launcher-unwrap fix in the command policy checks) landed on main and v0.1.68 shipped the same day, ending a stall in which main went from the 2026-09-10 maintainer commit to the 2026-12-04 dependabot go-deps bump without another one and the release line held at v0.1.67 (2026-09-01) for three months; 40 open issues and PRs by the repository API as of 2026-12-09 (41 by the repository API and 37 issues only by the search API as of 2026-12-08), created 2025-12-18, 992 stars as of 2026-10-16. v0.1.69 followed on 2026-12-10 (three more maintainer fixes: /dev/fd data access allowed in macOS Seatbelt profiles, allowLocalOutbound restricted to remote localhost, and proxy endpoints moved to 127.0.0.1 with SSH and SOCKS timeouts), with a Go toolchain and lint-tool pinning commit landing on main after it, so the recovered cadence has shipped twice inside two days, and open issues and PRs read 37 by the repository API (33 issues only by the search API) as of 2026-12-11.
-One maintainer fix followed on 2026-12-12 (the Claude Code Monitor tool handled in the PreToolUse hook), with the Go toolchain and lint-tool pinning commit beside it, and v0.1.70 (2026-12-12 18:39 UTC, that Monitor-tool fix and the toolchain pinning) shipping as the newest release hours after that day's read recorded v0.1.69; a docs commit updating the security disclosure email address followed on 2026-12-14, with the repository pushed 2026-12-14 and open issues and PRs at 37 as of 2026-12-14.
+**Active.**
+Pushed 2026-12-29 (branch activity, no default-branch commit past the 2026-12-15 dependency bump), with 37 open issues and PRs as of 2026-12-14.
+Latest release v0.1.70, published 2026-12-12.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fencesandbox/fence&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=fencesandbox/fence&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=fencesandbox/fence&type=date&legend=top-left" />
 </picture>
-
-The 78-point Show HN of 2026-01-20 is the community anchor, with the maintainer answering limit questions in the thread.
-**A steady 0.1.x cadence that ran sixty-nine releases deep stalled for three months (no maintainer commit to main from 2026-09-10 to the 2026-12-04 dependabot bump, no release from v0.1.67 on 2026-09-01 to v0.1.68 on 2026-12-09), so the single-maintainer stall risk is demonstrated rather than hypothetical, and the organization rename remains a second churn event early adopters had to follow.**
 
 ## Strengths
 
@@ -87,6 +85,8 @@ Not for containing actively malicious processes, and not on hosts where deprecat
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the docs site, the release record still at v0.1.70); the pushed date holds at 2026-12-22 with v0.1.70 the newest release, so the quiet-train reading stands.
 - 2026-12-31 - Volatile check: the repository-level push moved to 2026-12-29 with no default-branch commit past the 2026-12-15 dependency bump, so the push reads as branch activity, v0.1.70 still the newest release.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Sandboxing Feature Matrix](../sandboxing-feature-matrix/index.md) - the category comparison this note joins
@@ -98,6 +98,6 @@ Not for containing actively malicious processes, and not on hosts where deprecat
 
 - https://github.com/fencesandbox/fence - repository, README, organization-move notice, agent support list
 - https://fencesandbox.com/docs - the introduction, mechanism (sandbox-exec, bubblewrap, Landlock, seccomp), and docs structure
-- https://api.github.com/repos/fencesandbox/fence - stars, open issues, creation and push dates as of 2026-10-07
-- https://api.github.com/repos/fencesandbox/fence/releases - the release record through v0.1.68 (2026-12-09), the first cut after the three-month stall
+- https://api.github.com/repos/fencesandbox/fence - open issues, creation and push dates as of 2026-10-07
+- https://api.github.com/repos/fencesandbox/fence/releases - the release record through v0.1.70 (2026-12-12)
 - https://hn.algolia.com/api/v1/items/46695467 - the 78-point Show HN of 2026-01-20, including the maintainer's reads-allow-by-default answers

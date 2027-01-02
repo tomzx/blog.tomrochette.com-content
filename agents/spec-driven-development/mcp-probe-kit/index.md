@@ -1,9 +1,9 @@
 ---
 title: MCP Probe Kit
 created: 2026-11-01
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, mcp, workflow, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, spec-driven-development, mcp, workflow, open-source, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers who want a spec-driven delivery loop enforced through MCP tools rather than slash commands or a CLI.
@@ -23,17 +23,15 @@ State is local: delegated plans persist progress through `plan_heartbeat` and re
 
 ## Status
 
-Active and shipping, thinly adopted: 41 stars, 5 forks, created 2025-10-25, pushed 2026-11-15 with the default branch quiet since 2026-10-28 (a package.json keywords chore), as of 2026-12-31 (GitHub API), MIT, solo steward (mybolide).
-The npm package has 82 published versions in its first year, v4.1.1 (2026-10-13) the newest stable, and 2,115 downloads last month (the 2026-12-01 to 2026-12-30 window, re-read 2026-12-31).
-The v4 line (2026-08 through 10) shipped native MCP Apps, resumable plans, evidence convergence, parent-child specs, and a managed GitNexus sidecar.
+**Dormant.**
+Pushed 2026-11-15, with the default branch quiet since 2026-10-28 (as of 2026-12-31).
+Latest release v4.1.1, published 2026-10-13.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mybolide/mcp-probe-kit&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=mybolide/mcp-probe-kit&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=mybolide/mcp-probe-kit&type=date&legend=top-left" />
 </picture>
-
-**The independent footprint is empty, and that is this note's critical angle: a Hacker News search returns nothing, and the only third-party badge is the MseeP listing the README itself carries, so the claims rest on the steward's own README, homepage, and demo animations.**
 
 ## Strengths
 
@@ -76,6 +74,7 @@ Not for anyone who needs independent validation, a stable tool API, or a workflo
 - 2026-12-26 - Rotation re-verification of every cited source (all alive, the registry still pinning v4.1.1 latest across 82 versions, the README re-read with its 24-base-plus-5-History 29-tool default and the 39-tool compatibility surface intact, the project site answering 200 with its v4 framing and five native MCP Apps, and the footprint check still zero hits): the npm figure moved to 1,419 downloads last month (the 2026-11-26 to 2026-12-25 window), everything else unchanged.
 - 2026-12-29 - Rotation re-verification of every cited source (all alive, the registry still pinning v4.1.1 latest across 82 versions, the README's tool surface intact, the project site answering 200, and the footprint check still zero hits): the npm figure moved to 2,046 downloads last month (the 2026-11-29 to 2026-12-28 window), everything else unchanged.
 - 2026-12-31 - Rotation re-verification of every cited source (all alive, the registry still pinning v4.1.1 latest across 82 versions, the README's tool surface intact, and the footprint check still zero hits): the npm figure moved to 2,115 downloads last month (the 2026-12-01 to 2026-12-30 window), and the project site's 403 wall returned on this re-fetch under plain and browser-UA reads, the citation standing at its 2026-12-09 full read.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -89,7 +88,7 @@ Not for anyone who needs independent validation, a stable tool API, or a workflo
 - https://github.com/mybolide/mcp-probe-kit - repository: counts, dates, license (41 stars as of 2026-11-01)
 - https://raw.githubusercontent.com/mybolide/mcp-probe-kit/main/README.md - the tool surface, convergence gate, plan persistence, history session, and MCP Apps
 - https://registry.npmjs.org/mcp-probe-kit - the npm package: v4.1.1 latest, 82 versions, MIT, first published 2025-10-25
-- https://api.npmjs.org/downloads/point/last-month/mcp-probe-kit - 2,115 downloads last month (2026-12-01 to 2026-12-30 window), fetched 2026-12-31; 2,046 on the 11-29 to 12-28 window (fetched 2026-12-29)
+- https://api.npmjs.org/downloads/point/last-month/mcp-probe-kit - 2,115 downloads last month (2026-12-01 to 2026-12-30 window)
 - https://api.github.com/repos/mybolide/mcp-probe-kit/releases - the release train through v4.1.1 (2026-10-13), re-fetched 2026-12-09
 - https://mcp-probe-kit.bytezonex.com/ - the project site: the v4 framing and the workbench surfaces (its 403 bot wall, first recorded 2026-11-12 and re-confirmed 2026-11-22, lifted by 2026-12-09 with the page read again, now rendering its content in Chinese with the five workbenches and the convergence gate confirmed, and the wall back on the 2026-12-31 re-fetch under plain and browser-UA reads, so the citation stands at its 2026-12-09 full read)
 - https://hn.algolia.com/api/v1/search?query=mcp-probe-kit&hitsPerPage=5 - the footprint check: zero hits, the missing-coverage signal, re-run 2026-12-09

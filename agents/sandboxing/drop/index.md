@@ -1,7 +1,7 @@
 ---
 title: Drop
 created: 2026-09-29
-updated: 2027-01-01
+updated: 2027-01-02
 readability: 3
 audience_notes: >
   Engineers on Linux who want OS-enforced isolation around coding agents and third-party programs without containers or virtual machines.
@@ -25,30 +25,15 @@ Install is a curl of a release binary for amd64 or arm64 plus the passt/pasta pa
 
 ## Status
 
-Young tool, older project, one strong launch: 385 stars as of 2026-10-13, 15 forks, 9 open issues by the repository API (8 issues only by the search API) as of 2026-12-19 and 8 (8 issues only by the search API) as of 2026-12-23, created 2025-07-25, pushed 2026-12-23, latest release v0.4.0 on 2026-12-22.
+**Active.**
+Pushed 2026-12-23, with 8 open issues as of 2026-12-23.
+Latest release v0.4.0, published 2026-12-22.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=wrr/drop&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=wrr/drop&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=wrr/drop&type=date&legend=top-left" />
 </picture>
-
-The Show HN thread on 2026-09-22 drew 193 points with substantive comparisons to bubblewrap and proot in the top replies.
-v0.3.0 added a `drop edit` command for the TOML config, a reorganized documentation site at droprun.sh/docs/, and base.toml defaults for uv, pipx, go install, and Cargo that expose host-installed packages read-only while sandbox-only installs stay contained.
-v0.3.1 (2026-10-09) fixed the shell hanging after the sandboxed process ended, a false update-available report, and the opaque Ubuntu AppArmor error, which now names the missing capability instead of printing `permission denied`.
-v0.3.2 (2026-11-05) is a security fix credited to reporter Aditya Sai: a literal tilde in a `DROP_HOME` or `XDG_CONFIG_HOME` setting made Drop store its config under a `./~/` directory inside the working directory, so a sandbox with read-write access to that directory could rewrite Drop's own config and grant itself more host access on the next run; `DROP_HOME` must now be absolute and relative `XDG_*` paths are ignored, and the generated `base.toml` also stops including root-owned `/etc/ssh/ssh_config.d` snippets that broke ssh in the rootless sandbox.
-Commits continued after that release through 2026-11-10: a new firewall TOML config format, the removal of the unjailed network mode, a built-in DNS server for the firewall (large-reply handling, rejection of non-IN query classes), a supervisor process that now spawns in its own user namespace to control the sandbox, a firewall RuleSet built from TOML inline rules with a default action and denied-domain handling, and terminal-dialog firewall prompt work (concurrent prompts, synchronized rule access, DNS timeouts during interactive prompts fixed, terminal redraw signals when a prompt closes, multi-byte keys such as arrows discarded), which reads as work toward a next release.
-The train advanced again through 2026-11-20, still unreleased past v0.3.2: saved always-allow and always-deny firewall rules persisted to a rules file that Drop loads at start (failing to start when the file cannot be created), firewall rules now enforced at connection time with destination parsing of outgoing IPv4 and IPv6 packets, sandbox loopback traffic exempted from the firewall check, port and protocol dropped from domain rules, and the `auto` host-port support removed.
-One further commit landed on 2026-11-23, skipping the lock probe for fresh run directories in orphan cleanup, still unreleased past v0.3.2.
-The train ran on through 2026-12-01, still unreleased past v0.3.2: firewall prompts disabled when stdin is not a terminal and repaired (the selected action highlighted, the cursor placed after the question mark, content scrolled up instead of overwritten, and no choices shown when the input is discarded), the firewall log an on/off TOML setting, IPv6 MLD and neighbor discovery packets accepted, packets rejected with TCP resets or ICMP errors, EDNS0 enabled in the sandbox resolv.conf when the firewall is on, a more informative firewall initialization error, and a `pty.forwarder.cursorRow` method.
-The train ran on through 2026-12-09, still unreleased past v0.3.2: the saved_rules_file setting renamed to saved_rule_file, that setting gaining an `auto` value that loads a bundled preset rule file, and firewall preset rule files added.
-The train turned to the firewall's end-to-end suite on 2026-12-02 and 2026-12-03, still unreleased past v0.3.2: an echo server for networking tests, a common base class for the firewall end-to-end tests, tests for the default-action-allow and deny rules, UDP coverage with an allow-rule test, port filtering, firewall log entries parsed and checked in the tests, and a configurable upstream DNS for the tests.
-The train kept to the firewall's end-to-end suite from 2026-12-04 through 2026-12-07, ten commits still unreleased past v0.3.2: DNS lookup tests, a combined allowed-DNS-resolution and connection test, coverage for the firewall disabled, the log disabled, and an IP range in a rule, interactive-prompt and prompt DNS deny and allow tests, an always-allow and always-deny rule saving test, the firewall enable and log tests moved to firewall/test_core.py, a test that the sandbox cannot flush firewall rules with nft, and one repair holding the prompt fallback until terminal setup finishes.
-The train turned from tests to the firewall's user surface from 2026-12-08 through 2026-12-11, still unreleased past v0.3.2: the saved rules setting renamed to saved_rule_file with an auto default that creates preset rule files, the default saved_rule_file pointing at the environment rule file, an end-to-end test covering rule loading and precedence, and the first firewall documentation drafts (opening, config, the interactive prompt, and the rule format with its matching logic), with the repository pushed 2026-12-11.
-The train ran on through 2026-12-17, still unreleased past v0.3.2: firewall settings included in the generated TOML configs, the DROP_INPROGRESS_FIREWALL feature flag removed, the -c --config command-line argument removed, the firewall preset rule files documented alongside documentation fixes, and the PTY forwarder writing pending output when stopped, with the repository pushed 2026-12-17.
-Two commits followed on 2026-12-18, still unreleased past v0.3.2: firewall preset rules for blocking external DNS servers, and Ctrl-C handled while the firewall prompt is shown, with the repository pushed 2026-12-18.
-v0.4.0 shipped 2026-12-22 as the newest release, landing the firewall train recorded above: outgoing connection and DNS query filtering with rules and interactive prompts, the firewall enabled by default on newly created environments while environments from before the release opt in through the `[net.firewall]` config section, the firewall documentation published at droprun.sh/docs/firewall/, the `-c`/`--config` option removed from `drop run`, the undocumented `auto` value removed from `tcp_host_ports` and `udp_host_ports`, and a Go 1.27.5 update, with the repository pushed 2026-12-23 past the release.
-**The repository sat for fourteen months before the launch found it its audience, so the traction is one good Hacker News day, not a community, and the maintainer list is one person.**
 
 ## Strengths
 
@@ -105,6 +90,8 @@ Not for macOS, and not as a hardened boundary for hostile code until the solo-ma
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the v0.3.1 and v0.3.2 release objects still answering beside v0.4.0 the newest, the droprun.sh documentation pages, the Show HN record); the pushed date holds at 2026-12-23 with no release past v0.4.0 (2026-12-22), so the reading stands.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the droprun.sh site and its sandbox-overview docs page, the README raw copy, the v0.3.1 and v0.3.2 release objects, the 193-point launch thread); no release past v0.4.0 (2026-12-22) and no default-branch commit past the 2026-12-23 README firewall mention, open issues holding at 8 by the repository API (8 issues only by the search API), with the Cautions version clause corrected from v0.3.2 to v0.4.0.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Sandboxing Feature Matrix](../sandboxing-feature-matrix/index.md) - the category comparison this note joins
@@ -115,9 +102,7 @@ Not for macOS, and not as a hardened boundary for hostile code until the solo-ma
 ## References
 
 - https://droprun.sh - the project site, its two use cases, and the mechanism summary
-- https://github.com/wrr/drop - repository, README, license, adoption numbers
+- https://github.com/wrr/drop - repository, README, license
 - https://raw.githubusercontent.com/wrr/drop/HEAD/README.md - the quick start, sandbox overview, and per-distro hardening requirements
 - https://droprun.sh/docs/sandbox-overview - the filesystem layout and isolation documentation
-- https://api.github.com/repos/wrr/drop/releases/tags/v0.3.1 - the v0.3.1 release of 2026-10-09 and its fix list
-- https://api.github.com/repos/wrr/drop/releases/tags/v0.3.2 - the v0.3.2 security release of 2026-11-05: the tilde-handling advisory text and the ssh_config.d change
 - https://hn.algolia.com/api/v1/items/49801329 - the 193-point Show HN launch thread

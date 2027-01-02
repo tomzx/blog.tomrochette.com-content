@@ -1,7 +1,7 @@
 ---
 title: Archon
 created: 2026-10-07
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, workflow-engine, worktrees]
 readability: 3
@@ -23,27 +23,14 @@ Setup runs through Claude Code itself (the guided wizard is a Claude Code sessio
 
 ## Status
 
-Active: created 2025-02-07, 23,687 stars as of 2026-10-15, pushed 2026-11-30 on the dev branch, and the release line woke on 2026-10-17 with v0.12.0 and v0.12.1 after three weeks on v0.11.1, then moved to v0.13.0 on 2026-10-28 (Slack demoted to a plugin, pre-run validation of declared MCP servers, completed runs cleaning up their own worktrees, a faster SDLC merge queue), to v0.13.1 and v0.13.2 on 2026-10-29 (v0.13.1 broke the provider plugin protocol to version 3 with exact-name workflow matching, and v0.13.2 shipped the same day to repair the 0.13.0 upgrade path that break refused), and to v0.15.0 on 2026-11-25, v0.16.0 on 2026-11-26, v0.16.1 on 2026-11-27, and v0.17.0 and v0.17.1 on 2026-11-28 and v0.17.2 on 2026-11-30 (a release install a coding agent can set up end to end: no sudo for the installer, pack bindings from the repository alone, and stages that wait for a pull request's checks to settle), after v0.14.0 on 2026-11-07 (Archon CLI v0.14.0, breaking: the bundled SDLC pack reaches GitHub only through the forge plugin, and `archon metrics` measures the factory) (GitHub API, as of 2026-11-17). The default branch, dev, was pushed 2026-11-30 (GitHub API, as of 2026-12-01).
-The v0.12.0 release notes name providers becoming separate installs for release binaries, SDLC-pack intake, build, and merge queues, runs that wait out usage and rate limits, and workflows that run without a database while keeping durable state.
-The README rebrand landed in this window: the pitch now opens "Archon is a factory builder" with the bundled SDLC pack named as the first factory and "build any factory" as the general claim, while the 363-of-524 self-measurement sentence stands unchanged (README re-fetched 2026-11-22), and development continues on the default branch without a release since v0.14.0, the pushes carrying pull-request merge-state reporting, worktree runs for local repositories with no remote, and native schedule log paths.
-Two releases then followed the quiet stretch: v0.15.0 (2026-11-25, runs belonging to items, a stage handing off to the next through a binding instead of pausing, an install with no server or webhooks running the whole loop, and the provider plugin protocol moving to 4) and v0.16.0 (2026-11-26, an item recording when it is done, a failure with an unknown outcome stopping its run instead of repeating it, a stage able to wait for a review on a pull request, and `returns.final` removed), per the GitHub releases feed as of 2026-11-27.
-
-As of 2026-12-19 the latest release is v0.20.2 (2026-12-19, a patch on the 0.20 line: `archon chat` exits 1 when its message fails, commands work from the home directory again, scheduled runs work on Windows, and a reply cut off at the output limit can no longer pass as a node's structured output) after v0.20.1 (2026-12-18, the first 0.20 release with working binaries: v0.20.0 was tagged but its release build failed, so it shipped none), per the GitHub releases feed.
-
-As of 2026-12-29 the line stands at v0.21.0 (2026-12-28, a breaking release: event sources and bindings became their own files under `~/.archon/events` and no label or webhook starts work until `archon event move` runs, a plugin marketplace arrived, events apply without a restart, and Archon keeps running when PostgreSQL, a plugin, or one project fails) past v0.20.2 (2026-12-19), per the GitHub releases feed.
+**Active.**
+Pushed 2026-12-29 (GitHub API, as of 2026-12-29).
+Latest release v0.21.2, published 2026-12-29.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=coleam00/Archon&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=coleam00/Archon&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=coleam00/Archon&type=date&legend=top-left" />
 </picture>
-
-The project restarted on this workflow-engine concept in 2026 after an earlier life as an agent-building platform, which the repo's created date predates; the current line is the one this note covers.
-Trendshift carried its badge during the 2026 surge, and its HN footprint is minimal (a single 1-point submission), so the adoption case is the star curve and the docs, not independent coverage.
-
-As of 2026-12-03 v0.18.0 (2026-12-02) is the latest release: ended runs' files are removed after 14 days by default (`retention.days: false` turns retention off, the release's one breaking change), the home reports what it holds, item merges are recorded however a change was merged, an install can limit who starts work with a label, and the software factory pack 0.18.0 needs this version, per the GitHub releases feed.
-As of 2026-12-11 v0.19.0 (2026-12-10, Pi and ChatGPT subscriptions reaching providers as request data and Claude, Codex, and Pi running on their latest SDKs) is the latest release, per the GitHub releases feed.
-As of 2026-12-29 the repository reads pushed 2026-12-29 with the dev default branch's head commit the same day, v0.21.0 (2026-12-28) still the release head (GitHub API).
-As of 2026-12-30 the release head reads v0.21.2 (2026-12-29), past v0.21.1 (2026-12-29) and v0.21.0 (2026-12-28), the two 2026-12-29 cuts having followed the same-day reading that still named v0.21.0 (GitHub releases feed).
 
 ## Strengths
 
@@ -95,6 +82,7 @@ Not for teams outside the Claude Code ecosystem today, and not for anyone who ne
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-23 (repo-level, GitHub API).
 - 2026-12-29 - Volatile refresh: recorded the breaking v0.21.0 release (2026-12-28: event files under ~/.archon/events requiring `archon event move`, a plugin marketplace, crash isolation for PostgreSQL, plugins, and projects).
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through gh api behind the shared unauthenticated limit); the dev default branch pushed 2026-12-29 with v0.21.0 (2026-12-28) still the latest release, no factual drift past the volatile record above.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -105,8 +93,8 @@ Not for teams outside the Claude Code ecosystem today, and not for anyone who ne
 
 ## References
 
-- https://github.com/coleam00/Archon - repository, MIT license, the workflow YAML model, worktree isolation, and the trigger list (fetched 200, 2026-10-07 and 2026-10-18)
-- https://api.github.com/repos/coleam00/Archon - stars, created date, and push date for the as-of status (fetched 200, 2026-10-07 and 2026-10-18)
-- https://archon.diy/docs/ - the docs hub: workflow engine definition, portability claims, multi-provider support (Claude Code SDK, Codex SDK, Pi), and install paths (fetched 200, 2026-10-07 and 2026-10-18)
-- https://api.github.com/repos/coleam00/Archon/releases - the v0.11.1 release of 2026-09-25 (fetched 2026-10-07); v0.12.0 and v0.12.1 of 2026-10-17 (re-fetched 2026-10-18); v0.13.0 of 2026-10-28 and v0.13.1/v0.13.2 of 2026-10-29 (re-fetched 2026-10-31); v0.14.0 of 2026-11-07 (re-fetched 2026-11-08)
-- https://raw.githubusercontent.com/coleam00/Archon/HEAD/README.md - the setup flow through Claude Code, the CLAUDE_BIN_PATH requirement, and the deterministic-versus-mood argument (fetched 200, 2026-10-07 and 2026-10-18; re-fetched 2026-11-22 with the factory-builder rebrand in place and the 363-of-524 sentence unchanged)
+- https://github.com/coleam00/Archon - repository, MIT license, the workflow YAML model, worktree isolation, and the trigger list
+- https://api.github.com/repos/coleam00/Archon - stars, created date, and push date for the as-of figures
+- https://archon.diy/docs/ - the docs hub: workflow engine definition, portability claims, multi-provider support (Claude Code SDK, Codex SDK, Pi), and install paths
+- https://api.github.com/repos/coleam00/Archon/releases - the release feed grounding the latest-release claim (v0.21.2, 2026-12-29)
+- https://raw.githubusercontent.com/coleam00/Archon/HEAD/README.md - the setup flow through Claude Code, the CLAUDE_BIN_PATH requirement, and the deterministic-versus-mood argument

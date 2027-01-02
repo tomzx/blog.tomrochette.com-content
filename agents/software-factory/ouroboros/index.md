@@ -1,7 +1,7 @@
 ---
 title: Ouroboros
 created: 2026-08-30
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, software-factory, verification, self-improving-agents, open-source]
 readability: 3
@@ -24,19 +24,16 @@ MIT, by Ouro Labs (Q00), solo-maintained with 97 contributors per the contributo
 
 ## Status
 
-Very young, very active: 6,214 stars as of 2026-10-13, 636 forks and 120 open issues and pull requests (100 issues by the search API) as of 2027-01-01, created 2026-01-14, pushed 2027-01-01 with main's newest commit still the v0.65.12 release-prep merge (#3301) after the zero-daemon cloud sandbox runtime feature (#3129), v0.65.12 (2026-12-31) the newest release with v0.65.11 (2026-12-27) beside it and v0.65.10 (also 2026-12-27) before them, after v0.65.9 (2026-12-18) shipped the 2026-12-15 fix batch (seed constraints approved at Restate preserved, #3143; live doctor probe cleanup finished before cancellation returns, #3157; the last Windows sandbox probe stage reported on timeout, #3148; unregistered checkout contents preserved during recovery, #3147; subprocess cancellation races closed, #3137) and the multi-criterion failure-reason fix (#3146).
+**Active.**
+Pushed 2027-01-01 (GitHub API, as of 2027-01-01).
+120 open issues and pull requests (100 issues by the search API) as of 2027-01-01.
+Last release v0.65.12 (2026-12-31), GitHub and PyPI in sync and still self-labeled Beta.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Q00/ouroboros&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Q00/ouroboros&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Q00/ouroboros&type=date&legend=top-left" />
 </picture>
-
-v0.65.12 (2026-12-31, GitHub and PyPI at 0.65.12, still self-labeled Beta) keeps a resumed interview's retained history intact (corrections from it still applying after later formatting choices, repeated steps kept in order, alternatives kept inside one requirement, and text-only questions saying when you can select multiple answers, #3245, #3246, #3249), lets the coordinator review a multi-criterion parallel run's combined result before completion is reported (#3135), and widens the Console's recovery (chat drafts kept across page switches in the same tab, local Interview jobs restored from a saved job ID after a restart), adds two runtime options, a cloud runtime keeping state in the workspace and a VM adapter connecting a host agent through a command or MCP (#3129, #3130), beside setup deferring the completion provider for Grok and Antigravity users (#3167, #3174), per the release notes.
-v0.65.10 and v0.65.11 (both 2026-12-27, GitHub and PyPI at 0.65.11, still self-labeled Beta): v0.65.10 is a setup, status, and run fix batch (saved credentials kept when the runtime config file is missing, #3195; `ouroboros config undo` rejecting a backup with an invalid database path before changing the current config, #3204; `ouroboros run workflow --dry-run` validating the Seed and stopping even with orchestrator options, #3192; a stale resume no longer continuing after the watchdog cancelled the session, #3154), and v0.65.11 speeds the shell (help and TAB completion about seven times faster, 1.45 s to 0.19 s on the machine they measured, and the console overview answering its first request in about 0.04 s with its pages sharing one request every twelve seconds, #3206) beside git-ignored mechanical.toml carried into task worktrees (#3208) and evolution recording why a generation was cancelled and retrying a model at capacity (#3207).
-v0.65.8 (2026-12-13, GitHub and PyPI): Auto interviews and Seed generation run on the runtime selected for interviews unless a separate backend is configured for that role, an interview that fails to start with a saved session surfaces the original provider error instead of starting a duplicate (#3118), and the notes carry a known issue where Auto writing files in the current checkout with evaluation rejecting the result can stop Ralph on a dirty-checkout error and the background execution path can lose the in-place setting before evaluation (#3081); after it v0.65.7 on 2026-11-23, with the v0.65.3 through v0.65.7 patches of 2026-11-22 to 2026-11-23 (the completion pass kept from leaving an app that looks unfinished or worse than before and keeping the best played version, Auto's research naming the product the request describes, and the completion pass shown on an Auto run's card), before them the v0.65.0 through v0.65.2 run of 2026-11-21 to 2026-11-22 (a run feature that plays the built app in a browser and fixes what the screen shows, a fix for playing a typed entry submitted with Enter, and a completion pass whose play sees what a first-time user sees), before them the v0.64.0 of 2026-11-21, after the v0.61.0 minor of 2026-11-17 (model passthrough: every run uses the agent runtime's own model, no model-id swaps and no requests the model would reject), the v0.62.0 minor of 2026-11-19 (Auto drops its Seed review stage and pre-run checks), and the v0.63.0 minor of 2026-11-20 (orchestrator and evaluation fixes, the mechanical stage killing a timed-out command's process group); before them, the v0.60.0 console release of 2026-11-13: a browser console (`ouroboros gui`) that the installer opens by itself, with interview, Auto, and Ask chat modes, a shared-MCP option, five languages, 26 measured hot-path fixes (the 3,000-session activity snapshot fell from 47 seconds to 107 milliseconds), and docs-drift checks that fail the PR that causes them; before it, the v0.59.9 patch of 2026-10-25 (routine verification, provider, and updater fixes), the v0.59.8 patch of 2026-10-23 (artifact-store path safety, interview, and MCP fixes), the v0.59.4 through v0.59.7 patches of 2026-10-21 to 2026-10-23 (each keeping only sourced Seed content in the worker prompt and tightening context-pack manifest reporting), the v0.59.0 minor of 2026-10-19 (the self-answer investigates the repository and binds only checked evidence), the v0.58.0 minor of 2026-10-17 (only confirmed content binds the Seed, and the verify gate needs a signal), and the v0.57.x and v0.56.x lines before them; PyPI self-labels it Beta and carries 0.65.2 as well.
-**Headline results are self-reported, its Hacker News threads are self-submitted with single-digit points, and no independent evaluation exists as of 2026-10-31.**
-An unrelated arXiv paper shares the name (a self-developing coding agent, arXiv 2608.08311), which muddies coverage searches for this project; the PyPI page now carries a naming note disclaiming that project (razzant/ouroboros) and any token.
 
 ## Strengths
 
@@ -104,6 +101,7 @@ Not for quick edits, for teams needing proven evaluation rigor, or for anyone wh
 - 2026-12-30 - Volatile re-verification: pushed date refreshed to 2026-12-30 with main's newest commit the 2026-12-28 test fix isolating ZCode health checks from host Node availability (#3155) after the v0.65.11 release-prep merge (#3211), v0.65.11 (2026-12-27) still the newest release with PyPI (ouroboros-ai) holding at 0.65.11; counts refreshed (216 open issues and pull requests, 127 issues by the search API, 634 forks).
 - 2026-12-31 - Volatile re-verification: recorded v0.65.12 (2026-12-31, GitHub and PyPI in sync at 0.65.12, still self-labeled Beta) releasing the interview-integrity batch (retained-history corrections still applying after later formatting choices, repeated steps kept in order, alternatives kept inside one requirement, text-only multi-select named, #3245, #3246, #3249), the coordinator's final review of a multi-criterion parallel run's combined result before completion is reported (#3135), and the Console's recovery widening (chat drafts kept across page switches, local Interview jobs restored from a saved job ID after a restart), two runtime options added (a cloud runtime keeping state in the workspace and a VM adapter joining a host agent through a command or MCP, #3129, #3130) beside deferred completion-provider setup for Grok and Antigravity (#3167, #3174); pushed date refreshed to 2026-12-31 with main's newest commit the v0.65.12 release-prep merge (#3301), counts refreshed (104 open issues and pull requests, 99 issues by the search API, 636 forks), and the Status lead's newest-release naming moved to v0.65.12.
 - 2027-01-01 - Volatile re-verification: pushed date refreshed to 2027-01-01 with the push landing off main (main's newest commit still the v0.65.12 release-prep merge, #3301), v0.65.12 (2026-12-31) still the newest release; counts refreshed (636 forks, 120 open issues and pull requests, 100 issues by the search API); no material change.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the release-train narrative, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -116,12 +114,9 @@ Not for quick edits, for teams needing proven evaluation rigor, or for anyone wh
 ## References
 
 - https://github.com/Q00/ouroboros - repository, pitch, runtimes, install, license
-- https://github.com/Q00/ouroboros/releases - the release train, v0.65.11 (2026-12-27) newest beside v0.65.10 (also 2026-12-27), as of 2026-12-28
+- https://github.com/Q00/ouroboros/releases - the release train, v0.65.12 (2026-12-31) the newest release, as of 2026-12-31
 - https://raw.githubusercontent.com/Q00/ouroboros/main/docs/how-ouroboros-works.md - the how-it-works doc carrying the Agent OS stack framing the What-it-is cites
 - https://ouroboros.page/learn/en/evaluate/ - the three-stage gate and the grading-outside-the-worker design
 - https://pypi.org/project/ouroboros-ai/ - release cadence and beta status
 - https://ouroboros.page/roadmap/ - claim-status policy and the conditional enterprise plans
 - https://ouroboros.page/ - official docs and Ouro Labs attribution
-- https://arxiv.org/abs/2608.08311 - the unrelated same-named coding-agent paper that complicates coverage searches
-- https://github.com/Q00/ouroboros/releases/tag/v0.60.0 - the v0.60.0 console release notes: the `ouroboros gui` browser console, the shared-MCP option, the measured hot-path fixes, and the docs-drift checks
-- https://hn.algolia.com/api/v1/search?query=Q00%2Fouroboros&tags=story - the thin independent-discussion footprint this note records

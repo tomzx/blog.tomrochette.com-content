@@ -1,9 +1,9 @@
 ---
 title: Bottleneck
 created: 2026-10-31
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, evaluation-review, code-review, desktop-app, pull-requests]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, llm=deepseek-v4.1-flash, evaluation-review, code-review, desktop-app, pull-requests]
 readability: 3
 audience_notes: >
   Engineers whose review queue fills with pull requests opened by several background coding agents at once and who want a faster surface than github.com to triage them.
@@ -20,9 +20,10 @@ It is explicitly review-only: no AI analysis, no checks, no verdicts; the featur
 
 ## Status
 
-Dormant: the repository was created 2025-09-11, pushed 2025-12-04, and the v0.1.19 release of the same day is the newest of twelve, all on the v0.1.x line between 2025-10-09 and 2025-12-04.
-157 stars, 22 forks, and 56 open issues as of 2026-10-31.
-**Reception never arrived: the Show HN thread of 2025-10-18 holds 2 points and zero comments, I found no third-party writeup, and nothing has shipped in the eleven months since, though the maker's site is still live with the installers working and no rename or shutdown notice.**
+**Dormant.**
+Pushed 2025-12-04, with nothing shipped since.
+56 open issues as of 2026-10-31.
+Latest release v0.1.19, published 2025-12-04.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=areibman/bottleneck&type=date&theme=dark&legend=top-left" />
@@ -71,6 +72,7 @@ Not for Linux users, not for anyone who needs support or fixes, and never as the
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live, and everything re-confirmed unchanged (still pushed 2025-12-04 with v0.1.19 the newest of twelve releases, 56 open issues, the Show HN thread still 2 points with zero comments, and the maker's site live).
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the dark-theme star-history chart's batch 403 settled 200 image/svg+xml on a solo retry), and everything re-confirmed unchanged (still pushed 2025-12-04 with v0.1.19 the newest of twelve releases, 56 open issues, the Show HN thread still 2 points with zero comments, and the maker's site live).
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (the dark-theme star-history chart's batch 403 settled 200 image/svg+xml on a solo retry), and everything re-confirmed unchanged (still pushed 2025-12-04 with v0.1.19 the newest of twelve releases, 56 open issues, and dormancy unbroken).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -82,7 +84,7 @@ Not for Linux users, not for anyone who needs support or fixes, and never as the
 ## References
 
 - https://github.com/areibman/bottleneck - the repository: description, feature list, stack, installers (verified through the GitHub API and the README endpoint, as of 2026-10-31)
-- https://github.com/areibman/bottleneck/releases - twelve v0.1.x releases between 2025-10-09 and v0.1.19 on 2025-12-04, macOS and Windows installers (verified through the releases API)
+- https://github.com/areibman/bottleneck/releases - the release line ending at v0.1.19 (2025-12-04), macOS and Windows installers (verified through the releases API)
 - https://raw.githubusercontent.com/areibman/bottleneck/master/LICENSE - the MIT text, copyright Alex Reibman 2025
 - https://news.ycombinator.com/item?id=45623672 - the Show HN thread of 2025-10-18, 2 points, zero comments (verified through the HN Algolia item API)
 - https://bottlenecklabs.com - the maker's site, live but minimal, with no pricing page or posted roadmap

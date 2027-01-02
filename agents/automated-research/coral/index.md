@@ -1,7 +1,7 @@
 ---
 title: CORAL
 created: 2026-10-11
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, multi-agent, evolution, self-evolving, open-source]
 readability: 3
@@ -23,9 +23,9 @@ v0.6.0 added multi-island runs with migration between islands, April 2026 added 
 
 ## Status
 
-Active through early September on main: 1,063 stars, 133 forks, created 2026-03-16, with releases v0.7.19 through v0.7.21 landing between August 20 and September 6, 2026, as of 2026-10-11.
-Development resumed on the dev branch after the pause: pull requests #276 and #282 merged there on 2026-10-19, while main's newest commit and the release train still date to September 6, as of 2026-12-20.
-No relevant Hacker News threads surfaced in this run's search; the footprint is GitHub-native plus the project's docs and blog site.
+**Active.**
+Development resumed on the dev branch after the pause: pull requests #276 and #282 merged there 2026-10-19, the latest pull request activity, while main's newest commit still dates to 2026-09-06, as of 2026-12-28.
+Latest release v0.7.21, published 2026-09-06.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Human-Agent-Society/CORAL&type=date&theme=dark&legend=top-left" />
@@ -73,6 +73,7 @@ Not for open-ended work without a rubric you trust, and not for anyone needing a
 - 2026-12-14 - Rotation re-verification: all seven references re-fetched and live, status unchanged (v0.7.21 still the latest release, main still at September 6, and dev still at October 19, with the HN search returning no relevant threads); the release pause read at just over fourteen weeks.
 - 2026-12-20 - Rotation re-verification: all seven references re-fetched and live, status unchanged (v0.7.21 still the latest release, main still at September 6, and dev still at October 19, with the HN search returning no relevant threads); the release pause re-read at just over fifteen weeks.
 - 2026-12-28 - Rotation re-verification: all seven references re-fetched (the releases and events API references re-read through the authenticated API, the events feed still carrying stars and forks only), status unchanged (v0.7.21 still the latest release, main still at September 6, and dev still at October 19); the release pause re-read at sixteen weeks.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -83,7 +84,7 @@ Not for open-ended work without a rubric you trust, and not for anyone needing a
 
 ## References
 
-- https://github.com/Human-Agent-Society/CORAL - repository, Apache-2.0, 1,063 stars, COLM 2026 news, last push 2026-09-08 (as of 2026-10-11; fetched 200, 2026-11-20 and 2026-12-05, 2026-12-28)
+- https://github.com/Human-Agent-Society/CORAL - repository, Apache-2.0, COLM 2026 news, last push 2026-09-08 (as of 2026-10-11; fetched 200, 2026-11-20 and 2026-12-05, 2026-12-28)
 - https://raw.githubusercontent.com/Human-Agent-Society/CORAL/main/README.md - grader-isolation news, multi-island v0.6.0, rubric judges, supported agents, paper link (fetched 200, 2026-10-11, 2026-11-20 and 2026-12-05, 2026-12-28)
 - https://coral.compounding-intelligence.ai/ - the loop diagram, the .coral/public and .coral/private layout, manager and grader daemon architecture, example domains (fetched 200, 2026-10-11, 2026-11-20 and 2026-12-05, 2026-12-28)
 - https://arxiv.org/abs/2604.01658 - the paper: authors, autonomous multi-agent evolution framing, heartbeat interventions, evaluator separation (fetched 200 via the arXiv API, 2026-10-11, 2026-11-20 and 2026-12-05, 2026-12-28)

@@ -1,7 +1,7 @@
 ---
 title: CAMEL
 created: 2026-10-07
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, python, research, role-playing]
 readability: 3
@@ -22,21 +22,15 @@ This is the fourth member of the 2023 conversational and role-play family this s
 
 ## Status
 
-Active and researched: 17,885 stars, a push on 2026-11-23 (default branch, GitHub API, as of 2026-11-25), and continuous PyPI releases with `camel-ai` at 0.2.90 as of 2026-10-15 (GitHub API, PyPI, as of 2026-11-17), on a repository created 2023-03-17.
-
-As of 2026-12-19 the default branch's latest commit is 2026-12-14 and `camel-ai` is still 0.2.90 on PyPI (GitHub API, PyPI).
+**Active.**
+Pushed 2026-12-21 (repo-level, GitHub API, as of 2026-12-25).
+Latest release 0.2.90, published 2026-03-22.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=camel-ai/camel&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=camel-ai/camel&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=camel-ai/camel&type=date&legend=top-left" />
 </picture>
-
-**The footprint is academic and community-shaped rather than press-shaped: I found no CAMEL launch thread of note on Hacker News, while GitHub's blog named the org's Owl framework among the top open-source AI projects and the Eigent workforce launch (8 points, July 2025) was built on CAMEL.**
-That is the opposite of the pattern in the tools columns of this category, where a launch thread is the traction proof; here the citation record (the paper, GitHub's blog, and the Trendshift badge) does that work.
-A disambiguation trap worth naming: camelai.com is an unrelated natural-language analytics company, and its HN launch threads are what a naive search for "CamelAI" surfaces.
-
-As of 2026-12-25 the repository reads pushed 2026-12-21 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -80,6 +74,7 @@ Not for engineers who need a session orchestrator around external coding CLIs; e
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; the repository reads pushed 2026-12-16 with main's head commit 2026-12-14 (side branches), `camel-ai` still 0.2.90 on PyPI (GitHub API, PyPI).
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-21 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository, docs site, arXiv paper, PyPI); the docs site still carries the framework documentation; no release movement since v0.2.90 (2026-12-21).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -90,7 +85,7 @@ Not for engineers who need a session orchestrator around external coding CLIs; e
 
 ## References
 
-- https://github.com/camel-ai/camel - the repository, its README framing ("finding the scaling law of agents"), stars, and license.
+- https://github.com/camel-ai/camel - the repository, its README framing ("finding the scaling law of agents"), and license.
 - https://arxiv.org/abs/2303.17760 - the March 2023 role-playing paper that started the lineage.
 - https://www.camel-ai.org/ - the community site and its research framing.
 - https://docs.camel-ai.org - the framework documentation.

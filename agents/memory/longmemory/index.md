@@ -1,7 +1,7 @@
 ---
 title: LongMemory
 created: 2026-10-08
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, temporal, sqlite, self-hosted, mcp, llm=glm-5.4]
 readability: 3
@@ -17,7 +17,7 @@ LongMemory is an Apache-2.0 local-first memory engine: a TypeScript library, CLI
 
 ## What it is
 
-A project by CaviraOSS, renamed from OpenMemory (the old openmemory-js and openmemory-py packages remain as forwarding bridges; the official distributions are `longmemory` on npm, at 2.1.6 as of 2026-12-26, and `longmemory-sdk` on PyPI at 1.0.0, and the registry train moved from 2.1.0 to 2.1.2 (December 8), 2.1.3 (December 10), 2.1.4 (December 22), and 2.1.5 (December 22) with the GitHub release objects following it, and 2.1.6 (December 24) again ahead of its release object).
+A project by CaviraOSS, renamed from OpenMemory (the old openmemory-js and openmemory-py packages remain as forwarding bridges; the official distributions are `longmemory` on npm, at 2.1.6 as of 2026-12-26, and `longmemory-sdk` on PyPI at 1.0.0).
 The Hydrograph engine keeps immutable nodes, typed executable edges, worlds, entities, and traces, persisted to SQLite.
 Recall comes in four modes: strict (temporal, contradiction, confidence, and grounding gates), historical (point-in-time queries with a supplied valid time), associative (semantic, lexical, entity, and graph signals), and world-grounded (requires current external evidence).
 Governance is structural: tenant, organization, project, user, team, role, agent, task, and framework scopes, with MCP tool arguments unable to override server-bound identity.
@@ -25,29 +25,16 @@ Surfaces include the npm library, a CLI, an HTTP API on port 7331, an MCP server
 
 ## Status
 
-**Young but shipping, with a strong independent launch record for its size.**
-4,527 stars as of 2026-10-11 (GitHub API), with the repository pushed 2026-12-24, created 2025-10-19, stars as of 2026-11-29 (GitHub API).
+**Active.**
+Pushed 2026-12-31, with the default-branch work unreleased past the V2.1.5 tag.
+Pull requests keep landing, the latest named #277 (2026-12-31).
+Latest release V2.1.5, published 2026-12-22 (npm at 2.1.6, published 2026-12-24).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=CaviraOSS/LongMemory&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=CaviraOSS/LongMemory&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=CaviraOSS/LongMemory&type=date&legend=top-left" />
 </picture>
-
-The Show HN thread (December 2025, as OpenMemory) drew 48 points and 16 comments, and the contributor count stands at 51 by GitHub API pagination as of 2026-10-29 (the README carries a contributors table again, 37 avatars).
-Its benchmark harness publishes manifests and fails closed on incomplete datasets or embedding fallback, covering LongMemEval, LoCoMo, and BEAM, though the published results are still the project's own runs.
-The README has grown well past the released npm train: it now documents multilingual recall (script detection, code switching, transliteration), an `answer_from_evidence` adapter making at most one model call over validated citations, governed assets (Chat Memory, Skills, LLM-Wiki, CodeGraph), a project-memory CLI with skill matching and asset loadouts, an Agent Plugins 1.0 bundle for OpenClaw, plugins and packs for Claude Code, Codex and ChatGPT desktop, Gemini CLI, Cline, Continue, LibreChat, Dify, and Flowise, and deployment targets for DigitalOcean, Vercel, and Windows, while npm moved to 2.1.0 on November 26 after 1.3.3 since August 31, so the docs-side surface of the past three months now has a release behind it.
-
-The default branch moved on November 26 (an Antigravity integration joined the integration set with a shared `_shared/longmemory` skill, team-memory and local-install docs were added, a plugin marketplace file landed, and the version was bumped to 2.1.0), and npm followed the same day at 2.1.0.
-The default branch moved on after v2.0.1 (December 1 to 5, no release): dashboard fixes page the memories list through the timeline API and request compact timeline data for the overview panels, and pull request #244 (fix(dashboard): fetch filtered timeline pages and summaries) merged on December 5.
-v2.0.1, the first GitHub release object since v1.3.0 (December 2025), was published November 28: its notes list the MCP STDIO protocol-violation and PostgreSQL parameter fixes, temporal graph support in the MCP tools, per-request transport for MCP SDK 1.27+, the Supermemory v3 documents list API in the migrator, MiniMax as an AI provider for chat and embeddings, Docker reliability with documented compose usage, multilingual simhash collision fixes across the JS and Python sides, and dashboard build repairs, beside docs fixes for the Python and Node SDK package names in the getting-started guide. V2.1.3 (December 10) followed the npm train: it ships the four pull requests the pending bullets recorded (#224 keeping MCP saves from being lost and bounding oversized recalls and slow writes on large stores, #244's dashboard filtered timeline fetch, #248 bounding fixed context fields within the token budget, and #247 bounding `longmemory_recall` when k is omitted), addresses five published security advisories, and credits loka0001's first contribution, with seven commits since sitting past the tag.
-V2.1.4 (December 22) is the security release: seven reported advisories closed, led by the dashboard proxy path traversal (GHSA-jg67-4fc9-jcv3, High, the proxy validating the normalized path segments and the final upstream URL so `..` segments can no longer escape /v1 while the server API key is attached), every reported dependency advisory cleared, and five community pull requests included.
-V2.1.5 (December 22, published after the December 20 volatile pass read the train at V2.1.3 with 12 commits past the tag) closes every finding from an independent security, correctness, architecture, performance, and test audit (71 issues), led by unified authorization: one permission builder powering the MCP tools, REST routes, and dashboard proxy across recall, explain, timeline, worlds, stats, entities, and space export, with graph edges filtered by readability.
-npm moved to 2.1.6 on December 24 (the registry train ahead of the release train again), with eight commits past the V2.1.5 tag: two Qedix-reported security fixes closed in one commit (a path traversal in the dashboard proxy and the server refusing a bare `::` wildcard bind), a sponsors README section, and the version bumps to 2.1.5.1 and 2.1.6; no release object after V2.1.5 as of 2026-12-26.
-The default-branch train ran on (December 26 to 30, unreleased, 28 commits past the V2.1.5 tag, npm still frozen at 2.1.6): concise MCP and CLI recall output, the legacy migration exposed with configured embeddings, GitHub file and directory cursors advanced after filtering, and migration overwrite guarded with capped historical recall aligned (December 26), zero-install npx packs for 30-plus hosts with a boxed README catalog and the sqlite first-open fix (December 29), and `longmemory connect` writing the MCP config into any host (December 30).
-
-The default-branch train ran on (December 30 to 31, unreleased, npm still frozen at 2.1.6): recall matching singular and plural forms such as cookie and cookies (#276), the CLI leaving subagent transcripts out of Claude Code imports (#277), and the contributor README refreshed; the push date refreshed to 2026-12-31.
-Two verification gaps carried into this run: the PyPI distribution the README instructs you to install (`longmemory-sdk`) returned 404 again on 2026-11-11 (as on every check since 2026-10-08), and the push drought broke again on 2026-11-09 and 10 with a community claims fix (PR #222 keeps claims on every line of a note, not just the first) and the contributor README refresh, while the npm train stayed frozen at 1.3.3 until November 26. The PyPI gap closed on 2026-12-10: `longmemory-sdk` 1.0.0 published that day (a zero-dependency Python client for the self-hosted LongMemory API), so the README's install instruction is now backed by a live distribution.
 
 ## Strengths
 
@@ -103,6 +90,8 @@ Not for anyone needing a hosted tier, a proven-at-scale engine, or a Python SDK 
 - 2026-12-30 - Volatile re-verification: the registry train stays ahead of the release train (npm still at 2.1.6, no GitHub release object after V2.1.5); the default-branch train extended to 28 commits past the tag (December 26-to-30: the concise recall output and migration fixes, the zero-install npx packs for 30-plus hosts, and `longmemory connect` writing the MCP config into any host); the push date refreshed to 2026-12-30.
 - 2026-12-31 - Volatile re-verification: the registry train stays ahead of the release train (npm still at 2.1.6, no GitHub release object after V2.1.5); the default-branch train extended (December 30-to-31: recall matching singular and plural forms #276 and the CLI leaving subagent transcripts out of Claude Code imports #277, with the contributor README refreshed); the push date refreshed to 2026-12-31.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Memory Feature Matrix](../memory-feature-matrix/index.md) - the category comparison this note joins
@@ -112,9 +101,8 @@ Not for anyone needing a hosted tier, a proven-at-scale engine, or a Python SDK 
 
 ## References
 
-- https://github.com/CaviraOSS/LongMemory - repository, 4,527 stars, activity, Apache-2.0, the OpenMemory rename, as of 2026-10-11
+- https://github.com/CaviraOSS/LongMemory - repository, activity, Apache-2.0, the OpenMemory rename
 - https://raw.githubusercontent.com/CaviraOSS/LongMemory/main/README.md - the Hydrograph memory model, recall modes, governance scopes, surfaces, and migration paths
 - https://raw.githubusercontent.com/CaviraOSS/LongMemory/main/LICENSE - the Apache-2.0 license text
 - https://registry.npmjs.org/longmemory - the official npm distribution, at 2.1.6 as of 2026-12-26 (2.1.6 published December 24), the registry train ahead of the GitHub release train again, with no release object after V2.1.5
 - https://pypi.org/simple/longmemory-sdk/ - the PyPI distribution returning 404 at fetch time (2026-10-08 through 2026-10-18, checked across runs), the verification gap <!-- preflight-allow: https://pypi.org/simple/longmemory-sdk/ -->
-- https://news.ycombinator.com/item?id=46262294 - the Show HN thread (48 points, 16 comments, 2025-12-14), the launch record

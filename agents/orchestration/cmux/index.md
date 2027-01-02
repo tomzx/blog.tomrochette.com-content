@@ -1,7 +1,7 @@
 ---
 title: cmux
 created: 2026-08-24
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, orchestration, terminal, parallel-agents, macos]
 readability: 3
@@ -23,23 +23,15 @@ The LICENSE splits the tree: GPL-3.0-or-later for the project's material, with s
 
 ## Status
 
-**Active and remarkably fast.**
-About 28.2k stars and 2.5k forks as of 2026-10-15, created January 28, 2026, with pushes and the commit-hash `cmux-app-ffi` build tags still landing daily as of 2026-11-29, joined since 2026-11-16 by a new `cmux-rd` prerelease line (a GPL-3.0-or-later remote-desktop binary, v0.2.6 on 2026-11-17) (the stable semver line's newest tag is v0.65.2.2, 2026-10-27, GitHub API, as of 2026-11-29).
-
-As of 2026-12-19 the tags API reads v2.0.0, v1.38.1, v1.38.0, v1.37.0, v1.36.0, and v1.35.0 standing past the v0.65.2.2 semver head with none published as a release, bare tag cuts beside the daily `cmux-app-ffi` prerelease builds (newest 2026-12-19) (GitHub API).
-
-As of 2027-01-01 the releases feed tops with cmux-mobile-ffi commit-hash build tags (2026-12-30) beside the cmux-app-ffi line, the tags API still reading v2.0.0 and v1.38.x unpublished past the v0.65.2.2 semver head, and the default branch pushed 2026-12-30 (GitHub API).
+**Active.**
+Default branch pushed 2026-12-30 (GitHub API, as of 2027-01-01).
+Latest stable release v0.65.2.2, published 2026-10-27, with daily commit-hash prerelease build tags continuing past it.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=manaflow-ai/cmux&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=manaflow-ai/cmux&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=manaflow-ai/cmux&type=date&legend=top-left" />
 </picture>
-
-The launch thread counted 18 releases in two days; the public changelog still tops out at v0.64.25 (2026-09-17) as of 2026-10-06, while the GitHub release line has moved to v0.65.2.2 (2026-10-27, bare patch releases after v0.65.2 on 2026-10-16 and v0.65.1 on 2026-10-12, the repair patch that fixed a window crash loop and Cloud port and team regressions after v0.65.0 on 2026-10-05), with a nightly channel alongside the release line.
-Three contributors dominate the history (about 5.2k, 3.8k, and 1.2k contributions), so this is a small funded team (Manaflow, Inc.) moving very quickly, not a broad community.
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -118,6 +110,7 @@ Not for Linux or Windows users, copyleft-restricted shops, or anyone who needs a
 - 2026-12-12 - Rotation re-verified: every cited URL re-fetched live (the bounds.dev review 200, the repo API behind the shared unauthenticated limit re-read through gh api); releases/latest still answers v0.65.2.2 (2026-10-27) as the semver head with the ffi tag train continuing past it (pushed 2026-12-12), no factual drift.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; the `cmux-app-ffi` commit-hash prerelease builds continue daily (newest 2026-12-20) with the v2.0.0 and v1.38.x bare tags still standing unpublished past the v0.65.2.2 semver head (GitHub API).
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -128,7 +121,7 @@ Not for Linux or Windows users, copyleft-restricted shops, or anyone who needs a
 
 ## References
 
-- https://github.com/manaflow-ai/cmux - source, license statement, repository scale, as of 2026-10-04 <!-- preflight-license: unknown -->
+- https://github.com/manaflow-ai/cmux - source and license statement <!-- preflight-license: unknown -->
 - https://cmux.com/pricing - tiers, the Max tier, shared-pool cloud VM specs and their churn, the 2026-10-06 shared-pool move (20/40 and 80/160 vCPU/RAM across 5 VMs), CodeRouter removal, re-verified 2026-10-06
 - https://cmux.dev/pricing - the pricing page's new home, the Plus $15/mo tier (one saved VM, 2-8 vCPU, 4-16 GiB RAM, 16-128 GiB disk), and the unchanged Pro, Max, and Team tiers, as of 2026-11-12 (now a 301 to cmux.com/pricing, where the same tiers sit, re-followed 2026-11-17)
 - https://cmux.com/blog/zen-of-cmux - the project's own design philosophy

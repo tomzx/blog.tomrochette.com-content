@@ -1,7 +1,7 @@
 ---
 title: AiScientist
 created: 2026-10-11
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, machine-learning-engineering, paper-reproduction, multi-agent, open-source]
 readability: 3
@@ -23,8 +23,8 @@ Benchmark integrations sit in the repository under MLE-bench and frontier-evals 
 
 ## Status
 
-Dormant after a short public life: 146 stars, 12 forks, created 2026-03-30, last pushed 2026-07-21, as of 2026-10-28.
-A search for the name surfaces Sakana's AI Scientist and unrelated name-alikes; this project has no visible Hacker News footprint as of 2026-10-28.
+**Dormant.**
+Last pushed 2026-07-21 (as of 2026-10-28).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AweAI-Team/AiScientist&type=date&theme=dark&legend=top-left" />
@@ -72,6 +72,8 @@ Not for production use: the repository has been dormant since July 2026 and the 
 - 2026-12-16 - Rotation re-verification: status unchanged (push still 2026-07-21, dormant since July 2026, the name collision unchanged); every cited URL re-fetched, all live.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, the repository still dormant with no commit since 2026-07-21; no drift.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live, the repository still dormant with no commit since 2026-07-21; no drift.
+
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

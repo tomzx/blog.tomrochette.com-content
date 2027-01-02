@@ -1,7 +1,7 @@
 ---
 title: AI Jason
 created: 2026-08-29
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, people, publications, youtube, context-engineering, agents, practitioner, llm=glm-5.4]
 readability: 3
@@ -22,11 +22,8 @@ He is a VC-backed start-up founder who says he has shipped production AI agents 
 
 ## Status
 
-Active again after a long quiet stretch as of 2026-12-31.
-The channel's about page reads 236K subscribers, 103 videos, and 9,332,180 total views as of 2026-12-05, served to a browser user-agent with the hl=en parameter; the third-party stats page reads 236K subscribers, 105 videos, and 9.3M total views as of 2026-12-31.
-Uploads had run two to three a month, but nothing appeared between 2026-09-23 ("GPT 6 + Hyperframe = Crazy combo for expert-level videos") and 2026-12-14, when "SaaS is officially dead...1 prompt to make your own app stack" ended a nearly-twelve-week quiet stretch; "6 free github repo that prints $$$ for you" (2026-12-27) follows as the newest RSS entry (read 2026-12-31), so December holds two uploads.
-The channel's RSS feed is unreliable: it 404ed on 2026-10-04, served on 2026-10-05, and 404ed again on 2026-10-21 before serving on every check since 2026-10-31, so the feed grounds the cadence when it serves and the channel's own about page grounds the counts.
-The channel is fully monetized, with past sponsors including Canva, Figma, and Vercel.
+**Active.**
+His newest upload is "6 free github repo that prints $$$ for you" (2026-12-27), the newest RSS entry as of 2026-12-31.
 
 ## Strengths
 
@@ -95,6 +92,7 @@ Not for someone who wants reference-grade depth, a durable archive, or a rigorou
 - 2026-12-17 - Rotation re-verification, every cited URL re-fetched and live: a new upload ended the quiet stretch, "SaaS is officially dead...1 prompt to make your own app stack" (2026-12-14, re-confirmed as the newest RSS entry this run), and the third-party stats moved to 104 videos with 236K subscribers and 9.3M views held; the about page answered empty to a scripted browser-user-agent fetch again, so its counts keep their 2026-12-05 as-of read; the five Top 5 video titles re-verified through YouTube's oEmbed endpoint; the AI Builder Club prices re-read unchanged ($37 monthly, $24/mo billed $289 annually, settled in the raw page HTML after both figures vanished from the text fetch) with 1,281 builders held.
 - 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live, no claim moved: the RSS feed still lists the 2026-12-14 video as newest, the third-party stats hold at 236K subscribers and 104 videos, the five Top 5 video titles re-verified through YouTube's oEmbed endpoint, and the AI Builder Club prices re-read unchanged in the raw page HTML ($37 monthly, $24/mo billed $289 annually, 1,281 builders).
 - 2026-12-31 - Rotation re-verification: a second December upload moved the newest RSS entry to "6 free github repo that prints $$$ for you" (2026-12-27), the third-party stats moved to 105 videos with subscribers and views held, and the AI Builder Club prices re-read unchanged ($37 monthly, $24/mo billed $289 annually, 1,281 builders).
+- 2027-01-02 - Reduced the Status section to the activity verdict and the newest-upload evidence per the owner Status ruling, removing the subscriber and view figures, the quiet-stretch and feed-outage trails, and the monetization line, and trimmed the References to match.
 
 ## See also
 
@@ -105,11 +103,9 @@ Not for someone who wants reference-grade depth, a durable archive, or a rigorou
 
 ## References
 
-- https://www.youtube.com/@AIJasonZ/about?hl=en - the channel's about page, which served 236K subscribers, 103 videos, and 9,332,180 total views in its content fields to a browser user-agent as of 2026-12-05
-- https://www.youtube.com/@AIJasonZ/videos - the channel's uploads tab (a direct fetch renders only a JavaScript shell, so the RSS feed grounds the cadence)
-- https://www.youtube.com/feeds/videos.xml?channel_id=UCrXSVX9a1mj8l0CMLwKgMVw - the channel's RSS feed, channel id resolved from the channel page's metadata on 2026-10-05; the feed flapped with 404s on 2026-10-04 and 2026-10-21, served on every check since 2026-10-31, and on 2026-12-31 it lists "6 free github repo that prints $$$ for you" (2026-12-27) as newest
+- https://www.youtube.com/feeds/videos.xml?channel_id=UCrXSVX9a1mj8l0CMLwKgMVw - the channel's RSS feed, channel id resolved from the channel page's metadata on 2026-10-05, listing "6 free github repo that prints $$$ for you" (2026-12-27) as newest as of 2026-12-31
 - https://www.ai-jason.com/ - his site and email list
-- https://developereducators.com/channel/aijasonz/ - independent channel stats, sponsors, and engagement, its page last verified 2026-12-31 with 236K subscribers, 105 videos, and 9.3M views, and its sponsor line naming Canva, Figma, and Vercel
+- https://developereducators.com/channel/aijasonz/ - independent channel stats, sponsors, and engagement, its page last verified 2026-12-31, its sponsor line naming Canva, Figma, and Vercel
 - https://offers.hubspot.com/claude-code-playbook - his product, documenting the production-agent framing and background, including his account of being a VC-backed founder with 3+ years shipping production AI agents and a former Head of Product at Relevance AI
 - https://www.aibuilderclub.com/pricing - the AI Builder Club pricing page, $37 a month with 1,281 builders as of 2026-12-05
 - https://www.skool.com/ai-builder-club/about - the Skool listing the channel description links, showing $37 a month and a notice that the community migrated to aibuilderclub.com

@@ -1,9 +1,9 @@
 ---
 title: Munder Difflin
 created: 2026-11-27
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, multi-agent, agent-teams, desktop-app, open-source, telemetry]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, agent-teams, desktop-app, open-source, telemetry]
 readability: 3
 audience_notes: >
   Engineers who already pay for two or more coding-agent CLIs and want one place to run them as a team with a lead agent, a shared memory, and a task board on their own machine.
@@ -26,21 +26,15 @@ The site says there is no phone app yet, and on a phone it offers Slack and a li
 
 ## Status
 
-Active and founder-dominated: 10,011 stars and 1,426 forks as of 2026-11-27, 230 open issues and pull requests (126 of them pull requests), created 2026-05-31, pushed 2026-11-27, and of 1,501 commits the founder carries 1,160 against 27 for the next human contributor (GitHub API and repository page, as of 2026-11-27).
+**Active.**
+Pushed 2026-12-30 (repo-level, GitHub API, as of 2026-12-30), with 230 open issues and pull requests (126 of them pull requests) as of 2026-11-27.
+Latest release v0.5.5, published 2026-10-01.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=HarnessMD/munder-difflin&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=HarnessMD/munder-difflin&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=HarnessMD/munder-difflin&type=date&legend=top-left" />
 </picture>
-
-Two release lines run under one version number: the GitHub release list stops at v0.5.5 (2026-10-01), while the changelog carries 0.6.0 as unreleased with "the engine of 0.5.10" inside it, and from 0.6.0 releases ship as source code only (releases API and CHANGELOG.md, fetched 2026-11-27).
-The footprint reaches outside the repository: a 312-point Hacker News thread of 2026-08-22 that the founder joined as a commenter (145 comments on the page, 131 in the Algolia tree from 89 distinct authors, as of 2026-12-05), a #5 Product of the Day badge, and third-party write-ups on dev.to (2026-09-28) and Rank Agents (2026-11-20), none of them a measured benchmark.
-The Rank Agents review is a document review that states it did not install the app or run a task, and I found no independent hands-on benchmark either.
-As of 2026-12-20 main pushed 2026-12-19 with v0.5.5 (2026-10-01) still the latest release (GitHub API).
-As of 2026-12-23 the repository reads pushed 2026-12-22 with main's head commit 2026-12-22 and v0.5.5 (2026-10-01) still the latest release; the privacy policy re-fetched and still effective 1 December 2026 (GitHub API, harnessmd.com/privacy).
-
-As of 2026-12-30 the repository reads pushed 2026-12-30 (repo-level) with v0.5.5 (2026-10-01) still the latest release (GitHub API).
 
 ## Strengths
 
@@ -96,6 +90,7 @@ Not for anyone who needs an installer without an account and required usage even
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-22 with v0.5.5 (2026-10-01) still the latest release, and the privacy policy still reads effective 1 December 2026 on re-fetch.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api`); the repository pushed 2026-12-30 with v0.5.5 (2026-10-01) still the latest release and 0.6.0 still unreleased in the changelog; the privacy policy re-dated effective 28 December 2026 with its terms standing (the account requirement, the required usage events, the PostHog sink, and the DO_NOT_TRACK wording re-read), and the Free, Pro, and Max tiers re-read unchanged on the pricing page.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -108,9 +103,8 @@ Not for anyone who needs an installer without an account and required usage even
 
 ## References
 
-- https://api.github.com/repos/HarnessMD/munder-difflin - stars, forks, open issues and pull requests, creation and push dates, and license, as of 2026-11-27
+- https://api.github.com/repos/HarnessMD/munder-difflin - open issues and pull requests, creation and push dates, and license, as of 2026-11-27
 - https://github.com/HarnessMD/munder-difflin - the repository page: 1,501 commits, 126 open pull requests, MIT license, and the Classic README, as of 2026-11-27
-- https://api.github.com/repos/HarnessMD/munder-difflin/contributors?per_page=6 - the founder's 1,160 commits against the next contributors' 31 (a bot), 27, 14, 13, and 11, as of 2026-11-27
 - https://api.github.com/repos/HarnessMD/munder-difflin/releases?per_page=6 - the tagged releases v0.5.5 (2026-10-01) back to v0.4.7-rc.1 (2026-08-26), as of 2026-11-27
 - https://raw.githubusercontent.com/HarnessMD/munder-difflin/main/README.md - the Classic README: the twelve engines, the hive, Michael, the guard rails, build from source, telemetry, and Pro not open source
 - https://raw.githubusercontent.com/HarnessMD/munder-difflin/main/CHANGELOG.md - the unreleased 0.6.0 entry carrying "the engine of 0.5.10", and source-only releases from 0.6.0

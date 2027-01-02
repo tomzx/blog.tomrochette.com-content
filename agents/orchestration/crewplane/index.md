@@ -1,7 +1,7 @@
 ---
 title: Crewplane
 created: 2026-09-27
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, orchestration, workflows, cli, markdown]
 readability: 3
@@ -21,27 +21,19 @@ Each node names a provider, so one workflow can hand off across Claude Code, Cod
 Crewplane invokes provider CLIs directly rather than wrapping a vendor SDK, and it neither installs nor manages those CLIs or their credentials.
 A run writes a full record under `.crewplane/`: rendered inputs, per-stage outputs and logs, manifests, and final results, so a failed later stage can resume from validated boundaries instead of replaying everything.
 Optional features include a tmux dashboard, Git-backed workspace isolation, review loops with findings artifacts, and reusable workflow composition; a companion crewplane-lab publishes reproducible multi-agent experiments with the workflow, responses, telemetry, and logs.
+The repository is Python, passes an OpenSSF Best Practices badge, and documents an install-to-inspect path that runs a mock invoker before any real provider call.
 
 ## Status
 
-Very early but shipping: about 43 stars and 6 forks as of 2026-10-15, created 2026-06-24, and active development through v0.4.3 on 2026-11-16 (saved-run inspection commands for the CLI, after v0.4.2 on 2026-11-12, after v0.4.1 on 2026-10-30, a workflow-execution safety fix, after v0.4.0 on 2026-10-29, after v0.3.9 on 2026-10-27, an experimental Dots host plugin with protocol tests and a shared-runtime-helpers refactor) with default-branch commits through November 16 (GitHub API, as of 2026-11-16).
-
-As of 2026-12-07 the latest release is v0.4.4 (2026-12-07, the CLI discovering projects from descendant directories plus a python-dependencies bump).
-As of 2026-12-20 main pushed 2026-12-20 with v0.4.4 (2026-12-07) still the latest release (GitHub API).
-As of 2026-12-22 the latest release is v0.4.5 (2026-12-21) past v0.4.4 (2026-12-07), per the GitHub releases feed.
-As of 2026-12-28 the latest release is v0.4.6 (2026-12-28) past v0.4.5 (2026-12-21), per the GitHub releases feed.
-As of 2026-12-31 the release head reads v0.4.7 (2026-12-31) past v0.4.6 (2026-12-28), with the repository pushed 2026-12-31 (repo-level) (GitHub API and releases feed).
+**Active.**
+Pushed 2026-12-31 (GitHub API, as of 2026-12-31).
+Latest release v0.4.7, published 2026-12-31.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=crewplaneai/crewplane&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=crewplaneai/crewplane&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=crewplaneai/crewplane&type=date&legend=top-left" />
 </picture>
-
-The repository is Python, passes an OpenSSF Best Practices badge, and documents an install-to-inspect path that runs a mock invoker before any real provider call.
-**At roughly three months old and 41 stars, Crewplane is a cohort-of-one tool from a single vendor; its value depends on whether the Markdown-as-workflow idea outlives the project.**
-
-As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -94,6 +86,7 @@ Not for anyone who wants a visual board, and not for shops that need a mature, m
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
 - 2026-12-28 - Volatile refresh: recorded v0.4.6 (2026-12-28) as the latest release (GitHub releases feed).
 - 2026-12-31 - Recorded the release head moving to v0.4.7 (2026-12-31) past v0.4.6 (GitHub releases feed).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

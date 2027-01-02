@@ -1,7 +1,7 @@
 ---
 title: AutoKernel
 created: 2026-10-23
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, gpu, kernel-optimization, autoresearch]
 readability: 3
@@ -24,18 +24,16 @@ Nine kernel types ship as starters (matmul, softmax, layernorm, rmsnorm, flash a
 
 ## Status
 
-Archived on 2026-12-07: GitHub's archived flag reads true and the repository's updated_at stamp is 06:28 UTC, four minutes after its two open development branches (autokernel/prefill-1m-2026-11-08 and autokernel/blackwell-2026-10-22) were deleted at 06:24 UTC, the activity behind the work list's pushed signal, and the README carries no archive notice, with the default branch's last commit now the December 22, 2026 README merge naming the optimization service (#36, landed 07:25 UTC on the archived repository, archived flag still true).
-Before the archive: 1,603 stars, 163 forks, 16 open issues as of 2026-10-23, created 2026-03-11; the default branch sat quiet from March 19 until November 8, when the autokernel/blackwell side branch (the October work whose November 5 tip hardened decode_step against truncated streams) merged into main, and a November 9 landing added long-context prefill (paged KV cache, calibrated attention percent-of-peak, cold versus warm TTFT), so the loop's development now sits on main, and a November 18 docs commit dropped the retired Forge enterprise link from the README, as of 2026-11-18.
-There are no git tags or GitHub releases; the README's own changelog runs v1.0.0 through v1.3.0 (the latest adding AMD ROCm support for MI300X-class GPUs and a batch of correctness fixes).
-The launch thread reached 47 points and 10 comments on Hacker News on 2026-03-11, and the authors' paper (arXiv 2603.21331, March 2026) reports H100 results of 5.29x over PyTorch eager on RMSNorm and 2.82x on softmax, ahead of `torch.compile` max-autotune on most tested configurations, as of 2026-10-23.
+**Dead.**
+Archived on 2026-12-07; last push 2026-12-22 (the README merge, #36).
+16 open issues as of 2026-10-23.
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=RightNow-AI/autokernel&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=RightNow-AI/autokernel&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=RightNow-AI/autokernel&type=date&legend=top-left" />
 </picture>
-
-**The skeptical reads are on the record and unanswered: launch-thread commenters asked why the paper never benchmarks against classical autotuning such as TVM's Ansor, and one measured CUTLASS roughly 3x faster than AutoKernel's result on 4k fp16 GEMM, while another pointed at DeepMind's AlphaEvolve improving matrix-multiply kernels a generation earlier.**
 
 ## Strengths
 
@@ -82,6 +80,8 @@ Not for production performance work that needs speedups validated against CUTLAS
 - 2026-12-22 - Volatile re-verification: recorded the December 22 README merge on the archived repository (pull request #36 naming the optimization service, 07:25 UTC), which ends the November 18 docs commit's run as the default branch's last commit; the archived flag still true.
 - 2026-12-29 - Rotation re-verification: status unchanged (the archive flag still true, last push still 2026-12-22, no release); every cited URL re-fetched, all live.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Karpathy Autoresearch](../karpathy-autoresearch/index.md) - the founding loop AutoKernel ports to GPU kernels
@@ -92,10 +92,10 @@ Not for production performance work that needs speedups validated against CUTLAS
 ## References
 
 - https://github.com/RightNow-AI/autokernel - README: the five-script pipeline, nine kernel types, KernelBench bridge, design choices, and the v1.0.0-to-v1.3.0 changelog (fetched 200 via the GitHub API, 2026-10-23)
-- https://api.github.com/repos/RightNow-AI/autokernel - stars, forks, open issues, created and pushed dates, MIT license, and topics for the as-of status (fetched 200, 2026-10-23)
+- https://api.github.com/repos/RightNow-AI/autokernel - stars, open issues, created and pushed dates, MIT license, and topics (fetched 200, 2026-10-23)
 - https://arxiv.org/abs/2603.21331 - the authors' paper: five-stage correctness harness, 9,000 lines of Python, and the H100 claims (5.29x eager on RMSNorm, 2.82x on softmax) (fetched 200 via the arXiv API, 2026-10-23)
-- https://hn.algolia.com/api/v1/search?query=autokernel&tags=story - the 47-point, 10-comment launch thread of 2026-03-11 and the small May paper listing (fetched 200, 2026-10-23)
+- https://hn.algolia.com/api/v1/search?query=autokernel&tags=story - the 2026-03-11 launch thread and the small May paper listing (fetched 200, 2026-10-23)
 - https://hn.algolia.com/api/v1/items/47332688 - the launch thread's critical comments: the Ansor comparison gap, the CUTLASS 3x GEMM rebuttal, and the AlphaEvolve precedent (fetched 200, 2026-10-23)
 - https://www.rightnowai.co/ - the company: "the kernel lab behind instant AI", YC backing, and the System Zero product line (fetched 200, 2026-10-23)
-- https://www.rightnowai.co/forge - the enterprise offer, a redirect into the contact funnel with no published prices at the 2026-10-23 fetch; re-fetched 2026-11-18 reading as a generic Contact Us page after the README dropped the retired link (fetched 308 to 200, 2026-10-23 and 2026-11-18)
-- https://api.github.com/repos/RightNow-AI/autokernel/commits?per_page=3 - the default branch's November 8 blackwell merge and November 9 long-context prefill landing behind the last correction, and the November 18 docs commit dropping the retired Forge link behind this refresh (fetched 200, 2026-11-11 and 2026-11-18)
+- https://www.rightnowai.co/forge - the retired Forge enterprise offer, its URL now serving a generic contact page (fetched 200, 2026-11-18)
+- https://api.github.com/repos/RightNow-AI/autokernel/commits?per_page=3 - the default-branch commits behind the November landings and the November 18 README Forge-link drop (fetched 200, 2026-11-18)

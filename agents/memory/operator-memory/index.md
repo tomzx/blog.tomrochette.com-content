@@ -1,7 +1,7 @@
 ---
 title: Operator Memory
 created: 2026-10-17
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, documentation, markdown, context-engineering]
 readability: 3
@@ -25,20 +25,15 @@ It came out of the author's August 2025 internal/ folder convention and ships wi
 
 ## Status
 
-**Young, single-author, and carried by one viral essay.**
-461 stars as of 2026-11-04 (GitHub API), with the repository pushed 2026-12-14, created 2026-08-16, BSD-3-Clause, re-checked 2026-12-27.
+**Active.**
+Pushed 2026-12-14 (GitHub API, re-checked 2026-12-30), with PRs still landing, the latest #84 (2026-12-14).
+Latest release deepseek@v0.5.1, published 2026-12-14.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=aerovato/operator-memory&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=aerovato/operator-memory&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=aerovato/operator-memory&type=date&legend=top-left" />
 </picture>
-claude-code@v0.3.1 (November 22) reuses the preamble in full-history forks; since then the default branch retired preamble v1.1 so v2.0 is the only preamble and consolidated the source checkouts and Copilot guides in the references docs (November 22 to 24, unreleased).
-
-The batch shipped: codex@v0.6.0 (November 25) carries the preamble v1.1 retirement and the v2.1 rollout, codex@v0.6.1 (November 25) restores the preamble after first-turn edits and reorganizes the brain docs, and helper@v1.14.1 (November 26) recovers conflicting Codex marketplace installs. deepseek@v0.5.1 (December 14) ends the quiet stretch that followed: the DeepSeek adapter's memory prompt is ordered correctly and its version gating removed (PR #84).
-
-The liao.gg essay (2026-10-03, updated 2026-10-05) reached 392 points and 312 comments on Hacker News, and the repository is the essay's grounded implementation, so the adoption and the argument share one author.
-Development is active: the helper passed 26 npm releases in three months (now at 1.14.1, with the core's machine-stable versioned preamble rollout landed), and the roadmap names an observation engine, reliable brain updates, and cache-aware preamble rendering as unfinished work.
 
 ## Strengths
 
@@ -89,6 +84,8 @@ Not for teams needing measured retrieval quality (none exists here), enterprise 
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched live (the repository and issue-comment state re-read through authenticated gh api where the anonymous fetches answered 403, the raw README, the architecture and comparison docs, the raw LICENSE, the npm registry at 1.14.1, and the essay site, which answered 200 again after its 403 bot wall), no facts changed (helper still at 1.14.1 on the registry and the repository quiet since the December 14 deepseek@v0.5.1 release).
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched live (the repository quiet since the December 14 deepseek@v0.5.1 release, the raw README, architecture, and comparison docs re-read, the registry re-verified with the helper still at 1.14.1, the essay site answering 200), no facts changed.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [File-based agent memory](../file-based-agent-memory/index.md) - the convention this productizes, and the thesis's cheapest form
@@ -98,12 +95,12 @@ Not for teams needing measured retrieval quality (none exists here), enterprise 
 
 ## References
 
-- https://github.com/aerovato/operator-memory - repository, 461 stars, BSD-3-Clause, activity (GitHub API, as of 2026-10-17)
+- https://github.com/aerovato/operator-memory - repository, BSD-3-Clause, activity (GitHub API, as of 2026-12-30)
 - https://raw.githubusercontent.com/aerovato/operator-memory/main/README.md - the loop, partitions, harness table, roadmap, and the VS-other-memory-plugins positioning
 - https://raw.githubusercontent.com/aerovato/operator-memory/main/docs/architecture.md - the deterministic preamble, catalogs and read_if indexes, the no-RAG argument, and the partition authority order
 - https://raw.githubusercontent.com/aerovato/operator-memory/main/docs/comparison.md - the anti-replay comparison and the five failure modes of capture-based memory
 - https://raw.githubusercontent.com/aerovato/operator-memory/main/LICENSE - the BSD-3-Clause license text
-- https://registry.npmjs.org/@aerovato%2Foperator-helper - publish history: 24 releases, 1.0.0 (2026-08-16) to 1.13.0 (2026-11-21)
+- https://registry.npmjs.org/@aerovato%2Foperator-helper - publish history: 26 releases, 1.0.0 (2026-08-16) to 1.14.1 (2026-11-26)
 - https://liao.gg/blog/agents-dont-need-memory - the author's essay (2026-10-03, updated 2026-10-05), the project's public argument (the site served a site-wide 403 bot wall to non-browser fetches as of 2026-11-13, recorded per the bot-wall ruling; it answered 200 again on the 2026-12-27 rotation read)
 - https://news.ycombinator.com/item?id=49945933 - the essay's thread (392 points, 312 comments, 2026-10-03), the critical engagement with the documentation-over-recall position
 - https://api.github.com/repos/aerovato/operator-memory/issues/comments/5979061413 - the benchmark exchange in issue #48: the counterparty's position that current memory benchmarks test RAG wrappers, not memory systems

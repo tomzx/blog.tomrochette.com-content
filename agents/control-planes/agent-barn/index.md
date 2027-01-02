@@ -1,9 +1,9 @@
 ---
 title: Agent Barn
 created: 2026-11-05
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, agent-operations, multi-tenant, kubernetes, self-hosted, open-source, llm=glm-5.4]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, control-planes, agent-operations, multi-tenant, kubernetes, self-hosted, open-source, llm=glm-5.4, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Platform engineers who want AI agents as chat coworkers (Slack, Teams, Telegram, Discord) running inside their own Kubernetes cluster, with per-agent cost attribution and access roles, and who accept a 0.22.x product.
@@ -27,16 +27,16 @@ Built by AAI Labs, a company in Vilnius, Lithuania.
 
 ## Status
 
-Active and young: 111 stars and 7 forks, with 23 open issues and pull requests (16 issues and 7 pull requests by the search API) as of 2027-01-01 (24 with 16 issues and 8 pull requests on 2026-12-29, 23 with 16 issues and 7 pull requests on 2026-12-27, 27 with 16 issues and 11 pull requests on 2026-12-26, 26 with 16 issues and 10 pull requests on 2026-12-25, 20 with 12 on 2026-12-23), created 2026-05-05, with the default branch's latest commit still the 2026-12-29 staging promotion #640 (the 2027-01-01 repository push landing off main), carrying the API pod's memory limit raised to 1.5Gi, #639, after the staging promotion #633 carrying the platform-usage work with the usage-users page removed, #632, after the staging promotion #622 carrying the TanStack Router web app and email-inbound fixes, after the staging merge #584 carrying the public job engine dashboard's own host and the Account page's self-service name fix, its #583 public-hatchet-host merge behind it, after the staging merge #576 carrying the worker-agent-provisioning environment fix, with the 2026-12-18 staging merges #565 and #564 bringing the listen-in quiet-typing work behind it, after the 2026-12-17 agents-messaging-agents staging merge #558 and a Hermes listening-turn status fix, after the staging merge #551 carrying AF-572's hatchet chart bump for its dashboard host and the staging merge #530 of 2026-12-15 and AF-559's production resource fixes of 2026-12-14: a 64Mi volume-stats request meeting prod's LimitRange minimum, #529, and 1Gi postgres headroom for postgres-app and postgres-litellm stopping backend OOM kills, #527) (staging merges #506 and #507 and the artifact-storage backfill, #503, before them) and the release train moving through v0.27.0 (2026-12-03) and v0.27.1 (2026-12-04, a fix keeping Agent Barn's compulsory tools on scheduled jobs and a model-unavailable banner wording change) to v0.28.0 (2026-12-07, workflow approval requests sent to Slack and a Member's own confirmation required before a chat creates a workflow or starts a run) and v0.29.0 (2026-12-09, playbooks that answer in JSON now offered only models that can, OpenClaw bootstrap file limits raised with a warning when AGENTS.md is cut) and v0.30.0 (2026-12-11, API keys connectable through a link instead of chat and usable without a restart, the Bot Limit made a setting with Bots no longer filling the Agent Limit, one Slack app's /agentbarn command no longer grabbable by another, Claude.ai and ChatGPT on the web accepted as MCP clients, and pyjwt and certifi security bumps) and v0.31.0 (2026-12-19, the coworker-conversation train: Agents talking like coworkers with one focused question, polite declines, and no credentials in chat (AF-509), Template owners warned about lines that conflict with platform rules (AF-556), and a running Agent's status kept current on its settings pages (AF-481)), with v0.31.1 (2026-12-20, the staging promotion) and v0.31.2 (2026-12-21, Slack Bot access open by default, the Account page letting users fix their own name, and the public job engine dashboard hosted apart) and v0.33.0 (2026-12-27, seven Python security bumps with 21 findings beside FastAPI 0.168.5 and fast-uri and undici overrides, job-engine and worker stop alerts (AF-572), sales' read-only spend view per org and owner, and the Usage Users page removed until spend is attributed to people (AF-610)) and v0.32.0 (2026-12-25, Environment Health sped up and split across four pages (AF-588), the Agent volume warning repeated every 12 hours instead of 4, and hindsight's postgres sized at 1.5Gi with no parallel workers) after v0.26.0 (2026-11-24), v0.24.0 and v0.25.0 (2026-11-23), v0.23.0 (2026-11-19), and v0.22.0 (2026-11-11).
+**Active.**
+The default branch's latest commit is the 2026-12-29 staging promotion #640, with the repository push of 2027-01-01 landing off main.
+16 open issues and 7 open pull requests as of 2027-01-01 by the search API.
+Latest release v0.33.0, published 2026-12-27.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=aai-labs/agent-barn&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=aai-labs/agent-barn&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=aai-labs/agent-barn&type=date&legend=top-left" />
 </picture>
-
-**The community footprint is close to absent in discussion (a Hacker News search returns no thread about this project) but present in coverage: the OECD.AI policy catalogue carries a descriptive entry, the docs site is fully written rather than a shell, and the vendor's LinkedIn launch post dates the public release to September 2026.**
-The traction call this note rests on: six months to 111 stars is thin next to the planes above it in this category, but the combination of a weekly release train, production deployment guides that name their own gaps (no high availability, no autoscaling, no default database recovery), and independent third-party description clears the zero-coverage tail below this category's bar.
 
 ## Strengths
 
@@ -90,6 +90,7 @@ Not for teams that need per-command approval on the default runtime today, a sta
 - 2026-12-27 - Volatile refresh: the default branch moved to the 2026-12-26 staging promotion (#633) carrying the platform-usage work with the usage-users page removed (#632); the counters refreshed by type (16 open issues, 7 open pull requests as of 2026-12-27) with the 2026-12-27 repository push landing off main.
 - 2026-12-29 - Volatile refresh: the default branch moved to the 2026-12-29 staging promotion (#640) carrying the API pod's memory limit raised to 1.5Gi (#639); the counters holding by type (16 open issues, 8 open pull requests as of 2026-12-29).
 - 2027-01-01 - Volatile refresh: the default branch holding at the 2026-12-29 staging promotion (#640) with the 2027-01-01 repository push landing off main; the counters refreshed by type (16 open issues, 7 open pull requests as of 2027-01-01).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -101,8 +102,8 @@ Not for teams that need per-command approval on the default runtime today, a sta
 ## References
 
 - https://github.com/aai-labs/agent-barn - README: architecture, quickstart, runtimes, capabilities table, analytics disclosure, license
-- https://api.github.com/repos/aai-labs/agent-barn - stars, forks, issues, creation and push dates as of 2026-11-05
-- https://api.github.com/repos/aai-labs/agent-barn/releases - the v0.20.x to v0.30.0 release train
+- https://api.github.com/repos/aai-labs/agent-barn - repository API: creation and push dates, read through 2027-01-01, and the open issue and pull request counts
+- https://api.github.com/repos/aai-labs/agent-barn/releases - the release list, most recently v0.33.0 (2026-12-27)
 - https://github.com/aai-labs/agent-barn/blob/main/docs/features/agent-workflows.md - the workflow docs defining the Approval step against an Agent step, the workflow approval decisions and their Slack replies, and the command_approval and approval_step waiting states, read 2026-12-07
 - https://agentbarn.dev - product site: the one-control-plane framing, runtime choice, and self-hosting promise
 - https://agentbarn.dev/guides/self-hosting/deploy-kubernetes - the production deployment guide: services deployed, cluster prerequisites, and what Helmfile brings up

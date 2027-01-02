@@ -1,9 +1,9 @@
 ---
 title: Continuous Claude
 created: 2026-12-05
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, loop-runner, pull-requests, automation, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, loop-runner, pull-requests, automation, open-source, llm=glm-5.3-flash]
 readability: 3
 audience_notes: >
   Engineers with a long mechanical job on a GitHub repository (raising test coverage, a staged refactor) who wonder whether an agent can grind through it unattended.
@@ -24,10 +24,10 @@ Anand Chowdhary created it on 2025-11-15 for a contract job that asked for a jum
 
 ## Status
 
-Quiet on the default branch since a push on 2026-10-29; 2 open issues, 1,387 stars, and 92 forks as of 2026-12-05 (GitHub API).
-The release line counts 61 releases to v0.24.9 (2026-09-27), a fix that counts every pull request comment and fails closed on lookup errors.
-The contributor list shows the author, one other account, and two bots, and the repository holds two runners, two installers, a changelog, and a test directory.
-The launch thread (Show HN, 2025-11-15, 170 points, 62 comments) carries replies from other users: one recounts a coworker's coverage drive that left a mess of awful tests, one jokes about the token bill, and one asks for open-source examples of projects that improved themselves this way.
+**Dormant.**
+Quiet on the default branch since a push on 2026-10-29 (GitHub API).
+2 open issues as of 2026-12-05 (GitHub API).
+Latest release v0.24.9, published 2026-09-27.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AnandChowdhary/continuous-claude&type=date&theme=dark&legend=top-left" />
@@ -74,6 +74,7 @@ Not for a repository whose tests cannot judge the work, or for a loop left runni
 - 2026-12-15 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, their facts re-grounded through the authenticated API); still quiet since the 2026-10-29 push with v0.24.9 (2026-09-27) the release head.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); quiet on main since 2026-10-29 with v0.24.9 (2026-09-27) still the latest release, no factual drift.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); quiet on main since 2026-10-29 with v0.24.9 (2026-09-27) still the latest release, no factual drift.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue evidence, and the last release per the owner Status ruling, removing the star and fork figures, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -85,12 +86,10 @@ Not for a repository whose tests cannot judge the work, or for a loop left runni
 
 ## References
 
-- https://api.github.com/repos/AnandChowdhary/continuous-claude - repository metadata: created 2025-11-15, default branch main, MIT, pushed 2026-10-29, 1,387 stars, 92 forks, 2 open issues, as of 2026-12-05
+- https://api.github.com/repos/AnandChowdhary/continuous-claude - repository metadata: created 2025-11-15, default branch main, MIT, pushed 2026-10-29, 2 open issues, as of 2026-12-05
 - https://raw.githubusercontent.com/AnandChowdhary/continuous-claude/main/README.md - the loop steps, the shared notes file, the two providers, the PowerShell runner's limits, the GitHub-only pull request workflow, and the origin story
 - https://api.github.com/repos/AnandChowdhary/continuous-claude/contents/LICENSE - the MIT terms
 - https://api.github.com/repos/AnandChowdhary/continuous-claude/releases?per_page=100 - the release list, 61 releases to v0.24.9 (2026-09-27)
 - https://api.github.com/repos/AnandChowdhary/continuous-claude/releases/latest - the v0.24.9 note: all pull request comments counted, failing closed on lookup errors
-- https://api.github.com/repos/AnandChowdhary/continuous-claude/contributors - the author, one other account, and two bots, as of 2026-12-05
-- https://api.github.com/repos/AnandChowdhary/continuous-claude/contents - the file list: two runners, two installers, a changelog, and a test directory
 - https://anandchowdhary.com/open-source/2025/continuous-claude - the author's project page, which carries the README
 - https://hn.algolia.com/api/v1/items/45938517 - the Show HN thread of 2025-11-15 (170 points, 62 comments): the test quality, token cost, and finished-examples replies from other users

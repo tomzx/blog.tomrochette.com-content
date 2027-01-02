@@ -1,7 +1,7 @@
 ---
 title: Navan Chauhan
 created: 2026-11-14
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, people, publications, software-factory, dark-factory, agentic-loops, llm=glm-5.4]
 readability: 3
@@ -23,11 +23,8 @@ Around that core he writes agentic-loop economics ("The Unreasonable Effectivene
 
 ## Status
 
-Active, with the breakout inside the section's coverage window.
-The team's essay hit Hacker News on 2026-02-07 at 304 points with about 450 comments as of 2026-11-14, and Simon Willison's same-day writeup called the demoed system "a glimpse of one potential future of software development".
-The blog cadence is a few posts a month, mixed between agent topics and personal projects (Siri shortcuts, self-hosting, Gopher clients), so the factory thread advances in bursts rather than weekly.
-He stays in the public argument: an Algolia comment search shows him answering factory threads through 2026-10-16, including the critical "Why Software Factories Fail (or: harness engineering is not enough)" discussion in July 2026.
-His GitHub (148 followers and 78 public repos as of 2026-12-28) holds the tooling around the writing (Leash, a Cedar-policy sandbox; iGopherBrowser) rather than the factory itself, which stayed proprietary.
+**Active.**
+Last post "What's in a ring?" (2026-11-29), with public thread answers through 2026-10-16.
 
 ## Strengths
 
@@ -74,6 +71,7 @@ Not for readers who want daily output, a cloneable reference implementation, or 
 - 2026-12-10 - Rotation re-verification, every cited URL re-fetched and live: one new post since the last pass, the non-agent home-telephony piece "What's in a ring?" (2026-11-29, fetched and added to References), moving the count to fifteen 2026 posts with the agent-era count still seven; GitHub reads 146 followers.
 - 2026-12-19 - Rotation re-verification, every cited URL re-fetched and live: no new post since "What's in a ring?" (2026-11-29, the 2026 count still fifteen with seven agent-era), his newest thread answer still 2026-10-16 with the breakout thread unchanged, and GitHub reads 146 followers with the public-repo count up from 73 to 75.
 - 2026-12-28 - Rotation re-verification, every cited URL re-fetched and live: no new post since "What's in a ring?" (2026-11-29, the 2026 count still fifteen with seven agent-era), his newest thread answer still 2026-10-16 with the breakout thread unchanged, and GitHub reads 148 followers with the public-repo count up from 75 to 78.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -90,7 +88,6 @@ Not for readers who want daily output, a cloneable reference implementation, or 
 - https://web.navan.dev/posts/2026-11-29-whats-in-a-ring.html - the 2026-11-29 home-telephony post (programmatic SMS and calls through a USB cellular modem and Asterisk), the newest post overall
 - https://web.navan.dev/posts/2026-05-06-how-to-build-your-own-software-factory.html - his factory essay: build order, task packets, no-op case, failure modes
 - https://factory.strongdm.ai/ - the team manifesto (2026-02-06): the Digital Twin Universe, scenarios and satisfaction, the no-human-review rules, and the three-person team roster
-- https://simonwillison.net/2026/Feb/7/software-factory/ - the independent coverage naming him and the team, "a glimpse of one potential future"
 - https://hn.algolia.com/api/v1/items/46924426 - the 304-point "Software factories and the agentic moment" Hacker News thread (about 450 comments as of 2026-11-14), the in-window breakout
 - https://hn.algolia.com/api/v1/search?tags=comment,author_navanchauhan - his public thread participation through 2026-10-16, including the critical "Why Software Factories Fail" discussion
 - https://github.com/navanchauhan - GitHub profile: 148 followers and 78 public repos as of 2026-12-28

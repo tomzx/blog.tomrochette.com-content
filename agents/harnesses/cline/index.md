@@ -1,7 +1,7 @@
 ---
 title: Cline
 created: 2026-08-24
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, open-source, byok]
 readability: 3
@@ -27,24 +27,15 @@ Any provider works: Anthropic, OpenAI, Google, OpenRouter, Bedrock, Azure, Verte
 
 ## Status
 
-**Active and large.**
-The repository shows about 70.3k stars and 7.7k forks as of 2026-10-15, with 250+ contributors and an Apache-2.0 license held by Cline Bot Inc.
-The vendor announced Cline joining Replit in December 2026: new account sign-ups closed December 16, 2026, Cline credits and ClinePass keep working until January 15, 2027, account data is deleted by February 12, 2027, Cloud tasks are deprecated, and the open source harness (VS Code extension, JetBrains plugin, CLI, and desktop app) continues on any provider you connect (docs.cline.bot, read 2026-12-28).
+**Active.**
+Repository pushed 2026-12-23 (GitHub API, as of 2026-12-28).
+Latest release v4.1.30, published December 16, 2026.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cline/cline&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cline/cline&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=cline/cline&type=date&legend=top-left" />
 </picture>
-
-The VS Code Marketplace page shows 6,346,989 installs as of 2026-12-28 (read through the marketplace gallery query POST; 6,195,570 as of 2026-12-11), having crossed six million, and a 4.1/5 average rating as of 2026-09-22; the product site claims 11M+ installs across the marketplace and Open VSX.
-The project started as the "Claude Dev" extension in late 2024 and has been renamed and corporatized since.
-v4.1.25 (October 16, 2026) began rolling out Cline Cloud sessions: a task runs in a hosted sandbox on a GitHub repo and branch you pick, shows up in Recent and History with its status, notifies you when it finishes, and keeps running after you close your editor ([release notes](https://github.com/cline/cline/releases), rolling out gradually).
-v4.1.26 (October 26, 2026) deepened the cloud side with a Local/Cloud model toggle for new cloud tasks (the hosted model saved separately from local ones) and a progress card for sandbox starts, and refreshed the provider catalog: ClinePass now defaults to Kimi K3.1 Pro, the free list swaps in Reflection Beam, Nemotron 3.5 Lightning, and Laguna S 2.1, and GPT-6 models get `max_completion_tokens` on OpenAI-compatible endpoints while Gemini free-tier keys stop failing on native Google Search; the component tags moved the same day (cli-v3.0.74, desktop-v0.0.49, and sdk v0.2.0).
-v4.1.27 (November 21, 2026) kept the polish train running: an LM Studio API-key field for servers that require authentication, read-only badges on MCP tools whose server declares them, a Privacy settings link into the web app's data-use preferences, the Cline provider starting on the first free model when no model is saved, a reasoning-effort dropdown that shows the effort a new task will actually use with a Default entry, provider model lists refreshing after a key or base URL save, and `read_files` results no longer cut to 8k characters on the way to the model, with the component tags moving the same day (cli-v3.0.75, desktop-v0.0.50, and sdk v0.2.1).
-v4.1.28 (November 26, 2026) refreshed the model catalog: the OpenAI provider stops listing ids the upstream catalog marks deprecated (among them `gpt-4o`, `gpt-4.1`, `gpt-5`, `gpt-5-mini`, `gpt-5.1`, `gpt-5.3-codex`, `o3`, and `o3-pro`), `gpt-5.3-codex-spark` leaves the ChatGPT-subscription list, and the Concentrate and Prima Labs providers join, with the component tags moving the same day (cli-v3.0.76, desktop-v0.0.51, and sdk v0.2.2).
-v4.1.29 (December 16, 2026) added a Local Models tab in Settings for running models on this machine with Ollama or LM Studio, showing your hardware, installed and running runtimes, downloaded models, and how well each fits, with start, download, load, unload, delete, and model-switch actions from the tab, and v4.1.30 (December 16, 2026) tidied the Cline credits and ClinePass ending notice into one smaller clickable strip linking the announcement with the refund policy as a sentence in the body, the component tags moving beside them (cli-v3.0.77, desktop-v0.0.52, and sdk v0.2.3).
-Beyond the open harness, the vendor now sells Cline Spec Driven, an enterprise agent platform built with LG CNS that runs a specialized-agent pipeline over a licensed, self-hostable deployment, listed on the product site as of 2026-10-06.
 
 ## Strengths
 
@@ -111,6 +102,7 @@ Not for teams that require every client binary open or a coding-agnostic automat
 - 2026-12-22 - Rotation re-verification, re-fetching every cited reference (all live in the category's 58-URL liveness sweep): v4.1.30 (published December 16) still the newest release with the repository pushed 2026-12-21 (GitHub API), against the GitHub releases API.
 - 2026-12-25 - Refreshed the push date to 2026-12-23 (GitHub API), with v4.1.30 (published December 16) still the newest release.
 - 2026-12-28 - Rotation re-verification, re-fetching every cited reference (all live): recorded Cline joining Replit with the hosted side winding down (sign-ups closed December 16, 2026, credits and ClinePass working until January 15, 2027, account data deleted by February 12, 2027, Cloud tasks deprecated, Teams purchases refunded, the open source harness continuing on your own provider keys), grounded on the docs index page; refreshed the marketplace install figure to 6,346,989 as of 2026-12-28 through the gallery query POST, re-read the releases feed (v4.1.30 of December 16 still the newest) with the repository pushed 2026-12-23, and appended the Price history row, against the GitHub API, the marketplace POST endpoint, and the docs.
+- 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner's Status ruling, removing the star, fork, contributor, and install figures, the Replit wind-down detail, and the release-train lines, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -121,11 +113,11 @@ Not for teams that require every client binary open or a coding-agnostic automat
 
 ## References
 
-- https://github.com/cline/cline - surfaces, rules, SDK, license, repository scale as of 2026-10-17
-- https://cline.bot/ - product overview, install and star claims
+- https://github.com/cline/cline - surfaces, rules, SDK, license, pushed 2026-12-23
+- https://cline.bot/ - product overview and the vendor install claim
 - https://cline.bot/pricing - free core, usage billing, enterprise tiers
-- https://cline.bot/cline-pass - the open-weights subscription and its labs (the 2026-12-28 re-fetch answers a JS shell to the plain fetcher; the wind-down is grounded on the docs index page)
-- https://docs.cline.bot/ - agent overview and configuration documentation; its index page now announces Cline joining Replit with Cline accounts, credits, and ClinePass winding down (read 2026-12-28 through the plain-text fetcher after plain curl answered an empty shell: sign-ups closed December 16, 2026, credits and ClinePass working until January 15, 2027, account data deleted by February 12, 2027); the ClinePass flat-$9.99 description stands from the 2026-12-03 rendered read
-- https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev - verifiable install count, 6,346,989 as of 2026-12-28 (read through the gallery query POST; 6,195,570 as of 2026-12-11), and ratings
+- https://cline.bot/cline-pass - the open-weights subscription and its labs; the wind-down is grounded on the docs index page
+- https://docs.cline.bot/ - agent overview and configuration documentation; its index page announces Cline joining Replit with Cline accounts, credits, and ClinePass winding down (sign-ups closed December 16, 2026, credits and ClinePass working until January 15, 2027, account data deleted by February 12, 2027), and the ClinePass flat-$9.99 description from the 2026-12-03 read
+- https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev - the marketplace record grounding the Cautions install figure and ratings
 - https://news.ycombinator.com/item?id=43360564 - early community thread on Cline as an autonomous VS Code agent
 - https://news.ycombinator.com/item?id=48525711 - Ask HN thread on reducing Cline's token usage

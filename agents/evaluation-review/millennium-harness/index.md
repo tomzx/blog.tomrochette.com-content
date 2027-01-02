@@ -1,9 +1,9 @@
 ---
 title: Millennium Harness
 created: 2026-12-05
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, formal-verification, proof-checking, reward-hacking, evaluation]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, formal-verification, proof-checking, reward-hacking, evaluation, llm=glm-5.3-flash, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers who run proof-generating or vericoding agents on Lean 4 or Dafny tasks and want an acceptance test the agent cannot game.
@@ -23,12 +23,10 @@ The same repository carries Millennium RSI, a loop in which an improver model re
 
 ## Status
 
-**Active, single-handed, and quiet: one README edit in the seven weeks to 2026-12-09.**
-The repository counts 2,938 stars and 130 forks as of 2026-12-05, was created 2025-02-22, saw a commit on its main branch on 2026-10-22, and then one more on 2026-12-09 (the README now states what Millennium Harness is near the top).
-It has no tag or release, and its citation record dates the software to 2026-10-28.
-Its 149 open issues are not a user signal: none is closed, and of the first hundred the search API returns, 99 are the owner's own task tickets.
-The dozen newest I read are tickets for an unrelated virtual-office project, apart from one drive-by vulnerability report.
-The footprint outside GitHub is thin: zero Hacker News stories on the repository, the harness name, or the author, directory listings, and one descriptive third-party blog post with no comments.
+**Active.**
+Main-branch commits on 2026-10-22 and 2026-12-09, the latter a README edit stating what Millennium Harness is near the top.
+149 open issues as of 2026-12-05, almost all the owner's own task tickets rather than user reports.
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sahibzada-allahyar/Formal-Verification-RSI&type=date&theme=dark&legend=top-left" />
@@ -78,6 +76,7 @@ Not for general code review, natural-language outputs, or as evidence that gatin
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live, and everything re-confirmed unchanged (one contributor, no tag or release, 149 open issues, and the 2026-12-09 README edit still the main branch's newest commit).
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live, and everything re-confirmed unchanged (one contributor, no tag or release, 149 open issues, and the 2026-12-09 README edit still the main branch's newest commit).
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (the docs/audit-vericoded.md blob answered 429 to the batch fetcher and re-read through the authenticated API at HEAD, 12,684 bytes), and everything re-confirmed unchanged (no tag or release, 149 open issues, and the 2026-12-09 README edit still the main branch's newest commit).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the footprint commentary, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -88,12 +87,11 @@ Not for general code review, natural-language outputs, or as evidence that gatin
 
 ## References
 
-- https://github.com/sahibzada-allahyar/Formal-Verification-RSI - the repository: description, stars, forks, created and pushed dates, open issues, license (as of 2026-12-05)
+- https://github.com/sahibzada-allahyar/Formal-Verification-RSI - the repository: created and pushed dates, open issues, license (as of 2026-12-05)
 - https://github.com/sahibzada-allahyar/Formal-Verification-RSI/blob/main/README.md - the gate's definition, the 83 and 45 comparison, the RSI smoke run, install and pinned toolchains
 - https://github.com/sahibzada-allahyar/Formal-Verification-RSI/blob/main/docs/RESULTS.md - the living results: preregistered verdicts, the 96-cheat comparison, false-alarm rates, accepted cheats
 - https://github.com/sahibzada-allahyar/Formal-Verification-RSI/blob/main/docs/audit-vericoded.md - the 4,219-solution audit and its limitations
 - https://github.com/sahibzada-allahyar/Formal-Verification-RSI/blob/main/LICENSE - the MIT terms
-- https://github.com/sahibzada-allahyar/Formal-Verification-RSI/blob/main/CITATION.cff - the software citation record and its release date
 - https://github.com/sahibzada-allahyar/Formal-Verification-RSI/issues - the open-issue backlog (as of 2026-12-05)
 - https://arxiv.org/abs/2509.22908 - the vericoding benchmark paper behind the audited solution set
 - https://github.com/Beneficial-AI-Foundation/vericoding-benchmark - the audited benchmark repository

@@ -1,7 +1,7 @@
 ---
 title: Agent-Causality
 created: 2026-10-28
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, session-analytics, run-recording, replay, causal-analysis, open-source]
 readability: 3
@@ -24,20 +24,16 @@ Made by Vasant Kumar Mogia (Psionics) under AGPL-3.0-only, with an in-repository
 
 ## Status
 
-Young and active but essentially unadopted: 6 stars (the dated baseline), 2 forks, 2 open issues, created 2026-08-15, pushed 2026-12-15, newest release v0.3.2 (2026-11-30: the PyPI guide gains runnable CLI and SDK examples, an illustrated Explorer tour, and OpenCode, LangGraph, PostgreSQL, and OpenRouter instructions, and the Python package metadata now declares AGPL-3.0-only, matching the npm plugin) after v0.3.1 and plugin-v0.1.8 (both 2026-11-16), as of 2026-12-23.
-The registries confirm the thinness: PyPI served 0.3.1 at the 2026-11-18 reading and serves 0.3.2 as of 2026-12-07, and the OpenCode plugin 0.1.8 at the 2026-11-18 reading with 0.1.9 shipped to npm on 2026-11-30 without a GitHub release tag, with 45 PyPI downloads in the week to 2026-12-23 (after the 20 the week to 2026-12-18 and the 151 the week to 2026-11-18) and 395 npm downloads in the month to 2026-12-23 after 389 to 12-18 and 773 to 11-18 (the spikes land on release days).
-The v0.3.0 release tightened the capture contract (capture_tool now requires a provenance recorder when field sources are declared, and unattributed tool retries are rejected) and rebuilt the Explorer's failure story: the failure column shows the failure's visible declared ancestors, hidden stretches render as marked gaps, and selecting a node lights only its causal ancestors.
-The v0.3.1 and plugin-v0.1.8 releases (2026-11-16) are presentation-only: the Explorer is restyled as a night desk with a Daylight switch, the README now leads with a walkthrough of the explorer replaying the documented July 2025 Replit incident as 22 events, and the plugin release republishes that README with its runtime unchanged.
+**Active.**
+Pushed 2026-12-15, a paper-PDF update on the project site with no default-branch commit since, as of 2026-12-31.
+2 open issues as of 2026-12-31.
+Latest release v0.3.2, published 2026-11-30, with the npm plugin at 0.1.9 the same day.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Psionic-labs/Agent-Causality&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Psionic-labs/Agent-Causality&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Psionic-labs/Agent-Causality&type=date&legend=top-left" />
 </picture>
-
-The critical source is the project's own benchmark, and it is unusually frank: live OpenCode runs captured at micro/macro-average 1.0, but a cause recall of 0.3 over explicit-evidence edges and a joint ancestry of 0.0, with the README conceding that genuine causal interaction is unsupported from live traces.
-I found no independent discussion: the Hacker News story search returns zero hits, and the README's evidence is its own benchmark results.
-**A solo research-grade tool with a paper, frankly negative self-benchmarks, and no community verdict yet, so read the benchmark results before believing the causal claims.**
 
 ## Strengths
 
@@ -87,6 +83,7 @@ Not for cost reporting, transcript search, live dashboards, or anyone who needs 
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (44 checked across the rotation slice, all answering 200); no release after v0.3.2 and no default-branch commit after 2026-11-30, the pushed date unchanged at 2026-12-15; PyPI still 0.3.2 and the npm plugin still 0.1.9; downloads refreshed (PyPI week 20 to 45, npm month 389 to 395, window 2026-11-24 to 2026-12-23); forks and open issues unchanged at 2 and 2.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live (56 checked across the rotation slice, the orcareplay stargazers line the only non-200 and preflight-allowed there); no release after v0.3.2 (read from the per_page=100 releases feed) and no default-branch commit after the 2026-12-15 paper-PDF site update, the pushed date unchanged; PyPI still 0.3.2 and the npm plugin still 0.1.9; downloads refreshed (PyPI week 45 to 51, npm month 395 to 421, window 2026-11-29 to 2026-12-28); forks and open issues unchanged at 2 and 2.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (53 across the rotation slice, the api.github.com lines answering 403 to the unauthenticated batch and read through the authenticated API); no release after v0.3.2 (read from the per_page=100 releases feed) and no default-branch commit after the 2026-12-15 paper-PDF site update, the pushed date unchanged; PyPI still 0.3.2 and the npm plugin still 0.1.9; downloads refreshed (PyPI week 51 to 31, npm month 421 to 433, window 2026-11-30 to 2026-12-30); forks and open issues unchanged at 2 and 2.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -97,16 +94,12 @@ Not for cost reporting, transcript search, live dashboards, or anyone who needs 
 
 ## References
 
-- https://api.github.com/repos/Psionic-labs/Agent-Causality - 6 stars (the dated baseline), 2 forks, AGPL-3.0, created 2026-08-15, pushed 2026-11-26, as of 2026-11-29
+- https://api.github.com/repos/Psionic-labs/Agent-Causality - 6 stars (the dated baseline), 2 forks, AGPL-3.0, created 2026-08-15, pushed 2026-12-15 (re-read 2026-12-31)
 - https://raw.githubusercontent.com/Psionic-labs/Agent-Causality/main/LICENSING.md - the AGPL-3.0-only declaration, the section 13 reading, the commercial license by quote, and the contribution terms (landed 2026-11-26, fetched 2026-11-29)
-- https://raw.githubusercontent.com/Psionic-labs/Agent-Causality/main/README.md - the two-package contract, capture hooks, SQLite storage, Explorer views, benchmark summary, and the paper link (re-fetched 2026-11-18; the night-desk explorer tour and the Replit incident walkthrough are the v0.3.1 additions)
-- https://api.github.com/repos/Psionic-labs/Agent-Causality/releases - v0.3.1 and plugin-v0.1.8 (both 2026-11-16), v0.3.0 and plugin-v0.1.7 (both 2026-10-30), v0.2.1 (2026-10-22), v0.2.0 (2026-10-18), v0.1.4 (2026-10-14) (re-fetched 2026-11-29)
-- https://pypi.org/pypi/agent-causality/json - PyPI package, version 0.3.1, Python 3.11 or newer (re-fetched 2026-11-18)
-- https://registry.npmjs.org/@psionic-labs/opencode-agent-causality - the OpenCode plugin, latest 0.1.9 (published 2026-11-30 to npm without a GitHub release tag) after 0.1.8 (2026-11-16) (re-fetched 2026-12-18)
-- https://pypistats.org/api/packages/agent-causality/recent - 51 downloads in the week to 2026-12-28, behind the adoption claim (re-fetched 2026-12-28; 45 in the week to 2026-12-23, 20 in the week to 2026-12-18, 151 in the week to 2026-11-18)
-- https://api.npmjs.org/downloads/range/2026-11-29:2026-12-28/@psionic-labs/opencode-agent-causality - 421 downloads in the month to 2026-12-28 (fetched 2026-12-28)
-- https://api.npmjs.org/downloads/range/2026-10-19:2026-11-18/@psionic-labs/opencode-agent-causality - 773 downloads in the month to 2026-11-18 (fetched 2026-11-18)
-- https://api.npmjs.org/downloads/range/2026-11-19:2026-12-18/@psionic-labs/opencode-agent-causality - 389 downloads in the month to 2026-12-18 (fetched 2026-12-18)
+- https://raw.githubusercontent.com/Psionic-labs/Agent-Causality/main/README.md - the two-package contract, capture hooks, SQLite storage, Explorer views, benchmark summary, and the paper link
+- https://api.github.com/repos/Psionic-labs/Agent-Causality/releases - v0.3.2 (2026-11-30) the newest release, above v0.3.0 and plugin-v0.1.7 (both 2026-10-30, the breaking capture-contract release) (re-fetched 2026-12-31)
+- https://pypi.org/pypi/agent-causality/json - the PyPI package at 0.3.2 (re-read 2026-12-31)
+- https://registry.npmjs.org/@psionic-labs/opencode-agent-causality - the OpenCode plugin, latest 0.1.9 (published 2026-11-30 to npm without a GitHub release tag) (re-read 2026-12-31)
 - https://psionic-labs.github.io/Agent-Causality/opencode.html - the OpenCode integration guide (re-fetched 2026-11-18)
 - https://raw.githubusercontent.com/Psionic-labs/Agent-Causality/main/docs/benchmarks.md - the full benchmark results behind the negative-results claim (re-fetched 2026-11-18)
 - https://hn.algolia.com/api/v1/search?query=Agent-Causality&tags=story - zero stories, the empty independent footprint this note states (re-fetched 2026-11-18)

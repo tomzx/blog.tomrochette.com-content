@@ -1,9 +1,9 @@
 ---
 title: CodexMonitor
 created: 2026-10-23
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, session-analytics, observability, codex, desktop]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=deepseek-v4.1-flash, session-analytics, observability, codex, desktop]
 readability: 3
 audience_notes: >
   Engineers running OpenAI's Codex CLI who want one desktop surface for its threads, approvals, and account usage.
@@ -24,17 +24,15 @@ Made by Thomas Ricouard (Dimillian), an independent developer, under MIT; the si
 
 ## Status
 
-Dormant: 4,348 stars (the dated baseline), 413 forks, 93 open issues and pull requests on the repos endpoint with the issues-only search reading 76 beside 17 open pull requests, created 2026-01-11, last commit 2026-03-26, latest release v0.7.67 on 2026-03-24 (a 0.7.68 version bump landed in the repository the same day and was never released), as of 2026-12-29.
+**Dormant.**
+Last commit 2026-03-26, with 76 open issues and 17 open pull requests as of 2026-12-29.
+Latest release v0.7.67, published 2026-03-24.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Dimillian/CodexMonitor&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Dimillian/CodexMonitor&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Dimillian/CodexMonitor&type=date&legend=top-left" />
 </picture>
-
-It launched in January 2026 as "an app to monitor the (Codex) situation" and became the main third-party Codex GUI within weeks, drawing a public retraction from Theo of t3.gg, who dropped plans to build his own after using it.
-When OpenAI's own Codex desktop app appeared, Hacker News commenters called the two near-indistinguishable twins, with one crediting CodexMonitor's feature list first and another answering that every surface in this category looks alike; the repository's last commit landed days after that comparison.
-**Its ending is the finding: a 4,000-star third-party command center went quiet within two months of the vendor shipping the same surface, and its 93 open issues are still waiting.**
 
 ## Strengths
 
@@ -77,6 +75,7 @@ Its dormancy is the data point: vendor surfaces absorb third-party command cente
 - 2026-12-19 - Rotation re-verification: every cited URL re-fetched and live (repository and release APIs, the commits endpoint, README, site, and the near-twin HN thread); dormancy unchanged (last commit still 2026-03-26, releases still ending at v0.7.67 with the 0.7.68 bump unreleased) and open issues unchanged at 93 on the repos endpoint.
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (repository and release APIs, the commits endpoint, README, site, and the near-twin HN thread); dormancy unchanged (last commit still 2026-03-26, releases still ending at v0.7.67 with the 0.7.68 bump unreleased); forks 415 to 414, and the 93 the repos endpoint reads re-split as the issues-only search's 76 beside 17 open pull requests per the count ruling.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the repository, releases, and commits API lines retried through the authenticated API per the transient-403 ruling); dormancy unchanged (last commit still 2026-03-26, releases still ending at v0.7.67 with the 0.7.68 bump unreleased) and now stretching past nine months, with the thesis and caution moved with it; forks 414 to 413, open issues and pull requests unchanged at 93 on the repos endpoint.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -87,7 +86,7 @@ Its dormancy is the data point: vendor surfaces absorb third-party command cente
 
 ## References
 
-- https://api.github.com/repos/dimillian/codexmonitor - the repository, 4,348 stars, MIT, created 2026-01-11, last pushed 2026-03-26 (stars the dated baseline, counts re-read 2026-12-29)
+- https://api.github.com/repos/dimillian/codexmonitor - the repository, MIT, created 2026-01-11, last pushed 2026-03-26, 76 open issues and 17 open pull requests as of 2026-12-29
 - https://raw.githubusercontent.com/Dimillian/CodexMonitor/main/README.md - the feature set: workspaces, threads, composer, git and GitHub panels, daemon and iOS paths (re-fetched 2026-12-29)
 - https://www.codexmonitor.app - the positioning ("monitor your Codex situation"), the testimonials, and the beta disclaimer (re-fetched 2026-12-29)
 - https://api.github.com/repos/Dimillian/CodexMonitor/releases - the release line through v0.7.67 (2026-03-24), the signed installers, and the updater feed (re-fetched 2026-12-29)

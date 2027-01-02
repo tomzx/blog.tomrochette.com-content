@@ -1,7 +1,7 @@
 ---
 title: AgentsMesh
 created: 2026-10-02
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, agent-fleet, self-hosted, bsl]
 readability: 3
@@ -23,18 +23,16 @@ The license is Business Source License 1.1, source-available with a conversion d
 
 ## Status
 
-Repository removed: AgentsMesh/AgentsMesh returned 404 with no redirect as of 2026-10-29 (both the repository and its releases page, re-checked 2026-12-01), after a 2026-09-23 last push and v0.44.7 (2026-07-25) as the last stable tag; the product site agentsmesh.ai, its documentation, and the Docker Hub org are still online (six images, five stamped 2026-09-23, the oldest 2026-02-28, as of 2026-11-16), so the platform is distributed but its source and history are no longer public.
-The awesome-agent-orchestrators directory moved its AgentsMesh entry to its Resting watchlist on 2026-11-05, a third-party status signal that matches the quiet read here.
-The star-history chart below now ends at the removal and is the record of what was.
+**Dead.**
+Last push 2026-09-23, and the AgentsMesh/AgentsMesh repository was removed from GitHub (404 with no redirect) by 2026-10-29.
+No issues or PRs are reachable, the repository and its releases page returning 404 with no redirect (re-confirmed 2026-12-29).
+Last release v0.44.7, tagged 2026-07-25.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=AgentsMesh/AgentsMesh&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=AgentsMesh/AgentsMesh&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=AgentsMesh/AgentsMesh&type=date&legend=top-left" />
 </picture>
-
-**The adoption record is thin: a 3-point Show HN thread in March 2026 is the only independent footprint, so the hundred-agent story rests on the vendor's demo, not field reports.**
-The docs are unusually complete for that traction (quick start through full API reference), which is the strongest credibility signal the project has.
 
 ## Strengths
 
@@ -83,6 +81,7 @@ Not for open-source-license purists, solo users (a worktree manager is lighter),
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the repository and releases citations still 404 as recorded, re-confirmed through gh api, docs, Docker Hub, and the Show HN thread live, the six-image Docker Hub record unchanged, five stamped 2026-09-23 and the oldest 2026-02-28); the removal record stands unchanged.
 - 2026-12-25 - Re-verified in rotation: every cited URL re-fetched (the repository and releases citations still 404 as recorded, re-confirmed through gh api, docs, Docker Hub, and the Show HN thread live); the removal record stands unchanged.
 - 2026-12-29 - Re-verified in rotation: every cited URL re-fetched (the repository and releases citations still 404 as recorded, re-confirmed through gh api, docs, Docker Hub, and the Show HN thread live); the removal record stands unchanged.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -94,7 +93,7 @@ Not for open-source-license purists, solo users (a worktree manager is lighter),
 
 ## References
 
-- https://github.com/AgentsMesh/AgentsMesh - repository, BSL-1.1 license, stars, pod and loop architecture, and the push record as of 2026-10-02 (removed from GitHub by 2026-10-29, 404 with no redirect) <!-- preflight-allow: https://github.com/AgentsMesh/AgentsMesh -->
+- https://github.com/AgentsMesh/AgentsMesh - the repository and its BSL-1.1 license and pod-and-loop architecture as of 2026-10-02 (removed from GitHub by 2026-10-29, 404 with no redirect) <!-- preflight-allow: https://github.com/AgentsMesh/AgentsMesh -->
 - https://agentsmesh.ai/docs - the AgentPod, ticket, channel, loop, AgentFile, and MCP-tools documentation with the supported-harness list
 - https://github.com/AgentsMesh/AgentsMesh/releases - the v0.44.7 release (2026-07-25) anchoring the version and cadence claims (removed from GitHub by 2026-10-29) <!-- preflight-allow: https://github.com/AgentsMesh/AgentsMesh/releases -->
 - https://hub.docker.com/u/agentsmesh - the Docker Hub distribution used by the self-hosting path

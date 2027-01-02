@@ -1,7 +1,7 @@
 ---
 title: claude-reflect
 created: 2026-12-12
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, memory, claude-code, corrections]
 readability: 3
@@ -23,10 +23,9 @@ It is MIT-licensed, single-maintainer (Bayram Annakov), runs on macOS, Linux, an
 
 ## Status
 
-**Active development for nine months, dormant since October 2026.**
-The repository was created 2026-01-03 and produced 17 releases through v3.3.1, published 2026-10-03; the default branch's last commit and the newest release both date to that day, and nothing has moved since (GitHub API, as of 2026-12-30).
-2,020 stars and 188 forks as of 2026-12-12 (GitHub API).
-The 75-point Show HN of 2026-01-04 drew 28 comments, including context-rot and detection-brittleness objections, and the maker shipped v2 the same month answering issues raised in the thread.
+**Dormant.**
+No commit or release since 2026-10-03 (GitHub API, as of 2026-12-30).
+Latest release v3.3.1, published 2026-10-03.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=BayramAnnakov/claude-reflect&type=date&theme=dark&legend=top-left" />
@@ -72,6 +71,7 @@ Not for teams needing audited, multi-user memory, and not for anyone unwilling t
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched live (the repository and releases API endpoints, the raw README, and the Show HN thread), no facts changed (the default branch and the newest release both still date to 2026-10-03, v3.3.1 still the newest tag); the dormancy as-of clause refreshed to 2026-12-20.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched live (the repository and releases endpoints re-read through authenticated gh api where the anonymous fetches answered 403, the raw README, and the Show HN thread), no facts changed (the default branch and the newest release both still date to 2026-10-03, v3.3.1 still the newest tag); the dormancy as-of clause refreshed to 2026-12-27.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched live (the repository and releases endpoints re-read with the default branch and v3.3.1 both still dating to 2026-10-03, the raw README re-read, the Show HN thread intact), no facts changed; the dormancy as-of clause refreshed to 2026-12-30.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -82,7 +82,7 @@ Not for teams needing audited, multi-user memory, and not for anyone unwilling t
 
 ## References
 
-- https://github.com/BayramAnnakov/claude-reflect - repository, MIT license, stars and forks as of 2026-12-12.
+- https://github.com/BayramAnnakov/claude-reflect - repository, MIT license.
 - https://raw.githubusercontent.com/BayramAnnakov/claude-reflect/main/README.md - the capture loop, plugin-vs-mod table, installation, and feature list.
 - https://api.github.com/repos/BayramAnnakov/claude-reflect/releases - the 17-release train ending at v3.3.1 on 2026-10-03.
 - https://news.ycombinator.com/item?id=46484933 - the 75-point Show HN of 2026-01-04 with the context-rot and detection-brittleness objections and the maker's v2 response.

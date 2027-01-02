@@ -1,9 +1,9 @@
 ---
 title: Virtax
 created: 2026-12-29
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, microvm, self-hosted, source-available]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, microvm, self-hosted, source-available, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   For engineers evaluating self-hosted sandbox platforms for AI agents; assumes familiarity with microVM isolation (Firecracker, KVM) and the E2B-style sandbox API conventions.
@@ -19,18 +19,15 @@ The repository splits three ways: the edge (SDKs, CLI, API and clients) is Apach
 
 ## Status
 
-Young and shipping daily: 729 stars as of 2026-12-29, repository created 2026-11-24, pushed 2026-12-31, with v0.1.29 published 2026-12-31 (07:16 UTC) as the newest release on a train that has cut daily patches since late November.
-The train cut v0.1.28 on 2026-12-30 (19:40 UTC, holding the cluster's rules at 15 while closing 23 reported issues including two security matters with a read-Security-before-upgrading pointer) and v0.1.29 on 2026-12-31 (07:16 UTC, raising the cluster's rules to 16, one-way once raised, with 5 reported issues closed), with the repository pushed 2026-12-31.
+**Active.**
+Pushed 2027-01-01 (GitHub API).
+Latest release v0.1.30, published 2027-01-01.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=boxd-sh/virtax&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=boxd-sh/virtax&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=boxd-sh/virtax&type=date&legend=top-left" />
 </picture>
-
-The community footprint is thin and vendor-authored so far: the HN search is dominated by FPGA noise, and the one team-authored story found (a uffd-in-Zig pagefault post, 2026-12-18) drew 4 points and no comments, so every performance claim rests on the project's own README and docs.
-
-v0.1.30 shipped 2027-01-01 05:47 UTC as the newest release: the cluster's rules held at 16 so any node may still be given 0.1.29 again, 23 reported issues closed, every worker getting a new VMM and running machines taking a new init library in place, two faults of the prior releases mended (a live move losing a disk's newest writes, and a call into a machine held still, an exec or a file, refused), and `up` refusing a `dead_after` under 30 seconds, the newest release moving v0.1.29 -> v0.1.30, with the repository pushed 2027-01-01.
 
 ## Strengths
 
@@ -74,6 +71,7 @@ Not for companies past the 25-person or $10M line without a budget line, and not
 - 2026-12-31 - Volatile refresh: the daily train moved from v0.1.27 to v0.1.29 (v0.1.28 2026-12-30 19:40 UTC closing 23 reported issues with two security matters and an upgrade-note pointer, v0.1.29 2026-12-31 07:16 UTC raising the cluster's rules to 16, one-way once raised), with the repository pushed 2026-12-31.
 
 - 2027-01-01 - Volatile refresh recording v0.1.30 (2027-01-01 05:47 UTC, the cluster's rules held at 16 with any node still able to take 0.1.29, 23 reported issues closed, every worker getting a new VMM and running machines taking a new init library in place, a live move's lost newest disk writes and a held-still machine's refused calls mended, `up` refusing a `dead_after` under 30 seconds), the newest release moving v0.1.29 -> v0.1.30, with the repository pushed 2027-01-01.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -84,10 +82,10 @@ Not for companies past the 25-person or $10M line without a budget line, and not
 
 ## References
 
-- https://github.com/boxd-sh/virtax - repository, description, and star count as of 2026-12-29.
+- https://github.com/boxd-sh/virtax - repository and description.
 - https://raw.githubusercontent.com/boxd-sh/virtax/main/README.md - positioning, the free-tier boundary, and the workload framing.
 - https://raw.githubusercontent.com/boxd-sh/virtax/main/LICENSE - the three-license structure: Apache-2.0 edge, PolyForm Noncommercial 1.0.0 core with the Virtax Small Company Exception, GPL-2.0-only kernel <!-- preflight-license: unknown -->
 - https://virtax.dev - product site and docs hub.
 - https://virtax.dev/pricing - Community $0 and Commercial from $25 per worker vCPU as of 2026-12-29.
-- https://api.github.com/repos/boxd-sh/virtax/releases/latest - release train, v0.1.29 published 2026-12-31 (re-read 2026-12-31).
+- https://api.github.com/repos/boxd-sh/virtax/releases/latest - the release record grounding v0.1.30 (published 2027-01-01) as the newest release.
 - https://hn.algolia.com/api/v1/search?query=virtax&tags=story - the thin community-footprint signal.

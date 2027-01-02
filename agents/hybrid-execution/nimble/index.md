@@ -1,9 +1,9 @@
 ---
 title: Nimble
 created: 2026-09-21
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, system-one-models, decision-models, open-weights, data-curation, model-evaluation]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, hybrid-execution, structured-outputs, system-one-models, decision-models, open-weights, data-curation, model-evaluation, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers deciding between Jev and an open checkpoint, who care about human-labeled evidence more than launch posts.
@@ -23,22 +23,16 @@ The authors are Bespoke Labs with Maheswaran Sathiamoorthy, whose earlier Bespok
 
 ## Status
 
-**Active and sixty-seven days old as of 2026-11-24, with a near-zero HN footprint and the strongest verification artifacts of any project in the wave.**
-The repository was created 2026-09-18 and shows about 2,200 stars as of 2026-10-15 and 175 forks as of 2026-11-24 (pushed 2026-12-22 on branch activity, the default branch's newest commit the 2026-12-21 Pillow bump (#31) past the 2026-11-09 additions putting Nimble-v4.1 on the README timeline and the agent skill); the original weights were created 2026-09-18 and show 2,448 downloads and 256 likes as of 2026-12-19, with the v3 checkpoint at 230 downloads and 16 likes as of 2026-12-19.
-
-The project has shipped a second generation: Bespoke-Nimble-9B-v2 (created 2026-09-23) carries the fitted-temperature checkpoint this note records below, and Bespoke-Nimble-9B-v3 (created 2026-09-30) is a retrained LoRA on the same Qwen3.5-9B base released under CC BY-NC 4.0, non-commercial, unlike the Apache-2.0 v1 weights; the README's timeline also credits v2's move into Ollama (2026-09-29, `ollama pull nimble`) and v3's 2026-10-06 turn as the top open model under 25B on the Decision Index.
-A third generation runs on Bespoke's hosted API since 2026-10-13: Nimble-v4 (9B) and Nimble-v4-max (27B) at console.bespokelabs.ai, self-measured in the company's own 2026-10-12 run at 68.46 and 63.70 on the DI public suite, v4-max first overall and v4 first of the under-25B models, against Jev 1.13's 57.96 on the same suite; on 2026-11-05 the line shipped Nimble-v4.1 (27B), which the README's timeline reports tied for second on the Decision Index at release (70.0 overall and 72.74 on the public suite in the company's own run, up from v4-max's 68.46), served as `nimble-v4.1-max` with zero data retention and `nimble-latest` re-pointed to it, its weights published as the `v4.1` git tag of the Nimble-v4-max Hugging Face repository under the same CC BY-NC 4.0 license as v3; the board's edition-0.4 rebuild (2026-10-22, the Full score now entirely private) then carried a Bespoke Nimble v4 Max row (66.56, twenty-fifth of 248 after the 2026-10-29 regeneration), with Nimble 9B v3 at ninety-first (51.06, down from 56.88 on the 0.2.1 board) and v2 at 127th (42.06); the 2026-12-12 regeneration (384 configurations) crowd-shifts the family's rows at unchanged scores (v4.1 Max twenty-sixth of 384 at 70.03, v3 171st at 51.06, v2 227th at 42.06, from twenty-third, 159th, and 212th on the 2026-12-04 board of 364), and the 2026-12-21 regeneration (407 configurations) crowd-shifts them again at unchanged scores (v4.1 Max thirty-first of 407 at 70.03, v3 186th at 51.06, v2 242nd at 42.06), and the 2026-12-30 regeneration (441 configurations, generated 06:42 UTC) crowd-shifts them once more at unchanged scores (v4.1 Max forty-second of 441 at 70.03, v3 213th at 51.06, v2 272nd at 42.06).
-Bespoke submitted v3 to the Decision Index the day it shipped, publishing a full 0.2.1 run (56.88) with raw results in its own dataset, and on JevBench the frozen v1.6.1 open-weights snapshot read Nimble v3 at 53.5 (thirty-first) with the original 9B at 21.1 (as of 2026-10-15), while the re-based method-v1.8 board (composite ranks and scores re-read 2026-12-13 on the board's v1.8.30 artifact and 2026-12-19 on the v1.8.33 same-draw addendum, still at 269 ranked open-weights systems and 56 ranked API offerings; capability ranks kept as the pages displayed them on 2026-11-24) reads the open-weights v4-max at 73.76 on the composite (official #38), 9B v3 at 70.04 (official #83), and the original 9B at 44.51 (official #127), with the API board holding v4-max at 74.82 (official #12) and v4 at 43.23 (official #36, from #35).
+**Active.**
+Created 2026-09-18 and pushed 2026-12-22 on branch activity.
+PRs still landing, the latest the 2026-12-21 Pillow bump (#31).
+Latest release Nimble-v4.1 (27B), shipped 2026-11-05.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=bespokelabsai/nimble&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=bespokelabsai/nimble&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=bespokelabsai/nimble&type=date&legend=top-left" />
 </picture>
-
-The Hacker News submission (2026-09-18) sits at 7 points and zero comments, so I state plainly that the community footprint is absent.
-What substitutes is in the repo: a 13-subset, 3,880-record human-labeled suite (VitaminC, MASSIVE in English and German, BoolQ, SQuAD 2.0, PAWS, MultiNLI, Civil Comments, Aegis 2, HelpSteer2, two SummEval slices, PubMedQA) run against Jev 1.13.0, which no vendor and no other replica has done.
-The project has kept shipping: the 2,676 training examples and the 324-example holdout were published on 2026-09-20 (they had been left out of the first release by mistake), the hosted deployment's prompt limit rose to 8,192 tokens on 2026-09-19, and on 2026-09-22 a temperature was fitted for the checkpoint (same picked answers, better-matching probabilities).
 
 ## Strengths
 
@@ -99,6 +93,7 @@ The disagreeable claim I will defend: this note's most valuable artifact is not 
 - 2026-12-25 - Out-of-rotation board re-fetch at the coordinator handoff: the Decision Index's 2026-12-21 regeneration (407 configurations, generated 2026-12-21T21:31:30Z) crowd-shifted the family's rows again at unchanged scores (v4.1 Max twenty-sixth to thirty-first at 70.03, v3 171st to 186th at 51.06, v2 227th to 242nd at 42.06); fetched and re-cited.
 - 2026-12-22 - Volatile re-verification after the pushed-date move to 2026-12-22 (no release, no weight or licence change): one default-branch commit past the 2026-12-07 README spelling fix, a PyTorch requirement bump raising Pillow to 13.0.0 (#31, 2026-12-21).
 - 2026-12-30 - Rotation re-verification, every cited URL re-fetched and live: the repository unchanged (pushed 2026-12-22 on branch activity with the default branch still at the Pillow bump #31, no release, the licence still absent and the unknown-licence marker standing), the JevBench re-read moved to the v1.8.179 chain member (a same-draw addendum chain from v1.8.33, roster 380, 325 ranked, 15 not measured, new keys empty, no method change) holding every Bespoke official composite rank unchanged (open-weights v4-max #38 at 73.76, 9B v3 #83 at 70.04, the original 9B #127 at 44.51, API v4-max #12 at 74.82 and v4 #36), and the Decision Index's 2026-12-30 regeneration (441 configurations, generated 06:42 UTC) crowd-shifted the family's rows at unchanged scores (v4.1 Max thirty-first to forty-second at 70.03, v3 186th to 213th, v2 242nd to 272nd); fetched and re-cited.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -110,16 +105,12 @@ The disagreeable claim I will defend: this note's most valuable artifact is not 
 
 ## References
 
-- https://github.com/bespokelabsai/nimble - repository: created 2026-09-18, about 2,200 stars, 175 forks, no license file (GitHub asserts none and no LICENSE or COPYING file sits at the repository root, re-checked 2026-12-02), pushed 2026-12-22 on branch activity with the default branch's newest commit the 2026-12-21 Pillow bump (#31) (GitHub API, as of 2026-12-30; license re-checked 2026-12-02) <!-- preflight-license: unknown -->
+- https://github.com/bespokelabsai/nimble - repository: created 2026-09-18, no license file (GitHub asserts none and no LICENSE or COPYING file sits at the repository root, re-checked 2026-12-02), pushed 2026-12-22 with the default branch's newest commit the 2026-12-21 Pillow bump (#31) (GitHub API, as of 2026-12-30) <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/bespokelabsai/nimble/main/README.md - capabilities, contrastive curation, the 90.1% versus 93.2% holdout, the timeline (v2 into Ollama, v3's DI under-25B open lead, v4 and v4-max on the hosted API, the v4.1 release of 2026-11-05 with its API model name and Decision Index standing), the per-revision temperature story, and the latency table (re-fetched 2026-12-30, the default branch's newest commit still the 2026-12-21 Pillow bump)
 - https://raw.githubusercontent.com/bespokelabsai/nimble/main/docs/PUBLIC_BENCHMARKS.md - the 13-subset human-labeled suite and its full results, caveats, and rejected-datasets list (re-fetched live 2026-12-30)
-- https://huggingface.co/bespokelabs/Bespoke-Nimble-9B - weights: Apache-2.0, created 2026-09-18, 2,448 downloads and 256 likes (as of 2026-12-19; page re-fetched live 2026-12-30)
-- https://huggingface.co/bespokelabs/Bespoke-Nimble-9B-v3 - the v3 checkpoint: CC BY-NC 4.0, created 2026-09-30, 230 downloads and 16 likes (as of 2026-12-19; page re-fetched live 2026-12-30), carrying Decision Index 0.2.1: 56.88
+- https://huggingface.co/bespokelabs/Bespoke-Nimble-9B - weights: Apache-2.0, created 2026-09-18 (page re-fetched live 2026-12-30)
+- https://huggingface.co/bespokelabs/Bespoke-Nimble-9B-v3 - the v3 checkpoint: CC BY-NC 4.0, created 2026-09-30 (page re-fetched live 2026-12-30)
 - https://raw.githubusercontent.com/fstandhartinger/jevbench/main/RESULTS-v1.2.md - the third-party board that ranks Bespoke-Nimble-9B 60.5 against Jev's 74.4 (re-fetched live 2026-12-30)
 - https://sanand0.github.io/llmevals/jev/ - the prior independent Jev measurement (77 BANKING77 requests) the suite names as its only predecessor (re-fetched live 2026-12-30)
 - https://news.ycombinator.com/item?id=49757009 - the 7-point, zero-comment submission grounding the missing-footprint claim (re-fetched live 2026-12-30)
-- https://huggingface.co/spaces/multimodalart/jev-decision-index/resolve/main/data/v03.json - the Decision Index 0.4.1 rows for the Bespoke family: Nimble v4.1 Max forty-second at 70.03, 9B v3 213th at 51.06, 9B v2 272nd at 42.06 (regenerated 2026-12-30T06:42:41Z, 441 configurations, fetched 2026-12-30; the 2026-12-21 regeneration carried thirty-first, 186th, and 242nd of 407, fetched 2026-12-25; the 2026-12-12 regeneration carried twenty-sixth, 171st, and 227th of 384, fetched 2026-12-13; the 2026-12-04 regeneration carried twenty-third, 159th, and 212th of 364)
-- https://benchmarkheaven.com/api/jevbench/v1.8.30 - the board's artifact of the 2026-12-13 read (fetched 2026-12-13): 380 roster rows, 325 ranked (269 open weights, 56 API), every Bespoke official composite rank unchanged (v4-max #38, 9B v3 #83, the original 9B #127, API v4-max #12) with the API v4 row crowd-shifted to #36
-- https://benchmarkheaven.com/api/jevbench/v1.8.179 - the board's current chain member, a same-draw addendum chain from v1.8.33 (fetched 2026-12-30: roster 380, 325 ranked, 15 not measured, new keys empty, no method change), holding every Bespoke official composite rank unchanged
-- https://benchmarkheaven.com/api/jevbench/v1.8.24 - the board's v1.8.24 artifact (fetched 2026-12-04): every Bespoke row unchanged (v4-max official #38 at 73.76 and 9B v3 #83 at 70.04 on the open-weights composite, v4-max #12 at 74.82 and v4 #35 at 43.23 on the API board)
 - https://bespokelabs.ai - the lab behind the project

@@ -1,7 +1,7 @@
 ---
 title: AX
 created: 2026-09-21
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, kubernetes, multi-agent, open-source, google]
 readability: 3
@@ -22,22 +22,15 @@ It runs on top of Agent Substrate (also Apache-2.0), a compute runtime built for
 
 ## Status
 
-Active and newly prominent: the repo was created 2026-03-30, but its public arrival was the launch HN thread, 666 points as of 2026-10-18 (664 on 2026-09-26, 662 on 2026-09-24, 657 on 2026-09-22, 414 on launch day 2026-09-20), and v0.3.0 shipped the same day.
-About 13.6k stars as of 2026-10-15 (13,647 per the GitHub API), up from 11,652 on 2026-09-26, about 8,000 on 2026-09-22, and 3,940 on 2026-09-21, with the README carrying an explicit warning that core concepts, protocols, and specifications will see major breaking changes before a stable release; a push on 2026-12-10 (repo-level, as of 2026-12-10) keeps the pre-stable churn live, and v0.4.0-rc.1 (2026-11-20, pinned to Agent Substrate v1.0.0) opened a release-candidate line toward a 0.4 stable (GitHub API, as of 2026-11-21).
-As of 2026-11-27 the default branch's latest commit is 2026-11-26, v0.3.1 still the latest release, and main's unreleased batch reads: AX_WORKSPACE set to the workspace path by the runner, the controller no longer reporting failures as Ready conditions (GitHub API).
-
-As of 2026-12-19 the 0.4 line went stable: v0.4.0 (2026-12-07) is the latest release, requiring Agent Substrate v1.0.0 and shipping a kubectl-applied server bundle with the CLI attached for linux and darwin, and the default branch's latest commit is 2026-12-18 (GitHub API and the v0.4.0 release notes).
+**Active.**
+Pushed 2026-12-28 with main's head commit the same day (GitHub API, as of 2026-12-29).
+Latest release v0.4.0, published 2026-12-07.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=google/ax&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=google/ax&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=google/ax&type=date&legend=top-left" />
 </picture>
-
-v0.3.1 (September 25, 2026, a fix that includes runner binaries in the Docker context) is now the latest release.
-The site says it was born at Google from agentic-runtime research, though HN commenters caution that the Google label covers a team project, not a product line.
-
-As of 2026-12-29 the repository reads pushed 2026-12-28 with main's head commit the same day and v0.4.0 (2026-12-07) still the latest release (GitHub API).
 
 ## Strengths
 
@@ -87,6 +80,7 @@ Not for developers who want a desktop app supervising a handful of sessions; pic
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched live; the repository pushed 2026-12-18 with the default branch's latest commit 2026-12-18, v0.4.0 (2026-12-07) still the latest release (GitHub API).
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-22 (repo-level, GitHub API).
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through gh api behind the shared unauthenticated limit); the push refreshed to 2026-12-28 with main's head commit the same day and v0.4.0 (2026-12-07) still the latest release.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -97,9 +91,8 @@ Not for developers who want a desktop app supervising a handful of sessions; pic
 
 ## References
 
-- https://github.com/google/ax - repository, Apache-2.0, 11,652 stars, Go, created 2026-03-30 (GitHub API, 2026-09-26)
+- https://github.com/google/ax - repository, Go, Apache-2.0; pushed 2026-12-28 with v0.4.0 (2026-12-07) the latest release (GitHub API, as of 2026-12-29)
 - https://agentexecutor.io - official site: Task, Workspace, Gateway, and Model primitives, suspend/resume, Agent Substrate relationship
 - https://raw.githubusercontent.com/google/ax/HEAD/README.md - quick start, kubectl-style CLI, and the pre-stability warning
-- https://github.com/google/ax/releases/tag/v0.3.1 - latest release, published 2026-09-25 (GitHub API)
-- https://github.com/agent-substrate/substrate - the runtime underneath AX, Apache-2.0, about 3,112 stars (GitHub API, 2026-09-22)
+- https://github.com/agent-substrate/substrate - the runtime underneath AX, Apache-2.0 (GitHub API)
 - https://hn.algolia.com/api/v1/items/49780797 - the launch thread (664 points as of 2026-09-26) and its skepticism (Google graveyard, branding, name collision)

@@ -1,7 +1,7 @@
 ---
 title: Karpathy Autoresearch
 created: 2026-10-10
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, autoresearch, machine-learning, open-source]
 readability: 3
@@ -23,16 +23,15 @@ Karpathy announced it in March 2026 with a deliberately mythologizing framing: t
 
 ## Status
 
-Dormant as a repository, dominant as an influence: 97,798 stars as of 2026-10-21, 13,568 forks, created 2026-03-06, last push 2026-03-26, no releases, and no LICENSE file, though the README's own final section declares MIT, as of 2026-11-11.
+**Dormant.**
+Last pushed 2026-03-26, unchanged through the 2027-01-01 re-verification.
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=karpathy/autoresearch&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=karpathy/autoresearch&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=karpathy/autoresearch&type=date&legend=top-left" />
 </picture>
-
-The community footprint is the largest in this category: the March 19, 2026 Hacker News thread on scaling it reached 237 points with 94 comments, and the project spawned a dedicated awesome list (created 2026-03-20) that catalogs dozens of descendant skills, ports, and domain adaptations.
-The strongest independent test came from SkyPilot (March 18, 2026): pointed at the loop with 16 Kubernetes GPUs, Claude Code submitted about 910 experiments in 8 hours, taught itself to screen ideas on H100s and validate winners on H200s, and moved validation loss from 1.003 to 0.974, a 2.87 percent improvement over baseline.
 
 ## Strengths
 
@@ -76,6 +75,7 @@ Not for anyone who needs a maintained tool, a license that permits reuse, or res
 - 2026-12-16 - Rotation re-verification: status unchanged (last push still 2026-03-26, no releases, no LICENSE file with the README's MIT declaration intact, and the nanochat base quiet since September 7); every cited URL re-fetched, all live.
 - 2026-12-25 - Rotation re-verification: status unchanged (last push still 2026-03-26, no releases, no LICENSE file with the README's MIT declaration intact and the nanochat base quiet since September 7); every cited URL re-fetched, all live.
 - 2027-01-01 - Rotation re-verification: status unchanged (last push still 2026-03-26, no releases, no LICENSE file with the README's MIT declaration intact and the nanochat base still quiet since September 7); every cited URL re-fetched, all live.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -87,8 +87,8 @@ Not for anyone who needs a maintained tool, a license that permits reuse, or res
 
 ## References
 
-- https://github.com/karpathy/autoresearch - the repository: three-file design, keep-or-revert loop, nanochat base, the March 2026 framing, and the License MIT section (fetched 200, 2026-10-21); the root listing still carries no LICENSE file, so the README's one-word declaration is the whole grant (re-read 2026-12-01, 2026-12-09, and 2026-12-25) <!-- preflight-license: unknown -->
-- https://api.github.com/repos/karpathy/autoresearch - stars, forks, created and pushed dates, and the null detected license for the as-of line (fetched 200, 2026-10-21)
+- https://github.com/karpathy/autoresearch - the repository: three-file design, keep-or-revert loop, nanochat base, the March 2026 framing, and the License MIT section (fetched 200, 2026-10-21; re-read 2026-12-25); the root listing still carries no LICENSE file, so the README's one-word declaration is the whole grant <!-- preflight-license: unknown -->
+- https://api.github.com/repos/karpathy/autoresearch - pushed 2026-03-26 for the Status line, with the null detected license behind the no-LICENSE-file caution (fetched 200, 2026-10-21)
 - https://raw.githubusercontent.com/karpathy/autoresearch/master/README.md - the README source, whose final License section declares MIT with no LICENSE file anywhere in the tree (fetched 200, 2026-10-21)
 - https://raw.githubusercontent.com/karpathy/autoresearch/master/program.md - the agent-facing loop definition: branch per run, results.tsv ledger, fixed five-minute budget (fetched 200, 2026-10-21)
 - https://blog.skypilot.co/scaling-autoresearch/ - the independent 16-GPU scaling test: about 910 experiments in 8 hours, the H100-screen and H200-validate strategy, 1.003 to 0.974 validation loss (fetched 200, 2026-10-21)

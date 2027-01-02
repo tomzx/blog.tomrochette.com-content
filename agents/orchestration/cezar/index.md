@@ -1,7 +1,7 @@
 ---
 title: Cezar
 created: 2026-11-01
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, worktree, vps, review-gate]
 readability: 3
@@ -25,25 +25,16 @@ By open-mercato, the OpenMercato ERP team, repository created 2026-05-19.
 
 ## Status
 
-Active: 904 stars, 169 forks, and 265 open issues and pull requests as of 2026-11-01 (GitHub API), pushed 2026-12-12, with 32 releases through v0.20.0 on 2026-11-15 plus a desktop track (desktop-v0.1.17 on 2026-11-25, after desktop-v0.1.15 on 2026-11-23, desktop-v0.1.14 and desktop-v0.1.13 the same day, desktop-v0.1.12 on 2026-11-20, and desktop-v0.1.11 on 2026-10-23; the shell installs and updates cezar itself from the cockpit).
-As of 2026-12-17 the desktop track stands at desktop-v0.1.18 (2026-12-16) past desktop-v0.1.17 (2026-11-25), with v0.20.0 (2026-11-15) still the newest stable, per the GitHub releases feed.
-As of 2026-11-27 the default branch's latest commit is 2026-11-27, no new release on the train the note follows, and main's unreleased batch reads: the account-resume hold released once a resumed run sees its window open, --effort mapped to the Antigravity model variant, secrets redacted in a persisted Continue instruction (GitHub API).
-The npm package shows 1,544 published versions since July 2026 (near-daily publishes) and 95,851 downloads in October 2026.
-
-As of 2026-12-19 the repository was pushed 2026-12-19 (GitHub API) with desktop-v0.1.18 (2026-12-16) still the desktop track head and v0.20.0 (2026-11-15) the newest stable.
-As of 2026-12-20 main pushed 2026-12-20 with desktop-v0.1.18 (2026-12-16) still the desktop track head and v0.20.0 (2026-11-15) the newest stable (GitHub API).
-As of 2027-01-01 the default branch pushed 2026-12-31 (repo-level pushed_at 2027-01-01) with desktop-v0.1.19 (2026-12-29) the desktop track head and v0.20.0 (2026-11-15) still the newest stable (GitHub API).
+**Active.**
+Pushed 2026-12-31 (repo-level pushed_at 2027-01-01, GitHub API, as of 2027-01-01).
+265 open issues and pull requests stood as of 2026-11-01 (GitHub API).
+Latest release desktop-v0.1.19 (2026-12-29) on the desktop track, v0.20.0 (2026-11-15) still the newest stable.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=open-mercato/cezar&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=open-mercato/cezar&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=open-mercato/cezar&type=date&legend=top-left" />
 </picture>
-
-Coverage is a launch echo: one 15-point Hacker News story (2026-10-01) and two small echo posts, then nothing, so the footprint is the repository, the npm numbers, and the cezar.run site.
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with desktop-v0.1.18 (2026-12-16) still the desktop track head and v0.20.0 (2026-11-15) the newest stable (GitHub API).
-As of 2026-12-30 the desktop line rides at desktop-v0.1.19 (2026-12-29) past desktop-v0.1.18 (2026-12-16), per the GitHub releases feed.
 
 ## Strengths
 
@@ -85,6 +76,7 @@ Not for GUI-desktop-first users, and not for teams needing a hosted control plan
 - 2026-12-12 - Rotation re-verified, every cited URL re-fetched live (the repo APIs behind the shared unauthenticated limit re-read through gh api); recorded desktop-v0.1.17 (2026-11-25), published before the 2026-11-27 verification and missed by it, v0.20.0 still the newest stable, the push refreshed to 2026-12-12.
 - 2026-12-17 - Recorded desktop-v0.1.18 (2026-12-16) on the desktop track past desktop-v0.1.17 (2026-11-25), v0.20.0 still the newest stable.
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the push refreshed to 2026-12-25 with desktop-v0.1.18 (2026-12-16) still the desktop track head and v0.20.0 (2026-11-15) the newest stable.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -95,11 +87,10 @@ Not for GUI-desktop-first users, and not for teams needing a hosted control plan
 
 ## References
 
-- https://api.github.com/repos/open-mercato/cezar - stars, license, and activity as of 2026-11-01
+- https://api.github.com/repos/open-mercato/cezar - license and repository activity as of 2026-11-01
 - https://raw.githubusercontent.com/open-mercato/cezar/HEAD/README.md - the control-center model, supported CLIs, and install paths
 - https://raw.githubusercontent.com/open-mercato/cezar/HEAD/docs/reference.md - the worktree lifecycle, review gate, races, cockpit, and GitHub panel
-- https://api.github.com/repos/open-mercato/cezar/releases?per_page=100 - the 30-release train through v0.18.0 (2026-10-31)
-- https://registry.npmjs.org/@open-mercato/cezar - the npm package, 1,544 versions since July 2026
-- https://api.npmjs.org/downloads/point/2026-10-01:2026-10-31/@open-mercato/cezar - October 2026 downloads (95,851)
+- https://api.github.com/repos/open-mercato/cezar/releases?per_page=100 - the release train; v0.20.0 (2026-11-15) the newest stable
+- https://registry.npmjs.org/@open-mercato/cezar - the npm package @open-mercato/cezar
 - https://cezar.run/ - the product site
-- https://hn.algolia.com/api/v1/search?query=cezar.run&hitsPerPage=5 - the launch-echo coverage (15 points, 2026-10-01)
+- https://hn.algolia.com/api/v1/search?query=cezar.run&hitsPerPage=5 - the launch-echo coverage (15 points, 2026-10-01) grounding the coverage caution

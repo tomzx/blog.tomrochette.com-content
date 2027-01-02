@@ -1,7 +1,7 @@
 ---
 title: "Super Simple Software Factory"
 created: 2026-08-29
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=big-pickle, llm=glm-5.3-flash, software-factory, agentic-workflows, sdlc]
 readability: 3
@@ -21,16 +21,15 @@ It is built on the `pi` coding agent plus `uv`, and there is a Vue-and-Bun visua
 
 ## Status
 
-Young, deliberately small, and quiet since launch: 971 stars and 288 forks since creation on 2026-08-02, with no push since 2026-08-04, more than twenty-one weeks before 2026-12-30.
+**Dormant.**
+No push since 2026-08-04 (GitHub API, as of 2026-12-30).
+No releases.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=disler/super-simple-software-factory&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=disler/super-simple-software-factory&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=disler/super-simple-software-factory&type=date&legend=top-left" />
 </picture>
-
-The repository has a single commit on `main`, no releases, and a separate `example` branch that holds a demo repo with the factory already stamped in and real traces.
-This is a one-author starting point ("nothing here is meant to survive contact with your codebase unchanged"), not an actively multiplying ecosystem.
 
 ## Strengths
 
@@ -81,6 +80,7 @@ Not for one-off features, which a single agent prompt handles cheaper, and not f
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched (the repository via the API, the example branch with its stamped demo files and traces, the demo video, the author's site, and the huggingface/tau Python port of pi) with no dead source and all claims confirmed, including the quiet repository (still a single commit on main, no push since 2026-08-04, no releases) and the tau port's own activity (pushed 2026-12-17); fork count refreshed to 288, no material change.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched (the repository via the API, the example branch with its stamped demo and traces, the demo video, the author's site, and the huggingface/tau Python port of pi) with no dead source and all claims confirmed, including the quiet repository (still a single commit on main, no push since 2026-08-04, no releases) and the tau port's own activity (pushed 2026-12-21); fork count holding at 288 and the quiet stretch extended to more than twenty weeks as of 2026-12-27; no material change.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched (the repository via the API, the example branch with its stamped demo and traces, the demo video, the author's site, and the huggingface/tau Python port of pi) with no dead source and all claims confirmed, including the quiet repository (still a single commit on main, no push since 2026-08-04, no releases) and the tau port's own activity (pushed 2026-12-28); fork count holding at 288 and the quiet stretch extended to more than twenty-one weeks as of 2026-12-30; no material change.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the last-activity date, and the no-release finding per the owner Status ruling, removing the star and fork figures, keeping the star-history chart.
 
 ## See also
 

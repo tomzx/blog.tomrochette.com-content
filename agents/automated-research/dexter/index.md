@@ -1,7 +1,7 @@
 ---
 title: Dexter
 created: 2026-10-10
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, autonomous-agent, financial-research, open-source]
 readability: 3
@@ -25,15 +25,15 @@ Every run lands in a JSONL scratchpad (`.dexter/scratchpad/`) recording the quer
 
 ## Status
 
-Active: 27,652 stars as of 2026-10-11, 3,410 forks, created 2025-10-14, last push 2026-09-23, latest release v1.1.0 the same day, as of 2026-11-11.
+**Active.**
+Last push 2026-09-23, quiet since, as of 2026-12-29.
+Latest release v1.1.0, published 2026-09-23.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=virattt/dexter&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=virattt/dexter&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=virattt/dexter&type=date&legend=top-left" />
 </picture>
-
-**The discussion footprint is nearly absent for a 27.6k-star repository: a Hacker News search returns two stories at one point each with zero comments as of 2026-11-11, so the stars measure feed attention rather than recorded engineering debate, and the eval accuracy numbers are the project's own LLM-as-judge output.**
 
 ## Strengths
 
@@ -48,7 +48,6 @@ Active: 27,652 stars as of 2026-10-11, 3,410 forks, created 2025-10-14, last pus
 - The README's disclaimer restricts the project to educational and informational use and warns outputs may be incorrect or out of date.
 - The README claims an MIT license, but the repository carries no license file (GitHub detects none), the same unclear legal ground as Karpathy Autoresearch.
 - The loop runs on paid terminals: an OpenAI (or equivalent) key plus a Financial Datasets API key are required, with Exa optional.
-- 27.6k stars against two zero-comment Hacker News stories says the audience watches rather than debates.
 
 ## Pricing
 
@@ -76,6 +75,7 @@ Not for investment decisions, and not for anyone who needs a licensed repository
 - 2026-12-14 - Rotation re-verification: status unchanged (last push still 2026-09-23, v1.1.0 still the latest release, the license still undetected against the API's null license field, and the two one-point Hacker News stories still the whole discussion footprint); every cited URL re-fetched, all live (the LICENSE file still 404).
 - 2026-12-22 - Rotation re-verification: status unchanged (last push still 2026-09-23, v1.1.0 still the latest release, the license still undetected against the API's null license field and the root listing, and the two one-point Hacker News stories still the whole discussion footprint); every cited URL re-fetched, all live (the LICENSE file still 404).
 - 2026-12-29 - Rotation re-verification: status unchanged (last push still 2026-09-23, v1.1.0 still the latest release, the license still undetected against the API's null license field, and the two one-point Hacker News stories still the whole discussion footprint); every cited URL re-fetched, the deliberately-missing LICENSE file re-confirmed 404.
+- 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, dropping the stars-versus-discussion caution line, and trimmed the References to match.
 
 ## See also
 
@@ -87,8 +87,8 @@ Not for investment decisions, and not for anyone who needs a licensed repository
 ## References
 
 - https://github.com/virattt/dexter - repository, README: overview, capabilities, disclaimer, prerequisites, eval suite, WhatsApp gateway, and the MIT license claim (fetched 200, 2026-10-10); the root listing carries no license file (re-read 2026-12-01, 2026-12-07, 2026-12-14 and 2026-12-22) <!-- preflight-license: unknown -->
-- https://api.github.com/repos/virattt/dexter - stars, forks, created and pushed dates, TypeScript language, and the null detected license for the as-of status (fetched 200, 2026-10-11)
+- https://api.github.com/repos/virattt/dexter - pushed dates, TypeScript language, and the null detected license for the as-of status (fetched 200, 2026-10-11)
 - https://raw.githubusercontent.com/virattt/dexter/main/README.md - the README source: tool surface, model and data keys, scratchpad layout, and eval runner (fetched 200, 2026-10-10)
-- https://api.github.com/repos/virattt/dexter/releases?per_page=5 - the release train through v1.1.0 (2026-09-23) (fetched 200, 2026-10-10)
+- https://api.github.com/repos/virattt/dexter/releases?per_page=5 - the latest release v1.1.0 (2026-09-23) (fetched 200, 2026-10-10)
 - https://hn.algolia.com/api/v1/search?query=Dexter%20financial&tags=story - the two one-point, zero-comment Hacker News stories behind the discussion-footprint claim (fetched 200, 2026-10-10)
 - https://raw.githubusercontent.com/virattt/dexter/main/LICENSE - the missing license file behind the README's MIT claim (fetched 404, 2026-10-10; re-confirmed 404, 2026-12-01, 2026-12-07, 2026-12-14, 2026-12-22, and 2026-12-29) <!-- preflight-allow: https://raw.githubusercontent.com/virattt/dexter/main/LICENSE -->

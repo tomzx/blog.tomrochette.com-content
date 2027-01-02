@@ -1,7 +1,7 @@
 ---
 title: Swarm Orchestrator
 created: 2026-10-24
-updated: 2026-12-27
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, coding-agent, evidence, git-worktrees]
 readability: 3
@@ -26,22 +26,15 @@ The package name has carried four products: Copilot CLI session orchestration, t
 
 ## Status
 
-Active and fast-moving under one maintainer: the repository was created 2026-01-22, held 112 stars, 5 forks, and 5 open issues as of 2026-10-24, was pushed 2026-11-26 (GitHub API, as of 2026-11-07), and its 1,586 commits all belong to one contributor.
-As of 2026-12-01 the default branch's latest commit is 2026-11-27 and the GitHub release line reads v17.1.0 and v17.1.1 (both published 2026-11-27) once the overhaul branch landed, with npm matching at 17.1.1 across 24 published versions (GitHub API and npm registry).
-The GitHub release line moved to v15.0.0 on 2026-10-30, the verifier-first rebuild (ADR 0014) that superseded the unreleased 14.5.0 work and turned `swarm run` into a single-bash-tool loop through the chokepoint, with the standalone verifier rebuilt as swarm-verify 2.0.0 alongside it; the package drew 1,526 downloads in the trailing month to 2026-11-29 (npm downloads API, as of 2026-12-01, after 1,204 in the month to 2026-11-17 and 540 in the month ending 2026-10-29).
-As of 2026-12-11 the trailing month reads 689 downloads (npm downloads API, month to 2026-12-09).
-As of 2026-12-26 the trailing month reads 841 downloads (npm downloads API, month to 2026-12-25).
-That overhaul cut the repository down to the agent-plus-verifier pair (commit a37496b, "Cut the repository down to the verifier and archive the research"): docs/claims.md, the claim-to-artifact table and forbidden-claims list this note once cited, was deleted with its 125 lines, and neither the README nor docs/results.md, docs/history.md, or docs/DECISIONS.md carries a replacement (as of 2026-12-01).
-
-As of 2026-12-19 the default branch's latest commit is 2026-12-16 with v17.1.1 (2026-11-27) still the latest release (GitHub API).
+**Active.**
+Latest commit 2026-12-16 (GitHub API), with 5 open issues as of 2026-10-24.
+Latest release v17.1.1, published 2026-11-27.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=moonrunnerkc/swarm-orchestrator&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=moonrunnerkc/swarm-orchestrator&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=moonrunnerkc/swarm-orchestrator&type=date&legend=top-left" />
 </picture>
-
-No independent coverage exists: the only HN sighting is the author's own 1-point Show HN from 2026-03-12 for the pull-request-auditor era, and nothing third-party discusses the current agent.
 
 ## Strengths
 
@@ -86,6 +79,7 @@ Not for teams wanting a GUI or supervision of Claude Code and friends, and not f
 - 2026-12-11 - Rotation re-verification: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit, their facts re-grounded through the authenticated API); the npm trailing month restated at 689 (to 2026-12-09) after 1,526 (to 2026-11-29), the release line still topping at v17.1.1.
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; the default branch's latest commit stays 2026-12-16 with v17.1.1 (2026-11-27) still the latest release (GitHub API).
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v17.1.1 (2026-11-27) still the latest release, pushed 2026-12-16 unchanged.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -100,7 +94,7 @@ Not for teams wanting a GUI or supervision of Claude Code and friends, and not f
 - https://raw.githubusercontent.com/moonrunnerkc/swarm-orchestrator/main/README.md - the task loop, parallel mode, evidence model, and the v12 boundary
 - https://api.github.com/repos/moonrunnerkc/swarm-orchestrator/commits/a37496b - the commit that removed docs/claims.md (125 lines) in the cut-down to the verifier (as of 2026-12-01)
 - https://registry.npmjs.org/swarm-orchestrator - the version train, dist-tags, and dates
-- https://api.npmjs.org/downloads/point/last-month/swarm-orchestrator - the 1,526-download month ending 2026-11-29 (after 1,204 to 2026-11-17 and 540 to 2026-10-29)
+- https://api.npmjs.org/downloads/point/last-month/swarm-orchestrator - the 1,526 downloads in the trailing month to 2026-11-29
 - https://api.github.com/repos/moonrunnerkc/swarm-orchestrator/releases - the 14.4.0 train, the swarm-verify split, the v15.0.0 verifier-first rebuild (2026-10-30), and the v17.1.0 and v17.1.1 releases (2026-11-27)
 - https://api.github.com/repos/moonrunnerkc/swarm-orchestrator/contributors - the single-contributor record
 - https://hn.algolia.com/api/v1/search?query=swarm-orchestrator&tags=story - the absent footprint and the 1-point Show HN

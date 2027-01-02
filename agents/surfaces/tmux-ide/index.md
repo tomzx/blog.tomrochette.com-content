@@ -1,7 +1,7 @@
 ---
 title: tmux-ide
 created: 2026-12-14
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, ai-editors, terminal, agent-hosts, tmux]
 readability: 3
@@ -25,13 +25,10 @@ The README draws the line explicitly: tmux-ide shows and connects the agents, it
 
 ## Status
 
-**tmux-ide is active and small, with an unusually fast release train: 586 stars as of 2026-12-14, two contributors, and the API's newest 100 releases spanning three months.**
-Created 2026-03-11, pushed 2026-12-28, three open issues and pull requests by the repository endpoint.
-The releases API's newest 100 entries (checked 2026-12-14) run from v2.9.0-beta.11 (September 9, 2026) to v2.9.31 (December 7, 2026), and the version train reaches 2.9 from earlier majors, so the total is higher still.
-The train added v2.9.39 (December 31, architecture cleanup part 1, the installers serving Mac app 0.1.30) and the native alpha 0.1.31 (December 31, built from v2.9.39's code and notarized, tmux-ide working and saying so while tmux is busy, a try-again fix that stops a failed New session making a second one, and the session list holding with more than 125 panes open) above v2.9.38 (December 29, the daemon security fix that keeps another program on the Mac from stopping tmux-ide in the background, the installers serving Mac app 0.1.29 with tmux-ide 2.9.37) and v2.9.37 (December 29, the Mac app serving tmux-ide 2.9.36) above v2.9.36 (December 28, title-only) above v2.9.35 (December 28, the Mac app 0.1.28 served with tmux-ide 2.9.34 and the docs shortened, written through PR titles) above v2.9.34 (December 27, the native alpha 0.1.27 pins and the Mac app 0.1.28 pairing, written through PR titles) above v2.9.32 (December 24, the native alpha 0.1.25 pins and the CLI 2.9.31 pin landing in install.sh) and v2.9.33 (December 26, the 0.1.26 pins and measured 2.9.32 timings), and the notarized native-alpha prerelease line reached 0.1.30 (December 29, build 2026122902 built from v2.9.38, carrying the 2.9.38 daemon security fix) above 0.1.29 (December 29, build 2026122901 built from v2.9.37, a one-click new session renamed where its name stands and Neutral and Neutral Dark themes) above 0.1.28 (December 27, build 2026122701 built from v2.9.34, its notes naming a new session that works when tmux is not running yet and opens by itself, home staying calm without tmux, chat working right after login with tmux-ide 2.9.34 required, and a held key never answering a permission request until the request is in view) above 0.1.27 (December 26, published after that day's pass, build 2026122601 built from v2.9.33), itself above 0.1.26 (native-alpha-2026122302, built from v2.9.32).
-The npm channel moved 3,715 downloads in the month ending 2026-12-13, with the caveat that the curl installer is the README's first path, so npm undercounts adoption.
-On Hacker News the footprint is one thread: the self-submitted Show HN of 2026-03-18 read 88 points and 38 comments as of 2026-12-14, with 17 top-level comments, 38 in the tree, 28 distinct authors, 27 of them besides the submitter, and no top-level comment from the submitter.
-No independent article or review surfaced in this run.
+**Active.**
+Pushed January 1, 2027, per the 2027-01-01 volatile pass.
+3 open issues and pull requests by the repository endpoint, read 2026-12-14.
+Latest release v2.9.39, published December 31, 2026.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=wavyrai/tmux-ide&type=date&theme=dark&legend=top-left" />
@@ -83,6 +80,7 @@ Not for anyone who wants a GUI-first editor, cannot accept a pipe-to-sh installe
 - 2026-12-29 - Volatile re-verification on the released signal, recorded v2.9.36 (December 28, title-only) and v2.9.35 (December 28, the Mac app 0.1.28 served with tmux-ide 2.9.34) above v2.9.34 as the train's head, the native-alpha prerelease line unchanged at 0.1.28; the repository pushed December 28, 2026 (MIT, not archived).
 - 2026-12-30 - Volatile re-verification on the released signal, recorded v2.9.37 and v2.9.38 (both December 29, the latter the daemon security fix keeping another Mac program from stopping tmux-ide in the background) above v2.9.36 as the train's head and native alphas 0.1.29 and 0.1.30 (both December 29, built from v2.9.37 and v2.9.38, the latter carrying the security fix) above 0.1.28; the repository pushed December 29, 2026 (MIT, not archived).
 - 2027-01-01 - Volatile re-verification on the pushed and released signals, recorded v2.9.39 (December 31, architecture cleanup part 1 with the installers serving Mac app 0.1.30) above v2.9.38 and the native alpha 0.1.31 (December 31, built from v2.9.39's code, working while tmux is busy, the duplicate-session try-again fix, and the session list holding past 125 panes) as the newest alpha; the repository pushed January 1, 2027 (MIT, not archived).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -95,7 +93,7 @@ Not for anyone who wants a GUI-first editor, cannot accept a pipe-to-sh installe
 
 - https://raw.githubusercontent.com/wavyrai/tmux-ide/HEAD/README.md - the README: the tmux-owns-the-processes model, Home and Terminals, the agent-status sources (hooks, `@agent_state`, screen reading), notifications, SSH machines, the restore roster, send/wait/team scripting, the MCP server and SDK, install paths and platform support, and the shows-does-not-orchestrate line, read 2026-12-14
 - https://raw.githubusercontent.com/wavyrai/tmux-ide/HEAD/LICENSE - the MIT license text (Copyright (c) 2026 Thijs Verreck), read 2026-12-14
-- https://api.github.com/repos/wavyrai/tmux-ide - stars (586 as of 2026-12-14), creation (2026-03-11) and push (2026-12-09) dates, the MIT license field, the open-issue count, the tmux-ide.com homepage, and the tmux GUI/TUI description, read 2026-12-14
+- https://api.github.com/repos/wavyrai/tmux-ide - creation (2026-03-11) and push dates, the MIT license field, the open-issue count, the tmux-ide.com homepage, and the tmux GUI/TUI description, read 2026-12-14
 - https://api.github.com/repos/wavyrai/tmux-ide/releases - the newest 100 releases from v2.9.0-beta.11 (2026-09-09) to v2.9.31 (2026-12-07), read 2026-12-14
 - https://api.github.com/repos/wavyrai/tmux-ide/contributors - the two contributors
 - https://api.npmjs.org/downloads/point/last-month/tmux-ide - the 3,715 downloads for the month ending 2026-12-13

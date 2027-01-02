@@ -1,7 +1,7 @@
 ---
 title: Flowise
 created: 2026-09-29
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, multi-agent, workflow, low-code]
 readability: 3
@@ -22,10 +22,9 @@ The license was Apache 2.0 with the enterprise directory under a commercial lice
 
 ## Status
 
-Dead, archived by its maintainers.
-The README carries the banner "Flowise has been archived. Refer to Future of Flowise discussion 6727", and that discussion states the reason: developers increasingly rely on coding agents for complex tasks, and "the typical rigid workflow low-code approach quickly hits the limit when it comes to complexity" (GitHub API, 2026-08).
-The last release was flowise@3.1.4 on 2026-07-29 and the last push 2026-08-13; the HN thread "Flowise is shutting down" drew 58 points on 2026-08-05.
-npm recorded 28,814 downloads in the month ending 2026-11-21 (npm downloads API, fetched 2026-11-22), residual installs from a user base with nowhere to go.
+**Dead.**
+Quiet since a last push on 2026-08-13, with the repository archived (GitHub API).
+Latest release flowise@3.1.4, published 2026-07-29.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=FlowiseAI/Flowise&type=date&theme=dark&legend=top-left" />
@@ -74,6 +73,7 @@ Recommended only for existing self-hosters planning an exit to Dify or Sim, and 
 - 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the repository API re-confirmed archived, the Workday press release behind an intermittent bot wall: 200 to the morning preflight, 403 to scripted clients including a browser user agent at midday, citation kept with the state recorded); the dead record stands unchanged.
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the repository API re-confirmed archived, the Workday press release 403 to every scripted client again, citation kept under its standing preflight-allow with the Wayback snapshot of 2026-11-23 beside it); the dead record stands unchanged.
 - 2026-12-25 - Re-verified in rotation: every cited URL re-fetched (the repository API re-confirmed archived through gh api, the Workday press release 403 to scripted clients again, citation kept under its standing preflight-allow); the dead record stands unchanged.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -93,5 +93,4 @@ Recommended only for existing self-hosters planning an exit to Dify or Sim, and 
 - http://web.archive.org/web/20261123025615/https://newsroom.workday.com/2025-08-14-Workday-Acquires-Flowise,-Bringing-Powerful-AI-Agent-Builder-Capabilities-to-the-Workday-Platform - the Wayback Machine snapshot (2026-11-23 capture) of the press release above, carrying the same acquisition announcement
 - https://hn.algolia.com/api/v1/items/44905403 - acquisition thread (200): 10 points, 2025-08-14
 - https://registry.npmjs.org/flowise - npm metadata (200): flowise 3.1.4, license "SEE LICENSE IN LICENSE.md"
-- https://api.npmjs.org/downloads/point/last-month/flowise - npm downloads API (200): 28,814 downloads, month ending 2026-11-21 (re-fetched 2026-11-22)
 - https://raw.githubusercontent.com/FlowiseAI/Flowise/main/LICENSE.md - license text (200): Apache 2.0 plus commercial-license portions <!-- preflight-license: unknown -->

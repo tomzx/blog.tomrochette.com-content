@@ -1,7 +1,7 @@
 ---
 title: Vibeyard
 created: 2026-10-10
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, surfaces, ai-editors, session-management, open-source, llm=glm-5.4]
 readability: 3
@@ -27,9 +27,10 @@ It is an independent one-maintainer project by elirantutia, distributed through 
 
 ## Status
 
-Quiet, then stirring: 1,387 stars and 173 forks as of 2026-10-16, created 2026-03-19, released v0.3.4 (2026-07-22) through v0.3.8 (2026-09-03), and the release train sat still for ten weeks until it resumed on 2026-11-13 with v0.3.9 (no written notes) and v0.3.10 (whose notes say "No user-facing changes; this release only fixes the release pipeline"), the first releases after the repository woke on 2026-11-01 with the vibeyard-ctl tab-control feature, now documented in the README as an opt-in agent-drives-the-app mechanism, and continued on 2026-11-21 with v0.3.11 (current-project scope in global session search, hooks and status-line fixes for machines missing /usr/bin/python3, and improved session state for Claude Code hooks with plan usage limits shown), the train's first release with written feature notes since the pause.
-The only public launch trace is a self-submitted Show HN thread from 2026-04-23 that drew 2 points and zero comments (re-checked 2026-11-14, still the only thread), and no third-party coverage surfaced in this run's search.
-MIT throughout.
+**Active.**
+Pushed 2026-11-26, not archived, per the 2026-12-28 rotation read.
+Issues and PRs were still landing in the November work, PR #169 closing issue #168 on 2026-11-01 with the vibeyard-ctl feature.
+Latest release v0.3.11, published 2026-11-21.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=elirantutia/vibeyard&type=date&theme=dark&legend=top-left" />
@@ -86,6 +87,7 @@ Not for anyone who needs a cockpit whose release notes explain what shipped in f
 - 2026-12-16 - Rotation re-verification, all cited URLs re-fetched live: the repository stands pushed 2026-11-26 and not archived, the release train unchanged at v0.3.11 (November 21), the README standing with the Claude Code, Codex CLI, and Gemini CLI wrapping and the kanban cards still described, and the HN search endpoint answering live.
 - 2026-12-20 - Rotation re-verification, all cited URLs re-fetched live: the repository stands pushed 2026-11-26 and not archived, the release train unchanged at v0.3.11 (November 21), the README standing with the vibeyard-ctl token caveats and the coming-soon providers still unshipped (now phrased "More AI CLI providers coming soon"), and the HN search still returning the lone 2-point Show HN among the vineyard noise.
 - 2026-12-28 - Rotation re-verification, all cited URLs re-fetched live: the repository stands pushed 2026-11-26 and not archived, the release train unchanged at v0.3.11 (November 21), the README standing with the vibeyard-ctl token caveat and the coming-soon providers still unshipped, and the Show HN thread (2 points, zero comments) still the only project thread in the Algolia search.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star and fork figures and the version-train narrative, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -97,8 +99,8 @@ Not for anyone who needs a cockpit whose release notes explain what shipped in f
 
 ## References
 
-- https://api.github.com/repos/elirantutia/vibeyard - 1,387 stars, 173 forks, MIT license, created 2026-03-19, pushed 2026-09-03, as of 2026-10-16 (stars and forks), re-fetched 2026-10-20 (still pushed 2026-09-03, not archived), re-fetched 2026-11-14 (pushed 2026-11-13, not archived), re-fetched again 2026-11-29 (pushed 2026-11-26, not archived), re-fetched once more 2026-12-11 (pushed 2026-11-26, not archived), re-fetched 2026-12-28 (still pushed 2026-11-26, not archived)
+- https://api.github.com/repos/elirantutia/vibeyard - MIT license, created 2026-03-19, pushed 2026-11-26 and not archived, read 2026-12-28
 - https://raw.githubusercontent.com/elirantutia/vibeyard/main/README.md - the feature set (kanban-to-session loop, swarm grid, isolated Claude profiles, WebRTC sharing, inspector, embedded browser), install paths, and the not-affiliated notice; re-fetched 2026-11-14 with the vibeyard-ctl tab-control section, its not-a-security-boundary token caveat, and Windows installers added
-- https://api.github.com/repos/elirantutia/vibeyard/releases - the v0.3.4 (2026-07-22) through v0.3.8 (2026-09-03) release train, re-fetched 2026-11-14 with v0.3.9 (2026-11-13, no written notes) and v0.3.10 (2026-11-13, "No user-facing changes; this release only fixes the release pipeline") above it, and again 2026-11-22 with v0.3.11 (2026-11-21, written notes: current-project session search scope, the python3 hooks and status-line fixes, Claude Code hook session state with plan usage limits) on top, and once more 2026-12-11 (still ending at v0.3.11)
-- https://hn.algolia.com/api/v1/search?query=vibeyard&tags=story - the search that found exactly one relevant thread, re-fetched 2026-11-14 (still only the Show HN among the vineyard noise), re-fetched again 2026-12-11 (115 hits, still only the Show HN relevant, the newer high-point hits vineyard stories)
-- https://hn.algolia.com/api/v1/items/47872787 - the self-submitted Show HN thread (2 points, 0 comments, 2026-04-23), the empty-footprint evidence, re-fetched 2026-11-14, re-fetched again 2026-12-11 (still 2 points, 0 comments)
+- https://api.github.com/repos/elirantutia/vibeyard/releases - the release list: v0.3.11 (2026-11-21, the first written feature notes since the ten-week pause) above v0.3.9 and v0.3.10 (2026-11-13, no user-facing notes) above v0.3.4 (2026-07-22) through v0.3.8 (2026-09-03), still ending at v0.3.11 at the 2026-12-11 re-read
+- https://hn.algolia.com/api/v1/search?query=vibeyard&tags=story - the search finding exactly one relevant thread (re-checked 2026-12-28, still only the Show HN among the vineyard noise)
+- https://hn.algolia.com/api/v1/items/47872787 - the self-submitted Show HN thread (2 points, 0 comments, 2026-04-23), the empty-footprint evidence, still 2 points and 0 comments at the 2026-12-11 re-read

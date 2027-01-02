@@ -1,7 +1,7 @@
 ---
 title: Antumi
 created: 2026-12-05
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, llm=glm-5.3-flash, orchestration, multi-agent, desktop-app, agent-teams, open-source]
 readability: 3
@@ -23,22 +23,10 @@ It ships as macOS, Windows, and Linux desktop installers with phone pairing for 
 
 ## Status
 
-Active on the default branch: pushed 2026-12-05, 33 open issues, 929 stars, and 130 forks as of 2026-12-05 (GitHub API).
-As of 2026-12-14 the release list head is a stable, v0.23.2 (2026-12-13), past the v0.22.5-beta line that stood at v0.22.5-beta.3 (2026-12-05) (GitHub releases feed).
-  As of 2026-12-15 the default branch was pushed 2026-12-15 with v0.23.2 (2026-12-13) still the stable head (GitHub API).
-As of 2026-12-18 the default branch was pushed 2026-12-18 and the release list carries three trains: the semver line's stable head v0.23.2 (2026-12-13) with v0.23.3-beta.3 (2026-12-18) prereleases past it, plus mobile-v0.2.4 and harmony-v0.3.1 (both 2026-12-18) (GitHub releases feed).
-As of 2026-12-20 the semver line's stable head is v0.23.3 (2026-12-19), past the v0.23.2 stable the 2026-12-18 reading recorded beside the v0.23.3-beta.3 prerelease, with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
-The release list counts 94 releases since the repository was created on 2025-09-25, and its head is a beta, v0.22.5-beta.3 (2026-12-05).
-The latest release notes add WorkBuddy, Hermes Agent, and MiniMax Code agents, low-balance warnings on desktop and Android, a Gemini API endpoint option, and GitLab merge requests.
-Hacker News carries no story naming the project (an Algolia search), and the README links no independent test.
-
-As of 2026-12-07 the latest release is v0.23.0 (2026-12-06, a breaking-change minor: scheduled tasks, routines, and automation-created tasks all run unattended after upgrade, the scheduled-run permission loses its safe option, and agents gain persistent sessions with a fixed project; release notes in Chinese).
-As of 2026-12-11 the stable head is v0.23.1 (2026-12-10, CNB repositories creating pull requests from tasks with check, review, and merge state tracked, per-group Antumi tool toggles for what agents may use, and the WorkBuddy balance visible in account settings), per the GitHub releases feed.
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) with v0.23.4 (2026-12-24) the stable head, the train having run past the v0.23.1 last recorded here (GitHub API).
-As of 2026-12-27 the stable head reads v0.24.0 (2026-12-26) past v0.23.4 (2026-12-24), with mobile-v0.2.6 and harmony-v0.3.3 (both 2026-12-26) riding their lines (GitHub releases feed).
-As of 2026-12-28 the stable head reads v2026.12.1 (2026-12-28), the line renumbered to calendar versioning past the v0.24.0 (2026-12-26) recorded here (GitHub releases feed).
-As of 2026-12-29 the default branch is pushed 2026-12-29 with v2026.12.1 still the release head and the release list past 100 entries within the API's first page (GitHub API).
-As of 2026-12-30 the calendar-versioned stable head is v2026.12.2 (2026-12-30), past v2026.12.1 (2026-12-28), with mobile-v0.2.8 and harmony-v0.3.5 (both 2026-12-30) riding their lines (GitHub releases feed).
+**Active.**
+Pushed 2026-12-29 (GitHub API, as of 2026-12-29).
+33 open issues as of 2026-12-05 (GitHub API).
+Latest release v2026.12.2, published 2026-12-30.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=flyhero/antumi&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=flyhero/antumi&type=date&legend=top-left" />
@@ -91,6 +79,7 @@ Not for anyone who needs full English operational documentation, a stable versio
 - 2026-12-25 - Volatile refresh: recorded v0.23.4 (2026-12-24) as the stable head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-28 - Volatile refresh: recorded the calendar renumber to v2026.12.1 (2026-12-28) as the stable head past v0.24.0 (GitHub releases feed).
 - 2026-12-29 - The dead README.en.md citation re-grounded on the root README.md, which an in-repo rewrite made the English primary with the Simplified Chinese translation at README.zh-CN.md; the What-it-is behaviors, the 24-agent icon row, and the language and Chinese-document cautions re-read against the rewritten README.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -102,10 +91,10 @@ Not for anyone who needs full English operational documentation, a stable versio
 
 ## References
 
-- https://api.github.com/repos/flyhero/antumi - repository metadata: created 2025-09-25, default branch main, Apache-2.0, pushed 2026-12-05, 929 stars, 130 forks, 33 open issues, as of 2026-12-05
+- https://api.github.com/repos/flyhero/antumi - repository metadata: created 2025-09-25, default branch main, pushed 2026-12-05, 33 open issues, as of 2026-12-05
 - https://raw.githubusercontent.com/flyhero/antumi/main/README.md - the English README: the four check-in behaviors, the team and group-chat sections, the 24-agent icon row, and the Chinese-marked architecture and remote links
 - https://api.github.com/repos/flyhero/antumi/license - the AGPL-3.0 terms (the LICENSE file is the GNU AGPL v3 text; the repository relicensed from the Apache-2.0 the note recorded through 2026-12-15)
-- https://api.github.com/repos/flyhero/antumi/releases?per_page=100 - the release list, 94 releases with v0.22.5-beta.3 (2026-12-05) at the head
+- https://api.github.com/repos/flyhero/antumi/releases?per_page=100 - the release list grounding the latest-release claim (v2026.12.2, 2026-12-30)
 - https://api.github.com/repos/flyhero/antumi/releases/latest - the release notes: WorkBuddy, Hermes Agent, and MiniMax Code agents, low-balance warnings, the Gemini API endpoint, and GitLab merge requests
 - https://api.github.com/repos/flyhero/antumi/contributors?per_page=100 - 24 contributors, as of 2026-12-05
 - https://hn.algolia.com/api/v1/search?query=antumi&tags=story&hitsPerPage=8 - no story naming the project, as of 2026-12-05

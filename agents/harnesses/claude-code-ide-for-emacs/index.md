@@ -1,9 +1,9 @@
 ---
 title: Claude Code IDE for Emacs
 created: 2026-12-05
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, harness, emacs, editor-agent, claude-code]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, harness, emacs, editor-agent, claude-code, llm=glm-5.3-flash]
 readability: 3
 audience_notes: >
   Emacs users who already run the Claude Code CLI in a shell and want the agent to see their buffers.
@@ -20,15 +20,18 @@ An opt-in setup command, `claude-code-ide-emacs-tools-setup`, exposes built-in E
 It is Yoav Orot's personal repository, written in Emacs Lisp, requiring Emacs 28.1 or later plus the websocket, transient, and web-server packages, and licensed GPL-3.0 with the file header granting version 3 or later.
 It installs from git through package-vc, straight.el, or Doom Emacs, and the releases feed is empty.
 ## Status
-Active but unreleased: 1,695 stars and 123 forks as of 2026-12-05, 97 open issues, 12 contributors, created 2025-06-23, with the default branch's last commit on 2026-11-20 (adding `claude-code-ide-attach-to-tab`) and the package header at Version 0.3.0.
-The README still calls the package early development, and no tagged release exists.
-**Its independent footprint is a third-party Hacker News thread, which most single-harness editor integrations never get: "Claude Code IDE integration for Emacs", submitted by kgwgk on 2025-08-06, drew 782 points with 37 top-level comments and 259 in the fetched tree.**
-Among the reservations I read there, the sharpest concern dependence on the vendor: one commenter said Anthropic had made it hard to build such integrations and pointed to a Neovim client's approach, and another asked whether it could work with a provider-neutral fork.
+
+**Active.**
+Default branch last committed 2026-11-20, unchanged as of 2026-12-30 (GitHub API).
+97 open issues as of 2026-12-05.
+No releases.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=manzaltu/claude-code-ide.el&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=manzaltu/claude-code-ide.el&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=manzaltu/claude-code-ide.el&type=date&legend=top-left" />
 </picture>
+
 ## Strengths
 - The agent works from what you are looking at: active file, selection, and diagnostics reach the CLI without pasting.
 - Edits arrive as ediff sessions, so review happens before a change lands in the buffer.
@@ -60,6 +63,7 @@ Not for anyone who wants a released package, a second provider, or a multi-agent
 - 2026-12-20 - Rotation re-verification, re-fetching every cited reference (all live; the LICENSE blob answered 429 in the batch and 200 on retry): the repository unchanged (pushed 2026-11-20, no releases on the feed), against the GitHub API.
 - 2026-12-27 - Rotation re-verification, re-fetching every cited reference (all live): the repository unchanged (pushed 2026-11-20, no releases on the feed), against the GitHub API.
 - 2026-12-30 - Rotation re-verification, re-fetching every cited reference (all live): the repository unchanged (pushed 2026-11-20, no releases on the feed), against the GitHub API.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue evidence, and the no-releases fact per the owner's Status ruling, removing the star, fork, contributor, and thread-adoption prose, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -71,7 +75,7 @@ Not for anyone who wants a released package, a second provider, or a multi-agent
 
 ## References
 
-- https://github.com/manzaltu/claude-code-ide.el - repository: GPL-3.0 license, stars, forks, open issues, created and pushed dates, and the empty releases feed, read through the GitHub API 2026-12-05
+- https://github.com/manzaltu/claude-code-ide.el - repository: GPL-3.0 license, open issues, pushed date, and the empty releases feed, read through the GitHub API 2026-12-05
 - https://github.com/manzaltu/claude-code-ide.el/blob/main/README.org - the features, prerequisites, install methods, command table, and the early-development statement, fetched 2026-12-05
 - https://github.com/manzaltu/claude-code-ide.el/blob/main/claude-code-ide.el - the package header (version, dependencies, license grant) and the execute-code default, read 2026-12-05
 - https://github.com/manzaltu/claude-code-ide.el/blob/main/claude-code-ide-emacs-tools.el - the built-in Emacs MCP tools, read 2026-12-05

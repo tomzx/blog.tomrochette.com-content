@@ -1,7 +1,7 @@
 ---
 title: WebMCP
 created: 2026-10-06
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, protocols, browser, w3c, agent-tools]
 readability: 3
@@ -25,18 +25,16 @@ The repository's `LICENSE.md` licenses all Reports in it under the W3C Software 
 
 ## Status
 
-**Active and past the flag stage, with one browser shipping and one agent consuming.**
-The repository shows 4,621 stars (2026-10-13), 141 open issues, and the default branch's newest commit the composed-tool-set issue-note update (3fc5d8c, 2026-12-29, 22:54 UTC) after the `ToolManagerRegisterToolOptions`-into-`ToolManagerTool` consolidation (#445, index.bs +73/-86, 22:27 UTC), after the `exposedTo`-to-`exposedToOrigins` rename with `compositionUnderAncestors` to `composedUnderAncestorOrigins` (#439, index.bs, 00:01 UTC) and the 2026-12-23 API-overhaul wave (ten spec-text commits: `ModelContext#getTools()` replaced with `ToolSource` (#435), the `toolactivated` and `toolcancel` events removed (#438), the `tools` permissions policy replaced with `tool-composition` (#433), `Tool#execute()` resolving to a JSON value (#426) with the `ToolExecutionError` interface (#423), non-natural-language tools taking structured-clone inputs and outputs (#424), the annotation hints becoming enums (#407), browser-side steps on a single WebMCP parallel queue (#434), and the field-length guidance (#386), beside the explainer overhaul #437), after the 2026-12-22 serialization-inactive-result commit (#429, index.bs), the 2026-12-18 `Tool.execute()` move (#420), and the 2026-12-14 `ToolManager` restructure (#416) (as of 2027-01-01, GitHub API).
+**Active.**
+Last default-branch activity 2026-12-29 (the composed-tool-set issue-note update 3fc5d8c after the #445 consolidation, GitHub API, as of 2027-01-01).
+141 open issues as of 2027-01-01.
+The newest spec-text revision is 2026-12-29 (#445), with the Draft Community Group Report stamped the same day.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=webmachinelearning/webmcp&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=webmachinelearning/webmcp&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=webmachinelearning/webmcp&type=date&legend=top-left" />
 </picture>
-
-The Chrome origin trial opened with Chrome 149 (Intent to Experiment filed 2026-05-15), Puppeteer added native WebMCP support in v24.41.0, and Google's Chrome team presented the API alongside its agent browser work at I/O 2026.
-In August 2026 the supply side jumped: Shopify switched WebMCP on for every Liquid storefront (catalog, cart, checkout, and policy tools) and Cloudflare made it available to any Cloudflare-fronted site with no code change.
-The demand side is Chromium-shaped and growing past its edge: ChatGPT Desktop supports WebMCP (recorded on the spec repo's implementation-status page since 2026-08-26), Edge 150 runs its own origin trial, Brave moves Leo AI chat from experimental to default-on support with Brave 1.102.2 (expected 2027-01-05, moved on 2026-11-12), and Meta AI on Ray-Ban Display is listed as coming soon, off by default and enabled per device, but the standards-position pages say the cross-browser fight is unresolved: Mozilla's position is neutral (issue filed 2026-05-28) and WebKit's is oppose, citing duplication, internationalization, privacy, security, venue, use-case, portability, API-design, and user-consent concerns.
 
 ## Strengths
 
@@ -104,6 +102,7 @@ My disagreeable claim: the Shopify-and-Cloudflare default-on wave matters less t
 - 2026-12-30 - Re-verification on the pushed signal: the default branch gained the 2026-12-29 consolidation merging `ToolManagerRegisterToolOptions` into `ToolManagerTool`, so `registerTool()` takes a single `ToolManagerTool` dictionary (#445, index.bs +73/-86, 22:27 UTC), with the report page stamp and the newest spec-text revision both moving to 2026-12-29; open issues 141 as of 2026-12-30; the What-it-is API description and revision chain, the Status push sentence, the report reference line, and the commit reference set moved with the re-reads
 
 - 2027-01-01 - Re-verification on the pushed signal: one commit past the 2026-12-25 pass's read, the composed-tool-set issue-note update (3fc5d8c, 2026-12-29 22:54 UTC, after the #445 consolidation), with no specification text changed and the newest spec-text revision still the 2026-12-29 consolidation; open issues re-read at 141 (unchanged); the Status push sentence and the as-of date moved with the re-read
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the newest spec revision per the owner Status ruling, removing the star figure and the supply-and-demand adoption paragraphs, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -114,7 +113,7 @@ My disagreeable claim: the Shopify-and-Cloudflare default-on wave matters less t
 
 ## References
 
-- https://webmachinelearning.github.io/webmcp/ - the Draft Community Group Report (report page stamped 2026-12-29, newest spec-text revision 2026-12-29: the ToolManagerTool consolidation #445, then the exposedToOrigins rename #439 after the 2026-12-23 API-overhaul wave #407, #423, #424, #426, #433, #434, #435, #437, #438, and the field-length guidance #386, the serialization-inactive-result commit #429, the `Tool.execute()` move #420, the `ToolManager` restructure #416, the `exposedTo` empty-sequence default #404, and the 2026-11-19 Tool interface): `window.toolManager` registration, `ToolSource` discovery with the `change` event, the cross-origin `exposedToOrigins`/`fromOrigins` two-sided opt-in, the `tool-composition` permissions policy with `composedUnderAncestorOrigins`, and the full security considerations section (re-fetched 2026-12-30)
+- https://webmachinelearning.github.io/webmcp/ - the Draft Community Group Report (stamped 2026-12-29, newest spec-text revision 2026-12-29): `window.toolManager` registration, `ToolSource` discovery with the `change` event, the cross-origin `exposedToOrigins`/`fromOrigins` two-sided opt-in, the `tool-composition` permissions policy, and the security considerations section
 - https://github.com/webmachinelearning/webmcp/commit/fe892a9 - the 2026-12-14 commit "Introduce `ToolManager`, and move tool registration to it (#416)", index.bs +530/-405, behind the then-newest spec-text revision (fetched 2026-12-15)
 - https://github.com/webmachinelearning/webmcp/commit/2821e35d - the 2026-12-18 commit "Move `ModelContext#executeTool()` to `Tool.execute()` (#420)", index.bs +224/-227, behind the newest spec-text revision (fetched 2026-12-19)
 - https://github.com/webmachinelearning/webmcp/commit/8364133a - the 2026-12-22 commit "Ignore a tool's response if serializing it makes the document inactive (#429)", index.bs, behind the newest spec-text revision: a tool result is dropped when serializing it would make the tool's document inactive (fetched 2026-12-23)
@@ -127,12 +126,10 @@ My disagreeable claim: the Shopify-and-Cloudflare default-on wave matters less t
 - https://github.com/webmachinelearning/webmcp/commit/56b8e7a7 - the 2026-11-12 commit "Update Leo AI chat WebMCP support from experimental to default (#383)" behind Brave's move (fetched 2026-11-13)
 - https://github.com/mozilla/standards-positions/issues/1412 - Mozilla's WebMCP standards position, labeled neutral (issue created 2026-05-28, re-fetched 2026-12-05)
 - https://github.com/WebKit/standards-positions/issues/670 - WebKit's WebMCP standards position, labeled oppose with duplication, internationalization, privacy, security, venue, use-case, portability, API-design, and user-consent concerns (issue created 2026-05-28, re-fetched 2026-12-05)
-- https://github.com/webmachinelearning/webmcp - repository: 4,621 stars, 122 open issues, pushed 2026-10-13 (GitHub API, as of 2026-10-13), all Reports licensed under the W3C Software and Document License per its LICENSE.md, so GitHub asserts no single license <!-- preflight-license: unknown -->
+- https://github.com/webmachinelearning/webmcp - repository: 141 open issues, last default-branch commit 2026-12-29 (GitHub API, as of 2027-01-01), all Reports licensed under the W3C Software and Document License per its LICENSE.md, so GitHub asserts no single license <!-- preflight-license: unknown -->
 - https://github.com/webmachinelearning/webmcp/blob/main/LICENSE.md - the license file: all Reports in the repository licensed by Contributors under the W3C Software and Document License (fetched 2026-12-01)
 - https://github.com/webmachinelearning/webmcp/commit/14ae813cc4e9 - the 2026-10-08 commit "Remove declarative API from the spec for now (#338)" behind the revision
 - https://github.com/webmachinelearning/webmcp/commit/6cd745ac8a186122bd3f4aeaeb1d6cfa820251d2 - the 2026-11-02 commit "Add `outputSchema` to `ModelContextTool` and `RegisteredTool` (#254)" behind the 2026-11-02 revision (fetched 2026-11-03)
 - https://github.com/webmachinelearning/webmcp/commits/main - the commit history behind the revision train: the 2026-10-20 commits discussing general agent ecosystem risks with agent-security-guidance links (#334) and adding a new editor (#352) behind the 2026-10-20 draft revision (fetched 2026-10-22)
 - https://developer.chrome.com/docs/ai/webmcp - Chrome implementation: origin trial from Chrome 149, imperative and declarative APIs, `tools` permissions policy defaults, Angular experimental support (page updated 2026-10-01)
 - https://nohacks.co/blog/what-is-webmcp - practitioner record: the 2026-02-10 announcement, the navigator-to-document rename, the August Shopify and Cloudflare default-on wave, and the browser-support table
-- https://zylos.ai/research/2026-04-30-webmcp-browser-native-ai-agent-interaction/ - independent analysis: Puppeteer v24.41.0 native support and the experimental state of the spec's security sections as of April 2026
-- https://www.infoq.com/news/2026/06/webmcp-web-agent-standard-chrome/ - the Chrome team's I/O 2026 announcement context

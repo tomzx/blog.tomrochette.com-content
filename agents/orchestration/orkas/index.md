@@ -1,7 +1,7 @@
 ---
 title: Orkas
 created: 2026-10-12
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, desktop, commander, byok]
 readability: 3
@@ -16,25 +16,17 @@ Orkas is an MIT, local-first desktop app where a commander LLM breaks a goal int
 
 ## What it is
 
-A desktop app for macOS and Windows (glibc Linux runs from source) from Orkas-AI, published under MIT with bring-your-own keys for Claude, OpenAI, Gemini, DeepSeek, Kimi, GLM, Qwen, MiniMax, and Doubao, or managed official models paid in credits (README and site, fetched 2026-10-12).
+A desktop app for macOS and Windows (glibc Linux runs from source) from Orkas-AI, published under MIT with bring-your-own keys for Claude, OpenAI, Gemini, DeepSeek, Kimi, GLM, Qwen, MiniMax, and Doubao, or managed official models paid in credits.
 The commander plans, routes, tracks, and verifies; the shipped specialists cover research, writing, decks, office files, product development, video, images, UI, and SEO, and each agent carries private skills and memory and improves through reflection after each task.
 It drives Claude Code, Codex, OpenCode, OpenClaw, and Hermes as local sessions inside the same workspace, and storage is local-first with encrypted credentials.
 The vendor operates under a Chinese ICP filing (Guangdong, number in the site footer), which matters for anyone routing the managed-models path through it.
 
 ## Status
 
-**Active with a steady release train, and no independent coverage yet.**
-2,166 stars, 90 forks, 11 open issues, created 2026-04-29, pushed 2026-11-30, latest release v2026.11.16 (2026-11-16, create-and-recover work in the Content workbench, video-timeline revision, and layered-image, RAW, PDF, and Office inspection) after v2026.11.4 (2026-11-04), v2026.10.27 (2026-10-27), and v2026.10.1 (2026-10-01), a calendar-versioned train now two releases into November, as of 2026-11-25 (GitHub API). Main, pushed 2026-11-25, carries an unreleased batch: a Windows Startup folder write guard limited to the built-in rule, one quit listener shared across desktop startup services, and Turkish localization for the open-source settings (GitHub API, as of 2026-11-25).
-As of 2026-12-01 the latest release is v2026.11.26 (2026-11-26, creating and refining videos with clearer timeline controls), with main 28 commits past it through 2026-11-30 (browser zoom kept after a fast reload, keyboard focus on visible choice labels, and capitalization changes for Library filenames), per the GitHub API.
-As of 2026-12-10 the latest release is v2026.12.10 (2026-12-10, connector activity managed and reviewed on the device), per the GitHub API.
-As of 2026-12-11 the latest release is v2026.12.11 (published 2026-12-10, bundled Agents kept working in existing projects across a Marketplace update and restart, and immediate feedback when a to-do is assigned to a disabled Agent), per the GitHub releases feed.
-I found no Hacker News thread through 2026-10-12 searches, only orca-whale stories under the name, so the 2k-plus stars arrived without a public debate record.
-The site claims thousands of users and 100-plus agents and skills; both figures are self-published.
+**Active.**
+Pushed 2026-12-29 (repo-level, GitHub API), with 11 open issues as of 2026-11-25.
+Latest release v2026.12.25, published 2026-12-25.
 
-As of 2026-12-19 the default branch's latest commit is 2026-12-18 with v2026.12.11 (published 2026-12-10) still the latest release (GitHub API).
-As of 2026-12-20 main pushed 2026-12-19 with v2026.12.11 (published 2026-12-10) still the latest release (GitHub API).
-
-As of 2026-12-30 the repository reads pushed 2026-12-29 (repo-level) with v2026.12.25 (2026-12-25) still the release head (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Orkas-AI/Orkas&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Orkas-AI/Orkas&type=date&legend=top-left" />
@@ -102,6 +94,7 @@ Not for engineering teams whose loop is worktree, review, and PR discipline, or 
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; main pushed 2026-12-19 with v2026.12.11 (published 2026-12-10) still the latest release (GitHub API); the pricing page re-read through the Playwright Chromium and the new Lifetime credits pack recorded beside the unchanged tiers.
 - 2026-12-25 - Volatile refresh: recorded v2026.12.25 (2026-12-25) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the push refreshed to 2026-12-29 (repo-level) with v2026.12.25 (2026-12-25) still the release head, and the pricing page re-read recording the lifetime-pack ladder's re-cut ($1.54 to $1.48 per 1,000 at the top pack) with a Price history row.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -112,9 +105,9 @@ Not for engineering teams whose loop is worktree, review, and PR discipline, or 
 
 ## References
 
-- https://github.com/Orkas-AI/Orkas - repository, 2,166 stars, forks, issues, dates, MIT license, and the five-CLI list, as of 2026-10-12 (fetched through the GitHub API)
+- https://github.com/Orkas-AI/Orkas - repository, issues, dates, MIT license, and the five-CLI list, as of 2026-10-12 (fetched through the GitHub API)
 - https://github.com/Orkas-AI/Orkas/blob/main/README.md - the commander-and-specialist model, shipped agent table, BYO-key list, and local-first claims
 - https://orkas.ai - product site, managed-models positioning, comparison tables, and the ICP registration in the footer
 - https://orkas.ai/pricing/ - plan tiers and credit prices as of 2026-12-01 (Lite, Pro, and Max at 1,000, 5,000, and 10,000 credits a month), checkout in Stripe sandbox dev mode
-- https://api.github.com/repos/Orkas-AI/Orkas/releases - the release train v2026.9.11 through v2026.10.1, as of 2026-10-12
+- https://api.github.com/repos/Orkas-AI/Orkas/releases - the release list, v2026.12.25 (2026-12-25) the release head
 - https://hn.algolia.com/api/v1/search?query=Orkas&tags=story - the footprint scan finding no thread, only orca-whale stories (2026-10-12)

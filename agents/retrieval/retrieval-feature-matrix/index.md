@@ -1,9 +1,9 @@
 ---
 title: "Retrieval Feature Matrix"
 created: 2026-08-24
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, comparison, retrieval, rag, code-retrieval, llm=glm-5.3-flash, llm=glm-5.4]
+tags: [agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, comparison, retrieval, rag, code-retrieval, llm=glm-5.3-flash, llm=glm-5.4, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers choosing between retrieval frameworks, shipped semantic search, and chunking strategies for agentic coding.
@@ -43,7 +43,7 @@ Chonkie completes the pattern from the other side: the library the frameworks ou
 Its own note carries the counter-signal, 3.72k stars behind two Show HNs with two combined points and a marketing benchmark that is entirely self-reported, so I would pilot it on your worst documents before believing any number on its site.
 
 **open-codebase-index makes the same bet from the self-hosted side, and it is the counterexample that keeps the thesis arguable: a local embeddings-plus-BM25-plus-call-graph index served over MCP while Cursor strips embeddings from its own docs.**
-Its counter-signal is a 221-star repo with zero independent discussion behind 5,006 monthly npm installs in the trailing month to 2026-12-28, up about 2 percent against the 4,918 reading to 2026-12-27, which was up about 5 percent against the 4,699 reading to 2026-12-26, which was down about 8 percent against the 5,086 reading to 2026-12-21, which was down about 8 percent against the 5,499 reading to 2026-12-15, which had been up about 6 percent against the 5,208 reading to 2026-12-13, roughly flat against the 5,205 reading to 2026-12-12, up about 4 percent against the 5,012 reading to 2026-12-09, after a decline that ran through the 4,881-to-2026-11-29 window (its final day still reading zero at fetch time) against the 5,413 recorded to 2026-11-24 (its fetch day counted at zero, the window since backfilled to 5,539), so the level sits roughly 2,600 installs a month below its October peak (7,613 to 2026-10-12, then 6,785 to 2026-10-18 and a decline through the 5,365-to-10-27 reading) and has recovered into the bottom of the band it held from November into mid-December, the capability being used even though nobody is arguing about it in public.
+Its counter-signal is open-codebase-index: zero independent discussion behind quiet monthly npm installs, the capability being used even though nobody is arguing about it in public.
 
 **Orama is the in-process counterfactual to the whole demotion story: search that never leaves your JavaScript process, installed about 9.1M times a month, and quietly losing its maintainers anyway.**
 Its cells say two things at once, 10.57k stars and a stalled release train (v3.1.18 of 2025-12-19), and its name collision with an unrelated 2018 React-charts npm package means half the people who search for it install the wrong thing.
@@ -165,6 +165,7 @@ The two code-only columns now bracket the structural choice, open-codebase-index
 - 2026-12-30 - Refreshed the maintenance row to 2026-12-30 (Knowhere v1.2.112 of 2026-12-30, Docling trailing-month downloads re-read at about 4.9M, Code-Graph-RAG pushed 2026-12-30 with the default branch's bump train running past the published 0.11.0, PageIndex pushed 2026-12-30 with another push off main, open-codebase-index at 5.0k downloads/month with the reading line aligned to the recovered 5,006 trailing-month install reading); Chonkie, LangChain, RAGFlow, and Unstructured carried no dated cell change (stars exempt everywhere); no membership change.
 - 2026-12-31 - Refreshed the maintenance row to 2026-12-31 (Code-Graph-RAG pushed 2026-12-31 with PyPI still 0.11.0 and the bump train running on to 0.11.34, Knowhere v1.2.115 of 2026-12-31, Orama trailing-month installs re-read at about 9.1M with the reading line aligned, PageIndex pushed 2026-12-31 with another push off main); Docling, LangChain, RAGFlow, and Unstructured pushed the same day with no dated cell affected (stars exempt everywhere), and the orama and semantic-code-search rotation re-verifications found no other cell changes; no membership change.
 - 2027-01-01 - Refreshed the maintenance row to 2027-01-01 (Code-Graph-RAG pushed 2027-01-01 off main with PyPI still 0.11.0); the other pushed members' dated cells unchanged (Knowhere v1.2.115 of 2026-12-31, RAGFlow v1.1.0 of 2026-12-07, open-codebase-index npm 0.41.1 of 2026-12-27, LightRAG PyPI 1.5.8 of 2026-11-23), with the rotation re-verifications of ApeRAG, GraphRAG, and LightRAG finding no cell changes; no membership change.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

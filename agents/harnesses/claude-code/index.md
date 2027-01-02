@@ -1,7 +1,7 @@
 ---
 title: Claude Code
 created: 2026-08-22
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, coding-agents, harnesses, anthropic, developer-tools]
 readability: 3
@@ -25,25 +25,15 @@ The npm install is deprecated in favor of a native installer; third-party provid
 
 ## Status
 
-**Active and dominant.**
-The `anthropics/claude-code` repository shows about 150.9k stars and about 15.0k open issues and pull requests as of 2026-10-15; it hosts plugins, docs, and the issue tracker rather than the CLI source, which is proprietary.
-The vendor's official Code Review plugin had about 438,525 installs as of 2026-10-16 and runs five parallel reviewers, an in-product sibling recorded here as ecosystem evidence rather than profiled on its own.
-Bello ([Makson179/Bello](https://github.com/Makson179/Bello)) is third-party wrapper tooling over this harness and Codex: it puts a supervisor, a reviewer, an adversary, and a log distiller around the coder, each optional and on its own model, so I record it here as ecosystem evidence rather than profiled on its own.
-Continuous Claude ([AnandChowdhary/continuous-claude](https://github.com/AnandChowdhary/continuous-claude)) is third-party loop tooling over this harness: a Bash script that runs Claude Code on a new branch, opens a pull request with the GitHub CLI, watches its checks, and merges on success or discards on failure, with a shared markdown file carrying notes between iterations; its Show HN of November 15, 2025 drew 170 points and 62 comments, its eleven top-level comments all from other users, and it has its own note in the orchestration category, [Continuous Claude](../../orchestration/continuous-claude/index.md) (MIT, 1,387 stars as of 2026-12-05, v0.24.9 of September 27, 2026).
-CC-Connect ([chenhg5/cc-connect](https://github.com/chenhg5/cc-connect)) is third-party chat-bridge tooling over this harness and other coding agents: its README describes bridging agents running on your machine into the messaging platforms you already use, and I record it here as ecosystem evidence rather than profiled on its own, at 16,582 stars and 1,809 forks as of 2026-12-05, v1.5.5 (December 4), a license the GitHub API does not detect beside an MIT badge in its README, and one 1-point Show HN thread.
-Metabot ([xvirobotics/metabot](https://github.com/xvirobotics/metabot)) is third-party workbench and chat-bridge tooling over Codex, Kimi Code, and this harness: its README runs those engines from Lark, Telegram, Slack, WeChat, or a web console, with Codex the default engine, Kimi Code a first-class engine, and Claude Code kept as a compatible engine so existing sessions keep running, and I record it here as ecosystem evidence rather than profiled on its own (MIT, 1,015 stars and 167 forks as of 2026-12-05, v1.3.4 of October 26).
-Trail of Bits' claude-code-config ([trailofbits/claude-code-config](https://github.com/trailofbits/claude-code-config)) is the maker's opinionated defaults, documentation, and workflows for Claude Code: a configuration repository covering sandboxing, permissions, hooks, skills, MCP servers, and usage patterns from its security-audit practice, installed through an in-session `/trailofbits:config` command, and I record it here as ecosystem evidence rather than profiled on its own (2,206 stars and 171 forks as of 2026-12-19, no license file, created February 4, 2026, last pushed August 24, 2026).
-The vendor's older security path, the anthropics/claude-code-security-review GitHub Action (7,071 stars as of 2026-11-24, MIT), has had no commit since 2026-02-11 and carries 100 open issues, so I treat it as dormant, with the CLI's own `/security-review` command and the Code Review plugin carrying the function.
+**Active.**
+Repository pushed 2026-12-28 (GitHub API, as of 2026-12-28), with about 15.0k open issues and pull requests as of 2026-10-15.
+Latest release v2.1.358, published December 24, 2026.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=anthropics/claude-code&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=anthropics/claude-code&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=anthropics/claude-code&type=date&legend=top-left" />
 </picture>
-
-Shipping pace in 2026 is high: projects for supervising groups of parallel agents (September 17), dynamic workflows across tens of parallel subagents (May 28), agent view (May 11), routines (April), computer use (March).
-On models, Fable 5.2 (API ID `claude-fable-5-2`) is the vendor's pick for demanding reasoning and long-horizon agentic work at $8/$40 per Mtok with a 1M context window and a 128K token max output, the `fable` alias resolves to it outside Claude apps gateway sessions, and it requires Claude Code v2.1.321 or later (vendor docs read 2026-12-03).
-The adoption story now has a practitioner field report behind it: PostHog's agent-factory write-up (October 21, 2026) describes engineers shipping 5x more pull requests on 1.5x the headcount with Claude Code and its Agent SDK at the core, Scout timers whose complexity hunters merged 47 pull requests in 30 days with other agents doing most of the reviewing, a StampHog auto-approver clearing about 30 percent of pull requests for about $910 a month in tokens, and a ReviewHog reviewer returning deep reviews in 30 minutes against half a day for humans, with reverts falling from 1.5 to 0.25 percent between January and August 2026.
 
 ## Strengths
 
@@ -147,6 +137,7 @@ Not for the token-frugal or for anyone who needs an open, auditable client.
 - 2026-12-23 - Recorded the v2.1.356 and v2.1.357 releases (published December 22 and 23): both bug fixes and reliability improvements, with npm latest and next at 2.1.357 and the stable dist-tag still parked at 2.1.352, against the GitHub releases API and the npm registry.
 - 2026-12-25 - Recorded the v2.1.358 release (published December 24): Windows auto mode checking an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing, with npm latest and next at 2.1.358 and the stable dist-tag still parked at 2.1.352, and the repository pushed 2026-12-25, against the GitHub releases API and npm's dist-tags endpoint.
 - 2026-12-28 - Rotation re-verification, re-fetching every cited reference (all live): the changelog train ending at 2.1.358, npm's dist-tags re-read with latest and next at 2.1.358 and the stable dist-tag still parked at 2.1.352, the releases feed still headed by v2.1.358 (December 24), the HN threads re-read at 486 and 2,095 points, and the repository pushed 2026-12-28, with the models-overview figures standing from the December 3 read after both re-fetches returned no readable payload, against the GitHub releases API, npm's dist-tags endpoint, and the fetched pages.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star figure, the ecosystem-evidence paragraphs, and the model and field-report prose, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -159,21 +150,11 @@ Not for the token-frugal or for anyone who needs an open, auditable client.
 ## References
 
 - https://code.claude.com/docs/en/overview - surfaces, skills, hooks, subagents, routines, installation
-- https://platform.claude.com/docs/en/about-claude/models/overview - Fable 5.2's `claude-fable-5-2` API ID, $8/$40 per MTok pricing, 1M context window, and 128K token max output, read 2026-12-03; the 2026-12-28 re-fetches (plain and plain-text fetcher) returned no readable payload, figures standing from the 2026-12-03 read
-- https://code.claude.com/docs/en/model-config - the `fable` alias resolving to Fable 5.2 outside Claude apps gateway sessions and the v2.1.321 minimum version, read 2026-12-03
 - https://claude.com/product/claude-code - pricing tiers and 2026 feature timeline
-- https://github.com/anthropics/claude-code - repository scale (about 150.9k stars) and npm deprecation, as of 2026-10-15
+- https://github.com/anthropics/claude-code - npm deprecation in the README, and the activity evidence (pushed 2026-12-28, GitHub API)
 - https://github.com/anthropics/claude-code/issues/95690 - the report that AGENTS.md support was gated behind a remote flag only fetched when telemetry was on
 - https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md - the 2.1.277 AGENTS.md addition and the 2.1.281 fix for telemetry-disabled sessions, re-fetched 2026-12-28 with the train ending at 2.1.358
-- https://github.com/anthropics/claude-code-security-review - the dormant security-review GitHub Action behind the Status sentence: 7,071 stars as of 2026-11-24, MIT, last commit 2026-02-11, no releases
 - https://news.ycombinator.com/item?id=49814947 - the 486-point September 23, 2026 thread that surfaced the telemetry gating
 - http://web.archive.org/web/20260814104128/https://thereallo.dev/blog/claude-code-prompt-steganography - independent analysis of hidden prompt markers (archived; the live site blocks automated fetches)
 - https://systima.ai/blog/claude-code-vs-opencode-token-overhead - measured baseline, cache, and subagent token costs (July 2026)
 - https://news.ycombinator.com/item?id=47584540 - the March 31, 2026 npm sourcemap-leak discussion (2,095 points)
-- https://pauldambra.dev/2026/10/machinists-not-tailors.html - the PostHog agent-factory field report: 5x PRs on 1.5x headcount, the 47-PR complexity hunters, StampHog's 30 percent auto-approval at about $910 a month, and the revert-rate trend (re-fetched 2026-12-07)
-- https://github.com/Makson179/Bello - Bello's README: a supervisor, reviewer, adversary, and log distiller around a coder on Codex, Claude Code, or an API provider (fetched 2026-12-05)
-- https://github.com/chenhg5/cc-connect - CC-Connect's README: a bridge carrying locally running coding agents into messaging platforms (fetched 2026-12-05)
-- https://github.com/AnandChowdhary/continuous-claude - Continuous Claude's README: the branch, commit, pull request, checks, merge or discard loop (fetched 2026-12-05)
-- https://github.com/xvirobotics/metabot - Metabot's README: the Codex, Kimi Code, and Claude Code engines and the chat platforms it bridges (fetched 2026-12-05)
-- https://news.ycombinator.com/item?id=45938517 - Continuous Claude's Show HN of 2025-11-15, 170 points and 62 comments with eleven top-level comments from other users (read through the Algolia API 2026-12-05)
-- https://github.com/trailofbits/claude-code-config - the Trail of Bits configuration repository: README describing the opinionated defaults, sandboxing, permissions, hooks, skills, and MCP servers for Claude Code (fetched 2026-12-19)

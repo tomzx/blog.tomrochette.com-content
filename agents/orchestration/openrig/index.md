@@ -1,7 +1,7 @@
 ---
 title: OpenRig
 created: 2026-10-02
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.3-flash, llm=glm-5.4, orchestration, control-plane, cross-harness, tmux, persistent-agents]
 readability: 3
@@ -25,32 +25,15 @@ It ships no model and holds no API keys: it drives the Claude Code and Codex log
 
 ## Status
 
-Active and early: about 7.5k stars (7,480) as of 2026-10-15, up from about 7.0k on 2026-10-12 and 5.0k on 2026-10-07, created 2026-04-01, 24 contributors, 167 open issues and pull requests, and v0.7.22 published 2026-11-23 (a patch for a useful first result, responsive coordination, and state that tells the truth: a person's agent can wait for its task's answer, several slow daemon reads do less work, and more status reads unknown instead of guessing) after v0.7.21 published 2026-11-21 (an ordinary team-fixes patch: a team's declared entry point findable when the team has no single lead, one source of stalls narrowed when the daemon reads a mission's execution view, seat-pool agents kept out of exports with a bad pool block named where you will see it, and a Pi seat's posted usage feeding the context lane) after v0.7.20 published 2026-11-20 (a person's own agent told the consent rules first and where a handed-over task's result is, automatic delivery held while a seat's tmux server is gone, and parked-row wakes refused at a Claude seat's usage limit retried) after v0.7.19 (2026-11-19, permission prompts delivered to a person, interrupted recovery reported, optional Claude hook delivery, and per-seat Linux memory limits) after v0.7.18 (2026-11-17, seat prompts sent back to the conversation the work was handed over from, a more truthful restore report, and three settings chosen per seat: native input, Claude auto mode, and on Linux a task limit) after v0.7.17 (2026-11-16, a seat's questions surface in the Claude Code conversation the team was started from, through the installer, the kernel operator, and the `rigs` skill) after v0.7.16 (2026-11-15, a first-team patch: a seat on the built-in `standard` or `open` policy keeps the launch default, the `rigs` skill brings a seat's permission, trust, and hook-review prompts to the person as questions, and a failed handover's running successor can be adopted) after v0.7.15 (2026-11-14) after v0.7.14 (2026-11-13, a patch making a burst of node reads take turns) after v0.7.13 (2026-11-12), v0.7.12 (2026-11-12), v0.7.11 (2026-11-10), v0.7.10 (2026-11-08), and v0.7.9 (2026-11-06) after v0.7.8 (2026-11-05), v0.7.7 (2026-11-02), v0.7.6 (2026-10-30), v0.7.5 (2026-10-29), and v0.7.4 (2026-10-27, a first experimental step toward every assistant working on one team, itself after v0.7.3 the same day), with default-branch pushes through 2026-11-19 (multi-person seats with defaults, Slack shared channels whose messages say who sent them, organizations and groups with an agent-readable policy, and a written contract for community harness authors) after v0.7.2 (2026-10-25, per-seat Claude and Codex accounts that move between logins and runtimes) and v0.7.1 (2026-10-25) and v0.7.0 (2026-10-23), v0.6.14 (2026-10-21), v0.6.13 (2026-10-20), and v0.6.12 (2026-10-19), which followed v0.6.11 (2026-10-17) and v0.6.10 (2026-10-12), the latter one day after v0.6.9, with npm `@openrig/cli` last verified at 0.6.8 on 2026-10-10 after 55 versions since 2026-04-06.
-As of 2026-12-13 the latest release is v0.7.32 (2026-12-12, messages and wakes reaching seats the prior release misread, and more kinds of stalled work reaching someone who can move them), per the GitHub releases feed.
-As of 2026-12-18 the latest release is v0.8.0 (2026-12-18, Studio, a web page on your own computer whose address `rig daemon start` prints, with the agents openable from it, a Needs-you answer surface, a Work follow view, and the Press the team writes about its day), the default branch pushed 2026-12-18, per the GitHub releases feed.
-As of 2026-12-20 the latest release is v0.8.1 (2026-12-20) past v0.8.0, with the default branch pushed 2026-12-20 (GitHub API), per the GitHub releases feed.
-As of 2026-11-29 the latest releases are v0.7.26 (2026-11-29, a first-team patch: a person's first OpenRig team reaches its first useful result in their own Claude Code or Codex conversation, the openrig plugin carrying team questions and results into that conversation, and a busy daemon kept answering) and v0.7.25 (2026-11-28, a team's questions reaching the non-seat conversation more reliably), after v0.7.24 (2026-11-27), per the GitHub releases feed.
-As of 2026-12-03 v0.7.27 (2026-12-02, a patch aimed at a first team reaching a useful result in the person's own Claude Code or Codex conversation, a busy daemon that keeps answering, and stalled work reaching an owner who can act, with seat pools now running and a before-you-upgrade step) is the latest release, per the GitHub releases feed.
-As of 2026-12-11 the latest release is v0.7.31 (2026-12-10, chats sharing a local MCP connection keeping their requests and results together so a team's work is easier to follow), per the GitHub releases feed.
-As of 2026-12-05 v0.7.29 (2026-12-05, a patch finishing what 0.7.28 left open, a first useful result in the conversation you are working in, a daemon that answers while a team works, and stalled work reaching an owner) after v0.7.28 (2026-12-04, telling you when work handed to a team from your conversation has no way back to you, and the CLI sending a request again) is the latest release, per the GitHub releases feed.
-As of 2026-12-07 the latest release is v0.7.30 (2026-12-06, a patch where a one-seat launch follows the conversation the seat is already in).
-v0.6.12 and v0.6.13 are community recovery-and-everyday-operation fix releases (121 of 0.6.12's 206 changes from 23 outside contributors, 15 of 0.6.13's 46 from 10), with restore bringing back what you left running. v0.6.10 is a community fix release: 38 of its 56 changes came from ten outside contributors, setup can now be told which agent harnesses you use, a resumed Claude seat whose session ID changed proves and restores, and upgrading requires a daemon restart that runs two no-op-data database migrations (release notes).
-
-As of 2026-12-22 the latest release is v0.8.2 (2026-12-22), per the GitHub releases feed.
-As of 2026-12-23 the latest release is v0.8.4 (2026-12-22) past v0.8.2 and v0.8.3, per the GitHub releases feed.
-As of 2026-12-28 the latest release is v0.8.5 (2026-12-27) past v0.8.4 (2026-12-22), with the repository pushed 2026-12-28 (repo-level), per the GitHub releases feed.
+**Active.**
+Pushed 2026-12-30 (repo-level, GitHub API), with 167 open issues and pull requests as of 2026-10-15.
+Latest release v0.8.6, published 2026-12-29.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mvschwarz/openrig&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=mvschwarz/openrig&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=mvschwarz/openrig&type=date&legend=top-left" />
 </picture>
-
-**The adoption signal is thin where it matters: GitHub traction is respectable, but the Hacker News footprint is a pair of Show HN threads at 8 and 6 points plus a 2-point repost, and neither the October star jump nor the release train has an independent discussion behind it yet.**
-The project describes itself as built by its own network of agent teams since March 2026, a self-reported claim that independent field reports do not yet corroborate.
-
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
-As of 2026-12-30 the latest release is v0.8.6 (2026-12-29) past v0.8.5 (2026-12-27), with the repository pushed 2026-12-30 (repo-level) (GitHub releases feed and API).
 
 ## Strengths
 
@@ -119,6 +102,7 @@ Not for anyone who needs agent sandboxing, a Windows desktop, or a managed cloud
 - 2026-12-23 - Volatile refresh: recorded the latest release at v0.8.4 (2026-12-22).
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-28 - Volatile refresh: recorded v0.8.5 (2026-12-27) as the latest release with the push refreshed to 2026-12-28 (repo-level, GitHub API).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -133,8 +117,7 @@ Not for anyone who needs agent sandboxing, a Windows desktop, or a managed cloud
 - https://openrig.dev/ - definition, self-hosted positioning, install path, and the Claude Code, Codex, and Pi framing
 - https://openrig.dev/docs/getting-started - prerequisites, starters, seat and pod concepts, and the human-and-agent user model
 - https://openrig.dev/what-is - architecture, primitives, and the software-factory framing
-- https://github.com/mvschwarz/openrig - repository, Apache-2.0 license, stars, and the what-it-changes-on-your-machine table
-- https://registry.npmjs.org/@openrig/cli - the npm registry record for the CLI package: latest 0.7.22 across 87 versions (as of 2026-11-24); the npmjs.com package page cited earlier (package version 0.6.5) now serves a 403 bot wall to scripted fetches
+- https://github.com/mvschwarz/openrig - repository, Apache-2.0 license, and the what-it-changes-on-your-machine table
 - https://openrig.dev/blog/orchestrator - launch demo, the two-orchestrator high-availability pair, and the September 2026 permission-override update
 - https://openrig.dev/blog/cross-harness-agents - the cross-harness thesis and the terminal-as-transport mechanism
 - https://esoteric.run/blog/why-i-built-openrig - the author's design rationale and the restore-everything motivation

@@ -1,7 +1,7 @@
 ---
 title: Letta
 created: 2026-08-24
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=glm-5.3-flash, llm=glm-5.4, agent-memory, agent-frameworks]
 readability: 3
@@ -23,21 +23,15 @@ Surfaces now include the CLI, desktop app, chat.letta.com, messaging channels, a
 
 ## Status
 
-**Active, research-first, mid-pivot.**
-The `letta-ai/letta` repository (25.2k stars as of 2026-10-16) is now a landing page; the retired V1 API server lives on an unsupported archive branch with no security fixes, which strands self-hosters.
+**Active.**
+Development runs on letta-ai/letta-code, pushed through 2027-01-01, while the letta-ai/letta landing-page repository has been quiet since 2026-10-18.
+Latest letta-code release v0.34.140, published 2027-01-01, with no release after 0.16.8 on the letta repository.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=letta-ai/letta&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=letta-ai/letta&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=letta-ai/letta&type=date&legend=top-left" />
 </picture>
-
-Development moved to `letta-ai/letta-code` (3.6k stars as of 2026-10-16, 3,780 commits as of 2026-10-16, latest tagged release v0.34.140 on 2027-01-01, thirteen cuts past the v0.34.127 recorded on 2026-12-28).
-The v0.34.128 to v0.34.140 train (December 29 to January 1) is mostly the turn-recovery line: recorded recovery tracked in the turn lifecycle with bounded claim retries and unindented frontmatter parsed (v0.34.131), detached turns clearing agent and conversation context with remote device IDs persisted (v0.34.134), interrupted-turn recovery chosen per input (v0.34.137), and disk recovery replaced with explicit backend sync while subagents deliver intermediate assistant messages mid-task (v0.34.140).
-The v0.34.112 to v0.34.127 train (December 22 to 28, published after the December 22 pass read the train at v0.34.111) keeps the fix-and-polish cadence: handoff assignments keyed by title with missing context bounded on forks, Read pagination honoring one-based offsets with conversation-scoped overflow cleanup, stale reminder notes shortened and unchanged agent, secrets, and MCP reminders skipped after reconnects, overwritten vault secrets refreshed before shell execution, external workers warned not to dump injected secrets, blocked sandbox paths protected across renames and late creation, message lists paginated across date windows, CSI-u word deletion restored in the CLI, background tasks reported after 90 seconds, older Codex CLIs launched on the default app-server transport, reasoning-effort validation deferred to Codex, and pi-ai 1.12.0 bundled for Claude Opus 5.6 and GPT-6.3 Astra.
-The v0.34.69 to v0.34.72 cuts (November 22 to 27) are fix work: task CRUD tools return full snapshots and subagents are scoped to a task description with forwarded launches run on the receiving computer (v0.34.69, v0.34.70), skills choose image models by task and preserve full edits, cloud options are validated against the resolved computer, telemetry reports launch failure codes and HTTP status, and subagent task descriptions are recorded in traces (v0.34.71), and steering is drained on provider retries (v0.34.72); the v0.34.70 cut also deleted all code comments and the low-value unit tests.
-The company raised a $10M seed led by Felicis at a $70M post-money valuation in September 2024.
-Letta Code launched December 2025 claiming the #1 model-agnostic OSS harness on TerminalBench; its HN thread drew 83 points and 37 comments, respect, not adoption-scale buzz.
 
 ## Strengths
 
@@ -102,6 +96,8 @@ Not for teams wanting stable infrastructure: the V1 server burial proves the roa
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (letta.com and the launch post answered 403 again, the site-wide wall of the 2026-11-13 ruling with the citations standing; the docs pricing page re-read with no plan change: Free $0 with 3 stateful agents, Pro $20 including $20 monthly credits, the recorded structure standing); the landing-page repository still quiet since 2026-10-18 with no release after 0.16.8; the letta-code train extended to v0.34.127 (2026-12-28), sixteen cuts past the recorded v0.34.111 (handoff assignments keyed by title, one-based Read offsets with scoped overflow cleanup, reminder skips after reconnects, vault-secret refreshes before shell execution, sandbox blocked-path protection, and the pi-ai 1.12.0 bundle for Claude Opus 5.6 and GPT-6.3 Astra among them).
 - 2026-12-29 - Recorded the org's FrontierMemory benchmark in Cautions as ecosystem evidence (letta-ai/frontiermemory, 46 stars as of 2026-12-29), folded there from the TeleAI source's new additions on the standing benchmark family.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (letta.com and the launch post answered 403 again, the site-wide wall of the 2026-11-13 ruling with the citations standing; the docs pricing page served its navigation shell with no plan text on this fetch, the ladder standing on its 2026-12-28 read); the landing-page repository still quiet since 2026-10-18 with no release after 0.16.8; the letta-code train extended to v0.34.140 (2027-01-01), thirteen cuts past the recorded v0.34.127.
+
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 

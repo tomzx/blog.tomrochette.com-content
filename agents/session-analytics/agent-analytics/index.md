@@ -1,9 +1,9 @@
 ---
 title: Agent Analytics
 created: 2026-09-27
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, session-analytics, analytics, mcp, open-source, llm=glm-5.3-flash]
+tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, session-analytics, analytics, mcp, open-source, llm=glm-5.3-flash, llm=glm-5.4]
 readability: 3
 audience_notes: >
   Builders shipping products with agent assistance who want web analytics their coding agent can read and act on.
@@ -25,17 +25,16 @@ The README claims MIT, and the MIT LICENSE file landed on the default branch on 
 
 ## Status
 
-The hosted product has moved faster than the open-source server, though the server woke up in November: the main repository (17 stars as of 2026-10-11, created 2026-02-06) went five months quiet before a single 2026-10-09 commit ("Update Core to 0.2.3 and CLI release examples"), then landed its next two commits on 2026-11-13 and 2026-11-14 (a read-only POST /sql endpoint with property group-by, and synchronous subject erasure for the self-hosted server) and an MIT LICENSE file on 2026-11-20, then a single README commit on 2026-11-28 linking the Agent Analytics skills repository (PR 7), while the CLI moved from 0.5.37 (published 2026-10-09) to 0.5.44 (published 2026-11-24, past 0.5.43 of 2026-11-14, after six releases on 2026-11-12 and 11-14) and sibling repos in the org were pushed through September 2026, as of 2026-12-09.
+**Active.**
+Pushed 2026-11-28, a README commit linking the Agent Analytics skills repository (PR 7), as of 2026-12-30.
+0 open issues as of 2026-12-30, with PR 7 the latest pull request.
+Latest release 0.5.44 (the npm CLI), published 2026-11-24.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Agent-Analytics/agent-analytics&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Agent-Analytics/agent-analytics&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Agent-Analytics/agent-analytics&type=date&legend=top-left" />
 </picture>
-
-Community signal is thin and concentrated in the org's own plugins, the most prominent being the Hermes dashboard plugin at 27 stars and the Paperclip live analytics plugin at 14 stars, as of 2026-09-27; I found no Hacker News thread for the site.
-The README claims MIT and now links a LICENSE file that sits on the default branch (added 2026-11-20), resolving the 404 this note recorded through 2026-11-14.
-**A young hosted product whose open-source server is waking up from a five-month quiet stretch, its license claim now substantiated at the repository level and its independent footprint still empty.**
 
 ## Strengths
 
@@ -94,6 +93,8 @@ Not for observing coding-agent sessions, token cost, or provenance, despite livi
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-11-28, no commit after the README skills-repository link); the npm CLI still 0.5.44 (re-read), open issues unchanged at 0, and the Hacker News footprint still zero.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines retried through the authenticated API per the transient-403 ruling); repository state unchanged (pushed 2026-11-28, no commit after the README skills-repository link); the npm CLI still 0.5.44 (re-read), open issues unchanged at 0, and the Hacker News footprint still zero.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-11-28, no commit after the README skills-repository link); the npm CLI still 0.5.44 (re-read), forks unchanged at 2, open issues unchanged at 0, and the Hacker News footprint still zero.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note joins at the category's edge
@@ -103,13 +104,12 @@ Not for observing coding-agent sessions, token cost, or provenance, despite livi
 
 ## References
 
-- https://agentanalytics.sh/ - the pricing tiers, the free and metered cloud plans, and the agent-first pitch (the pricing section rendered client-side again on 2026-12-09, so the tier figures stay dated 2026-09-27)
-- https://github.com/Agent-Analytics/agent-analytics - the open-source server repository, its activity, and the missing license file
+- https://agentanalytics.sh/ - the pricing tiers, the free and metered cloud plans, and the agent-first pitch (tier figures dated 2026-09-27)
+- https://github.com/Agent-Analytics/agent-analytics - the open-source server repository and its activity
 - https://raw.githubusercontent.com/Agent-Analytics/agent-analytics/main/README.md - the capability list, self-host routes, and CLI usage
 - https://docs.agentanalytics.sh/ - the docs home, the product-system model, and the list of access surfaces and integrations
 - https://raw.githubusercontent.com/Agent-Analytics/agent-analytics-cli/main/README.md - the CLI command surface for analytics, funnels, and experiments
-- https://api.github.com/repos/Agent-Analytics/agent-analytics - stars, creation and last-push dates, and the license (re-fetched 2026-12-13: pushed 2026-11-28, license field MIT)
+- https://api.github.com/repos/Agent-Analytics/agent-analytics - creation and last-push dates, and the license (re-fetched 2026-12-13: pushed 2026-11-28, license field MIT)
 - https://raw.githubusercontent.com/Agent-Analytics/agent-analytics/main/LICENSE - the MIT license text on the default branch (re-fetched 2026-12-13)
 - https://api.github.com/repos/Agent-Analytics/agent-analytics/commits - the push history behind the five-month-quiet claim (2026-10-09), the November wake-up (2026-11-13 and 11-14), the MIT LICENSE commit (2026-11-20), and the README skills-repository link (2026-11-28)
 - https://registry.npmjs.org/@agent-analytics/cli - the npm CLI package, latest 0.5.44, published 2026-11-24 (re-fetched 2026-12-13)
-- https://hn.algolia.com/api/v1/search?query=agentanalytics.sh - the empty Hacker News footprint behind the thin-community claim

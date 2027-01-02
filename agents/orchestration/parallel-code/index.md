@@ -1,7 +1,7 @@
 ---
 title: Parallel Code
 created: 2026-10-23
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, worktrees, desktop, multi-harness, electron]
 readability: 3
@@ -24,25 +24,15 @@ Around that loop it piles on review aids: a built-in diff viewer with inline com
 
 ## Status
 
-Active and solo-led: 1,060 stars, 144 forks, 23 contributors, and 48 open issues and pull requests on a repository created 2026-02-18, pushed 2026-11-24, with v5.1.0 (2026-10-29) the latest release after v5.0.0 (2026-10-25), the first after the v4 line's v4.0.0 (2026-10-10), v5.0.0 carrying task briefs with confidence ratings replacing Steps, a per-project Markdown Kanban board over live tasks and GitHub issues, background verify with a single readiness line, and Android quick replies back behind a button (GitHub API, releases, as of 2026-11-12). Main, pushed 2026-11-24, carries an unreleased batch: MCP previews of agent-suggested tasks before they start, with a guard on tasks the user is already acting on, document projects shown in a Terminals and docs lane, and a finish path that never merges locally past an open or undetected pull request (GitHub API, as of 2026-11-25).
-As of 2026-12-05 v6.0.0 (2026-12-04, a monthly competitor scorecard in the market docs, task tiles ordered like the sidebar with one-line sidebar rows, Linux icons in standard sizes, and the app's icons migrated to a shared icon module) is the latest release, the first since v5.1.0 (2026-10-29), per the GitHub releases feed.
+**Active.**
+Pushed 2026-12-20 (GitHub API), with 48 open issues and pull requests as of 2026-11-12.
+Latest release v7.3.0, published 2026-12-28.
 
-As of 2026-12-09 Parallel Code's release line stands at v6.0.1 (2026-12-07), per the GitHub releases feed.
-As of 2026-12-18 the default branch pushed 2026-12-17, v6.0.1 (2026-12-07) still the latest release, per the GitHub API.
-As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit 2026-12-19 (side branches) with v6.0.1 (2026-12-07) still the latest release (GitHub API).
-As of 2026-12-22 v7.0.0 (2026-12-22, carrying the task to a cloud session and back, a project Library with project memory, overlap hints, coordinator follow-up, and scheduled runs) is the latest release, the first major past v6.0.1 (2026-12-07), per the GitHub releases feed.
-
-As of 2026-12-29 the line stands at v7.3.0 (2026-12-28) past v7.2.0 (2026-12-24) and the v7.0.0 major recorded here, per the GitHub releases feed.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=johannesjo/parallel-code&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=johannesjo/parallel-code&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=johannesjo/parallel-code&type=date&legend=top-left" />
 </picture>
-
-The independent footprint is thin: the Show HN launch on 2026-02-22 drew 2 points and no comments (HN Algolia), and I found no press coverage, so the 1.1k stars ride the author's Super Productivity audience and word of mouth.
-Four major versions in eight months is the other side of that coin: the surface moves faster than any community scrutiny has formed around it.
-
-As of 2026-12-25 the repository reads pushed 2026-12-24 (repo-level) with v7.2.0 (2026-12-24) the release head past v7.0.0 (2026-12-22) (GitHub API).
 
 ## Strengths
 
@@ -77,7 +67,6 @@ Not for Windows users, not for teams that need multi-maintainer durability, and 
 
 ## Changes
 
-
 - 2026-10-23 - Created after the coordinator handoff flagged the unmatched repository, admitted on the worktree-CLI precedent (gwq, Worktrunk) with the worktree-per-task desktop kind.
 - 2026-10-25 - Corrected the star-history chart fallback markup (the img fallback carried the dark-theme parameter; it now points at the default chart).
 - 2026-10-26 - Recorded the v5.0.0 major (2026-10-25), the first release after the v4 line, with task briefs replacing Steps and a per-project Markdown Kanban board.
@@ -94,6 +83,7 @@ Not for Windows users, not for teams that need multi-maintainer durability, and 
 - 2026-12-22 - Volatile refresh: recorded the v7.0.0 major (2026-12-22, cloud session carry and project Library) past v6.0.1 (2026-12-07).
 - 2026-12-25 - Volatile refresh: recorded v7.2.0 (2026-12-24) as the release head with the push refreshed to 2026-12-24 (repo-level, GitHub API).
 - 2026-12-29 - Volatile refresh: recorded the line moving to v7.3.0 (2026-12-28) past v7.2.0.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -107,7 +97,7 @@ Not for Windows users, not for teams that need multi-maintainer durability, and 
 
 - https://api.github.com/repos/johannesjo/parallel-code - repository, license, counts, and dates (as of 2026-10-23)
 - https://raw.githubusercontent.com/johannesjo/parallel-code/main/README.md - the harness list, worktree automation, tours, briefs, arena, and platform support
-- https://api.github.com/repos/johannesjo/parallel-code/releases - the release train through v5.0.0
+- https://api.github.com/repos/johannesjo/parallel-code/releases - the release list, v7.3.0 (2026-12-28) the release head
 - https://hn.algolia.com/api/v1/items/47115578 - the two-point, no-comment Show HN launch (2026-02-22)
 - https://api.github.com/repos/super-productivity/super-productivity - the author's Super Productivity app and its 23k-star audience
 - https://youtu.be/sLf0tsQA3pU - the intro video linked from the README

@@ -1,7 +1,7 @@
 ---
 title: CubePod
 created: 2026-12-15
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, kubernetes, kata, microvm, e2b-compatible]
 readability: 3
@@ -25,17 +25,15 @@ It self-hosts on Kubernetes with Kata and a raw-block CSI provider (Longhorn V2,
 
 ## Status
 
-**Young, active, and nearly invisible: 96 stars as of 2026-12-15 (GitHub API), created 2026-11-11, pushed 2026-12-14, on a fast 0.8 train.**
+**Active.**
+Pushed 2026-12-25.
+Latest release v0.8.7, published 2026-12-25.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cubeplexai/cubepod&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cubeplexai/cubepod&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=cubeplexai/cubepod&type=date&legend=top-left" />
 </picture>
-
-v0.8.0 shipped 2026-11-24 with v0.8.1 on 2026-11-27, v0.8.2 on 2026-12-07, v0.8.3 on 2026-12-08, and v0.8.4 on 2026-12-10, and v0.8.5 shipped 2026-12-21 04:59 UTC, carrying per-sandbox CPU and memory overrides (the create call's `extension.resource` with cpu, memory, cpuRequest, and memoryRequest as Kubernetes quantity strings, validated in cubepod-gate, and `PodBox.spec.resources` beside it), with the PodTemplate resource-limit preservation fix landed the same day.
-v0.8.6 (2026-12-25 11:02 UTC) and v0.8.7 (2026-12-25 11:57 UTC) followed on 2026-12-25 as the newest releases as of 2026-12-26, the first adding an explicit image refresh on RootFS reset (the reset-rootfs call's `refresh_image` body re-resolving the template ref), the second fixing the resolved-image annotation's persistence across a concurrent SyncFromKube, with the repository pushed 2026-12-25.
-The Show HN launch on 2026-11-23 drew 1 point and zero comments, and a search of Hacker News returns no other story about the project, so the community footprint is the repository and its own documentation.
 
 ## Strengths
 
@@ -74,6 +72,8 @@ Recommended for platform teams already running Kubernetes with Kata and fast blo
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched and alive (the repository and release record through the GitHub API, the README with its persistence and comparison claims unchanged, the cubepod.dev documentation site, the Hacker News search still returning the single 1-point Show HN); recorded v0.8.6 (2026-12-25 11:02 UTC, the reset-rootfs image refresh) and v0.8.7 (2026-12-25 11:57 UTC, the resolved-image persistence fix) as the newest releases, with the repository pushed 2026-12-25.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and alive (the repository and release record through the GitHub API, the README with its persistence and comparison claims unchanged, the cubepod.dev documentation site, the Hacker News search still returning the single 1-point Show HN); v0.8.7 still the newest release, with the repository push date holding at 2026-12-25.
 
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
 ## See also
 
 - [Sandboxing Feature Matrix](../sandboxing-feature-matrix/index.md) - the category comparison this note joins
@@ -83,8 +83,8 @@ Recommended for platform teams already running Kubernetes with Kata and fast blo
 
 ## References
 
-- https://api.github.com/repos/cubeplexai/cubepod - stars, creation and push dates, and license detection as of 2026-12-15
+- https://api.github.com/repos/cubeplexai/cubepod - creation and push dates, and license detection as of 2026-12-15
 - https://raw.githubusercontent.com/cubeplexai/cubepod/HEAD/README.md - the persistence model, suspend and resume design, warm pool, egress vault, and the self-published comparison table
 - https://cubepod.dev - the documentation site: E2B compatibility, Kata isolation, and WarmPool surfaces
-- https://api.github.com/repos/cubeplexai/cubepod/releases - the release record, v0.8.0 (2026-11-24) through v0.8.5 (2026-12-21)
+- https://api.github.com/repos/cubeplexai/cubepod/releases - the release record, v0.8.0 (2026-11-24) through v0.8.7 (2026-12-25)
 - https://hn.algolia.com/api/v1/search?query=CubePod&tags=story - the zero-story footprint beside the 1-point Show HN of 2026-11-23

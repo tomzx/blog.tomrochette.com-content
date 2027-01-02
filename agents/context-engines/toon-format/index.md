@@ -1,9 +1,9 @@
 ---
 title: TOON
 created: 2026-10-07
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, serialization, token-optimization, specification]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, context-engines, serialization, token-optimization, specification, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers stuffing structured data into LLM prompts and paying per token of JSON punctuation.
@@ -23,16 +23,15 @@ The intended use is a translation layer: keep JSON in code, encode to TOON at th
 
 ## Status
 
-Active and widely adopted: created 2025-10-22, 25,494 stars, spec at v4.4, 13,390,851 npm downloads in the trailing month to 2026-12-30, one zero day in the window.
+**Active.**
+Pushed 2026-12-28 (as of 2026-12-31).
+Spec at v4.4, published 2026-10-08.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=toon-format/toon&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=toon-format/toon&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=toon-format/toon&type=date&legend=top-left" />
 </picture>
-
-The launch discussion reached 178 points and 58 comments on Hacker News in October 2025, where the standing objections were set: YAML already exists, and models fine-tuned on JSON might lose accuracy on a format absent from their training data.
-A third-party test comparing TOON against JSON and CSV on tabular data came out of that thread, and the spec continues to revise (4.1 to 4.4 across 2026), so the format is stable-but-moving by its own description.
 
 ## Strengths
 
@@ -80,6 +79,7 @@ Not for deeply nested or heterogeneous payloads, and not yet for contexts where 
 - 2026-12-20 - Full rotation re-verification: every cited URL re-fetched and intact (repository, spec, npm downloads, and the launch thread); the spec still at v4.4, no main-branch commit since the 2026-12-14 push, and the trailing-month npm figure refreshed (12,833,422 summed 2026-11-20 to 2026-12-20, one zero day, the running day reading zero until aggregation); the stars figure keeps its 2026-10-13 as-of date.
 - 2026-12-27 - Full rotation re-verification: every cited URL re-fetched and intact (repository, spec, npm downloads, and the launch thread); the spec still at v4.4 dated 2026-10-08, the 2026-12-26 push resolved as a favicon-size chore (a 48px size added, no spec or implementation change), and the trailing-month npm figure refreshed (13,028,379 summed 2026-11-27 to 2026-12-27, one zero day, the running day, recorded beside the 13,152,809 read for the prior window); the stars figure keeps its 2026-10-13 as-of date.
 - 2026-12-31 - Full rotation re-verification: every cited URL re-fetched and intact (repository, spec, npm downloads, and the launch thread); the spec still at v4.4 dated 2026-10-08, the 2026-12-28 push resolved as docs and social chores (the weather example's token estimates updated to the current CLI output and the social comparison images rendered from code) with no spec or implementation change, and the trailing-month npm figure refreshed (13,390,851 summed 2026-11-30 to 2026-12-30, one zero day, beside the 13,190,633 read for the prior window); the stars figure keeps its 2026-10-13 as-of date.
+- 2027-01-02 - Reduced the Status section to the activity verdict and the spec release per the owner Status ruling, removing the stars figure, the trailing-month download readings, and the launch-thread reception prose, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -91,12 +91,7 @@ Not for deeply nested or heterogeneous payloads, and not yet for contexts where 
 ## References
 
 - https://github.com/toon-format/toon - repository, MIT license, README design rationale, and the benchmark framing (fetched 200, 2026-10-07)
-- https://api.github.com/repos/toon-format/toon - stars, created date, and push date for the as-of status (fetched 200, 2026-10-07)
+- https://api.github.com/repos/toon-format/toon - created date and push date (fetched 200, 2026-10-07)
 - https://raw.githubusercontent.com/toon-format/spec/HEAD/SPEC.md - the v4.4 specification: syntax, canonical number formatting, delimiter scoping, strict-mode validation, and conformance requirements (fetched 200, 2026-10-19)
-- https://api.npmjs.org/downloads/range/2026-11-29:2026-12-29/@toon-format/toon - 13,190,633 downloads summed for 2026-11-29 to 2026-12-29, one zero day in the window (fetched 2026-12-29)
-- https://api.npmjs.org/downloads/range/2026-11-30:2026-12-30/@toon-format/toon - 13,390,851 downloads summed for 2026-11-30 to 2026-12-30, one zero day in the window (fetched 2026-12-31)
-- https://api.npmjs.org/downloads/range/2026-11-27:2026-12-27/@toon-format/toon - 13,028,379 downloads summed for 2026-11-27 to 2026-12-27, one zero day in the window (fetched 2026-12-27)
-- https://api.npmjs.org/downloads/range/2026-11-13:2026-12-12/@toon-format/toon - 12,337,444 downloads summed for 2026-11-13 to 2026-12-12, no zero day in the window (fetched 2026-12-13)
-- https://api.npmjs.org/downloads/range/2026-11-16:2026-12-16/@toon-format/toon - 12,247,863 downloads summed for 2026-11-16 to 2026-12-16, two zero days in the window (fetched 2026-12-16)
-- https://api.npmjs.org/downloads/range/2026-11-20:2026-12-20/@toon-format/toon - 12,833,422 downloads summed for 2026-11-20 to 2026-12-20, one zero day in the window (fetched 2026-12-20)
+- https://api.npmjs.org/downloads/range/2026-11-30:2026-12-30/@toon-format/toon - 13,390,851 downloads in the trailing month to 2026-12-30, grounding the millions-a-month adoption claim (fetched 2026-12-31)
 - https://hn.algolia.com/api/v1/items/45715632 - the 178-point launch thread with the YAML and training-data-accuracy objections (fetched 200, 2026-10-07)

@@ -1,9 +1,9 @@
 ---
 title: PR Lens
 created: 2026-10-10
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation-review, code-review, visualization, pull-requests, llm=glm-5.4]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, evaluation-review, code-review, visualization, pull-requests, llm=glm-5.4, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Reviewers drowning in agent-authored pull requests who want to understand a change before reading the diff.
@@ -24,9 +24,10 @@ The README documents none of that, only the drawing surfaces plus GitLab and Bit
 
 ## Status
 
-New and moving fast: 1,954 stars and 71 forks as of 2026-10-13, created 2026-08-20, pushed 2026-12-03 (the default branch's latest commit, an outside contributor's fix resolving fixture file URLs as native paths merged through PR 124 on 2026-12-03, after the 2026-11-24 merges that keep SSH ports out of the repository path and drop an empty port from a web remote's host), with v0.15.0 published 2026-11-07 as the newest GitHub release, bundling the data-model lens, the CLI hardening that had sat merged-only (redirect refusal on model-provider requests, http(s)-only canvas URLs, PR_LENS_TOKEN scoped to the configured origin, plus a regex-backtracking fix), and GitLab and Bitbucket CI updates, and the npm CLI at 0.15.3 (2026-11-24, shipping the SSH remote port fixes and the Unicode filename fix merged 2026-11-17) after 0.15.2 (2026-11-16, shipping renderer 0.6.3 whose walkthrough embed loops and holds its last step between runs).
-Reaching 1.9k stars in seven weeks is strong adoption for a review tool, though the independent footprint is small: a Hacker News search finds three Show HN threads (6 points on 2026-08-27, 4 points on 2026-10-05, 4 points on 2026-09-17), none above single digits.
-The accuracy picture moved in November: the vendor ran its production reviewer against Martian's offline Code Review Bench six times (the 2026-11-17 guide), scoring a best run of F2 0.660, first of 22 tools on the board's default view, with every run and judge file public, while Martian's own leaderboard does not list PR Lens, so the "Ranked #1 on Martian's Code Review Bench" the product site now leads with is a vendor-run result on a third-party bench, not a board listing.
+**Active.**
+Pushed 2026-12-03, with the default branch's latest commit an outside contributor's fixture fix merged through PR 124.
+PRs still landing, the latest #124 as of 2026-12-03.
+Latest GitHub release v0.15.0, published 2026-11-07, with the npm CLI at 0.15.3 (2026-11-24).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=coldteadotai/pr-lens&type=date&theme=dark&legend=top-left" />
@@ -83,6 +84,7 @@ Not for defect detection from the open-source core (it renders, not judges), and
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live, all claims re-confirmed unchanged (the default branch last moved 2026-12-03, v0.15.0 still the newest GitHub release, the npm CLI still 0.15.3 from 2026-11-24, the three Show HN threads unchanged), and recorded the vendor's 2026-11-17 six-run evaluation on Martian's Code Review Bench (best F2 0.660, first of 22 tools on the board's default view, runs and judge files public) as a vendor-run result on a third-party bench, with Martian's own leaderboard not listing PR Lens.
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the two api.github.com endpoints read through the authenticated API per the shared-pool ruling), all claims re-confirmed unchanged (the default branch last moved 2026-12-03, v0.15.0 still the newest GitHub release, the npm CLI still 0.15.3 from 2026-11-24, the product site still leading with the vendor-run Martian bench claim, Martian's README still not listing PR Lens, and the three Show HN threads unchanged).
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (the two star-history chart URLs answered 503 to the batch fetcher and settled 200 image/svg+xml on solo retries per the 2026-12-02 ruling), all claims re-confirmed unchanged (the default branch last moved 2026-12-03 with v0.15.0 the newest GitHub release, and npm still 0.15.3 from 2026-11-24 re-read from the registry).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures, the adoption commentary, and the accuracy-saga prose, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -94,7 +96,7 @@ Not for defect detection from the open-source core (it renders, not judges), and
 ## References
 
 - https://github.com/coldteadotai/pr-lens - repository: README, surfaces, license, renderer claims
-- https://api.github.com/repos/coldteadotai/pr-lens - stars, forks, issues, creation and push dates as of 2026-10-11
+- https://api.github.com/repos/coldteadotai/pr-lens - creation and push dates (as of 2026-10-11)
 - https://api.github.com/repos/coldteadotai/pr-lens/releases - v0.15.0 published 2026-11-07 and the release train
 - https://prlens.dev - product site: the worked example, the canvas, and the hosted App's diagrams-plus-code-review setup flow (as of 2026-10-25); it now leads with "Ranked #1 on Martian's Code Review Bench" (read 2026-12-18)
 - https://prlens.dev/guides/pr-lens-on-martians-code-review-bench - the vendor's bench write-up: six runs, best F2 0.660 first of 22 tools on the board's default view, three production runs at 0.633/0.660/0.644, published 2026-11-17

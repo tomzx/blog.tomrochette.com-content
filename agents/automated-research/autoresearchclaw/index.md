@@ -1,7 +1,7 @@
 ---
 title: AutoResearchClaw
 created: 2026-10-10
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, automated-research, agentic-llm, open-source, paper-generation]
 readability: 3
@@ -24,15 +24,15 @@ The companion ARC-Bench dataset ships on Hugging Face under the AIMING-Lab-UNC a
 
 ## Status
 
-Dormant since August: 14,618 stars as of 2026-10-11, 1,711 forks, created 2026-03-15, last push 2026-08-19, latest release v0.5.0 on 2026-05-20, as of 2026-10-25.
+**Dormant.**
+Last push 2026-08-19, quiet since, as of 2027-01-01.
+Latest release v0.5.0, published 2026-05-20.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=aiming-lab/AutoResearchClaw&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=aiming-lab/AutoResearchClaw&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=aiming-lab/AutoResearchClaw&type=date&legend=top-left" />
 </picture>
-
-**The repository has gone quiet while attention held: no commits in over nineteen weeks and no release in over seven months as of 2027-01-01, a Hacker News footprint of two stories at two and one points with zero comments, and the eight showcase papers are self-published, so the 14.6k stars currently measure attention the repository is no longer feeding.**
 
 ## Strengths
 
@@ -75,6 +75,7 @@ Not for anyone who needs an actively maintained tool (nineteen weeks without a c
 - 2026-12-18 - Rotation re-verification: all seven references re-fetched and live, dormancy confirmed again (last push still 2026-08-19, v0.5.0 still the latest release, and the two Hacker News stories still at two and one points with zero comments), with the quiet and dormancy readings re-dated (over seventeen weeks without a commit and nearly seven months without a release, as of 2026-12-18).
 - 2026-12-25 - Rotation re-verification: all seven references re-fetched and live, dormancy confirmed again (last push still 2026-08-19, v0.5.0 still the latest release, the two Hacker News stories still at two and one points with zero comments), with the quiet and dormancy readings re-dated (over eighteen weeks without a commit and over seven months without a release, as of 2026-12-25).
 - 2027-01-01 - Rotation re-verification: all seven references re-fetched and live, dormancy confirmed again (last push still 2026-08-19, v0.5.0 still the latest release, the two Hacker News stories still at two and one points with zero comments), with the quiet and dormancy readings re-dated (over nineteen weeks without a commit and over seven months without a release, as of 2027-01-01).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -86,9 +87,9 @@ Not for anyone who needs an actively maintained tool (nineteen weeks without a c
 ## References
 
 - https://github.com/aiming-lab/AutoResearchClaw - repository and README: 23-stage pipeline, deliverables, OpenClaw and ACP-backend support, release news (fetched 200, 2026-10-25)
-- https://api.github.com/repos/aiming-lab/AutoResearchClaw - stars, forks, created and pushed dates, MIT license, and topics for the as-of status (fetched 200, 2026-10-25)
+- https://api.github.com/repos/aiming-lab/AutoResearchClaw - pushed date, MIT license, and topics behind the as-of status (fetched 200, 2026-10-25)
 - https://raw.githubusercontent.com/aiming-lab/AutoResearchClaw/main/README.md - the README source: stage outputs, citation-verification layers, HITL system, ARC-Bench v0.5.0 widening, and the 36-author citation block (fetched 200, 2026-10-25)
 - https://arxiv.org/abs/2605.20025 - the paper, v2: five mechanisms, the 54.7 percent AI Scientist v2 comparison on ARC-Bench, the seven intervention modes, and the full author list (fetched 200, 2026-10-25)
-- https://api.github.com/repos/aiming-lab/AutoResearchClaw/releases?per_page=5 - the release train through v0.5.0 (2026-05-20), still the latest (fetched 200, 2026-10-25)
+- https://api.github.com/repos/aiming-lab/AutoResearchClaw/releases?per_page=5 - v0.5.0 (2026-05-20), still the latest release (fetched 200, 2026-10-25)
 - https://hn.algolia.com/api/v1/search?query=AutoResearchClaw - the two zero-comment Hacker News stories behind the discussion-footprint claim (fetched 200, 2026-10-25)
 - https://huggingface.co/datasets/AIMING-Lab-UNC/ARC-Bench - the ARC-Bench dataset page under the AIMING-Lab-UNC account (fetched 200, 2026-10-25)

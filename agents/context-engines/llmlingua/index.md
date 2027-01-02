@@ -1,9 +1,9 @@
 ---
 title: LLMLingua
 created: 2026-10-10
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, compression, prompt-compression, research]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, llm=deepseek-v4.1-flash, context-engines, compression, prompt-compression, research]
 readability: 3
 audience_notes: >
   Engineers weighing prompt compression against retrieval and packing for long
@@ -24,17 +24,16 @@ MIT-licensed, built by the Microsoft Research group behind the papers (Huiqiang 
 
 ## Status
 
-Research-mature and in maintenance: 6,746 stars as of 2026-10-13 and 488 forks and 135 open issues as of 2026-12-30, created 2023-07-07, main newest-committed 2026-11-24 (the `context_budget` parsing change below, the first code change since October 2025 after a run of GitHub Actions supply-chain pins), with the repository's 2026-11-30 pushed date reading as a dependabot GitHub Actions bump on a non-default branch, as of 2026-12-30 (GitHub API).
+**Dormant.**
+Main's newest commit landed 2026-11-24 (GitHub API, as of 2026-12-30), the 2026-11-30 pushed movement a non-default-branch GitHub Actions bump.
+135 open issues as of 2026-12-30.
+Latest release 0.2.2, published 2024-04-09.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=microsoft/LLMLingua&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=microsoft/LLMLingua&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=microsoft/LLMLingua&type=date&legend=top-left" />
 </picture>
-
-The PyPI package has been frozen at 0.2.2 since 2024-04-09 (14 releases total), and the GitHub release train stopped at the same version, while main keeps receiving pushes that never reach pip users (the newest, 2026-11-24, parses `context_budget` explicitly with input validation through a dedicated `apply_context_budget()` helper in `compress_prompt()`, pull request #265, the first code change since October 2025).
-The team's news feed has moved to KV-cache infrastructure (SCBench, RetrievalAttention, MInference), the layer underneath a prompt compressor once token pruning is done.
-The launch HN thread (December 2023) drew 149 points and 43 comments (47 on the reads through 2026-12-16), a discussion footprint most of this category's young tools would envy.
 
 ## Strengths
 
@@ -83,6 +82,7 @@ My disagreeable claim: the newer compression products in this category are selli
 - 2026-12-20 - Full rotation re-verification: every cited URL re-fetched and intact (repository API, pull request #265, README with the method family, the 20x and 21.4 percent claims, and SecurityLingua unchanged, PyPI frozen at 0.2.2 across 14 releases since 2024-04-09, all four arXiv pages, the launch thread still at 149 points with the comment total reading 43 against the 47 recorded through 2026-12-16, and the Microsoft Research project page); the package remains frozen at 0.2.2 and the default branch's newest commit remains the 2026-11-24 context_budget merge with the pushed movement still the non-default-branch actions bump; forks and open issues refreshed (480 and 133).
 - 2026-12-25 - Full rotation re-verification: every cited URL re-fetched and intact (repository API, pull request #265, README with the method family, the 20x and 21.4 percent claims, and SecurityLingua unchanged, PyPI frozen at 0.2.2 across 14 releases since 2024-04-09, all four arXiv pages, the launch thread still at 149 points, and the Microsoft Research project page); the package remains frozen at 0.2.2 and the default branch's newest commit remains the 2026-11-24 context_budget merge with the pushed movement still the non-default-branch actions bump; forks and open issues refreshed (485 and 135).
 - 2026-12-30 - Full rotation re-verification: every cited URL re-fetched and intact (repository API, pull request #265, README with the method family, the 20x and 21.4 percent claims, and SecurityLingua unchanged, PyPI frozen at 0.2.2 across 14 releases since 2024-04-09, all four arXiv pages, the launch thread still at 149 points, and the Microsoft Research project page); the package remains frozen at 0.2.2 and the default branch's newest commit remains the 2026-11-24 context_budget merge with the pushed movement still the non-default-branch actions bump; forks and open issues refreshed (488 and 135).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -94,12 +94,11 @@ My disagreeable claim: the newer compression products in this category are selli
 ## References
 
 - https://api.github.com/repos/microsoft/LLMLingua - repository stats, MIT license, and activity as of 2026-12-25
-- https://api.github.com/repos/microsoft/LLMLingua/pulls/265 - the context_budget parsing change with input validation, merged 2026-11-24 (re-fetched 2026-12-11 through the authenticated API)
-- https://raw.githubusercontent.com/microsoft/LLMLingua/main/README.md - the method family, quick-start surfaces, framework integrations, and the KV-cache news line
-- https://pypi.org/pypi/llmlingua/json - the package, frozen at 0.2.2 since 2024-04-09, 14 releases
+- https://api.github.com/repos/microsoft/LLMLingua/pulls/265 - the context_budget parsing change with input validation, merged 2026-11-24
+- https://raw.githubusercontent.com/microsoft/LLMLingua/main/README.md - the method family, quick-start surfaces, framework integrations, and the contribution CLA requirement
+- https://pypi.org/pypi/llmlingua/json - the package, frozen at 0.2.2 since 2024-04-09
 - https://arxiv.org/abs/2310.05736 - the LLMLingua paper (EMNLP 2023): coarse-to-fine compression, up to 20x with little loss
 - https://arxiv.org/abs/2310.06839 - the LongLLMLingua paper (ACL 2024): long-context compression and document reordering
 - https://arxiv.org/abs/2403.12968 - the LLMLingua-2 paper (ACL 2024 Findings): distillation into BERT-class token classification
 - https://arxiv.org/abs/2604.02985 - the independent critical evaluation (April 2026): latency overhead, rate-adherence failures, and the code-completion degradation
-- https://hn.algolia.com/api/v1/items/38689653 - the launch thread, 149 points and 47 comments, December 2023 (re-fetched 2026-12-11, still 149 points)
 - https://www.microsoft.com/en-us/research/project/llmlingua/ - the Microsoft Research project page and its stated insights

@@ -1,7 +1,7 @@
 ---
 title: Jean
 created: 2026-10-12
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, worktrees, dev-environment, self-hosted]
 readability: 3
@@ -23,21 +23,10 @@ It comes from coolLabs Solutions Kft., the team behind the 62.9k-star self-hosti
 
 ## Status
 
-**Active and shipping weekly from an established self-hosting vendor.**
-1,328 stars, 162 forks, 130 open issues, created 2026-01-23, pushed 2026-11-27, latest release v1.0.16 on 2026-11-15 (auto-compact window options for the Claude, Codex, OpenCode, and PI backends, plus chat-scroll, PR-conflict-status, and Windows SSH-host-key fallback fixes) after v1.0.15 on 2026-11-12 after v1.0.14 (2026-11-06) and v1.0.13 (2026-10-28, mid-turn steering for running Claude turns through a detached host and automatic continuation after usage-limit resets), as of 2026-11-25 (GitHub API).
-As of 2026-12-01 v1.0.19 (2026-11-30, a UI and UX release: a new GitHub side panel, a redesigned sidebar Inbox, compact grouped rows on the canvas and New Session lists, and a new settings layout) after v1.0.17 and v1.0.18 (both 2026-11-28) is the latest release, and main's unreleased batch reads: WCAG contrast enforced for custom themes and controls, the raw session id sent when a remote session closes itself through Jean MCP, and file modal actions moved to a bordered footer (GitHub API).
-As of 2026-12-03 v1.0.20 (2026-12-02, a right panel tab per attached worktree context, a refresh button in the PR/issue view, Shift+Space multi-select on New Session rows, dark mode as the install default, and the Antigravity backend on the agy 1.5 flags) is the latest release, per the GitHub releases feed.
-Main carries an unreleased coordinator batch through 2026-11-24: worktrees removed automatically after their pull request merges (#959), every delegated session update reported reliably (#964), the full sessions canvas back in Sessions mode (#960), and inline questions acceptable with only some answered (GitHub API, as of 2026-11-25).
-The release train runs roughly weekly through October (v1.0.6 on September 24, v1.0.7 on September 29, v1.0.9 on October 7, v1.0.10 on October 13, v1.0.11 on October 14, v1.0.12 on October 17, and v1.0.13 on October 28, with v1.0.14 following on November 6, v1.0.15 on November 12, and v1.0.16 on November 15).
-I found no Hacker News thread through 2026-10-12 searches, so its early traction rides the Coolify community (jean.build claims a 20,000-plus Discord) rather than independent coverage.
+**Active.**
+Pushed 2026-12-28 (GitHub API, as of 2026-12-30), with 130 open issues as of 2026-11-25.
+Latest release v1.1.6, published 2026-12-17.
 
-As of 2026-12-16 the release line stands at v1.1.3 (2026-12-15) after v1.1.2 the same day, per the GitHub releases feed.
-As of 2026-12-17 the release line stands at v1.1.4 (2026-12-16), per the GitHub releases feed.
-As of 2026-12-15 the release line stands at v1.1.1 (2026-12-15), per the GitHub releases feed.
-  As of 2026-12-09 Jean's release line stands at v1.1.0 (2026-12-08), per the GitHub releases feed.
-
-As of 2026-12-19 the release line stands at v1.1.6 (2026-12-17) past v1.1.4 and v1.1.5 (both 2026-12-17), with the default branch pushed 2026-12-18 (GitHub API), per the GitHub releases feed.
-As of 2026-12-30 the default branch pushed 2026-12-28 and the repository reads pushed 2026-12-28 (repo-level) with v1.1.6 (2026-12-17) still the latest release (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=coollabsio/jean&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=coollabsio/jean&type=date&legend=top-left" />
@@ -97,6 +86,7 @@ Not for Windows or Linux desktop users who need a proven build today, or for any
 - 2026-12-17 - Recorded the v1.1.4 release (2026-12-16).
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api`); the push refreshed to 2026-12-28 with v1.1.6 (2026-12-17) still the latest release, and the Algolia query still returns zero threads, the no-HN-footprint record standing.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -107,9 +97,8 @@ Not for Windows or Linux desktop users who need a proven build today, or for any
 
 ## References
 
-- https://github.com/coollabsio/jean - repository, 1,328 stars, forks, issues, dates, Apache-2.0 license, and the nine-backend list, as of 2026-10-15 (fetched through the GitHub API)
+- https://github.com/coollabsio/jean - repository, issue count, dates, Apache-2.0 license, and the nine-backend list, as of 2026-10-15 (fetched through the GitHub API)
 - https://github.com/coollabsio/jean/blob/main/README.md - architecture (Tauri, React, Rust), jean-server model, integrations, Mr. Robot, and the opinionated plugins
 - https://jean.build - product site, "free forever" positioning, macOS-tested caveat, 20k-plus community claim, and the coolLabs Solutions Kft. ownership
-- https://api.github.com/repos/coollabsio/jean/releases - the release train v1.0.6 through v1.0.9, as of 2026-10-12
-- https://hn.algolia.com/api/v1/search?query=jean%20coollabsio&tags=story - the footprint scan finding no thread (2026-10-12), the community-carried-traction record
+- https://api.github.com/repos/coollabsio/jean/releases - the release feed behind the latest-release line
 - https://api.github.com/repos/coollabsio/coolify - the 62.9k-star Coolify repository grounding the vendor-identity claim, as of 2026-10-12

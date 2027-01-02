@@ -1,9 +1,9 @@
 ---
 title: Gito
 created: 2026-10-24
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, open-source, developer-tools]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, llm=deepseek-v4.1-flash, code-review, ai-review, open-source, developer-tools]
 readability: 3
 audience_notes: >
   Developers and open-source maintainers who want a self-run AI reviewer on GitHub
@@ -24,17 +24,16 @@ It is Python (3.11+) from Nayjest, a solo maintainer, MIT licensed, and built on
 
 ## Status
 
-**Active but quiet: shipping steadily since April 2025, with a community footprint close to zero.**
-The repo (Nayjest/Gito) shows 452 stars as of 2026-10-24, the chart above being the live signal, with 45 forks and 63 open issues and pull requests as of 2026-12-31, pushed December 22, 2026 on side branches with main's latest commit still the #340 review-specific-files documentation merge of December 8.
+**Active.**
+Pushed 2026-12-22, with main's latest commit the #340 review-specific-files documentation merge of 2026-12-08.
+63 open issues and pull requests as of 2026-12-31.
+Latest release: v4.5.0, published 2026-09-05.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=Nayjest/Gito&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=Nayjest/Gito&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Nayjest/Gito&type=date&legend=top-left" />
 </picture>
-
-The release record is steady: v4.5.0 (September 5, 2026) is the latest of 40 PyPI releases since 1.0.1.
-The visible community footprint is one Show HN (June 5, 2026, v4.1.0: 2 points, zero comments), and I found no independent review, benchmark, or third-party assessment, so I state that as a finding: quality evidence does not exist yet.
 
 ## Strengths
 
@@ -82,6 +81,7 @@ My disagreeable take: a stateless reviewer with no server and no telemetry is th
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched live and the claims re-read (the README's platform and provider tables standing, the setup guide's secret-key paths standing, PyPI at 40 releases with v4.5.0 latest and Python 3.11+ under MIT, the Show HN thread still 2 points with zero comments, the demo pull request still closed and merged, the homepage live); pushed_at moved to December 22 on side branches with main's latest commit unchanged, v4.5.0 still the latest release, and open issues and pull requests re-read at 62; no factual drift.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched live and the claims re-read (the README's platform and provider tables, the setup guide, PyPI at 40 releases with v4.5.0 latest and Python 3.11+ under MIT, the Show HN thread still 2 points with zero comments, the demo pull request still closed and merged, the homepage live); the state stands (pushed_at December 22 with main's latest commit still the #340 merge, v4.5.0 still the latest release, open issues and pull requests still 62); the fork count moved from 46 to 45; no factual drift.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the GitHub API URLs through the authenticated client) and the claims re-read standing (the README's platform and provider tables, the setup guide, PyPI at 40 releases with v4.5.0 latest and Python 3.11+ under MIT, the Show HN thread still 2 points with zero comments, the demo pull request still closed and merged, the homepage live); the state stands (pushed_at December 22 with main's latest commit still the #340 merge, v4.5.0 still the latest release, forks steady at 45) with open issues and pull requests re-read at 63; no factual drift.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -94,11 +94,11 @@ My disagreeable take: a stateless reviewer with no server and no telemetry is th
 
 ## References
 
-- https://github.com/Nayjest/Gito - repo facts: 452 stars, MIT, created 2025-04-30, pushed 2026-10-01, homepage gito.bot (GitHub API, as of 2026-10-24; re-queried 2026-11-07, 2026-11-14, and 2026-11-21, unchanged: pushed 2026-10-01, MIT, v4.5.0 latest; the 2026-11-21 query read 46 forks and 61 open issues and pull requests; the 2026-11-24 query read pushed 2026-11-23, 45 forks, and 64 open issues and pull requests, v4.5.0 still latest; the 2026-12-04 query read pushed 2026-11-23, 46 forks, 64 open issues and pull requests, MIT, and v4.5.0 still latest; the 2026-12-09 query read pushed 2026-12-08 with main's latest commit the #340 review-specific-files documentation merge, 46 forks, and 61 open issues and pull requests, v4.5.0 still latest; the 2026-12-14 and 2026-12-22 queries re-read pushed_at December 8 (the 12-22 push on side branches), 61 then 62 open issues and pull requests, and v4.5.0 still latest); the 2026-12-27 query re-read pushed_at December 22, 62 open issues and pull requests, and 45 forks; the 2026-12-31 query re-read pushed_at December 22, 63 open issues and pull requests, and 45 forks
-- https://raw.githubusercontent.com/Nayjest/Gito/HEAD/README.md - the platform and provider tables, the stateless zero-retention pitch, the GitHub Action quickstart, the two-layer configuration model, and the Jira/Linear integrations, fetched 2026-10-24, re-fetched 2026-11-07, 2026-11-14, 2026-11-21, 2026-12-04, 2026-12-22, and 2026-12-27 (unchanged on each; main's last commit touching the README is the 4.5.0 version bump of September 5, 2026); re-fetched 2026-12-31 (unchanged)
-- https://api.github.com/repos/Nayjest/Gito/releases - v4.5.0 (2026-09-05) latest (fetched 2026-10-24, re-fetched unchanged 2026-10-31, 2026-11-07, 2026-11-14, 2026-11-24, 2026-12-04, 2026-12-22, and 2026-12-27, through the authenticated API on the last three reads; the 2026-12-31 re-fetch, again authenticated, read v4.5.0 still latest)
-- https://pypi.org/pypi/gito.bot/json - 40 PyPI releases since 1.0.1, MIT license, Python 3.11+ (fetched 2026-10-24, re-fetched unchanged 2026-11-07, 2026-11-14, 2026-11-21, 2026-11-24, 2026-12-04, 2026-12-22, 2026-12-27, and 2026-12-31: 40 releases, v4.5.0 latest)
-- https://raw.githubusercontent.com/Nayjest/Gito/HEAD/documentation/github_setup.md - the GitHub setup guide: provider key as a repository secret, workflow-file setup paths, fetched 2026-10-24, re-fetched 2026-11-07, 2026-11-14, 2026-11-21, 2026-12-04, 2026-12-22, 2026-12-27, and 2026-12-31 (unchanged)
-- https://api.github.com/repos/Nayjest/Gito/pulls/99 - the vendor-produced demo pull request behind the README's see-it-in-action link, closed, created 2025-06-24 (fetched 2026-10-24, re-fetched unchanged 2026-11-07, 2026-11-14, 2026-11-21, 2026-12-04, 2026-12-22, and 2026-12-27, closed the day it was created and merged the same day; re-fetched 2026-12-31 through the authenticated API, still closed and merged)
-- https://hn.algolia.com/api/v1/items/48415164 - the Show HN for v4.1.0, June 5, 2026, 2 points, zero comments, the thin-footprint signal (fetched 2026-10-24, re-fetched unchanged 2026-10-31, 2026-11-07, 2026-11-14, 2026-11-21, 2026-12-04, 2026-12-22, 2026-12-27, and 2026-12-31, still 2 points with zero comments)
-- http://gito.bot/ - the project homepage (fetched 2026-10-24, re-fetched 2026-11-07, 2026-11-14, 2026-11-21, 2026-12-04, 2026-12-22, and 2026-12-27, live and unchanged in substance; re-fetched 2026-12-31, live)
+- https://github.com/Nayjest/Gito - repo facts: MIT, created 2025-04-30, pushed 2026-12-22 with main's latest commit the #340 review-specific-files documentation merge, 63 open issues and pull requests as of 2026-12-31 (GitHub API, as of 2026-12-31)
+- https://raw.githubusercontent.com/Nayjest/Gito/HEAD/README.md - the platform and provider tables, the stateless zero-retention pitch, the GitHub Action quickstart, the two-layer configuration model, and the Jira/Linear integrations
+- https://api.github.com/repos/Nayjest/Gito/releases - v4.5.0 (2026-09-05) the latest release
+- https://pypi.org/pypi/gito.bot/json - 40 PyPI releases since 1.0.1, MIT license, Python 3.11+
+- https://raw.githubusercontent.com/Nayjest/Gito/HEAD/documentation/github_setup.md - the GitHub setup guide: provider key as a repository secret, workflow-file setup paths
+- https://api.github.com/repos/Nayjest/Gito/pulls/99 - the vendor-produced demo pull request behind the README's see-it-in-action link, closed and merged
+- https://hn.algolia.com/api/v1/items/48415164 - the Show HN for v4.1.0, June 5, 2026, 2 points, zero comments, grounding the Cautions thin-footprint line
+- http://gito.bot/ - the project homepage

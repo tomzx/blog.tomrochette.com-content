@@ -1,9 +1,9 @@
 ---
 title: SoL-Pi
 created: 2026-10-13
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, context-compression, harness-efficiency]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, context-compression, harness-efficiency, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers running long autonomous research loops on the Pi harness who need the session's token spend to stay flat as the loop scales.
@@ -23,12 +23,10 @@ The project page reports the efficiency results from the paper's auto-research b
 
 ## Status
 
-Young and active: 3,479 stars as of 2026-10-18, 313 forks and 98 open issues and pull requests as of 2027-01-01, created 2026-09-02, main newest-committed 2026-12-25 with the SoL-Studio addition after the Voxt Fast 0.4.0 work and the repository restructure (pushed 2026-12-31, the later pushes resolving as star-history branch activity), MIT licensed.
-On 2026-11-20 the README news announced **SoL-Pi v2 in development on the `sol-pi-v2-exp` branch**: more robust than v1, fully supporting Codex and Claude Code, and adding Ultra, an agent-swarm mode; **on 2026-12-16 the branch and the separate v2-swarm work merged to main** (pull requests #138 and #136, hours after the 2026-12-16 read still found the branch three commits past the announcement), with the SoL-Pi Swarm import and the Voxt Fast build (rebranded, with license headers and third-party notices) landing in main, and the repository's first release object, voxt-fast-v0.3.0 (published 2026-12-16), shipping **Voxt Fast**, the macOS dictation app whose speech-recognition and text-clean-up engines were optimized with the SoL-Pi v2 Agent Swarm (its source at v2/swarm/examples/voxt-fast, the release notes saying the app is not notarized by Apple); and the README News announced **SoL-Pi v2 released on 2026-12-17** (its project page live at nvlabs.github.io/SoL-Pi/v2, fetched 2026-12-18), with **Model Switch** joining the mechanism set (the execution steps of a session handed to a cheaper model, for Pi, Codex CLI, and Claude Code, at 26 percent lower API cost on EdgeBench within one point of the frontier model alone) and the v2 section carrying install commands from the restructured repository. The releases feed then answered with the repository's second release object, voxt-fast-v0.4.0 (published 2026-12-18 09:49 UTC, hours after that day's read), shipping lighter models for Macs with less than 24 GB of memory (new installs take Qwen3-ASR 0.6B and Qwen3.5-2B at about 2.4 GB loaded against the standard pair's 5.8 GB), a Settings picker listing all four models with the recommended pair marked, and updates keeping existing models (release notes fetched 2026-12-19); the sol-pi-v2-exp compare read even with main at the 2026-12-19 check.
-The 2026-12-25 SoL-Studio addition then carried the README's 2026-12-24 news figures, vendor-run like the rest of the project's claims: against native tools SoL-Studio raised the pass rate by 6.1 percent while cutting model costs by 26.5 percent and average completion time by 19.8 percent.
-On 2026-10-14 the repository gained an official SoL-Pi skill packaging a Claude Code and Codex hand-off, with a News section of visual examples; it hands the ideas to other agents' sessions rather than porting the mechanisms off Pi.
-**The attention record is thin for the star count: three small Hacker News posts in September 2026 (3, 2, and 2 points) plus a 1-point October Show HN for a third-party harness that applies the method, so the stars ride the NV Labs name and the awesome-list circuit rather than debate.**
-It extends unmodified Pi rather than forking it, which distinguishes it from the rejected third-Pi-derivative family in the harnesses category.
+**Active.**
+Pushed 2026-12-31 (star-history branch activity), with main newest-committed 2026-12-25 (as of 2027-01-01).
+98 open issues and pull requests as of 2027-01-01.
+Latest release voxt-fast-v0.4.0, published 2026-12-18.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=NVlabs/SoL-Pi&type=date&theme=dark&legend=top-left" />
@@ -91,6 +89,7 @@ Not for other harnesses (port the ideas instead), or for teams needing independe
 - 2026-12-27 - The 2026-12-27 pushed signal resolved as star-history branch activity (the events feed naming refs/heads/star-history), main's commits feed empty above the recorded state and the sol-pi-v2-exp compare reading the branch merged (0 ahead, 14 behind main's tip, was 13), with no release since voxt-fast-v0.4.0; pushed refreshed to 2026-12-27 and forks and open issues and pull requests refreshed (308 and 96).
 - 2026-12-31 - Full rotation re-verification: every cited URL re-fetched and intact (the repository, the README with the SoL-Studio news, the v2 section, and the v1 mechanism structure unchanged, the v2 project page, the paper abstract, the NVIDIA project page, the Pi harness repo, and the HN search); the 2026-12-31 push resolved as star-history branch activity with main's commits feed empty above the recorded state, the sol-pi-v2-exp compare reading 0 ahead and 14 behind main's tip (unchanged from the 2026-12-27 check), and no release since voxt-fast-v0.4.0; forks and open issues and pull requests refreshed (313 and 98).
 - 2027-01-01 - The 2027-01-01 pushed signal resolved as off-main branch activity with main's commits feed empty above the recorded 2026-12-25 state and no release since voxt-fast-v0.4.0 (feed and events re-checked); forks and open issues and pull requests unchanged (313 and 98), as of 2027-01-01.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -102,13 +101,11 @@ Not for other harnesses (port the ideas instead), or for teams needing independe
 
 ## References
 
-- https://github.com/NVlabs/SoL-Pi - repository, MIT license, stars, forks, push activity, and the mechanism structure as of 2026-12-31
-- https://raw.githubusercontent.com/NVlabs/SoL-Pi/main/README.md - the README news carrying the 2026-11-20 SoL-Pi v2 announcement (v2 on the sol-pi-v2-exp branch, Codex and Claude Code support, Ultra) and the four-mechanism table (re-fetched 2026-12-11)
-- https://raw.githubusercontent.com/NVlabs/SoL-Pi/main/README.md - the README News announcing SoL-Pi v2 released on 2026-12-17 with the Model Switch and Agent Swarm figures (fetched 2026-12-18)
-- https://raw.githubusercontent.com/NVlabs/SoL-Pi/main/README.md - the README News introducing SoL-Studio (2026-12-24) with the 6.1, 26.5, and 19.8 percent figures, the SoL-Studio section, and the CrossSkill-Bench task count (fetched 2026-12-26)
-- https://nvlabs.github.io/SoL-Pi/v2/ - the v2 project page: Agent Swarm and Model Switch for efficient long-horizon agents (fetched 2026-12-18)
-- https://api.github.com/repos/NVlabs/SoL-Pi/commits?since=2026-12-17T00:00:00Z - the 2026-12-17 README news and repository-restructure commits (#141, #139) (fetched 2026-12-18)
-- https://api.github.com/repos/NVlabs/SoL-Pi/compare/main...sol-pi-v2-exp - the v2 branch's three commits not on main (the 2026-11-24 Pi extension with Codex and Claude Code proxies, the 2026-11-25 review fixes, the 2026-11-28 package merge), with no v2 release (re-fetched 2026-12-31 through the authenticated API, the branch reading 0 ahead and 14 behind, unchanged)
+- https://github.com/NVlabs/SoL-Pi - repository, MIT license, push activity, and the mechanism structure (as of 2026-12-31)
+- https://raw.githubusercontent.com/NVlabs/SoL-Pi/main/README.md - the four-mechanism table (re-fetched 2026-12-11)
+- https://raw.githubusercontent.com/NVlabs/SoL-Pi/main/README.md - the README News announcing SoL-Pi v2 released on 2026-12-17 with Model Switch (fetched 2026-12-18)
+- https://raw.githubusercontent.com/NVlabs/SoL-Pi/main/README.md - the README News introducing SoL-Studio (2026-12-24), the SoL-Studio section, and the CrossSkill-Bench task count (fetched 2026-12-26)
+- https://nvlabs.github.io/SoL-Pi/v2/ - the v2 project page: Model Switch for efficient long-horizon agents (fetched 2026-12-18)
 - https://arxiv.org/abs/2609.20519 - the paper grounding the four mechanisms and the auto-research benchmark claims (re-fetched 2026-12-05)
 - https://nvlabs.github.io/SoL-Pi/ - the NVIDIA project page with the reported efficiency results
 - https://github.com/earendil-works/pi - the Pi harness SoL-Pi extends without forking

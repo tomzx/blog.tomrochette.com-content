@@ -1,9 +1,9 @@
 ---
 title: Jamf AI Governance
 created: 2026-10-05
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, control-planes, governance, endpoint, macos, commercial]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, control-planes, governance, endpoint, macos, commercial, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Security and IT teams deciding whether device management can govern the AI agents their developers already run, and who need to know what endpoint configuration enforcement does and does not cover.
@@ -24,9 +24,9 @@ It requires the Jamf estate: Jamf for Mac Business, Enterprise, or Hi-Ed plans, 
 
 ## Status
 
-Generally available inside a 27-year-old device-management company that claims more than 78,000 customer organizations and 35 million devices (per its June 30, 2026 announcement), positioned as the first native, OS-level AI control plane for Mac.
-Closed and bundled: no public repository, no version number, no standalone price, and coverage bounded by the vendor control tracking engine, since only tools shipping enterprise-grade settings can be governed at all.
-**The positioning is candid about scope in one direction and silent in the other: Jamf's own blog says blocking is the old world and "AI Governance handles the part that comes after yes", but the survey statistics on the same blog and the Gartner citations on the product page are vendor marketing, and the first-to-market claim is self-reported.**
+**Active.**
+The vendor's latest dated activity is the June 30, 2026 general-availability announcement.
+No releases.
 
 ## Strengths
 
@@ -72,6 +72,7 @@ Not for Linux or Windows fleets, for teams needing per-action runtime authorizat
 - 2026-12-16 - Full rotation re-verification: all six references re-fetched, five serving and the Business Wire mirror 403 again as recorded, and every claim re-grounded (the June 30, 2026 GA date, the Claude Code, Claude Desktop, and Codex coverage list, the Okta integration, the 78,000-organization and 35-million-device figures, the Anthropic and AWS validation, and the JNUC 2026 coming-soon line on the solutions page), the learn.jamf.com path still a client-rendered shell; no drift.
 - 2026-12-23 - Full rotation re-verification: all six references re-fetched, five serving and the Business Wire mirror 403 again as recorded, and every claim re-grounded (the June 30, 2026 GA date, the Claude Code, Claude Desktop, and Codex coverage list, the Okta for AI Agents integration, the 78,000-organization and 35-million-device figures, the Anthropic and AWS validation, and the after-yes positioning on the blog), the JNUC 2026 coming-soon line and the Gartner citations re-found on the solutions page, and the learn.jamf.com path still a client-rendered shell; no drift.
 - 2026-12-29 - Full rotation re-verification: all six references re-fetched, five serving and the Business Wire mirror 403 again as recorded, and every claim re-grounded (the June 30, 2026 GA date, the coverage list, the Okta integration, the 78,000-organization and 35-million-device figures, the Anthropic and AWS validation, the comes-after-yes positioning on the blog, and the Gartner citations on the solutions page), the JNUC 2026 coming-soon line re-found on the solutions page, and the learn.jamf.com path still a client-rendered shell; no drift.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the vendor-activity date, and the no-releases line per the owner Status ruling, removing the company-scale figures and the positioning commentary, and trimmed the References to match.
 
 ## See also
 
@@ -82,9 +83,9 @@ Not for Linux or Windows fleets, for teams needing per-action runtime authorizat
 
 ## References
 
-- https://www.jamf.com/resources/press-releases/jamf-launches-ai-governance-a-first-of-its-kind-native-ai-control-plane-for-mac/ - the June 30, 2026 GA announcement: coverage list, control categories, Okta integration, scale figures
-- https://www.jamf.com/blog/ai-governance-for-mac/ - the product blog: the configuration-surface argument, the Governance Report, the after-yes positioning, and the Claude Cowork and Codex-on-Bedrock details
+- https://www.jamf.com/resources/press-releases/jamf-launches-ai-governance-a-first-of-its-kind-native-ai-control-plane-for-mac/ - the June 30, 2026 GA announcement: coverage list, control categories, Okta integration
+- https://www.jamf.com/blog/ai-governance-for-mac/ - the product blog: the configuration-surface argument, the Governance Report, and the Claude Cowork and Codex-on-Bedrock details
 - https://www.jamf.com/solutions/ai-governance/ - product page: shadow-AI framing and the Anthropic and AWS control validation
 - https://community.jamf.com/from-jamf-179/ai-governance-for-mac-launches-today-58538 - the launch post listing the prerequisites (SSO/OIDC, blueprints, Jamf Protect agent)
 - https://learn.jamf.com/r/en-US/jamf-account-documentation/AI_Governance - official Jamf Account documentation
-- https://www.businesswire.com/news/home/20260630510591/en/Jamf-launches-AI-Governance-a-first-of-its-kind-native-AI-control-plane-for-Mac - the wire release confirming the date, plan bundling, and vendor control tracking engine (a mirror of the Jamf press release above; it returned 403 to scripted fetch on 2026-10-16, 2026-12-07, and 2026-12-28)
+- https://www.businesswire.com/news/home/20260630510591/en/Jamf-launches-AI-Governance-a-first-of-its-kind-native-AI-control-plane-for-Mac - the wire release confirming the date, plan bundling, and vendor control tracking engine (a mirror of the Jamf press release above)

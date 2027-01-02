@@ -1,7 +1,7 @@
 ---
 title: Evo
 created: 2026-10-28
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, automated-research, autoresearch, tree-search, gates, open-source]
 readability: 3
@@ -24,16 +24,16 @@ Experiments run in local worktrees or on SSH hosts, Modal, E2B, Daytona, AWS, or
 
 ## Status
 
-Young and shipping: 1,487 stars, 115 forks, 37 open issues and pull requests by the repository API as of 2026-12-23 (17 issues and 20 pull requests by the search API, against 38 on November 18), created 2026-04-05, last pushed 2026-11-17 (the Daytona SDK pinned below 1.0 so that execution backend keeps working, issue 114, the main branch's first commit since October 5), v0.8.0 the latest tag and PyPI release with the fix unreleased there, as of 2026-12-23.
+**Active.**
+Last push 2026-11-17, the Daytona SDK pinned below 1.0 (issue 114, main's first commit since October 5), quiet on main since, as of 2026-12-30.
+37 open issues and pull requests by the repository API as of 2026-12-30.
+Latest release v0.8.0, on tag and PyPI with the November fix unreleased, as of 2026-12-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=evo-hq/evo&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=evo-hq/evo&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=evo-hq/evo&type=date&legend=top-left" />
 </picture>
-
-The footprint is thin: a single Hacker News thread from April 15, 2026, at 2 points with zero comments, and this run's searches found no independent evaluation or third-party coverage of any kind.
-The company surface has already moved: evo-hq.com and its beta funnel now front EVO Router (RouterPlus), an LLM-inference-routing product, so the platform access the README advertises leads to the router business today.
 
 ## Strengths
 
@@ -76,6 +76,7 @@ Not for anyone needing an independently validated loop or a vendor committed to 
 - 2026-12-16 - Rotation re-verification: status unchanged (last push still the November 17 Daytona SDK cap fix, v0.8.0 still the latest tag and PyPI release, and the company site still fronting RouterPlus); every cited URL re-fetched, all live.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, v0.8.0 still the latest tag and PyPI release with main quiet since the November 17 Daytona pin, and the open counts restated (37 by the repository API, 17 issues and 20 pull requests by the search API, against 38 on November 18).
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched with one wall recorded (the Zenodo citation record answering 403 to both the batch checker and a solo browser-UA curl, the citation kept beside its 2026-10-28 fetch), v0.8.0 still the latest tag and PyPI release with main quiet since the November 17 Daytona pin, and the open counts unchanged (37 by the repository API); no other drift.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -88,7 +89,7 @@ Not for anyone needing an independently validated loop or a vendor committed to 
 ## References
 
 - https://github.com/evo-hq/evo - repository and README: the two commands, tree search, frontier strategies, gates, backends, hosts, telemetry, and the CITATION.cff attribution (fetched via the API, 2026-10-28)
-- https://api.github.com/repos/evo-hq/evo - repository metadata: Apache-2.0, 1,487 stars, 115 forks, created 2026-04-05, last push 2026-10-05, v0.8.0 the newest tag (fetched 200, 2026-10-28; re-fetched 2026-11-18 with the push date moved and 2026-12-09 unchanged)
+- https://api.github.com/repos/evo-hq/evo - repository metadata: Apache-2.0, the push date, and v0.8.0 the newest tag (fetched 200, 2026-10-28; re-fetched 2026-11-18 with the push date moved and 2026-12-09 unchanged)
 - https://api.github.com/repos/evo-hq/evo/commits?per_page=6 - the default branch's November 17 Daytona SDK cap fix behind this refresh, the first main commit since October 5 (fetched 200, 2026-11-18)
 - https://pypi.org/pypi/evo-hq-cli/json - package version 0.8.0, Apache-2.0 license, Python 3.10-plus requirement (fetched 200, 2026-10-28)
 - https://news.ycombinator.com/item?id=47780457 - the lone launch thread: 2 points, zero comments, April 15, 2026 (fetched via the Algolia API, 2026-10-28)

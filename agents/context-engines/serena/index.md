@@ -1,9 +1,9 @@
 ---
 title: Serena
 created: 2026-10-04
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, code-search, lsp, mcp, open-source]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, context-engines, code-search, lsp, mcp, open-source, llm=deepseek-v4.1-flash]
 readability: 3
 audience_notes: >
   Engineers wiring coding agents to large codebases who are deciding between an
@@ -24,17 +24,16 @@ Distributed as `serena-agent` on PyPI; the application is GPL-3.0-or-later and t
 
 ## Status
 
-**Active and very large.**
-About 30.3k stars as of 2026-10-16 and 2,256 forks as of 2027-01-01, created 2025-03-23, pushed 2026-12-28 (the 2026-11-15 fix batch recorded below, then project file reads using the documented encoding fallback and HTML-based banner support with a local-server test switch, then the 2026-11-19 health-check and documentation batch recorded in Changes, then a 2026-11-23 fix for the native TypeScript server's reference searches missing import lines, `import type` lines, barrel re-exports, and implementing members, #2292, then a 2026-11-24 connection-prompt fix asking for the Serena manual only when it is not already in the conversation, #2298, then a 2026-11-27 system-prompt update explicitly pointing to the serena_repl tool and encouraging loading it, then a 2026-12-04 documentation commit adding an example snippet for ext usage to the workflow page, then a 2026-12-10 batch fixing the Nix replace_symbol_body deleting a binding's trailing semicolon, #2257, and documenting $!N backreferences in edit_memory's repl parameter, #2324, then a 2026-12-11 batch the same-day rotation read missed (start-mcp-server gaining --headless, the ext facade auto-registering a project, extensionless scripts routed by their shebang line, find_type_hierarchy over the language server with find_implementations falling back to subtypes for a class, #2023, and Astro discovery skipping directories, #2318), then a 2026-12-14 batch (explicit diagnostics requests rejecting unsupported files, #2350, get_current_config callable without an active project, an OpenCode context added, #1867, and memory reads and failed lookups no longer creating directories, #2352, then a 2026-12-21 to 12-22 batch (optional idle shutdown for language servers expressed in minutes with resource monitoring clarified, #2349, TypeScript reference lookups kept out of the Svelte language server, #2319, create_text_file written atomically with CRLF normalized, #2368, ruby-lsp un-stuck when an .erb template opens as plain Ruby, #2312, JDT-LS's null-analysis mode made configurable, #1861, file_filter honored in alternatives with Phpactor indexing fixed, #1909, ext project contexts addressing the project server by project root, #2369, and project activation prompted only when Serena offers activate_project, #2355), then a 2026-12-22 afternoon batch (the file system sync strategy resolved when a project needs it, with explicit file change events supported and files created through CodeEditor reported, #2182, the Docker command's arguments passed through unsplit, #2348, and python_jedi decorator ranges applied when building high-level symbols, #2354), then a 2026-12-23 batch (document symbol caching centralised with Windows path separators unified and caches pruned for deleted files during full symbol tree requests, #2374, with the shared symbol tree traversal used for AL; the same-day read was partial, the Pyrefly 1.2.0 to 1.5.3 bump, #2376, and the fix reading MCP client metadata using the SDK 2 field, #2378, recorded 2026-12-28), then a 2026-12-27 batch (dashboard recovery after a failed configuration poll, #2398, and the removal of the automatic migration of legacy out-of-project project configuration files), then a 2026-12-28 batch (nested .gitignore patterns with a slash in the middle matching too deep fixed, #2299, fixed_tools supporting marker names with its docstring and the agent-context description improved, #2380, and the initial_instructions tool description updated), all unreleased), latest release v2.1.0 on 2026-10-19 (Claude Desktop chat-mode compatibility restored, the TypeScript language server pinned to Serena's own install in untrusted projects, VB.NET and native TypeScript 7 language-server support, a dashboard welcome pane for the auto-open preference), following v2.0.0 on 2026-10-13, the release that added the Serena REPL, a new agent interface reducing the tool set to a minimum and running all Serena operations from a general code-execution environment (GitHub API and release notes), with the PyPI package at 2.1.0 across 17 releases and 128,351 downloads in the trailing month (fetched 2027-01-01; earlier fetches read 129,638 on 12-28, 131,709 on 12-22, 132,312 on 12-19, 131,153 on 12-15, 131,992 on 12-11, 134,863 on 12-05, 136,945 on 11-29, 139,093 on 11-24, 157,485 on 11-17, 156,451 on 11-16, 166,661 on 11-13, and a flat 147,731 on 11-07, rolling-window swings).
+**Active.**
+Pushed 2026-12-28 (as of 2027-01-01).
+PRs still landing, the latest #2398 merged 2026-12-27.
+Latest release v2.1.0, published 2026-10-19.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=oraios/serena&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=oraios/serena&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=oraios/serena&type=date&legend=top-left" />
 </picture>
-
-The JetBrains plugin shows about 21k installs on the JetBrains marketplace (20,986 as of 2027-01-01).
-There was no big launch moment: the tool accumulated stars through practitioner word of mouth, and its Hacker News presence is comment-level, not story-level, with users naming it the indexing layer in OpenCode and Cursor-exit setups.
 
 ## Strengths
 
@@ -91,6 +90,7 @@ My disagreeable claim: Serena's growth proves the embedding-index era of code co
 - 2026-12-23 - Recorded main's unreleased 2026-12-22 afternoon batch (the file system sync strategy resolved when a project needs it, with explicit file change events and CodeEditor-created files reported, #2182, Docker command arguments passed through unsplit, #2348, and python_jedi decorator ranges applied when building high-level symbols, #2354) and the 2026-12-23 batch (document symbol caching centralised with Windows path separators unified and deleted-file cache pruning during full symbol tree requests, #2374, with the shared symbol tree traversal used for AL); no release since v2.1.0; forks refreshed (2,245, pushed 2026-12-23).
 - 2026-12-28 - Full rotation re-verification: every cited URL re-fetched and intact (the README's claims hold, over 40 programming languages, the marketplace-installs warning, the self-run agent evaluation under its "What Our \"End Users\" Say" heading, the per-component license, the docs hub, the comment-level HN footprint at 85 comment hits, PyPI still at 2.1.0 across 17 releases with no release since v2.1.0, and the marketplace API); recorded main's unreleased 2026-12-27 batch (dashboard recovery after a failed configuration poll, #2398, and the removal of the automatic migration of legacy out-of-project project configuration files) and corrected the 2026-12-23 round as partial (the Pyrefly bump #2376 and the SDK-2 MCP client metadata read #2378 recorded); forks, JetBrains installs, and the trailing-month download figure refreshed (2,252, 20,954, and 129,638, pushed 2026-12-27).
 - 2027-01-01 - Full rotation re-verification: every cited URL re-fetched and intact (the README's claims hold, over 40 programming languages, the marketplace-installs warning, the self-run agent evaluation under its "What Our \"End Users\" Say" heading, the per-component license, the docs hub, the comment-level HN footprint, PyPI still at 2.1.0 across 17 releases with no release since v2.1.0, and the marketplace API); recorded main's unreleased 2026-12-28 batch (nested .gitignore patterns with a mid-slash matching too deep fixed, #2299, fixed_tools marker names with docstring and agent-context description improvements, #2380, and the initial_instructions description update); forks, JetBrains installs, and the trailing-month download figure refreshed (2,256, 20,986, and 128,351, pushed 2026-12-28).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -103,15 +103,10 @@ My disagreeable claim: Serena's growth proves the embedding-index era of code co
 ## References
 
 - https://github.com/oraios/serena - repository surface: architecture, backend choice, installer warning
-- https://api.github.com/repos/oraios/serena - exact forks, open issues, and push date as of 2026-12-11 (stars kept at the 2026-10-16 baseline)
+- https://api.github.com/repos/oraios/serena - open issues and push date as of 2026-12-11
 - https://raw.githubusercontent.com/oraios/serena/main/README.md - tool tables, language support count, memory system, the self-run agent evaluation, licensing overview (re-fetched 2026-12-11)
 - https://raw.githubusercontent.com/oraios/serena/main/LICENSE - the per-component licensing: SolidLSP MIT, application GPL-3.0-or-later, distributions GPL as a whole, a licensing overview GitHub's detection reports as NOASSERTION (re-fetched 2026-12-11) <!-- preflight-license: unknown -->
 - https://oraios.github.io/serena/ - official documentation hub (tools, clients, configuration, evaluation pages), re-fetched 2026-12-11
-- https://plugins.jetbrains.com/api/plugins/28946 - the JetBrains plugin: Oraios Software (Munich), 20,775 installs as of 2026-12-11, 7-day trial, no published price
+- https://plugins.jetbrains.com/api/plugins/28946 - the JetBrains plugin: Oraios Software (Munich), 7-day trial, no published price (as of 2026-12-11)
 - https://pypi.org/pypi/serena-agent/json - the distribution, version 2.1.0, 17 releases (re-fetched 2026-12-11)
-- https://api.github.com/repos/oraios/serena/pulls/2292 - the 2026-11-23 fix for the native TypeScript server's reference searches, merged to main and unreleased (re-fetched 2026-12-11 through the authenticated API)
-- https://api.github.com/repos/oraios/serena/commits/46f5dca7a0847be965bee988b4efa3ca14cedb3b - the 2026-11-27 system-prompt update pointing to the serena_repl tool, unreleased (re-fetched 2026-12-11 through the authenticated API)
-- https://api.github.com/repos/oraios/serena/pulls/2298 - the 2026-11-24 connection-prompt fix asking for the Serena manual only when it is not already in the conversation, merged to main and unreleased (re-fetched 2026-12-11 through the authenticated API)
-- https://api.github.com/repos/oraios/serena/commits?since=2026-12-11T00:00:00Z - the 2026-12-11 batch the same-day read missed and the 2026-12-14 batch, nine commits above the recorded chain (fetched 2026-12-15 through the authenticated API)
-- https://pypistats.org/api/packages/serena-agent/recent - 131,153 downloads in the trailing month as of 2026-12-15 (131,992 on 2026-12-11, 134,863 on 2026-12-05, 136,945 on 2026-11-29, 139,093 on 2026-11-24, earlier fetches read 157,485 on 2026-11-17, 156,451 on 2026-11-16, 166,661 on 2026-11-13, and a flat 147,731 on 2026-11-07)
 - https://hn.algolia.com/api/v1/search?query=serena+mcp&tags=comment - the comment-level HN footprint: OpenCode indexing setups and the symbolic-search recommendation (re-checked 2026-12-11, 85 comment hits)

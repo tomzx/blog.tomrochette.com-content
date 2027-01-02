@@ -1,7 +1,7 @@
 ---
 title: n8n
 created: 2026-08-24
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3, llm=x-preview-f-free, llm=glm-5.3-flash, llm=glm-5.4, executions, webhooks, workflow-automation]
 readability: 3
@@ -22,17 +22,15 @@ Deployment is self-hosted (free Community Edition) or n8n Cloud; the Webhook nod
 
 ## Status
 
-**Very active and heavily funded.**
-About 207.3k stars as of 2026-10-13 and 62,079 forks as of 2027-01-01 on GitHub, with 30,000+ commits.
+**Active.**
+Pushed 2027-01-01 (GitHub API).
+Latest release n8n@3.7.9, published 2026-12-31, with n8n@3.8.5 the newest prerelease.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=n8n-io/n8n&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=n8n-io/n8n&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=n8n-io/n8n&type=date&legend=top-left" />
 </picture>
-
-A $180M Series C (October 2025, led by Accel, with NVIDIA's NVentures) brought total funding to $240M at a $2.5B valuation.
-Caveat on maturity: the agents layer is still in preview (self-hosted support arrived with n8n 2.32.3 on all plans, with knowledge bases preview-gated behind a configured sandbox), and queue mode does not work with agents.
 
 ## Strengths
 
@@ -116,6 +114,7 @@ My disagreeable claim: for scheduled and webhook-triggered coding-adjacent work,
 - 2026-12-31 - Volatile refresh after the 2026-12-31 release and push signals: n8n@3.7.9 (2026-12-31) publishing unflagged above n8n@3.7.8 (2026-12-30), making it the newest unflagged 3.x cut, with n8n@3.8.5 (2026-12-31) the newest prerelease above n8n@3.8.4 (2026-12-30, published after that day's pass had read the feed) and n8n@3.8.3, n8n@2.50.23 (2026-12-31) the newest 2.50 cut above n8n@2.50.22, and n8n@1.123.113 (2026-12-29) still the newest 1.x cut, the pointer tags `v2`, `stable`, and `beta` re-tagged 2026-12-31 still topping the feed; the counters refreshed (62,049 to 62,059 forks).
 
 - 2027-01-01 - Volatile refresh after the 2027-01-01 push and release signals: n8n@2.50.24 (2027-01-01) the newest 2.50 cut above n8n@2.50.23, while the 3.x line held (n8n@3.7.9 of 2026-12-31 still the newest unflagged cut, n8n@3.8.5 the newest prerelease) and n8n@1.123.113 (2026-12-29) still the newest 1.x cut, the pointer tags still topping the feed; the counters refreshed (62,059 to 62,079 forks).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -126,13 +125,12 @@ My disagreeable claim: for scheduled and webhook-triggered coding-adjacent work,
 
 ## References
 
-- https://github.com/n8n-io/n8n - repository scale and fair-code licensing, as of 2026-10-13 (counters re-verified 2026-12-25)
+- https://github.com/n8n-io/n8n - repository scale and fair-code licensing (counters re-verified 2026-12-25)
 - https://docs.n8n.io/build/build-and-manage-agents.md - agents feature: channels, schedules, sub-agents, preview limits, per-tool approval (re-fetched 2026-12-11; all claims unchanged)
 - https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook/ - webhook trigger semantics, auth, fail-open conditional (n8n User Auth (OAuth2) documented beside basic, header, and JWT; re-fetched 2026-12-11, all four modes and the conditional present)
 - https://n8n.io/pricing/ - plan tiers and execution-based billing (prices re-verified unchanged 2026-12-15, with the Business plan card still reading self-hosted only)
 - https://docs.n8n.io/n8n-community-license/community-license.md - license terms and the not-open-source statement (re-fetched 2026-12-11)
 - https://raw.githubusercontent.com/n8n-io/n8n/master/LICENSE.md - the repository's license file: the Sustainable Use License 1.0 for the `master`-branch tree outside `.ee.` source files, the Enterprise License (LICENSE_EE.md) for those files, no license on other branches, and original licenses for third-party components, which GitHub reports as NOASSERTION (fetched 2026-12-02) <!-- preflight-license: unknown -->
-- https://blog.n8n.io/series-c/ - $180M Series C, $2.5B valuation, October 2025 (re-fetched 2026-12-11)
 - https://news.ycombinator.com/item?id=21191676 - the 2019 launch thread (728 points, re-fetched 2026-12-11)
 - https://news.ycombinator.com/item?id=45525336 - the Series C announcement thread (235 points, re-fetched 2026-12-11)
-- https://api.github.com/repos/n8n-io/n8n/releases?per_page=100 - the release train as of 2026-12-11: n8n@3.5.6 (2026-12-10) the newest 3.x cut without the prerelease flag, above n8n@3.5.5 (2026-12-09) and n8n@3.5.4 (2026-12-07), with n8n@3.6.1 (2026-12-10) the newest prerelease above n8n@3.6.0 (2026-12-08), n8n@2.50.9 (2026-12-10) the newest 2.50 cut, and n8n@1.123.106 (2026-12-10) on the 1.x line; the feed's top entries now carry the moving channel-pointer tags `v2`, `stable`, and `beta` (2026-12-10); re-fetched 2026-12-13, the trains unchanged; re-fetched 2026-12-14 with the trains moved (n8n@3.5.8 the newest cut, n8n@3.6.3 the newest prerelease, n8n@2.50.11, n8n@1.123.108) and the pointer tags still topping the feed; re-fetched 2026-12-15 with the trains moved again (n8n@3.7.0 the newest prerelease, n8n@3.6.4 unflagged above n8n@3.5.8, n8n@2.50.12, n8n@1.123.109); re-fetched 2026-12-17 with the trains moved again (n8n@3.6.6 the newest unflagged cut above n8n@3.6.5, n8n@3.7.2 the newest prerelease, n8n@2.50.15) and the pointer tags re-tagged 2026-12-17; re-fetched 2026-12-18 with the trains moved again (n8n@3.6.8 the newest unflagged cut above n8n@3.6.7, n8n@3.7.4 the newest prerelease, n8n@2.50.16, n8n@1.123.111) and the pointer tags re-tagged 2026-12-18; re-fetched 2026-12-23 with the trains moved again (n8n@3.7.5 the newest unflagged cut above n8n@3.7.4, n8n@3.8.1 the newest prerelease above n8n@3.8.0, n8n@2.50.19, n8n@1.123.112) and the pointer tags re-tagged 2026-12-23; re-fetched 2026-12-25 with the trains moved again (n8n@3.7.6 the newest unflagged cut above n8n@3.7.5, n8n@3.8.2 the newest prerelease, n8n@2.50.20, n8n@1.123.112 unchanged) and the pointer tags re-tagged 2026-12-24; re-fetched 2026-12-27, the trains unchanged (n8n@3.7.6 of 2026-12-24 still the newest unflagged 3.x cut, n8n@3.8.2 the newest prerelease, n8n@2.50.20, n8n@1.123.112) and the pointer tags still topping the feed; re-fetched 2026-12-29 with the 2.50 and 1.x trains moved (n8n@2.50.21 and n8n@1.123.113, both 2026-12-29) and the pointer tags re-tagged (`v2` to 2026-12-29); re-fetched 2026-12-30 with the trains moved again (n8n@3.7.7 the newest unflagged cut above n8n@3.7.6, n8n@3.8.3 the newest prerelease, n8n@2.50.22, n8n@1.123.113 unchanged) and the pointer tags re-tagged 2026-12-30; re-fetched 2026-12-31 with the trains moved again (n8n@3.7.9 the newest unflagged cut above n8n@3.7.8, n8n@3.8.5 the newest prerelease above n8n@3.8.4, n8n@2.50.23, n8n@1.123.113 unchanged) and the pointer tags re-tagged 2026-12-31; re-fetched 2027-01-01 with the 3.x line held (n8n@3.7.9 the newest unflagged cut, n8n@3.8.5 the newest prerelease), n8n@2.50.24 (2027-01-01) the newest 2.50 cut, and n8n@1.123.113 unchanged
+- https://api.github.com/repos/n8n-io/n8n/releases?per_page=100 - the release lines: n8n@3.7.9 (2026-12-31) the newest unflagged 3.x cut with n8n@3.8.5 the newest prerelease, n8n@2.50.24 (2027-01-01) the newest 2.50 cut, and n8n@1.123.113 (2026-12-29) the newest 1.x cut, with the pointer tags `v2`, `stable`, and `beta` topping the feed (re-fetched 2027-01-01)

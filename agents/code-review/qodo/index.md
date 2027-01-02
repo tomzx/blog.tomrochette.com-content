@@ -1,9 +1,9 @@
 ---
 title: Qodo
 created: 2026-08-30
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, code-review, ai-review, open-source, developer-tools]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, llm=deepseek-v4.1-flash, code-review, ai-review, open-source, developer-tools]
 readability: 3
 audience_notes: >
   Software engineers evaluating AI pull request reviewers, who know what a
@@ -28,24 +28,16 @@ The repo description draws the line in one sentence: "This project is not the Qo
 
 ## Status
 
-Active on both halves, and deliberately splitting apart.
-The repo counts 13,339 stars and 1,951 forks as of 2026-10-11, MIT-licensed, with v0.48.0 released October 16, 2026 (after v0.47.0 on October 2), and the former qodo-ai/pr-agent URL now redirects to the repo's new home in the standalone PR-Agent organization.
+**Active.**
+Pushed 2026-12-30 (GitHub API, as of 2027-01-01).
+Pull requests still merge, the latest the #5395 docs dependency bumps of 2026-12-30.
+Latest release: v0.51.0, published 2026-11-30.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=qodo-ai/pr-agent&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=qodo-ai/pr-agent&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=qodo-ai/pr-agent&type=date&legend=top-left" />
 </picture>
-
-v0.47.0 hardens the tool: Gitea webhooks now fail closed without a configured secret, the GitHub Action fails on swallowed tool errors, GitLab and Bitbucket comment commands require a leading slash, extra_config_url became host-only, and model support added Claude Opus 5.5 and Bedrock Kimi K3.
-v0.48.0 (October 16, 2026) is the first release flagged with breaking changes: `pip install pr-agent` no longer bundles the forge SDKs (they moved to per-provider extras such as `pr-agent[github]` or `pr-agent[all]`), the Docker service images run as a non-root user with mounted secrets and output directories needing matching permissions, and Azure DevOps and Bitbucket Server webhooks now require credentials.
-v0.49.0 (October 25, 2026) extends the same hardening: GitHub polling now needs a host-only repository allowlist (`github.polling_repositories`, empty ignores every notification), `litellm.extra_headers` became host-only, Jira `project_keys` defaults flipped to `["*"]` with an empty list disabling lookups, the default model moved to gpt-6.1-sol, a `pr-agent doctor` command preflights a deployment, and /describe, /review, and /improve gained `--json-output`.
-v0.50.0 (November 7, 2026) keeps tightening and locks the release pipeline: repository `.pr_agent.toml` files can no longer override GitHub pacing and retry settings, `config.num_retries` (now capped at ten), custom-label settings, or `pr_code_suggestions.max_number_of_calls`, `config.ai_timeout` and the suggestion-call count can no longer ride command comments, `config.enable_auto_approval` became host-only with the auto-approval path still disabled, and PyPI releases moved to Trusted Publishing with package attestations and a commit-reachable-from-main gate, while the feature train added a Microsoft Teams output sink, commit messages inside /review and /improve prompts, Claude Sonnet 5.5 and Haiku 5.5 plus Kimi K3 and K3.1 Pro model support, and GitHub Enterprise Cloud data-residency support.
-v0.51.0 (November 30, 2026) is a breaking release: `/improve` now runs `/review` and the `suggestions` check run is gone, so branch protection must switch to `review`; `/answer` and `/auto_review` are removed; `tool` becomes `command` throughout the configuration (`pr_agent.tools` is `pr_agent.commands`, and the old keys are silently ignored); the CLI exits 1 when a command fails; `max_model_tokens` defaults to 256,000 (was 32,000, which may raise cost); `/review` posts findings inline, up to 6, with a since-the-last-review summary and sensitive-path risk checks; and `enable_auto_approval` now works, approving on GitHub and GitLab only when it finds no concerns.
-The company raised $11M in 2023, then $40M in September 2024 ($50M total), by which point TechCrunch already called it "Qodo, the startup previously known as CodiumAI".
-The README states Qodo donated PR-Agent to the community, the project has its first external maintainer, and it is being donated to an open-source foundation.
-The company's badges reported 911.2K VS Code and 655.1K JetBrains extension installs plus roughly 13.5K Marketplace installs for the paid app, as of 2026-10-26; the homepage HTML no longer carried those badges on 2026-11-29, so those readings stand as dated.
-On Hacker News the reviewer itself never caught fire (best thread 24 points, item 41500840), while company research posts reached 139 (item 44874736) and 87 points (item 41838348), and the Kudelski exploit write-up got 1 point (item 46824997).
 
 ## Strengths
 
@@ -134,6 +126,7 @@ I also think the PR-Agent donation is less a gift than a repositioning: the repo
 - 2026-12-25 - Volatile re-verification: pushed_at and main's latest commit both moved to December 23 (docs dependency bumps, #5242 and #5268); v0.51.0 still the latest release; the pricing page re-fetched unchanged ($0.015 per credit, the $30, $60, and $240 packs, the 19-PR-reviews estimate on the 2,000-credit pack, the free trial).
 - 2026-12-29 - Volatile re-verification: pushed_at moved to December 28 on side branches with main's latest commit staying December 23; v0.51.0 still the latest release.
 - 2027-01-01 - Volatile re-verification: pushed_at and main's latest commit both moved to December 30 (docs dependency bumps, #5395 and #5269); v0.51.0 still the latest release.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -145,24 +138,20 @@ I also think the PR-Agent donation is less a gift than a repositioning: the repo
 
 ## References
 
-- https://api.github.com/repos/qodo-ai/pr-agent - redirects to The-PR-Agent/pr-agent, the repo's new home; stars, forks, push date, MIT license, and the "This project is not the Qodo free tier" description, queried as of 2026-10-11, re-queried 2026-10-17, 2026-10-20, 2026-10-22, 2026-10-24, 2026-10-25, 2026-10-26, 2026-10-30, 2026-11-01, 2026-11-05, 2026-11-07, 2026-11-08, 2026-11-11, 2026-11-13, 2026-11-15, and 2026-11-18 (v0.50.0 published November 7, 2026; the November 18 re-query found the push and main's latest commit moved to November 18 with v0.50.0 still latest, the November 20 re-query found the push and main's latest commit moved to November 20 (a docs link fix) with v0.50.0 still latest; the November 24 re-query found both moved to November 23 with v0.50.0 still latest; the November 29 re-query found both moved to November 28, #5177 a dangling-tilde YAML fence fix, with v0.50.0 still latest; the 2026-12-02 re-query found both moved to November 30, #5217 a coverage-warnings fix for reviews with no findings, with v0.51.0 latest; the 2026-12-17 re-query found pushed_at December 16 on side branches with main's latest commit December 14 and v0.51.0 still latest; the 2026-12-20 re-query found pushed_at and main's latest commit both December 19 (dependency bumps) with v0.51.0 still latest; the 2026-12-22 re-query found pushed_at December 22 on side branches with main's latest commit still December 19 and v0.51.0 still latest).
-- https://api.github.com/repos/The-PR-Agent/pr-agent/releases/tags/v0.50.0 - the November 7, 2026 release notes: the host-only expansion, the num_retries cap, auto-approval host-only and still disabled, PyPI Trusted Publishing with attestations and a main-reachability gate, and the Microsoft Teams output sink, Sonnet 5.5 and Haiku 5.5 plus Kimi K3/K3.1 Pro model support, and GitHub Enterprise Cloud data-residency items, fetched 2026-11-08.
-- https://api.github.com/repos/The-PR-Agent/pr-agent/releases/tags/v0.51.0 - the November 30, 2026 release notes: /improve now running /review with the suggestions check run gone, /answer and /auto_review removed, tool becoming command in the configuration, the CLI exiting 1 on a failed command, max_model_tokens at 256,000, inline /review findings up to 6, and enable_auto_approval working, fetched 2026-12-02 through the authenticated API
-- https://github.com/qodo-ai/pr-agent - README: donation to the community, tools table, platforms, release notes, sponsor status, "legacy project" wording (redirects to The-PR-Agent/pr-agent; re-fetched 2026-11-29).
-- https://docs.pr-agent.ai/commands/ - the full OSS command surface, including the /help_docs disabling (the former /tools/ path answered 404 on 2026-11-29, the docs site having moved its command reference here; fetched 2026-11-29; re-fetched 2026-12-02, the command list unchanged with /answer and /auto_review absent).
-- https://www.qodo.ai/ - positioning, context engine, rules system, self-reported benchmark claim, credit FAQ, install badges, re-fetched 2026-11-07: the homepage FAQ still carried the older $0.012-per-credit rate with 2,500/5,000/20,000-credit packs on the day the pricing page showed $0.015 with 2,000/4,000/16,000 packs; re-fetched 2026-11-24: the FAQ still carries $0.012 with the 2,500/5,000/20,000-credit packs, and the homepage banner announces the November 18 Auto Approval Workflows and Agent Session Review launch; re-fetched 2026-11-29: the FAQ now reads $30, $60, and $240 per month for about 19, 38, and 152 PR reviews with no per-credit rate or pack size stated, and the install badges are gone from the HTML.
-- https://www.qodo.ai/pricing/ - Pro Team credit pricing, pack sizes, plan comparison, no permanent free tier, credits expiring monthly; re-read 2026-11-07: the page banner now shows $0.015 per credit with 2,000/4,000/16,000-credit packs (about 14/29/114 reviews), replacing the $0.012 rate and 2,500/5,000/20,000 packs confirmed through 2026-10-26; the $30 sticker has been absent from the page text since 2026-10-06 (last seen in page HTML that day), and the Enterprise boundary now reads "custom plan for 30+ users". Re-read 2026-11-24: $0.015 per credit unchanged, the three packs now priced at $30, $60, and $240 per month, overage at the same per-credit rate under a monthly spending cap you set, and no 30-plus-user Enterprise boundary in the page text. Re-read 2026-11-29: all of that unchanged, with the pack now labelled about 19 PR reviews for 2,000 credits (it read about 14 on 2026-11-24).
-- https://www.qodo.ai/blog/introducing-qodos-agentic-toolbox/ - the Agentic Toolbox launch post, September 9, 2026, skills and plugin surface.
-- https://www.qodo.ai/blog/introducing-qodos-software-map/ - the Software Map beta launch post, September 15, 2026, blast radius and contracts as review-agent context.
-- https://www.qodo.ai/blog/what-every-software-factory-needs-that-no-model-will-provide/ - the Qodo 3.0 announcement essay, October 1, 2026: PR Triage research preview, swarm review, PR Insights, Gerrit and on-prem surfaces, the wisdom-base positioning.
-- https://www.qodo.ai/blog/introducing-auto-approval-workflows-and-agent-session-review/ - the November 18, 2026 launch post: Auto Approval Workflows (beta) with its criteria, qodo-bot approvals, guards, and approval withdrawal, and Agent Session Review (research preview) through the Agentic Toolbox, fetched 2026-11-24.
-- https://www.qodo.ai/solutions/open-source/ - free commercial review for qualified OSS projects.
-- https://web.archive.org/web/20261030044712/https://www.qodo.ai/blog/qodo-powered-by-testgpt-accounces-beta-and-raised-11m/ - the $11M seed and the original test-generation mission (the archived copy of 2026-10-30; the live post redirected to qodo.ai/about/ on 2026-11-29, a page carrying no funding figures).
-- https://techcrunch.com/2024/09/30/qodo-raises-40m-series-a-to-bring-quality-first-code-generation-to-the-enterprise/ - the $40M Series A, $50M total, and the CodiumAI-to-Qodo rename.
-- https://kudelskisecurity.com/research/qodo-dynaconf-aws-admin-key-leaked-twice - critical source: PR comment to RCE and AWS admin key on Qodo Merge Pro, fixed October 2025.
-- https://hn.algolia.com/api/v1/search?query=pr-agent&tags=story - PR-Agent's thin HN footprint (18 stories, best 24 points) and the 2024 $19/month pricing quote.
-- https://hn.algolia.com/api/v1/items/45880645 - critical developer comment on Qodo plugin maintenance, November 2025.
-- https://web.archive.org/web/20251006070145/https://www.qodo.ai/blog/codiumai-or-codeium-which-are-you-looking-for/ - the Codeium name confusion and the retro-edited "formerly Codium" branding in its September 22, 2023 heading (the archived copy of 2025-10-06; the live post redirected to qodo.ai/about/ on 2026-11-29).
-- https://www.qodo.ai/ai-code-review-benchmark/ - the vendor benchmark page behind the F1 claim: precision, recall, F1, "strongest overall performance", dataset links, fetched 2026-10-11.
-- https://www.qodo.ai/blog/how-we-built-a-real-world-benchmark-for-ai-code-review - the February 4, 2026 methodology post: 100 merged PRs, 580 injected issues, seven rival tools, 60.1 percent F1, fetched 2026-10-11.
-- https://docs.qodo.ai/ - commercial surface: code review, governance, cross-repo review, rule miner (the former /qodo-documentation path redirects here).
+- https://api.github.com/repos/qodo-ai/pr-agent - redirects to The-PR-Agent/pr-agent, the repo's new home; MIT license and the "This project is not the Qodo free tier" description; pushed 2026-12-30 with main's latest commit the docs dependency bumps, v0.51.0 the latest release (GitHub API, as of 2027-01-01)
+- https://github.com/qodo-ai/pr-agent - README: donation to the community, tools table, platforms, release notes, sponsor status, and the "legacy project" wording (redirects to The-PR-Agent/pr-agent)
+- https://docs.pr-agent.ai/commands/ - the full OSS command surface, including the /help_docs disabling
+- https://www.qodo.ai/ - positioning, context engine, rules system, the self-reported benchmark claim, and the credit FAQ (now matching the pricing page's packs)
+- https://www.qodo.ai/pricing/ - Pro Team credit pricing ($0.015 per credit, the $30, $60, and $240 packs, overage at the same rate under a monthly spending cap), no permanent free tier, credits expiring monthly
+- https://www.qodo.ai/blog/introducing-qodos-agentic-toolbox/ - the Agentic Toolbox launch post, September 9, 2026, skills and plugin surface
+- https://www.qodo.ai/blog/introducing-qodos-software-map/ - the Software Map beta launch post, September 15, 2026, blast radius and contracts as review-agent context
+- https://www.qodo.ai/blog/what-every-software-factory-needs-that-no-model-will-provide/ - the Qodo 3.0 announcement essay, October 1, 2026: PR Triage research preview, swarm review, PR Insights, Gerrit and on-prem surfaces
+- https://www.qodo.ai/blog/introducing-auto-approval-workflows-and-agent-session-review/ - the November 18, 2026 launch post: Auto Approval Workflows (beta) with its criteria, qodo-bot approvals, guards, and approval withdrawal, and Agent Session Review (research preview)
+- https://www.qodo.ai/solutions/open-source/ - free commercial review for qualified OSS projects
+- https://kudelskisecurity.com/research/qodo-dynaconf-aws-admin-key-leaked-twice - critical source: PR comment to RCE and AWS admin key on Qodo Merge Pro, fixed October 2025
+- https://hn.algolia.com/api/v1/search?query=pr-agent&tags=story - PR-Agent's thin HN footprint and the 2024 $19/month pricing quote grounding the Price history row
+- https://hn.algolia.com/api/v1/items/45880645 - critical developer comment on Qodo plugin maintenance, November 2025
+- https://web.archive.org/web/20251006070145/https://www.qodo.ai/blog/codiumai-or-codeium-which-are-you-looking-for/ - the Codeium name confusion and the retro-edited "formerly Codium" branding grounding the Cautions rename line
+- https://www.qodo.ai/ai-code-review-benchmark/ - the vendor benchmark page behind the F1 claim: precision, recall, F1, "strongest overall performance", dataset links
+- https://www.qodo.ai/blog/how-we-built-a-real-world-benchmark-for-ai-code-review - the February 4, 2026 methodology post: 100 merged PRs, 580 injected issues, seven rival tools, 60.1 percent F1
+- https://docs.qodo.ai/ - commercial surface: code review, governance, cross-repo review, rule miner

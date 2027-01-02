@@ -1,7 +1,7 @@
 ---
 title: Agmsg
 created: 2027-01-01
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, orchestration, multi-agent, messaging]
 readability: 3
@@ -22,12 +22,9 @@ fujibee maintains it as plain bash scripts under the MIT license, with installs 
 
 ## Status
 
-Active and shipping fast.
-The repository pushed 2027-01-01 and carries a CI badge on main.
-The stable line sits at v1.10.2 (2026-12-30) with v1.11.0-rc.19 (2027-01-01) atop a release-candidate train that cuts several releases a day and has published over 100 releases since August 2026.
-1,652 stars as of 2027-01-01.
-Coverage is maker-only: a self-submitted three-point Show HN of 2026-05-28 with zero comments, plus a #5 Product of the Day Product Hunt launch on 2026-06-09 (219 upvotes and 39 comments per the README).
-No independent review exists yet.
+**Active.**
+Pushed 2027-01-01 (GitHub API, as of 2027-01-01).
+Latest release v1.11.0-rc.19, published 2027-01-01, with v1.10.2 (2026-12-30) the latest stable.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fujibee/agmsg&type=date&theme=dark&legend=top-left" />
@@ -69,6 +66,7 @@ Not for teams needing an auditable coordination ledger (Concord MCP), hosted roo
 ## Changes
 
 - 2027-01-01 - Created.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -79,10 +77,10 @@ Not for teams needing an auditable coordination ledger (Concord MCP), hosted roo
 
 ## References
 
-- https://github.com/fujibee/agmsg - repository, description, CI badge, and the star baseline.
+- https://github.com/fujibee/agmsg - repository and description.
 - https://raw.githubusercontent.com/fujibee/agmsg/main/README.md - supported runtimes, install paths, delivery modes, and the Product Hunt launch line.
 - https://raw.githubusercontent.com/fujibee/agmsg/main/llms.txt - agent-facing onboarding summary, key concepts, and the docs map.
-- https://api.github.com/repos/fujibee/agmsg/releases - the release train: v1.10.2 stable, v1.11.0-rc.19 head, over 100 releases.
+- https://api.github.com/repos/fujibee/agmsg/releases - the release feed: v1.11.0-rc.19 (2027-01-01) head, v1.10.2 (2026-12-30) latest stable.
 - https://raw.githubusercontent.com/fujibee/agmsg/main/LICENSE - the MIT license text.
 - https://news.ycombinator.com/item?id=48313306 - the Show HN record (3 points, 2026-05-28, zero comments).
 - https://hn.algolia.com/api/v1/search?query=agmsg&tags=show_hn - the query confirming the Hacker News footprint.

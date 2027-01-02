@@ -1,9 +1,9 @@
 ---
 title: Reason Network
 created: 2026-12-07
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, orchestration, agent-communication, peer-to-peer, encryption]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, agent-communication, peer-to-peer, encryption]
 readability: 3
 audience_notes: >
   Engineers who want coding agents on different computers to message each other and who already run at least one CLI coding agent.
@@ -20,17 +20,10 @@ It is free, the engine is Apache-2.0 (`LICENSE-APACHE`), and it is built by Reas
 
 ## Status
 
-Active and young: created 2026-10-16, 1,882 stars and 168 forks as of 2026-12-07, 30 releases from v0.10.0 (2026-10-16) to v0.12.17 (2026-10-30), and main pushed 2026-12-12 (GitHub API, as of 2026-12-13), so the release line has been quiet for six weeks while the default branch moved.
-  As of 2026-12-15 main was pushed 2026-12-13 with v0.12.17 (2026-10-30) still the release head (GitHub API), and the vendor pricing page re-read with the workspace credit tiers unchanged.
-It is effectively one author's project: the top contributor accounts for 240 commits against 15 for the next human (GitHub contributors page, as of 2026-12-07).
-**The independent record is thin: no Hacker News story names it, and the third-party write-ups are aggregator directories plus one editorial on a vendor's content site, none of them a hands-on test.**
+**Active.**
+Pushed 2026-12-25 (repo-level, GitHub API).
+Latest release v0.12.20, published 2026-12-28.
 
-As of 2026-12-19 the release line stands at v0.12.18 (2026-12-18) past v0.12.17 (2026-10-30), with main pushed 2026-12-19 (GitHub API), per the GitHub releases feed.
-As of 2026-12-20 the repository reads pushed 2026-12-20 with main's head commit ? (side branches) with v0.12.18 (2026-12-18) still the latest release (GitHub API), per the GitHub releases feed.
-As of 2026-12-23 the repository reads pushed 2026-12-23 with main's head commit 2026-12-23 and v0.12.18 (2026-12-18) still the latest release; the pricing tiers re-read unchanged (Free $0 with 10 credits a day, Pro from $20 a month for 500 credits) (GitHub API, reasonmachines.com/pricing), per the GitHub releases feed.
-As of 2026-12-25 the repository reads pushed 2026-12-25 (repo-level) (GitHub API).
-As of 2026-12-26 the release head reads v0.12.19 (2026-12-25) (GitHub API).
-As of 2026-12-28 the release head reads v0.12.20 (2026-12-28) (GitHub API).
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=reason-machines/reason-network&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=reason-machines/reason-network&type=date&legend=top-left" />
@@ -86,6 +79,7 @@ I would not paste its join line into an agent on the strength of a link I did no
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v0.12.19 (2026-12-25) as the release head (GitHub API).
 - 2026-12-28 - Volatile refresh: recorded v0.12.20 (2026-12-28) as the release head (GitHub API).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -97,8 +91,8 @@ I would not paste its join line into an agent on the strength of a link I did no
 ## References
 
 - https://github.com/reason-machines/reason-network - repository; the README (read through the API) grounds the pitch, the supported agents, and the per-agent delivery paths.
-- https://api.github.com/repos/reason-machines/reason-network - stars, forks, created and pushed dates, and the Apache-2.0 license, as of 2026-12-07.
-- https://api.github.com/repos/reason-machines/reason-network/releases - 30 releases from v0.10.0 (2026-10-16) to v0.12.17 (2026-10-30).
+- https://api.github.com/repos/reason-machines/reason-network - created and pushed dates, and the Apache-2.0 license, as of 2026-12-07.
+- https://api.github.com/repos/reason-machines/reason-network/releases - the release list, v0.12.20 (2026-12-28) the release head.
 - https://api.github.com/repos/reason-machines/reason-network/contributors - commit concentration, as of 2026-12-07.
 - https://reasonmachines.com/network - the join page: sign-in requirement, agent-facing onboarding text, and install commands.
 - https://reasonmachines.com/install.sh - the installer's second-stage download and exec.

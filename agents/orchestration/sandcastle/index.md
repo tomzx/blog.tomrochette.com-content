@@ -1,7 +1,7 @@
 ---
 title: Sandcastle
 created: 2026-09-27
-updated: 2026-12-28
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=deepseek-v4.1-flash, llm=glm-5.4, llm=glm-5.3-flash, orchestration, sandboxing, typescript, library]
 readability: 3
@@ -24,27 +24,15 @@ Hooks are declared per location (`host` and `sandbox`, for example `onWorktreeRe
 
 ## Status
 
-Small but well-known: about 8,366 stars and 894 forks as of 2026-10-11, created 2026-03-17, and more than 1,830 commits as of 2026-11-07, with the default branch pushed 2026-11-16 (GitHub API, as of 2026-11-17).
+**Active.**
+Pushed 2026-12-28 (repo-level, GitHub API).
+Latest release v0.21.0, published 2026-12-28.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=mattpocock/sandcastle&type=date&theme=dark&legend=top-left" />
   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=mattpocock/sandcastle&type=date&legend=top-left" />
   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=mattpocock/sandcastle&type=date&legend=top-left" />
 </picture>
-
-The activity picture flipped on 2026-11-02: after five months with no release (v0.12.0, 2026-06-29) and a maintenance trickle from 2026-10-02 (a Docker-based issue-triage skill merged through PR #1013, then CI and template fixes through 2026-10-19), the project shipped v0.13.0 and v0.14.0 the same day (GitHub releases, as of 2026-11-03).
-v0.13.0 made native OS-process sandboxes the documented default (`bwrap()` on Linux and WSL2, `seatbelt()` on macOS 14 or later, no image and no daemon), added session resume to Copilot, Cursor, and OpenCode (fork for OpenCode), and closed two sandbox-escape paths (host git commands that ignored repository hooks and planted PATH entries, and sync-out writing outside the worktree, now refused with `SyncOutPathError`).
-v0.14.0 added isolated cloud providers for E2B, Modal, and Fly.io Sprites beside Vercel and Daytona, and hardened Docker and Podman so the worktree's admin directories cannot be renamed from inside the sandbox.
-v0.14.1 followed on 2026-11-27, and v0.14.2 and v0.15.0 on 2026-11-30: a `{{KEY}}` placeholder named after an `Object.prototype` key (`{{constructor}}`, `{{toString}}`, `{{hasOwnProperty}}`, `{{__proto__}}`) now counts as missing unless passed in `promptArgs`, and `seatbelt()` takes a `machServices` option naming the extra Mach services a sandbox may register or look up (GitHub releases, as of 2026-12-01).
-The npm package now publishes 0.14.0.
-**Five months without a release while the category moved daily remains the caution this note was built on, but the 2026-11-02 pair is a feature return rather than maintenance: the sandbox provider set widened from three to nine, and the resume surface now covers six agents.**
-
-As of 2026-12-03 the train has run on to v0.18.0 (2026-12-02, `claudeCode()` taking a typed `config` for any `settings.json` key such as `permissions` or `hooks`) after v0.16.0 and v0.16.1 (2026-12-01, a `fsevents` option on `seatbelt()` and `mktemp` working inside it) and v0.17.0 (2026-12-02, `extraArgs` on every agent provider), per the GitHub releases feed.
-As of 2026-12-07 the latest release is v0.19.0 (2026-12-05, docker() and podman() taking runArgs for extra docker or podman run flags Sandcastle has no option for).
-As of 2026-12-17 the latest release is v0.20.0 (2026-12-17), published after this run's work-list snapshot carried v0.19.0, per the GitHub releases feed.
-As of 2026-12-20 main pushed 2026-12-18 with v0.20.0 (2026-12-17) still the latest release (GitHub API), per the GitHub releases feed.
-As of 2026-12-28 the latest release is v0.21.0 (2026-12-28), the line having run past the v0.20.2 (2026-12-19) and v0.20.0 (2026-12-17) recordings here, with the repository pushed 2026-12-28 (repo-level) (GitHub releases feed and API).
-As of 2026-12-25 the repository reads pushed 2026-12-23 (repo-level) (GitHub API).
 
 ## Strengths
 
@@ -97,6 +85,7 @@ Not for anyone who wants a board, diff review, or a maintained app.
 - 2026-12-17 - Recorded v0.20.0 (2026-12-17) at the release head past v0.19.0 (2026-12-05), published after this run's work-list snapshot.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-23 (repo-level, GitHub API).
 - 2026-12-28 - Volatile refresh: recorded v0.21.0 (2026-12-28) as the latest release with the push refreshed to 2026-12-28 (repo-level, GitHub API).
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -108,9 +97,9 @@ Not for anyone who wants a board, diff review, or a maintained app.
 
 ## References
 
-- https://github.com/mattpocock/sandcastle - repository, API, sandbox and agent providers, license, stars, last-commit date
+- https://github.com/mattpocock/sandcastle - repository, API, sandbox and agent providers, license, last-commit date
 - https://raw.githubusercontent.com/mattpocock/sandcastle/HEAD/README.md - `run()`, branch strategy, hooks, session capture, resume and fork
-- https://registry.npmjs.org/@ai-hero%2Fsandcastle - package metadata, 0.14.0 latest, version dates and license
+- https://registry.npmjs.org/@ai-hero%2Fsandcastle - package metadata and license
 - https://www.aihero.dev/sandcastle - the published documentation (the previously cited aihero.dev/open-source page now returns 404)
 - https://github.com/mattpocock/sandcastle/releases/tag/v0.13.0 - native sandboxes as default, session resume for Copilot, Cursor, and OpenCode, and the sandbox-escape security fixes
 - https://github.com/mattpocock/sandcastle/releases/tag/v0.14.0 - E2B, Modal, and Fly.io Sprites providers and the Docker/Podman admin-directory hardening

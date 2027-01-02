@@ -1,7 +1,7 @@
 ---
 title: Run Gemini CLI
 created: 2026-10-11
-updated: 2026-12-31
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, executions, github-actions, gemini, scheduling]
 readability: 3
@@ -24,10 +24,10 @@ It is Apache-2.0, published by the google-github-actions organization, and set u
 
 ## Status
 
-**Shipped and widely starred, with a stalled action repo and a fast product behind it.**
-2,105 stars as of 2026-10-13, 297 forks and 89 open issues and pull requests as of 2026-12-31 (GitHub API), created 2025-07-11.
-The release train stopped at v0.1.22 (2026-04-24), more than eight months before this check, after monthly releases through the winter, and the default branch went quiet from 2026-08-21 until a security fix landed on 2026-11-19 (binding `/approve` plan execution to a verified comment and pruning excess MCP tools), the first default-branch commit in ninety days, followed by one more fix on 2026-11-29 (#542, installing extensions with non-interactive consent) and a third on 2026-12-18 (#549, declaring `includeTools` for the issue-fixer workflow's GitHub MCP server); none came with a release.
-The wrapped product, google-gemini/gemini-cli, is enormous and active (about 107.3k stars as of 2026-10-13, pushed 2026-12-31 UTC), so the CLI keeps moving while the action layer it powers on GitHub moved three times across November and December 2026 after three silent months, and no dedicated Hacker News thread exists as of 2026-12-31 searches.
+**Dormant.**
+Pushed 2026-12-18 (GitHub API, as of 2026-12-31), with three default-branch commits since 2026-08-21, the latest the #549 includeTools tweak of 2026-12-18.
+89 open issues and pull requests as of 2026-12-31 (GitHub API).
+No release since v0.1.22, published 2026-04-24.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=google-github-actions/run-gemini-cli&type=date&theme=dark&legend=top-left" />
@@ -83,6 +83,7 @@ My disagreeable claim: this is the README I would copy from among the three offi
 - 2026-12-22 - Fully re-verified in rotation with every cited URL re-fetched, and the stalled record loosened by one more commit: a 2026-12-18 workflow tweak declaring `includeTools` for the issue-fixer workflow's GitHub MCP server (#549) on top of the November security fix and the extension-install fix, so the intro, Status, and stale-layer caution now read as three commits since August with still no release (the train stops at v0.1.22 of 2026-04-24, more than eight months); the README claims (the workflow suite, @gemini-cli commands, GEMINI.md, the four auth paths, observability) re-confirmed, the wrapped CLI's activity re-confirmed (pushed 2026-12-21 UTC), the counters re-verified unchanged (297 forks, 90 open issues and pull requests), and the still-missing dedicated HN thread re-confirmed.
 - 2026-12-27 - Fully re-verified in rotation with every cited URL re-fetched: the stalled record unchanged (the release train still stops at v0.1.22 of 2026-04-24, more than eight months, and the default branch still carries exactly the three commits since August, none with a release, pushed_at still 2026-12-18), the README claims (the workflow suite with dispatch, triage, review, and assistant workflows, @gemini-cli commands, GEMINI.md, the four auth paths, observability) re-confirmed, the wrapped CLI's activity re-confirmed (pushed 2026-12-24 UTC), the counters refreshed (296 to 297 forks, 90 to 89 open issues and pull requests), and the still-missing dedicated HN thread re-confirmed.
 - 2026-12-31 - Fully re-verified in rotation with every cited URL re-fetched: the stalled record unchanged (the release train still stops at v0.1.22 of 2026-04-24, more than eight months, and the default branch still carries exactly the three commits since August, none with a release, pushed_at still 2026-12-18), the README claims (the workflow suite with dispatch, triage, review, and assistant workflows, @gemini-cli commands, GEMINI.md, the four auth paths, observability) re-confirmed, the wrapped CLI's activity re-confirmed (pushed 2026-12-31 UTC), the counters re-verified unchanged (297 forks, 89 open issues and pull requests), and the still-missing dedicated HN thread re-confirmed.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -93,10 +94,9 @@ My disagreeable claim: this is the README I would copy from among the three offi
 
 ## References
 
-- https://github.com/google-github-actions/run-gemini-cli - repository, 2,105 stars as of 2026-10-13, Apache-2.0 license, as of 2026-10-13 (re-fetched 2026-12-22, 2026-12-26, 2026-12-27, and 2026-12-31)
-- https://api.github.com/repos/google-github-actions/run-gemini-cli - exact counters (2,105 stars as of 2026-10-13, 297 forks, 89 open issues and pull requests, pushed 2026-12-18, created 2025-07-11; re-verified 2026-12-31)
-- https://api.github.com/repos/google-github-actions/run-gemini-cli/commits?per_page=5 - the default branch's quiet stretch (2026-08-21 to 2026-11-19), the security fix that broke it (#541, verified-comment gating and MCP-tool pruning), the follow-up fix of 2026-11-29 (#542, extensions installed with non-interactive consent), and the third commit of 2026-12-18 (#549, `includeTools` declared for the issue-fixer workflow's GitHub MCP server; fetched 2026-12-09 and re-fetched 2026-12-22, 2026-12-26, 2026-12-27, and 2026-12-31)
-- https://raw.githubusercontent.com/google-github-actions/run-gemini-cli/main/README.md - the workflow suite, mention commands, GEMINI.md context, auth options, and observability (re-fetched 2026-12-22, 2026-12-26, 2026-12-27, and 2026-12-31)
-- https://api.github.com/repos/google-github-actions/run-gemini-cli/releases?per_page=5 - the release train stopping at v0.1.22 (2026-04-24, re-verified 2026-12-22, 2026-12-26, 2026-12-27, and 2026-12-31)
-- https://api.github.com/repos/google-gemini/gemini-cli - the wrapped product's scale and activity (about 107.3k stars as of 2026-10-13, pushed 2026-12-31 UTC)
-- https://hn.algolia.com/api/v1/search?query=run-gemini-cli - the coverage scan finding no dedicated thread (re-checked 2026-12-31: one story hit, the 5-point Show HN about running Gemini CLI in the browser, none about this action), the missing-footprint record
+- https://github.com/google-github-actions/run-gemini-cli - repository, Apache-2.0 license (re-fetched 2026-12-31)
+- https://api.github.com/repos/google-github-actions/run-gemini-cli - 89 open issues and pull requests, pushed 2026-12-18, created 2025-07-11 (re-verified 2026-12-31)
+- https://api.github.com/repos/google-github-actions/run-gemini-cli/commits?per_page=5 - the default branch's quiet stretch (2026-08-21 to 2026-11-19) and the three commits since: the security fix #541, the extension-install fix #542 of 2026-11-29, and the #549 `includeTools` tweak of 2026-12-18 (re-fetched 2026-12-31)
+- https://raw.githubusercontent.com/google-github-actions/run-gemini-cli/main/README.md - the workflow suite, mention commands, GEMINI.md context, auth options, and observability (re-fetched 2026-12-31)
+- https://api.github.com/repos/google-github-actions/run-gemini-cli/releases?per_page=5 - the release train stopping at v0.1.22 (2026-04-24, re-fetched 2026-12-31)
+- https://api.github.com/repos/google-gemini/gemini-cli - the wrapped product's scale and activity behind the intro's fast-product clause (about 107.3k stars as of 2026-10-13, pushed 2026-12-31 UTC)

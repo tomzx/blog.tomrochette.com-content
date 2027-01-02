@@ -1,9 +1,9 @@
 ---
 title: Graphite Diamond
 created: 2026-08-30
-updated: 2027-01-01
+updated: 2027-01-02
 status: finished
-tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, code-review, ai-review, developer-tools]
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=deepseek-v4.1-flash, code-review, ai-review, developer-tools]
 readability: 3
 audience_notes: >
   Engineers tracking who owns their review tooling, comfortable with M&A context and
@@ -21,11 +21,8 @@ The page still carries legacy copy ("Diamond analyzes every pull request in seco
 
 ## Status
 
-**The Diamond brand is dead and the company is acquired: treat every Diamond citation you find as historical.**
-Graphite raised a $52M Series B led by Accel in March 2025, with the Anthology Fund (Anthropic and Menlo Ventures), Shopify Ventures, Figma Ventures, a16z, and The General Partnership, bringing it to roughly $81M raised and a $290M valuation.
-Cursor announced the acquisition on December 19, 2025; terms were undisclosed, and Axios reported a price "way over" the $290M last valuation.
-Cursor itself joined SpaceX on August 14, 2026 per this section's Cursor note, so Graphite now sits two acquisitions deep.
-Hacker News reaction to the deal was large and skeptical: 276 points and 253 comments (46327206), including direct questions about whether the product would be maintained, versus 5 points for the original Diamond launch (43402826).
+**Superseded.**
+The Diamond name was deprecated on 2025-10-08 in favor of Graphite Agent, and the successor's AI Reviews surface was live as of 2027-01-01.
 
 ## Strengths
 
@@ -81,6 +78,7 @@ My disagreeable take: independent reviewers were always borrowing the code host'
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched live (both removed vendor posts still 404 with the archived joins-Cursor capture live); prices unchanged (Hobby free, Starter $20, Team $40, Enterprise custom), the Cursor Cloud Agents banner, the legacy Diamond copy, and the less-than-5-percent negative-comment-rate claim all standing, the docs Agents section persisting beside AI Reviews, and the three HN threads unchanged (276 points, 167 points, 5 points); no factual drift.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (both removed vendor posts still 404 with the archived joins-Cursor capture live); prices unchanged (Hobby free, Starter $20, Team $40, Enterprise custom), the Cursor Cloud Agents banner, the legacy Diamond copy, and the less-than-5-percent negative-comment-rate claim all standing, the docs Agents section persisting beside AI Reviews, and the three HN threads unchanged (276 points, 167 points, 5 points); no factual drift.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live; prices unchanged (Hobby free, Starter $20, Team $40, Enterprise custom), the Cursor Cloud Agents banner, the legacy Diamond copy, and the less-than-5-percent negative-comment-rate claim all standing, the docs Agents section persisting beside AI Reviews, and the three HN threads unchanged (276 points with 253 comments, 167 points, 5 points); recorded the return of both vendor announcement posts, 404 from 2026-11-05 through 2026-12-28 and live again on 2027-01-01 (the Series B post again carrying the October 8, 2025 deprecation banner, the joins-Cursor post again carrying the definitive-agreement text), correcting the Cautions line and removing the two 404-on-purpose markers.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -92,14 +90,12 @@ My disagreeable take: independent reviewers were always borrowing the code host'
 
 ## References
 
-- https://graphite.com/blog/series-b-diamond-launch - the $52M Series B, the Diamond launch, and the October 8, 2025 deprecation banner; the post returned 404 on graphite.com from 2026-11-05 through 2026-12-28 (the Wayback Machine's latest capture then, September 4, 2025, predated the banner) and is live again on 2027-01-01, re-displaying the banner (As of 10/08/2025, the Diamond name has been deprecated, and AI code review capabilities now slot under Graphite Agent) and the Series B text (Accel-led $52M with the Anthology Fund, Shopify Ventures, Figma Ventures, a16z, and The General Partnership)
-- https://techcrunch.com/2025/03/18/anthropic-backed-ai-powered-code-review-platform-graphite-raises-cash/ - Series B investors, roughly $81M total, Diamond as a standalone spinout, re-fetched 2026-10-18, live 2026-11-05, 2026-11-13, 2026-12-10, 2026-12-16, 2026-12-23, 2026-12-28, and 2027-01-01 (live)
-- https://techcrunch.com/2025/12/19/cursor-continues-acquisition-spree-with-graphite-deal/ - the acquisition and Axios's "way over" $290M valuation report, re-fetched 2026-10-18, live 2026-11-05, 2026-11-13, 2026-12-10, 2026-12-16, 2026-12-23, 2026-12-28, and 2027-01-01 (live)
-- https://graphite.com/blog/graphite-joins-cursor - the company's own announcement, December 19, 2025; 404 on graphite.com from 2026-11-05 through 2026-12-28, live again on 2027-01-01 re-displaying the full text (Graphite has signed a definitive agreement to join Cursor, and Graphite will continue to operate as an independent product)
-- https://web.archive.org/web/20261025095730/https://graphite.com/blog/graphite-joins-cursor - the archived copy of the joins-Cursor announcement (capture October 25, 2026, fetched 2026-11-05: "Graphite has signed a definitive agreement to join Cursor", December 19, 2025, re-fetched live 2026-11-13, 2026-11-20, 2026-12-02, 2026-12-10, 2026-12-16, 2026-12-23, 2026-12-28, and 2027-01-01)
-- https://graphite.com/features/ai-reviews - the current AI Reviews surface with legacy Diamond copy, re-fetched 2026-10-18, 2026-10-26, 2026-11-05, 2026-11-13, 2026-11-20, 2026-12-02, 2026-12-10, 2026-12-16, 2026-12-23, and 2026-12-28 (copy unchanged each time), and 2027-01-01 (the legacy Diamond copy and the less-than-5-percent negative-comment-rate claim standing)
-- https://graphite.com/pricing - Hobby free, Starter $20, Team $40, Enterprise custom, as of 2026-10-18 (re-fetched unchanged); re-fetched unchanged again 2026-10-26, 2026-11-05, 2026-11-13, 2026-11-20, 2026-12-02, 2026-12-10, 2026-12-16, 2026-12-23, 2026-12-28, and 2027-01-01 (Hobby free, Starter $20, Team $40, Enterprise custom again)
-- https://graphite.com/docs - documentation hub, re-fetched 2026-10-18, 2026-10-26, 2026-11-05, 2026-11-13, 2026-11-20, 2026-12-02, 2026-12-10, 2026-12-16, 2026-12-23, and 2026-12-28 (the Agents section sits beside AI Reviews each time), and 2027-01-01 (the Agents section still beside AI Reviews)
-- https://hn.algolia.com/api/v1/items/46327206 - acquisition thread, 276 points, 253 comments as of 2026-10-11, December 19, 2025, re-fetched 2026-10-18, 2026-11-05, 2026-11-13, 2026-11-20, 2026-12-02, 2026-12-10, 2026-12-16, 2026-12-23, and 2026-12-28 (276 points unchanged), and 2027-01-01 (276 points and 253 comments unchanged)
-- https://hn.algolia.com/api/v1/items/46327325 - second acquisition thread, 167 points, December 19, 2025, re-fetched 2026-10-18, 2026-11-05, 2026-11-13, 2026-11-20, 2026-12-02, 2026-12-10, 2026-12-16, 2026-12-23, and 2026-12-28 (unchanged), and 2027-01-01 (unchanged)
-- https://hn.algolia.com/api/v1/items/43402826 - the original $52M and Diamond launch, 5 points, March 18, 2025, re-fetched 2026-10-18, 2026-11-05, 2026-11-13, 2026-11-20, 2026-12-02, 2026-12-10, 2026-12-16, 2026-12-23, and 2026-12-28 (unchanged), and 2027-01-01 (unchanged)
+- https://graphite.com/blog/series-b-diamond-launch - the Series B and Diamond launch post: the $52M Series B with its investor list, and the October 8, 2025 deprecation banner (the Diamond name deprecated in favor of Graphite Agent); it returned 404 on graphite.com from 2026-11-05 through 2026-12-28 and is live again
+- https://techcrunch.com/2025/03/18/anthropic-backed-ai-powered-code-review-platform-graphite-raises-cash/ - the Series B investors and Diamond as a standalone spinout
+- https://techcrunch.com/2025/12/19/cursor-continues-acquisition-spree-with-graphite-deal/ - the acquisition coverage and Axios's "way over" the $290M valuation report
+- https://graphite.com/blog/graphite-joins-cursor - the company's own announcement, December 19, 2025
+- https://web.archive.org/web/20261025095730/https://graphite.com/blog/graphite-joins-cursor - the archived copy of the joins-Cursor announcement, cited for the 2026-11-05 to 2026-12-28 window when the live post was a 404
+- https://graphite.com/features/ai-reviews - the current AI Reviews surface with legacy Diamond copy and the sub-5-percent negative-comment-rate claim
+- https://graphite.com/pricing - Hobby free, Starter $20, Team $40, Enterprise custom
+- https://graphite.com/docs - the documentation hub, its Agents section beside AI Reviews grounding the integration-evidence caution
+- https://hn.algolia.com/api/v1/items/46327206 - the acquisition thread, 276 points and 253 comments, carrying the unanswered maintenance question in Cautions

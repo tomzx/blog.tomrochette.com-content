@@ -1,7 +1,7 @@
 ---
 title: Bullet
 created: 2026-08-30
-updated: 2026-12-30
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, coding-agents, harnesses, model-routing, benchmarks]
 readability: 3
@@ -10,7 +10,7 @@ audience_notes: >
   model routing, and BYOK mean, and who care about latency more than feature depth.
 ---
 
-Bullet began as a closed-source coding agent (desktop app plus npm CLI) from a YC S26 startup whose entire pitch was latency: route simple tasks to fast models, search instead of embedding the repo, run tool calls in parallel, and kill stuck loops; its vendor site now advertises industry research through personal AI agents instead, and the coding agent has been frozen at v1.4.23 since September 23, 2026 (site re-read December 14, 2026).
+Bullet began as a closed-source coding agent (desktop app plus npm CLI) from a YC S26 startup whose entire pitch was latency: route simple tasks to fast models, search instead of embedding the repo, run tool calls in parallel, and kill stuck loops; its vendor site now advertises industry research through personal AI agents instead, and the coding agent has been frozen at v1.4.23 since September 23, 2026.
 
 **Bullet is the first harness to compete on speed rather than capability, and its benchmark write-up is the most transparent vendor self-report in the category, which makes the closed source the only thing standing between it and a serious look.**
 
@@ -24,12 +24,9 @@ It is closed source: the npm package is marked UNLICENSED, its declared reposito
 
 ## Status
 
-**Pivoted.** The vendor site now advertises a different product, industry research through personal AI agents, with no coding-agent surface left on it (re-read December 30, 2026), and the coding agent itself is frozen: v1.4.23 as of 2026-12-14, still the newest build on both the CLI registry and the desktop releases repository, published September 23, 2026.
-The CLI shipped on npm on August 7, 2026 and did 330 downloads in the month to December 13 and 132 in the week from December 7 as of 2026-12-14, a rebound in both windows after the flat stretch.
-Its Launch HN on August 13, 2026 reached 121 points (item 49283063), nine days after a quiet 9-point Show HN.
-Traction is early and drifting: thousands of installs, not millions, with YC backing as the deliberately stated signal behind it.
-Since September 22, 2026 the app also carries a Jev Mode, free: the Jev decision model runs the agent loop (what to inspect, what to edit, what to test, and whether the task is done) so the coding model can focus on writing code.
-Both vendor blog posts carrying the benchmark write-up and the Jev Mode announcement left the live site (each URL answers 404 as of 2026-12-10, and the site's sitemap lists only the home page), so this note reads both from the Internet Archive's copies of September 11 and November 18, 2026.
+**Pivoted.**
+The releases repository was last pushed September 23, 2026 (GitHub API, as of 2026-12-30).
+The coding agent is frozen at v1.4.23, published September 23, 2026, still the newest build on npm and the desktop releases repository.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=trybullet/bullet-releases&type=date&theme=dark&legend=top-left" />
@@ -53,7 +50,7 @@ Both vendor blog posts carrying the benchmark write-up and the Jev Mode announce
 
 ## Pricing
 
-The coding agent's last verified pricing state was free access with no subscriptions (2026-12-03); the vendor site now advertises the industry-research product and no longer offers the coding agent, so there is nothing to buy (re-read December 14, 2026).
+The coding agent's last verified pricing state was free access with no subscriptions (2026-12-03); the vendor site now advertises the industry-research product and no longer offers the coding agent, so there is nothing to buy.
 
 ## Compared to
 
@@ -90,6 +87,7 @@ I think speed is the wrong axis for buying a coding agent, and a 119-second mean
 - 2026-12-22 - Rotation re-verification, re-fetching every cited reference (all live in the category's 58-URL liveness sweep): the releases feed still ending at v1.4.23 (published September 23) with the coding agent frozen and the vendor site on its industry-research pivot, against the GitHub API.
 - 2026-12-27 - Rotation re-verification, re-fetching every cited reference (all live): the npm package re-read at 1.4.23 latest, UNLICENSED, with the dead repository URL unchanged, the two fixed npm download windows re-read at 330 and 132 unchanged against their dated annotations, the vendor home page re-read still carrying the industry-research pivot, and the desktop release feed still ending at v1.4.23 (published September 23) with the coding agent frozen, against the npm registry, the npm downloads API, the vendor site, and the GitHub API.
 - 2026-12-30 - Rotation re-verification, re-fetching every cited reference (all live): the vendor site re-read still advertising industry research through personal AI agents with no coding-agent surface on it, and the release feed still ending at v1.4.23 (published September 23) with the repository pushed 2026-09-23, against the vendor site and the GitHub API.
+- 2027-01-02 - Reduced the Status section to the pivoted verdict, the last-activity and frozen-release facts per the owner's Status ruling, removing the npm download figures, the HN-traction prose, and the Jev Mode and archive-detail clauses, keeping the star-history chart, and trimmed the References to match.
 
 ## See also
 
@@ -104,8 +102,5 @@ I think speed is the wrong axis for buying a coding agent, and a 119-second mean
 - http://web.archive.org/web/20260911091305/https://www.codewithbullet.com/blog/benchmark-results.html - the SWE-bench Verified run: 479/500, 119 s mean, $0.73 per instance (the page left the live site, 404 on 2026-12-10; read from the archived copy, September 11, 2026 snapshot)
 - http://web.archive.org/web/20261118235335/https://www.codewithbullet.com/blog/jev-in-bullet.html - the September 22, 2026 Jev Mode announcement: the decision model runs the agent loop, free (the page left the live site, 404 on 2026-12-10; read from the archived copy, November 18, 2026 snapshot)
 - https://registry.npmjs.org/@trybullet%2Fcli - CLI version, UNLICENSED marker, and dead repository URL (re-verified 2026-12-03)
-- https://api.npmjs.org/downloads/point/2026-11-14:2026-12-13/@trybullet/cli - 330 downloads, window November 14 to December 13, as of 2026-12-14
-- https://api.npmjs.org/downloads/point/2026-12-07:2026-12-13/@trybullet/cli - 132 downloads in the week from December 7, as of 2026-12-14
 - https://github.com/trybullet/bullet-releases - desktop release channel, v1.4.23 still the newest, published September 23, 2026 (verified via the GitHub API, most recently 2026-12-03); no LICENSE file in the repository, re-checked 2026-12-01, the npm package stays UNLICENSED <!-- preflight-license: unknown -->
 - https://news.ycombinator.com/item?id=49283063 - 121-point Launch HN with YC S26 in the title and community skepticism
-- https://news.ycombinator.com/item?id=49173799 - the earlier 9-point Show HN nine days prior
