@@ -14,10 +14,9 @@ LocalAI is a free, self-hosted inference server that puts locally served open mo
 
 ## What it is
 
-An MIT-licensed Go server created 2023-03-18 by Ettore Di Giacinto (mudler), originally under the go-skynet org and now at mudler/LocalAI (49,513 stars as of 2026-10-14, pushed 2026-11-01, as of 2026-11-01).
-A small core pulls each engine in as a separate on-demand OCI backend image, wrapping llama.cpp, vLLM, SGLang, MLX, whisper.cpp, diffusers, and some sixty backends in total, so one install serves text, voice, vision, image, video, and 3D without becoming a giant download.
-The same endpoint carries API key auth, per-user quotas, and role-based access in the free core, plus built-in agents with tool use, MCP, and skills, a 1,255-model gallery, native decision routing behind a /v1/decisions adapter since v4.12.0, and a distributed mode that routes across machines with VRAM-aware placement and failover.
-The team also publishes its own native C/C++ engines (parakeet.cpp, vllm.cpp, moss-tts.cpp and more) and the APEX per-layer quantization recipes for mixture-of-experts models.
+An MIT-licensed Go server by Ettore Di Giacinto (mudler), self-hosted on your own hardware.
+A small core pulls each engine in as a separate on-demand backend image, about sixty in total, so one install serves text, voice, vision, image, video, and 3D without becoming a giant download.
+The same endpoint carries API key auth, per-user quotas, and role-based access in the free core, plus built-in agents with tool use and MCP, a model gallery, and a distributed mode that routes across machines.
 
 ## Status
 
@@ -92,6 +91,7 @@ Not for a single developer who wants one command and a registry (Ollama's slot),
 - 2026-12-28 - Push refresh: the 12-27 late and 12-28 pushes made the API validate request input and confine file access (a breaking change), loaded DeepSeek V4.1 GGUF files of the ds4 engine, and added gallery-update rollback from History, with v5.3.1 (2026-12-23) still the latest release (as of 2026-12-28); stars stand at their 2026-10-10 verification.
 - 2026-12-30 - Push refresh: the 12-29 and 12-30 pushes read long prompts in a second context beside decoding, reused prompt buffers on RAM eviction, identified split-model shards in the prompt cache, connected Nextcloud through Login Flow v2, kept restarting an add-on after a host stall, and ran the Qwen4 stream-mix pair on Jetson Thor, with v5.3.1 (2026-12-23) still the latest release (as of 2026-12-30); stars stand at their 2026-10-10 verification.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the engine enumerations, the stale star figure, and the version-arrival clause; the facts and the references that still ground claims are unchanged, and the v4.12.0 release-notes reference grounding only the removed decision-routing clause went with it.
 
 ## See also
 
@@ -105,7 +105,6 @@ Not for a single developer who wants one command and a registry (Ollama's slot),
 
 - https://api.github.com/repos/mudler/LocalAI - the repository API: created 2023-03-18, pushed 2027-01-01, MIT licensed, grounding the Status activity line.
 - https://raw.githubusercontent.com/mudler/LocalAI/master/README.md - the backend architecture, the native engine list, the MIT license, the team, and the add-ons catalog.
-- https://localai.io/ - the compatibility claim, the 1,255-model gallery, and the APEX quantization tables with the perplexity trade.
+- https://localai.io/ - the compatibility claim and the APEX quantization tables with the perplexity trade.
 - https://api.github.com/repos/mudler/LocalAI/releases - the releases feed: v5.3.1 published 2026-12-23, the latest release, past v5.3.0 of 2026-12-18.
-- https://api.github.com/repos/mudler/LocalAI/releases/tags/v4.12.0 - the v4.12.0 release notes behind the native decision routing What it is cites (since v4.12.0).
 - https://blog.alexellis.io/local-ai-is-not-opus/ - the critical source: looping, hallucination, and quantization ceilings on long-horizon agent work even on high-end hardware, with the local-versus-plan cost framing.

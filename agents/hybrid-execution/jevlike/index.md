@@ -16,11 +16,9 @@ Jevlike is the community's one-day reverse-engineering of the Jev decision contr
 
 ## What it is
 
-An MIT repository by vinnylarouge, three commits all on 2026-09-16, whose trailers credit OpenAI Codex and Claude Fable 5.1 as co-authors, which makes the launch thread's "building in stealth for 2 hours" joke close to literal.
-The mechanism is one option-attention head: each option becomes a query vector that attends over the context tokens, a shared dot product scores every option-context pair, and a softmax across options yields one probability per option in a single pass.
-The default encoder learns byte embeddings from scratch (192 bytes of context, 32 per option by default), with an optional frozen Hugging Face encoder such as Qwen2.5-0.5B behind a small trained scorer head.
-Training data is one JSON object per line (context, N options, correct index), and the CLI ships data generation, training, and an eval that prints top-1, top-3, expected calibration error, and a shuffled-context control.
-A vision variant reuses the same head to score controller buttons from image patches: one 12-option table covering seven Doom buttons and five chess keys, with checkpoints checked into the repository.
+Jevlike is an MIT-licensed Python starter kit that trains a small model to score text options in one forward pass, returning a probability for each option without generating any text.
+It runs locally as a command-line tool covering data generation, training, and evaluation, and a vision variant scores controller buttons from image patches.
+GitHub user vinnylarouge built it, and the repository hosts the code and the trained checkpoints.
 
 ## Status
 
@@ -83,6 +81,7 @@ I would not route a real decision through this repo today, but I would make ever
 - 2026-12-20 - Rotation re-verification: all five references re-fetched and live, the repository still frozen at 2026-09-16 with forks at 120 and open issues steady at seven, the thread still 169 points, the commit trailers re-confirmed (OpenAI Codex and Claude Fable 5.1), and trycua/cua's THIRD_PARTY_NOTICES.md still crediting the adapted primitives at commit 94f5fd1 with the checkpoint card still carrying no credit; nothing moved.
 - 2026-12-27 - Rotation re-verification: all five references re-fetched and live, the repository still frozen at 2026-09-16 with forks at 120 and open issues steady at seven, the thread still 169 points, and trycua/cua's THIRD_PARTY_NOTICES.md still crediting the adapted primitives at commit 94f5fd1; nothing moved.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the commit-trailer history, the mechanism walkthrough, and the tool enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

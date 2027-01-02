@@ -16,10 +16,9 @@ Vercel AI Gateway is Vercel's managed model gateway: one API key and one endpoin
 
 ## What it is
 
-A hosted gateway from Vercel, generally available August 21, 2025 after a May 2025 beta, speaking OpenAI Chat Completions, OpenAI Responses, and Anthropic Messages formats, with text, image, video, speech, embeddings, and reranking behind one balance (the docs' coding-agent benefit table now reads 400+ models from 70+ providers, as of 2026-11-07).
-You top up AI Gateway Credits and call `ai-gateway.vercel.sh/v1`, Vercel routes to a provider at list price with automatic provider and model fallback, or you bring your own provider keys (BYOK) and pay no fee at all.
-The coding-agent surface is the sharpest part: `vercel ai-gateway setup` detects the agents on your machine and writes configs for 29 documented harnesses (Claude Code, Codex, Cursor, OpenCode, Cline, Aider, Crush, Goose, Pi, Zed, and more), stores the key in the macOS Keychain, and migrates desktop sessions.
-Team budgets per team, project, key, or member, zero-data-retention routing, and provider allowlists are enforced at the gateway on every request.
+A hosted gateway from Vercel speaking OpenAI and Anthropic-compatible formats, with hundreds of provider models across text, image, video, speech, embeddings, and reranking behind one balance.
+You top up credits and Vercel routes to a provider at list price with automatic provider and model fallback, or you bring your own provider keys and pay no fee at all.
+A one-command setup wires up about thirty documented coding agents, and team budgets, zero-data-retention routing, and provider allowlists are enforced at the gateway on every request.
 
 ## Status
 
@@ -79,6 +78,7 @@ My disagreeable claim: zero markup here prices the gateway, not the product, bec
 - 2026-12-19 - Rotation re-verification: every cited source re-fetched live with the no-markup headline, every recorded surcharge figure ($0.10/$0.075/$5/$0.05/$0.50/$0.20) and the 5% regional-hosting row, the 400+ models from 70+ providers benefit table and the setup table's agent names, the $5-every-30-days and 2-million-downloads GA lines, the one-command changelog framing, the coplay fee-cut story, and the BYOK issue's closed-as-not-planned state (re-read through the authenticated API) all present; nothing moved, so no price history row.
 - 2026-12-28 - Rotation re-verification: every cited source re-fetched live with the no-markup headline, every recorded surcharge figure ($0.10/$0.075/$5/$0.05/$0.50/$0.20) and the 5% regional-hosting row, the 400+ models from 70+ providers benefit table and the setup table's agent names, the $5-every-30-days and 2-million-downloads GA lines, the one-command changelog framing, the coplay fee-cut story, and the BYOK issue's closed-as-not-planned state (re-read through the API) all present; nothing moved, so no price history row.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the launch dates, the endpoint and command naming, and the harness enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

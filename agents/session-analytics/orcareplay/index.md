@@ -16,12 +16,10 @@ OrcaReplay is a free, Apache-2.0 npm package that records a coding agent's run t
 
 ## What it is
 
-`orca record <agent>` stands up a local proxy, sets two base-URL environment variables, and runs the agent unmodified; a Codex CLI signed in with a ChatGPT subscription, which cannot be pointed elsewhere and stay the same session, is covered by an opt-in `--tls-intercept` that mints a per-run certificate authority the launched agent alone trusts.
-A run lands as a trace directory (`.orca/runs/<run_id>/`) holding a manifest, an append-only event log, content-addressed payload blobs, an optional shadow git object store for filesystem snapshots, and a redaction record, in a normative format (v0, schema 0.1.0, Draft) licensed CC BY 4.0 so anyone may reimplement it.
-`orca replay last` serves the recorded replies back with egress blocked and restores the recorded filesystem (in a worktree, or in place and put back), writing a run of its own that records any divergence.
-Exact replay, fork, and compare are one proxy with a cursor: checkpoints are derived (any point where the conversation prefix is complete and the workspace was snapshotted), so `orca replay last --from 4 --model X` keeps turns up to 4 identical and hands the rest to another model, and `orca compare` puts several models on one table with the model as the only variable.
-Around that sit `orca graph` (a causal table whose every edge says whether the trace recorded it or orca derived it), `orca export` to a single HTML file or a shareable card, `orca mcp` (six tools over stdio so an agent can read and replay its own runs), `orca scrub`, `orca push` and `orca pull` for sharing through a gateway, and `orca quickstart`, which carries an actual recording so the first look costs no key.
-It is built by the team behind OrcaRouter, a multi-model API gateway, which `orca setup` suggests as the default gateway (a prompt you can overtype) and which makes `orca compare` one command instead of four provider accounts.
+An npm CLI that records a coding-agent run through a local proxy in front of the model, writing the trace in a published, versioned specification licensed CC BY 4.0 that anyone may reimplement.
+Replay is byte-for-byte offline with egress blocked, and forks can continue a run from a checkpoint onto a different model.
+It is built by the team behind OrcaRouter, a multi-model API gateway that the setup points at by default.
+Free and open source under Apache-2.0.
 
 ## Status
 
@@ -80,6 +78,7 @@ Not for anyone who needs a maintained release train, a frozen trace format, or a
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live (56 across the rotation slice), the stargazers endpoint answering 401 unauthenticated and 404 through the authenticated API so the star wave stays undated, the preflight-allow standing; repository unmoved (pushed 2026-10-01 the default branch's last commit, no GitHub release, npm still 0.5.0); downloads refreshed (1,063 to 1,358, window 2026-11-29 to 2026-12-28); forks 175 to 176, open issues unchanged at 1 through the issues-only search with the repos endpoint reading 4 counting three open pull requests.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (53 across the rotation slice, the stargazers endpoint answering 404 again so the star wave stays undated, the preflight-allow standing); repository unmoved (pushed 2026-10-01 the default branch's last commit, no GitHub release read from the empty releases feed, npm still 0.5.0); downloads refreshed (1,358 to 1,435, window 2026-11-30 to 2026-12-30); forks 176 to 177, open issues unchanged at 1 through the issues-only search with the repos endpoint reading 4 counting three open pull requests.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command walkthrough, the subcommand enumeration, and the mechanism detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -18,11 +18,9 @@ Jevgrep is an MIT-licensed CLI (`jg`) that answers a natural-language question a
 
 ## What it is
 
-**You ask what the code does, and `jg` returns where it lives.**
-A query like `jg "How are telemetry events recorded and sent?"` explores the repository hierarchy, selects files using content previews, identifies useful source units, and prints a summary, a compact file list, and source excerpts with line references to stdout.
-It uses [Jev](../../hybrid-execution/jev/index.md) to judge relevance with boolean questions over folders, files, and declarations, and requires Node.js 22+ with a key for Vercel AI Gateway, TypeSafe, OpenRouter, OpenCode Zen, or any TypeSafe-compatible endpoint.
-Declaration parsing covers Python, TypeScript/JavaScript, Go, and Rust, with a content-preview fallback for other text.
-The MIT-licensed CLI ships from David Zhang (dzhng), the engineer behind deep-research, alongside an agent-skill installer (`jg skill`) that wires Claude Code, Codex, OpenCode, and other detected agents to reach for it.
+Jevgrep is a free MIT-licensed CLI from David Zhang (dzhng), the engineer behind deep-research: you ask a natural-language question about a repository, and it prints a summary, a compact file list, and verbatim source excerpts with line references to stdout.
+It uses [Jev](../../hybrid-execution/jev/index.md) to judge relevance over folders, files, and declarations, running each query against your own model-provider key with no index to build or maintain.
+Declaration-aware parsing covers four language families, with a content-preview fallback elsewhere, and an agent-skill installer wires detected coding agents to reach for it.
 
 ## Status
 
@@ -90,6 +88,7 @@ My disagreeable claim: every index in this category is a cache standing in front
 - 2026-12-25 - The 2026-12-24 push resolved as a non-product sync: one commit importing the author's shared .agents/skills library (cinematic-shot, isometric-motion, refactor-codebase, and companions) from dzhng/skills, the CLI and the npm package untouched at v0.8.5 (releases feed re-checked); trailing-month npm downloads refreshed to 9,979 (2026-11-25 to 2026-12-25, one zero day, the running day, against the 9,778 read for the prior window); forks and open issues refreshed to 254 and 9, counts as of 2026-12-25.
 - 2026-12-30 - Full rotation re-verification: every cited URL re-fetched and intact (repo, README with its single-run caveats, the relevance capture still reading 28.63 percent, the combined-cost research, the skill's grep-for-exact-symbols division, the CLI README, the npm registry at v0.8.5 across 20 versions, downloads, releases, the Show HN item, deep-research, and the author profile); no release since v0.8.5 (the newest GitHub release object still v0.8.0) and no push since the 2026-12-24 skills sync; trailing-month npm downloads refreshed to 10,537 (2026-11-30 to 2026-12-29, one zero day); forks and open issues refreshed to 255 and 9, counts as of 2026-12-30.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command examples, the pipeline walkthrough, the provider enumeration, and the language and agent-name lists; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

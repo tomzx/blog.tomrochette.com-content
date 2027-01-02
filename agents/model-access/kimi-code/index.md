@@ -17,7 +17,7 @@ Kimi Code is Moonshot AI's developer coding subscription, selling the K-series m
 
 Moonshot AI sells Kimi Code as the developer service inside a Kimi membership, with CLI, desktop, IDE, and third-party requests drawing on one shared quota.
 Third-party harnesses connect through OpenAI-compatible and Anthropic-compatible endpoints on api.kimi.com.
-Model access is tiered: K2.7 Code for every paying member, K3 at full 1M context from the mid tier up, with RMB-billed Extra Usage as overflow.
+Model access is tiered by plan, with the flagship's full context reserved for the mid tiers and RMB-billed Extra Usage as overflow.
 
 ## Status
 
@@ -133,6 +133,7 @@ I will claim something arguable: the ¥49 China-market ladder proves this produc
 - 2026-12-25 - Daily-churn floor re-check: the kimi-k3 board fell to 29 endpoints with Chutes re-priced to $2.30/$12.00 and every other tracked figure held, and the k3.1-pro board fell to 43 endpoints with the Wafer $0.2298/$8.991 anchor gone and Sail Research's output legs down to $8.50, the KT, Relace, and Fireworks anchors holding; price history row appended.
 - 2026-12-30 - Daily-churn floor re-check: the kimi-k3 board held at 29 endpoints with Chutes' $2.30/$12.00 figure gone and the third Wafer row's input leg up to $0.517 (from $0.30636) beside every other tracked figure held, including both floors; price history row appended.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the model-version enumeration; the facts and the references that still ground claims are unchanged.
 ## See also
 
 - [MiniMax Coding Plan](../minimax-coding-plan/index.md) - the other first-party Chinese coding plan, token-metered where Kimi is window-metered.

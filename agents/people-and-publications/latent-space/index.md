@@ -16,9 +16,8 @@ Latent Space is the AI engineering publication of record, a Substack newsletter 
 
 ## What it is
 
-A Substack with more than 203,000 subscribers as of 2026-10-15 combining a weekly newsletter, a 1-2 hour interview podcast with lab founders, researchers, and tool makers, and a growing event business (AI Engineer Summits across SF and Europe).
-The founding essay, [The Rise of the AI Engineer](https://www.latent.space/p/ai-engineer), defined the discipline as distinct from ML research, and the household has extended into AINews daily roundups and an AI-for-science show.
-It is also, critically, the place where the tools profiled in this section get their field interviews: Claude Code, coding agents, and synthetic data all feature heavily.
+A Substack combining a weekly newsletter, a 1-2 hour interview podcast with lab founders, researchers, and tool makers, and the AI Engineer conference and event business across SF and Europe.
+Run by swyx (Shawn Wang) and Alessio Fanelli, it extends into AINews daily roundups and an AI-for-science show, and is free with a paid tier for the daily roundups and some deep posts.
 
 ## Status
 
@@ -86,6 +85,7 @@ Not for people who want only hands-on tool notes and who will not filter past th
 - 2026-12-17 - Rotation re-verification, every cited URL re-fetched and live: the newest issues moved to the Dyno Therapeutics gene-therapy interview "A GPU for Biology" (2026-12-16) and the "How Harbor Became the Standard for AI Agent Evals" interview with Alex Shaw of Manifest (2026-12-15), after the Inside Lovable × Syntax.fm special and the Decision Models for Security analysis (both 2026-12-10), with AINews running through 2026-12-17 (the Gemini Titanium cybersecurity read, after the 12-15 GPT-6.3-Unshreds read, the 12-14 Skydive read, and the 12-11 GPT-6.3 Astra and TRACE Act reads); the redesigned front page no longer displays the wiki figures or a subscriber count, and the wiki page itself reads 501 people, 200 organizations, and 281 grounded writeups as of 2026-12-17; Status and References updated.
 - 2026-12-26 - Rotation re-verification, every cited URL re-fetched and live: the newest issue moved to "The Death of Human Code Review?" with Greptile CEO Daksh Gupta (2026-12-24), after the OpenAI agentic-modes piece (12-23), the two Y Combinator conversations with Jared Friedman (12-21), and the Databricks Unity Ontology piece (12-18), with AINews running through 2026-12-24 (the Agent Oversight at OpenAI read); the front page's wiki widget reads 705 profiles and 281 grounded writeups with no subscriber count displayed, so the over-203,000 figure keeps its 2026-10-15 as-of date; Status and References updated.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the subscriber figure and the adoption commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

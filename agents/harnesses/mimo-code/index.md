@@ -16,10 +16,10 @@ MiMo Code is Xiaomi's MIT-licensed terminal coding agent, an OpenCode fork that 
 
 ## What it is
 
-The `mimo` CLI is installed by a curl script or the `@mimo-ai/cli` npm package, and the same engine ships as the core of Xiaomi's MiMo Desktop app.
-It carries two primary agents (build and plan; the legacy compose agent was retired in v0.1.16), an on-demand subagent system with parallel execution and lifecycle tracking, a tree-structured task store (`T1`, `T1.1`), MCP with local, remote, and OAuth servers, LSP integration, and a plugin and skills surface inherited from OpenCode.
-**The parts Xiaomi actually added are the long-horizon machinery:** a checkpoint-writer subagent that writes structured state at roughly 20, 45, and 70 percent of the context budget, a four-layer memory (session checkpoint, project `MEMORY.md`, global memory, and a full SQLite history), a rebuild step that reassembles the window from those files in about 65K tokens, `/dream` and `/distill` memory-maintenance passes, an independent judge behind the `/goal` stop condition, and best-of-N Max Mode.
-Provider access follows the OpenCode approach: any of 75+ providers through the AI SDK and Models.dev, local models through an OpenAI-compatible endpoint, or Xiaomi's own platform.
+Xiaomi's MIT-licensed terminal coding agent, an OpenCode fork whose engine also powers Xiaomi's MiMo Desktop app.
+It adds an on-demand subagent system, MCP and LSP integration, and the plugin and skills surface inherited from OpenCode.
+Xiaomi's own additions are the long-horizon machinery: checkpointed memory, context rebuilds from that memory, a goal-verification judge, and parallel best-of-N sampling.
+Provider access follows the OpenCode approach: any of 75+ providers, local models, or Xiaomi's own platform.
 
 ## Status
 
@@ -109,6 +109,8 @@ My disagreeable claim: the co-evolution story is mostly packaging, since the mat
 - 2026-12-28 - Refreshed the push date to 2026-12-28 (GitHub API), with v0.1.18 (published 2026-11-27) still the newest release, against the GitHub API.
 - 2027-01-01 - Refreshed the push date to 2026-12-29 (GitHub API), with v0.1.18 (published 2026-11-27) still the newest release, against the GitHub API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the agent and task-store enumeration, and the long-horizon pipeline walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

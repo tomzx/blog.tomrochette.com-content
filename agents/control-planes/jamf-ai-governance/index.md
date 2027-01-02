@@ -16,11 +16,9 @@ Jamf AI Governance is a capability of Jamf for Mac, generally available since Ju
 
 ## What it is
 
-A policy builder inside the Jamf console writes AI usage policy as vendor-correct configurations, a vendor control tracking engine keeps those policies current as the tools change, and Apple Declarative Device Management blueprints deploy them offline and before first login, which Jamf calls a day-zero, tamper-resistant baseline.
-Launch coverage is deep rather than wide: Claude Code, Claude Desktop and Claude Cowork, and OpenAI Codex on AWS Bedrock, with Cursor and GitHub Copilot named as follow-ups as their enterprise controls mature.
-Jamf states the controls are validated with Anthropic and AWS, and an Okta for AI Agents integration gives registered agents managed identities with short-lived vaulted credentials, authorized and logged from endpoint to cloud.
-An on-demand Governance Report renders every active policy across the fleet as a single PDF for auditors, with SIEM compatibility.
-It requires the Jamf estate: Jamf for Mac Business, Enterprise, or Hi-Ed plans, SSO through Jamf Account, blueprint privileges, and the Jamf Protect agent for visibility.
+A capability of Jamf for Mac that discovers AI tools running on managed Mac fleets and turns AI usage policy into enforced vendor configurations, deployed through Apple Declarative Device Management offline and before first login.
+It runs inside the Jamf console on macOS device fleets, requires the Jamf estate (Jamf for Mac plans and the Jamf Protect agent), and is bundled into Jamf's commercial plans.
+A commercial platform capability with no standalone price, made by Jamf.
 
 ## Status
 
@@ -73,6 +71,7 @@ Not for Linux or Windows fleets, for teams needing per-action runtime authorizat
 - 2026-12-23 - Full rotation re-verification: all six references re-fetched, five serving and the Business Wire mirror 403 again as recorded, and every claim re-grounded (the June 30, 2026 GA date, the Claude Code, Claude Desktop, and Codex coverage list, the Okta for AI Agents integration, the 78,000-organization and 35-million-device figures, the Anthropic and AWS validation, and the after-yes positioning on the blog), the JNUC 2026 coming-soon line and the Gartner citations re-found on the solutions page, and the learn.jamf.com path still a client-rendered shell; no drift.
 - 2026-12-29 - Full rotation re-verification: all six references re-fetched, five serving and the Business Wire mirror 403 again as recorded, and every claim re-grounded (the June 30, 2026 GA date, the coverage list, the Okta integration, the 78,000-organization and 35-million-device figures, the Anthropic and AWS validation, the comes-after-yes positioning on the blog, and the Gartner citations on the solutions page), the JNUC 2026 coming-soon line re-found on the solutions page, and the learn.jamf.com path still a client-rendered shell; no drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the vendor-activity date, and the no-releases line per the owner Status ruling, removing the company-scale figures and the positioning commentary, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the launch-coverage history, the integration enumerations, and the plan lists; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,9 +16,8 @@ SWE-bench is the Princeton NLP benchmark that scores a coding system on whether 
 
 ## What it is
 
-A benchmark plus a containerized evaluation harness: 2,294 issue-PR pairs drawn from 12 popular Python repositories, each task handing the system a codebase at the parent commit and the issue text, then applying the generated patch and running FAIL_TO_PASS and PASS_TO_PASS tests to decide resolved or not.
-The harness builds a Docker image per issue for reproducibility, the sb-cli tool submits runs to the public leaderboards, and Modal supports fully cloud-hosted evaluation.
-The family has grown around the core: SWE-bench Lite (300 tasks), SWE-bench Verified (500 problems that human engineers confirmed are solvable, from the OpenAI Preparedness collaboration), SWE-bench Multilingual, and SWE-bench Multimodal (480 tasks open-sourced with its v2 on 2026-09-01), all MIT, from the Princeton NLP group, which also built SWE-agent on top of it.
+A benchmark plus a containerized evaluation harness from Princeton NLP: 2,294 issue and pull-request pairs from 12 popular Python repositories, where a system's patch counts as resolved only if the repository's own held-out tests pass.
+It is MIT-licensed and fully public, with variants for smaller, human-verified, multilingual, and multimodal task sets, plus public leaderboards.
 
 ## Status
 
@@ -70,6 +69,7 @@ Not as a frontier-capability separator (Verified has stopped separating them), a
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live, and everything re-confirmed unchanged (still pushed 2026-09-18 with no GitHub releases; the 466, 343, and 278-point threads re-confirmed on the footprint scan, which now also surfaces a 350-point critical-issues thread and a 275-point Real-SWE thread).
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live (the dark-theme chart URL answered 403 in the batch and 200 image/svg+xml on a solo retry, the repository unmoved), and everything re-confirmed unchanged (still pushed 2026-09-18 with no GitHub releases; the footprint scan re-confirmed the same five leading threads).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the grading walkthrough, the tool names, and the variant-arrival history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

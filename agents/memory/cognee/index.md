@@ -16,9 +16,9 @@ Cognee is Topoteretes' open-source AI memory platform: a pipeline that turns doc
 
 ## What it is
 
-**An Apache-2.0 Python library plus TypeScript and Rust SDKs, a CLI, an HTTP server, and an MCP integration, all built around one pipeline: data in, knowledge graph plus vector and relational stores out.**
-Multi-user mode is documented, and the vendor lists agentic integrations with Claude Code, Codex, MCP, OpenClaw, and Hermes Agent, plus a skill quickstart.
-Cognee Cloud runs the same engine managed, on gpt-oss-120b, OpenAI's open-weight model.
+An Apache-2.0 memory platform from Topoteretes: a Python library with TypeScript and Rust SDKs, a CLI, an HTTP server, and an MCP integration, turning your documents and interactions into knowledge-graph plus vector memory.
+Run it entirely self-hosted, or use Cognee Cloud, which runs the same engine managed on an open-weight model.
+It plugs into coding agents including Claude Code, Codex, and other harnesses over MCP.
 
 ## Status
 
@@ -118,6 +118,7 @@ Not for solo coding-agent work, where plain files win, or for anyone without the
 - 2026-12-30 - Volatile re-verification: no commit past the v1.6.21 tag (the pushed_at movement to 2026-12-30 sits on side branches, as on December 27) with PyPI re-verified in sync at 1.6.21; no facts changed.
 - 2026-12-22 - Volatile re-verification: no release after v1.6.17; the batch extended from 4 to 87 commits past the tag (December 19-to-22: the RES-28 docstring campaign strengthening the public API's docstrings across validation, agents, conflicts, migration export, and the report module); the push date refreshed to 2026-12-21.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pipeline lead line, the documentation commentary, and the vendor-listing phrasing; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

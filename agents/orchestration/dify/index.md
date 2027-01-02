@@ -16,10 +16,9 @@ Dify is LangGenius's open-source platform for building agentic workflows and RAG
 
 ## What it is
 
-A visual workflow studio plus knowledge pipeline, agent strategies, and a marketplace of tools and models, shipped as a TypeScript and Python application.
+A visual workflow studio plus knowledge pipeline, agent strategies, and a marketplace of tools and models, shipped as a TypeScript and Python application by LangGenius.
 Deployment is a choice of Dify Cloud (hosted SaaS), Enterprise (private deployment), or Community Edition (self-hosted with Docker).
-The license is a modified Apache 2.0: commercial use is allowed, but multi-tenant SaaS and some other conditions require a commercial license from LangGenius, which is why GitHub reports NOASSERTION.
-The repo sits at 158,517 stars with 25,044 forks, created 2023-04-12 (GitHub API, as of 2026-10-15).
+The license is a modified Apache 2.0: commercial use is allowed, but multi-tenant SaaS and some other conditions require a commercial license from LangGenius.
 
 ## Status
 
@@ -88,6 +87,7 @@ Not for coordinating parallel coding agents, and not for multi-tenant SaaS build
 - 2026-12-25 - Volatile refresh: recorded 1.21.1 (2026-12-25) as the latest release with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository, docs); the pricing page re-read through the Chromium read per the 2026-12-03 ruling, Professional still $590 and Team still $1,590 per workspace per year annual billing beside Sandbox (Free), Community (Free), and Enterprise (Custom), the 2026-09-29 table unchanged; 1.21.1 (2026-12-25) still the latest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the star and fork counts, the repository-creation date, and the license-detection aside; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

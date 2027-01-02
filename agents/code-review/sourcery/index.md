@@ -15,9 +15,8 @@ Sourcery is a hosted AI code reviewer for GitHub and GitLab (with IDE plugins an
 ## What it is
 
 **One brand, two products: the repo you star is the MIT-licensed Python refactoring lineage, the product you install is the proprietary review app.**
-The reviewer summarizes every pull request, adds line-by-line suggestions, auto-approves low-risk PRs, and now runs security scanners with findings triage, repository risk profiles, and an agent-assisted fix path per the docs.
-Reviews run on OpenAI and Anthropic models, and the README commits to code not being stored beyond 30 days and never used for model training; the homepage states SOC 2 Type II compliance as of 2026-10-25.
-IDE surfaces cover PyCharm, VS Code, Sublime, and Vim, a wider editor spread than most reviewers in this category bother with.
+The reviewer summarizes every pull request, adds line-by-line suggestions, auto-approves low-risk pull requests, and runs security scanning with findings triage and an agent-assisted fix path.
+It runs on GitHub and GitLab with IDE plugins for PyCharm, VS Code, Sublime, and Vim, as proprietary per-seat SaaS with a free tier for open-source repos from Sourcery, the company behind the refactoring tool, under a stated 30-day code-storage limit and SOC 2 Type II compliance.
 
 ## Status
 
@@ -91,6 +90,7 @@ My disagreeable take: free-for-open-source is the most underrated go-to-market w
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live; prices, tiers, and line budgets unchanged (Team $24, Scale $48, Max $96, the 40,000/80,000/160,000 per-developer budgets, auto top-up $20 per 10,000 lines), the Perfectionist positioning and SOC 2 Type II statement standing with the Department of Justice and Linux Foundation logos, the FAQ's five-re-review cap present and the diff-character budget still absent, PyPI at 1.46.0 with the beta tags still at v1.46.1b54, main quiet since September 17 with the last push still November 10, and the HN items unchanged (15, 3, and 1 points); no factual drift.
 - 2026-12-31 - Volatile re-verification plus a lifecycle correction: main moved from September 17 to December 30 with the 1.47.0 version bump and PyPI shipped 1.47.0 the same day (the 24th release, its GitHub release carrying no notes and the only commit between v1.46.0 and main being the bump), ending the main-quiet streak while the 1.46.1 beta series remains unreleased on PyPI; prices, tiers, and the other cited claims standing.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the docs and homepage citations, the arrival markers, and the fetch date; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

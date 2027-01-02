@@ -17,12 +17,9 @@ Sourcegraph is a code intelligence platform (Code Search, Deep Search, an MCP se
 
 ## What it is
 
-**The product is an indexed view of every repository, queried through four surfaces.**
-Code Search does exact, deterministic search across all indexed repos, plus a public instance covering 1M+ public repositories.
-Deep Search (GA October 2025) is an agentic, natural-language investigator for humans, with role-based permissions.
-The MCP server gives agents keyword and semantic search, go-to-definition and find-references backed by SCIP precise code intelligence, commit history, diffs, and ownership signals, and works with Claude Code, Codex, Cursor, and Amp.
-Code Finder (beta July 2026, GA August 20, 2026) is an agentic search tool inside the MCP server that runs its own search loop and returns files with line ranges, and Agentic Batch Changes (GA September 14, 2026) executes large-scale migrations across repos, priced on outcomes: you pay only for changesets that merge.
-Deployment is single-tenant cloud or self-hosted, SOC 2 Type II and ISO 27001, sold by the independent company now run by CEO Dan Adler.
+A code intelligence platform that indexes an organization's repositories and serves them to both humans and coding agents.
+Humans get deterministic cross-repo code search and an agentic natural-language investigator; coding agents get an MCP server with keyword and semantic search, go-to-definition, find-references backed by precise code intelligence, and ownership signals, working with Claude Code, Codex, Cursor, and Amp.
+It also runs large-scale code migrations across repos, priced on outcomes so only merged changesets are billed, and deploys as single-tenant cloud or self-hosted under SOC 2 Type II and ISO 27001, sold by the independent company now run by CEO Dan Adler.
 
 ## Status
 
@@ -87,6 +84,7 @@ My disagreeable claim: below roughly 400K LOC, buying Sourcegraph for your agent
 - 2026-12-25 - Full rotation re-verification: every cited URL re-fetched and intact (the pricing page re-read with the $16K Enterprise floor standing, the platform site, the split announcement, the 7.0 post, both Code Finder changelog entries, the 400K LOC analysis, the outcome-based pricing post, the Stripe minions post, the credit-rate cut, the Cody sunset post, the PR-approval piece, the RSA guide, the MCP UX piece, the security page, and the split's HN thread still at 90 points); the blog feed still ends at the December 18 CVE year-in-review above the NemesIIS piece, so the newest-post claim stands as of 2026-12-25; no claim changed.
 - 2026-12-30 - Full rotation re-verification: every cited URL re-fetched and intact (the platform site, the pricing page re-read with the $16K Enterprise floor standing ("Starting at $16K minimum annual contract"), the split announcement, the 7.0 post, both Code Finder changelog entries, the 400K LOC analysis, the outcome-based pricing post, the Stripe minions post, the blog index and its RSS feed, the credit-rate cut, the Cody sunset post, the PR-approval piece, the RSA guide, the MCP UX piece, the NemesIIS piece, the security page, and the split's HN thread); the blog feed still ends at the December 18 CVE year-in-review above the NemesIIS piece, so the newest-post claim stands as of 2026-12-30; no claim changed.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner Status ruling, removing the split and sunset narrative, the blog-run post chain, and the reception commentary, keeping the note without its Status chart (the subject is not one repository), and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the surface lead-in and the GA and beta date trail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

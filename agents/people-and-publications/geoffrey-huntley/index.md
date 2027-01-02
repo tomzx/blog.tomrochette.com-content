@@ -16,10 +16,8 @@ Geoffrey Huntley is an Australian software engineer (near San Francisco per his 
 
 ## What it is
 
-A personal Ghost blog plus workshops, speaking, and media pages, where he publishes essays on coding agents, context engineering, and the economics of AI-generated software.
-His signature artifact is Ralph, a technique named after Ralph Wiggum whose purest form is `while :; do cat PROMPT.md | claude-code ; done`, run until a plan file is exhausted.
-The technique comes with real engineering rules: one task per loop, specifications as files, subagent fan-out for search and writing, tests and type systems as back pressure, and git loop-backs so each iteration can verify itself.
-He frames the same idea at civilization scale with the slogan "AGI = artificial stupidity x infinite persistence", which community threads now quote back as shorthand.
+A personal blog plus workshops, speaking, and media pages, where Geoffrey Huntley publishes essays on coding agents, context engineering, and the economics of AI-generated software.
+His signature artifact is Ralph, a technique that runs a coding agent autonomously in a loop until a plan file is exhausted.
 
 ## Status
 
@@ -83,6 +81,7 @@ Not for teams seeking a vetted brownfield process, and not for readers who canno
 - 2026-12-18 - Rotation re-verification, every cited URL re-fetched and live: "automatically verifying software via loops of agony" (2026-12-14, the Dune agony-box essay on automatically verifying AI-generated software, with the five-months-under-Antithesis note) leads the homepage and ends the second quiet stretch; added to Status and References (URL fetched this run).
 - 2026-12-27 - Rotation re-verification, every cited URL re-fetched and live: no new essay since "automatically verifying software via loops of agony" (2026-12-14), which still leads the homepage after thirteen quiet days, so the second quiet stretch continues (homepage fetched this run).
 - 2027-01-02 - Reduced the Status section to the activity verdict and the newest-essay evidence per the owner Status ruling, removing the essay-by-essay train, the reception figures, and the Overalls rename clause, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command one-liner, the rule enumeration, and the slogan-reception line; the facts are unchanged.
 
 ## See also
 

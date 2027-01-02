@@ -16,10 +16,9 @@ Gas Town is Steve Yegge's MIT-licensed multi-agent workspace manager (`gt`): a t
 
 ## What it is
 
-Install with `brew install gastown`, run `gt install ~/gt`, and you get a Town: per-project rigs wrapping git repositories, a Crew Member workspace for hands-on work, and polecats, worker agents with persistent identity but ephemeral sessions, spawned per task.
-**Persistence is the design core: work state survives crashes and restarts because it lives in git-worktree hooks and the beads ledger, not in session memory.**
-The supervision stack is deep: a Witness per rig detects stuck agents, a Deacon runs background patrol cycles dispatching Dogs for maintenance, convoys bundle beads into work units with autonomous stall detection, the Refinery batches merges through a bisecting verification queue, `gt escalate` routes blockers by severity, a scheduler governs dispatch to avoid rate-limit exhaustion, and Seance lets a new session interview its predecessor's logs.
-Claude Code is the default runtime with Codex, Copilot, Gemini, and Cursor configurable, and Wasteland federates towns through DoltHub with reputation stamps.
+Steve Yegge's MIT-licensed multi-agent workspace manager: a tmux-driven town where a Mayor agent supervises worker agents through a hierarchy of detection, patrol, and merge-queue roles across project rigs.
+Work state lives in git-worktree hooks and the beads ledger rather than session memory, so it survives crashes and restarts.
+It ran Claude Code by default with Codex, Copilot, Gemini, and Cursor configurable.
 
 ## Status
 
@@ -82,6 +81,7 @@ The disagreeable claim I will defend: strip the metaphors away and what remains 
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-12-18, not archived); the record stands unchanged, v1.2.1 (2026-06-06) still the latest release.
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched (repo state through gh api: pushed 2026-12-18, not archived); the record stands unchanged, v1.2.1 (2026-06-06) still the latest release, and Maggie Appleton's analysis re-read still carrying the vibecoded, API-burn, and $GAS meme-coin record.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the role and command enumerations, and the federation aside; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

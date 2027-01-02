@@ -16,10 +16,9 @@ The AI Scientist is Sakana AI's end-to-end research pipeline that generates hypo
 
 ## What it is
 
-Version 1 (August 2024, arXiv 2408.06292) was the first system to generate full scientific manuscripts end to end, template-based and ML-focused.
-Version 2 (April 2025, arXiv 2504.08066, by Yutaro Yamada, Robert Tjarko Lange, Cong Lu, Shengran Hu, Chris Lu, Jakob Foerster, Jeff Clune, and David Ha, a Sakana AI with UBC and Oxford collaboration) removed the templates, generalized across ML domains, and added progressive agentic tree search managed by a dedicated experiment-manager agent, plus a vision-language-model feedback loop on figures.
-Version 3 (October 2026, arXiv 2610.18933, The Agentic Scientist) hands the loop to coding agents: from a task.md, agent phases propose ideas, run experiments, and evaluate outcomes against the task rubric, then the pipeline runs baselines, ablations, a sealed final evaluation, and post-hoc analyses, and writes the paper, every stage inside one run directory and Docker by default.
-Versions 1 and 2 are open code on your own GPUs and API keys (OpenAI by default, Gemini and others supported in v2), under a custom Sakana license that GitHub records as NOASSERTION; version 3 ships under Apache-2.0.
+Sakana AI's end-to-end research pipeline, built with UBC and Oxford collaborators, that generates hypotheses, runs experiments, and writes papers.
+Three versions exist, from the template-based originals to the current version 3, which hands the loop to coding agents judged against a task rubric with Docker sandboxing by default.
+Versions 1 and 2 are open code on your own GPUs and API keys under a custom Sakana license that GitHub records as NOASSERTION, and version 3 ships under Apache-2.0.
 
 ## Status
 
@@ -79,6 +78,7 @@ Not for anyone choosing a maintained tool today: v1 and v2 are dormant under a c
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live, with v1 and v2 still ending at the December 9 chktex merges; recorded v3's December 24 wave (seven commits, no release: the bibtexparser<2 pin for scholarly compatibility, the agent-run baseline seeding and no-winner tests, the incumbent and manifest validation hardening, and the scholarly build-time Docker smoke check), the push date moved to December 24.
 - 2026-12-30 - Volatile re-verification: recorded v3's December 27-28 wave (sixteen commits, no release: partial selection schemas treated as a mismatch, interrupted attempts rewound with empty archives skipped, watermark managed blocks made idempotent, and citation-notes keys checked, pull requests #26 to #32), the push date moved to December 28, with v1 and v2 still at the December 9 chktex merges.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version-by-version history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

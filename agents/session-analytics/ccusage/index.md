@@ -16,11 +16,10 @@ ccusage is a free, MIT-licensed terminal tool that reads the usage data coding-a
 
 ## What it is
 
-A TypeScript CLI (`npx ccusage@latest`, or bunx, or a global install) that parses the local usage files of twenty named sources into one unified report: Claude Code, Codex, OpenCode, Amp, Droid, Codebuff, Cline, Hermes Agent, pi, Goose, OpenClaw, Kilo, Kimi, Qwen, GitHub Copilot CLI, Gemini CLI, Antigravity, Grok Build CLI, ZCode, and DeepSeek Harness (DeepSeek Harness joined in v20.1.0, with a Junie session usage adapter shipping there too without joining the README list; Cline joined in v20.0.49 with its own extension and CLI usage adapter).
-Reports cover daily, weekly, monthly, and session views, plus Claude's 5-hour billing windows (blocks), a beta Claude Code statusline integration and, since v20.1.0, a native Codex statusline provider, per-model breakdowns, project grouping, JSON output, timezone control, and custom pricing overrides in a ccusage.json file.
-Costs are computed locally against a fetched model-pricing catalog, with an `--offline` mode for pre-cached prices.
-Since v20.1.0 official releases also send an opt-out daily installation ping, which Cautions covers.
-The repository is a monorepo created by ryoppippi (the project moved from his personal account to the ccusage organization), sponsored by Lineman.io, CodeRabbit, and Blacksmith rather than sold.
+ccusage is a TypeScript CLI that parses the local usage files of twenty coding-agent sources, among them Claude Code, Codex, OpenCode, Gemini CLI, and GitHub Copilot CLI, into one unified report of token counts and estimated costs.
+It offers daily, weekly, monthly, and session views, Claude's 5-hour billing windows, per-model breakdowns, JSON output, and custom pricing overrides, and it needs no global install.
+Costs are computed locally against a fetched model-pricing catalog, with an offline mode for pre-cached prices, and official releases send an opt-out daily installation ping.
+It is free and open source under MIT, created by ryoppippi and now hosted under the ccusage organization, sponsored by Lineman.io, CodeRabbit, and Blacksmith rather than sold.
 
 ## Status
 
@@ -116,6 +115,7 @@ Not for transcript search or provenance, and not as an authority on what a subsc
 - 2026-12-31 - Volatile re-verification: no release after v20.1.7 (read from the per_page=100 releases feed) with npm latest unchanged at 20.1.7 and the 12-31 pushes carrying only the models.dev and LiteLLM pricing snapshot chores and a dependency bump (#3014); trailing-month downloads refreshed (723,626 to 761,151, window 2026-11-30 to 2026-12-30); forks 1,000 to 1,002, open issues 2 to 5 through the issues-only search with open pull requests unchanged at 7 (the repos endpoint's 12 agreeing), the pushed date moved to 2026-12-31.
 - 2027-01-01 - Recorded v20.1.8 (2026-12-31, published 16:26 UTC after the morning pass: reports printing how many logs they scanned behind --stats per agent, #3010, shipping the item the 12-30 bullet carried unreleased, beside the smallvec v2 dependency update landing the workspace fix that bullet recorded as a revert); npm latest moved to 20.1.8 with trailing-month downloads refreshed (761,151 to 786,625, window 2026-12-02 to 2026-12-31, claude-mem re-read at 1,097,032 so the plugin's lead holds at about 1.4 times ccusage); the default branch's pushes after it through 2027-01-01 carry only the models.dev and LiteLLM pricing snapshot chores and dependency bumps; the Strengths line's sibling counts moved to Tokscale's 70 named clients and Token Monitor's 59 named rows (owed by the 12-31 and v0.118.0 sweeps); forks 1,002 to 1,005, open issues unchanged at 5 through the issues-only search with open pull requests 7 to 8 (the repos endpoint's 13 agreeing), the pushed date moved to 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the twenty-source enumeration, the v20.1.0 and v20.0.49 history, the install commands, and the file names; the facts and the references are unchanged.
 
 ## See also
 

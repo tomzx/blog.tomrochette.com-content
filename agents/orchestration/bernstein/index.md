@@ -14,10 +14,10 @@ audience_notes: >
 
 ## What it is
 
-Bernstein is a Python 3.12+ orchestration and governance layer for AI agents from sipyourdrink-ltd: you write the policy (who may do what, what needs approval, what must be recorded), and a plain-Python scheduler with no model in the coordination loop runs agents in parallel, gates their output, and records every step.
-Coding tasks each get their own git worktree behind merge gates, artifact tasks (reports, datasets, audit evidence packs) get a workspace under `.sdd/workspaces/` and complete on signed lineage receipts instead of commits.
-A replay journal records every run, a lineage spine records every lineage-bearing step, and an opt-in HMAC-chained audit log produces receipts a reviewer verifies offline without rerunning anything.
-It ships as a CLI, TUI, and web UI on PyPI (`bernstein`), drives 50-plus CLI agent adapters plus a generic `--prompt` wrapper, and offers cluster mode and an air-gap install profile with no SaaS hop.
+Bernstein is a Python orchestration and governance layer for AI agents from sipyourdrink-ltd: you write the policy (who may do what, what needs approval, what must be recorded), and a deterministic scheduler with no model in the coordination loop runs agents in parallel, gates their output, and records every step.
+Coding tasks run in their own git worktrees behind merge gates, and every run leaves receipts a reviewer can verify offline without rerunning anything.
+It ships as a CLI, TUI, and web UI, drives dozens of CLI coding agents, and runs self-hosted with an air-gap option and no SaaS dependency.
+Free and open source under Apache-2.0.
 
 ## Status
 
@@ -79,6 +79,7 @@ Not for teams that want LLM-driven planning, a GUI-first experience, or a projec
 - 2026-12-25 - Volatile refresh: recorded v4.1.3 (2026-12-24) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API); the Status prose had lagged the cell's v4.1.2.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through gh api behind the shared unauthenticated limit); the push refreshed to 2026-12-29 with v4.1.3 (2026-12-24) still the release head on GitHub and PyPI.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the file-path detail, the audit-pipeline enumeration, the version requirement, and the install specifics; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

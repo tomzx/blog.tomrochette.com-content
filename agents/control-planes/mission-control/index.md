@@ -16,13 +16,9 @@ Mission Control (builderz-labs/mission-control) is an MIT-licensed, self-hosted 
 
 ## What it is
 
-One Node.js (Next.js 16) process with SQLite in WAL mode, deployed from source (Node 22+ and pnpm), Docker Compose, a hardened Compose overlay, or a published image, with no account and no forced telemetry.
-Agents register through an authenticated REST API, and the surfaces are a web UI, a CLI, an MCP server, an OpenAPI-described REST contract, WebSocket, and SSE.
-Every task follows the lifecycle inbox, assigned, in_progress, review, done, with rejected, failed, and cancelled branches; dispatch runs through manual assignment, an atomic queue claim with per-agent capacity, auto-dispatch through the OpenClaw gateway with complexity-based model routing, cron task templates, agent-to-agent handoffs, and automatic stale-task recovery.
-Aegis is the completion gate: a reviewer agent (configurable through `MC_COORDINATOR_AGENT`) whose VERDICT must approve before a task reaches done, up to three review cycles before the task fails with accumulated feedback.
-The governance row ships roles (admin, operator, viewer), API keys, security events, trust signals, approvals, audits, and evals, beside workspaces that isolate as shared or strict and fail closed on unowned resources.
-Host CLI dispatch carries opt-in sandbox flags: an `allowedTools` allowlist, a clamped `--max-budget-usd`, and a workspace-scoped working directory; the changelog states that absent config leaves dispatch byte-identical to before.
-Adapters and observation surfaces cover OpenClaw, Claude Code, Codex, CrewAI, LangGraph, AutoGen, and Claude SDK workflows, with adapter depth varying by runtime.
+A self-hosted operations plane that dispatches work to your existing agent runtimes (OpenClaw, Claude Code, Codex, and common frameworks), holds every task at a review gate before it can be marked done, and tracks sessions, spend, and security events from one dashboard.
+It runs as a single Node.js server over SQLite, deployable from source, through Docker Compose, or as a published image, with web, CLI, MCP, and REST surfaces.
+Free and open source under MIT, built by Builderz Labs.
 
 ## Status
 
@@ -89,6 +85,7 @@ Not for tool-call policy enforcement (there is no policy engine), for teams need
 - 2026-12-29 - Release line moved to v3.0.0 (2026-12-28), a security release completing agent-key and strict-workspace confinement and fixing forgeable header authentication with every version up to and including 2.4.1 affected, its breaking changes read from the release note (the proxy-shared `MC_PROXY_HEADER_SECRET` replacing `MC_PROXY_AUTH_HEADER`, agent keys stripped of operator and host functions and self-serve settings changes, strict workspaces cut off from deployment-wide administration); the quiet-train caution was rewritten for the resumed train's three security releases, and the counters refreshed by type (9 open issues, 11 open pull requests as of 2026-12-29).
 - 2027-01-01 - Volatile refresh: the default branch moved to the scheduled workflow triggers removal (#1070); the counters refreshed by type (9 open issues, 12 open pull requests as of 2027-01-01).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the deployment enumeration, the dispatch-lifecycle walkthrough, the configuration flags, and the environment variables; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

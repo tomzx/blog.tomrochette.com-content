@@ -16,10 +16,8 @@ Vibe Coding Prompt Template (KhazP) is an MIT-licensed pack of four copy-paste p
 
 ## What it is
 
-Four self-contained markdown prompts, branded Vibe Workflow and created by Alp Yalay (the KhazP account): Part 1 drafts a research request, Part 2 interviews you into a PRD with must-have boundaries and a Handoff Context block, Part 3 produces a technical design with stack and structure, and Part 4 generates the agent instruction files (`AGENTS.md`, `MEMORY.md`, `REVIEW-CHECKLIST.md`, plus `agent_docs/` briefs) that carry the plan into Claude Code, Cursor, Gemini, ChatGPT, or VS Code.
-You paste each prompt into a fresh chat, attach the previous document, and save the result under `docs/` in your project folder.
-The Part 2 prompt asks you to self-select your level, vibe-coder, developer, or in between, and tunes its questions accordingly, so the intended reader is explicitly not a staff engineer.
-A small npm CLI (`npx vibeworkflow`, v0.4.0) wraps the same flow for people who want it scripted, the repository also bundles optional workflow skills for coding assistants, and the README is direct that no installation is required.
+An MIT-licensed pack of four copy-paste prompts by Alp Yalay (the KhazP account) that turns an idea into research findings, a PRD, and a technical design in any chat tool, then generates the agent instruction files that carry the plan into Claude Code, Cursor, Gemini, ChatGPT, or VS Code.
+No installation is required; a small optional npm CLI wraps the same flow for people who want it scripted.
 
 ## Status
 
@@ -80,6 +78,7 @@ The disagreeable claim I will defend: four markdown files out-starring several e
 - 2026-12-28 - Rotation re-verification of every cited source (all alive: the README's fresh-chat framing and Alp Yalay credit, the PRD prompt's audience self-selection and Handoff Context, vibeworkflow 0.4.0 on npm, both HN threads, and the awesome-list entry unchanged, the repository still pushed 2026-11-17 with v3.2.0 the newest of nine releases); the npm CLI figure moved to 485 downloads last month (2026-11-28 to 2026-12-27) and the raw-prompts conclusion stands.
 - 2026-12-31 - Rotation re-verification of every cited source (all alive: the README's fresh-chat framing and Alp Yalay credit, the PRD prompt's audience self-selection and Handoff Context, vibeworkflow 0.4.0 on npm, both HN threads, and the awesome-list entry unchanged, the repository still pushed 2026-11-17 with v3.2.0 the newest of nine releases); the npm CLI figure moved to 524 downloads last month (2026-12-01 to 2026-12-30) and the raw-prompts conclusion stands.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the part-by-part enumeration, the usage instructions, and the CLI version detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

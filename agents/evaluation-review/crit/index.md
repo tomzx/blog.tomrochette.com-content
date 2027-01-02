@@ -16,11 +16,9 @@ Crit is a local-first browser review surface for coding-agent output: a single G
 
 ## What it is
 
-An MIT tool from Tomasz Tomczyk, a solo staff engineer, distributed as one Go binary through Homebrew core, go install, Nix, an Arch AUR package, and Windows releases, with an optional hosted sharing service (crit.md) and a self-hostable server (crit-web).
-Five review modes: plans and docs render markdown with per-line comments, code mode auto-detects git, jj, or sapling changes into syntax-highlighted diffs with a round-to-round view, story mode adds an LLM-authored chaptered overview of a branch, PR, or range, live mode proxies a running dev server behind a comment layer you can pin to DOM elements, and preview mode renders static HTML in an iframe.
-v0.24.0 joined a sixth rendering surface: Excalidraw scenes (`excalidraw` fences, `*.excalidraw` and `*.excalidraw.json` files) render as drawings in Excalidraw's own style on a pannable canvas, with comments pinned to individual shapes and carried into shares.
-The protocol is a file: reviews live under ~/.crit/reviews/ isolated per branch, and any agent that can read a file and run a command can consume them, which `crit install` wires for fourteen named agents (Claude Code, Cursor, GitHub Copilot, Codex, OpenCode, Gemini, Qwen, Hermes, Pi, Grok, Amp, Windsurf, Cline, and Aider), with OMO and omp listed in the README besides.
-Beyond the local loop it syncs both ways with GitHub PRs and GitLab MRs (pull replies and discussion state, push comments and approve or request-changes outcomes), supports experimental send-to-agent live threads through a global-only agent_cmd, and shares reviews as public or organization-scoped URLs.
+Crit is a local-first browser review surface for coding-agent output: it renders the agent's plans, branch diffs, running dev servers, and static pages as reviewable pages, and your line comments collect into a review file the agent reads on its next turn.
+It ships as a single local Go binary with an optional hosted sharing service and a self-hostable server, and it syncs two ways with GitHub pull requests and GitLab merge requests.
+An MIT tool made by solo staff engineer Tomasz Tomczyk.
 
 ## Status
 
@@ -94,6 +92,7 @@ Not for terminal-only workflows (Hunk), not for CI gating (nothing here exits no
 - 2026-12-25 - Refreshed the activity line: the default branch moved 2026-12-24 with the vcs diff-parsing fixes (trailing blank context lines preserved, merge and root commit file lists, and zero-context hunk joins); v0.25.1 still the newest release.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live (repository, README, API state, releases, crit.md, and the footprint scan, which still shows no dedicated thread), and refreshed the activity line: pushed moved to 2026-12-25 with the default branch's 12-24 batch completed (commit parameters that git would read as options rejected, PR 1310, origin/HEAD kept out of the remote branch lists, PR 1309, and non-ASCII gitattributes patterns matched, PR 1308); v0.25.1 still the newest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the distribution-channel and agent enumerations, the mode walkthrough, the file paths, and the release history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,10 +16,9 @@ Buzz is an Apache-2.0, self-hostable team communication platform from Block wher
 
 ## What it is
 
-A relay-plus-clients workspace built on the Nostr protocol (NIP-01 wire format): clients connect over WebSocket to one relay that authenticates, verifies signatures, persists events, fans out to subscribers, indexes for search, and triggers automation.
-The workspace model is the community, selected by hostname, with channel membership as the only access gate.
-Surfaces cover the daily loop: a Slack-like Stream with mandatory topics and zero-notification defaults, a Discourse-like Forum, DMs, an Agents directory with a job board, YAML-as-code Workflows with approval gates and traces, full-text search, and git hosting on the same domain (`git clone repo.community.example.com`).
-Block positions it as infrastructure, the event store and delivery pipe, not the brain; its sibling harness goose is the obvious first agent to live in it.
+Buzz is a self-hostable team communication platform built on the Nostr protocol, where humans and AI agents are first-class participants and every message is a signed event on one relay you own.
+It covers team chat, forums, DMs, full-text search, an agent job board, approval-gated workflows, and git hosting in one workspace.
+Free and open source under Apache-2.0, self-hosted on your own infrastructure, and made by Block.
 
 ## Status
 
@@ -83,6 +82,7 @@ Not for anyone who needs Slack-world integrations, federated availability, or a 
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository, ARCHITECTURE.md, VISION.md, releases, the Nostr reference, the Nostr wiki after one 429 retry); ARCHITECTURE.md still carries the Nostr team-communication design the note cites; desktop v0.5.30 (2026-11-14) still the latest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the relay pipeline walkthrough, the surface enumeration, the command example, and the vendor-positioning commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,10 +16,9 @@ CUA-S1 is Cua's research family of small, specialist "System One" models for com
 
 ## What it is
 
-The model is a byte-level embedding plus a two-layer Transformer encoder (width 128, four heads) that scores each interface element independently: every candidate option (fill with one extracted document entity, check, click, skip) attends against the context tokens and softmaxes into one probability per option, in a single forward pass.
-The option-attention head is lifted from the community jevlike project, the checkpoint metadata names a source file `jevform-best.pt`, and the Hugging Face model card carries the `jev` tag and links the Jev launch post, so the lineage is explicit rather than implied.
-Plain code, not the model, extracts `Label: value` entities, orders the chosen actions, and hands them to the Cua Driver for execution; planning stays with whatever general LLM you already run.
-The source lived inside the trycua/cua monorepo (MIT) as an unpublished component until the maintainers retired and deleted it on 2026-12-30; the four checkpoints remain published on Hugging Face under MIT, and the surviving documentation is the Hugging Face model card, whose own usage instructions still point at the removed tree.
+A family of small open-weights scorers from Cua for computer use: the first checkpoint, cua-s1-forms, is a 706,048-parameter Transformer encoder that assigns one probability to fill, check, click, or skip for each form element in a single forward pass, with no text generation.
+The option-attention head comes from the community jevlike project, and plain code around the model extracts entities and hands the chosen actions to the Cua Driver, while planning stays with the general LLM you already run.
+The checkpoints are MIT-licensed and published on Hugging Face, but the source is no longer published, so only the weights and the model card remain.
 
 ## Status
 
@@ -115,6 +114,7 @@ The retirement is the counterpoint to my own claim: verifiable-then is not verif
 - 2026-12-30 - Volatile re-verification after the pushed-date move to 2026-12-30 (no cua-s1 model release): the wave ran on through cua-spaces to v0.46.44, cua-spacesd to v0.28.1, cua-sdk to v0.36.21, and bench to v0.4.73, all published 2026-12-30, all Spaces, daemon, SDK, and bench releases, and the component's own path gained two commits past the 12-29 pair (a bench repair of leaks, lost work, and wrong results, 8c1d981, and a worker IP list, checkbox state, image scripts, and playground view fix, 6e828f3).
 - 2026-12-31 - Recorded the retirement: trycua/cua removed libs/cua-s1, libs/cua-bench-s1, and libs/cua-bench-rl on 2026-12-30 (#11466, the commit stating the model source, its benchmark, and the cua-bench RL tooling are retired, none of the three ever published to a registry or given a release workflow, the source deleted so it cannot be built, tested, or released from the repository, CUA-S1 dropped from the README, and the driver's s1-perception E2E lane kept), leaving the four Hugging Face checkpoints as what survives; retired the three dead citations (component README, MODEL_CARD.md, and SECURITY.md, all 404 on this run's solo re-fetch), re-grounded the card claims on the Hugging Face README (the results table, the no-reproduction caveat, and the RLCD denial; the 29.3 percent out-of-catalogue figure died with MODEL_CARD.md, last live read 2026-11-29), removed the licensing-reservation sentence the current card no longer carries, and rewrote Status as a snapshot with the component-path wave log retired to this changelog.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the architecture dimensions, the source file name, the retirement-date history, and the documentation commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

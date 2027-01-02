@@ -16,11 +16,9 @@ AlphaProof is Google DeepMind's reinforcement-learning system for proving mathem
 
 ## What it is
 
-AlphaProof couples a pre-trained Gemini-based language model with the AlphaZero reinforcement-learning algorithm over Lean proofs.
-A formalizer network translates natural-language problems into formal statements, the system generates candidate solutions, searches over proof steps in Lean, and every proof it verifies reinforces the model.
-AlphaGeometry 2 is the neuro-symbolic geometry sibling, and both were built by Google DeepMind.
-Since November 2026 the family includes AlphaProof Code, which turns the same pattern toward software: agents write Lean specifications under human guidance, a formal semantics of AArch64 machine code grounds them in the compiled binary, and prover agents work only against Lean's verdicts.
-In July 2025 the flagship became an advanced version of Gemini Deep Think, a reasoning mode using parallel thinking trained with reinforcement learning on theorem-proving data plus a curated corpus of high-quality solutions.
+A Google DeepMind research system that proves mathematical statements in Lean, coupling a Gemini-based language model with AlphaZero-style reinforcement learning so that every proof it verifies reinforces the model.
+Its competition flagship runs as an advanced Gemini Deep Think reasoning mode available through the Google AI Ultra subscription, and the family's AlphaProof Code sibling applies the same Lean-verified pattern to verifying software at the machine-code level, with that artifact's Lean development open on GitHub.
+AlphaGeometry 2 is the neuro-symbolic geometry sibling of the same family.
 
 ## Status
 
@@ -77,6 +75,7 @@ Not for practitioners who need a runnable prover today: the prover agents are no
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched (the AlphaGeometry Wikipedia page answering 429 to the scripted checker and 200 to a browser-UA retry, the rate-limit reading recorded live) and code-verification's December 30 commit #27 recorded unreleased past v0.5.0 (the post-quantum HNDL binary headline promoted to 24 of 24, the ProofLib V5 rewrite completed, and asm-verify v0.96.3 with Lean v4.37.0), v0.5.0 still the latest release.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the arrival-date narratives and the pipeline walkthroughs; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

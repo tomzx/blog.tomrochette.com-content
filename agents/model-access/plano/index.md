@@ -16,11 +16,9 @@ Plano is Katanemo Labs' open-source, Envoy-based proxy for AI agents: an LLM gat
 
 ## What it is
 
-A Rust data plane built on Envoy by a founding team that previously built Envoy at Lyft, the AWS API Gateway, and safety infrastructure at Meta, configured from one YAML file that declares agents, model providers with your own API keys, and filter chains.
-It speaks OpenAI-compatible chat completions on both sides: apps and agents point at Plano's local LLM gateway (the default setup exposes one OpenAI-compatible gateway endpoint), and Plano routes to the provider you configured, with fallbacks, rate limiting, and traffic shaping from the Envoy layer.
-The routing intelligence is the team's own small models: a 4B-parameter Plano-Orchestrator picks the agent, and the Arch-Router lineage (a 1.5B preference-aligned router) picks the model.
-The project launched as Arch, then archgw (three Hacker News launches between 2024-10 and 2025-07), and carried the Plano name by its January 2026 relaunch.
-Katanemo Labs was acquired by DigitalOcean on April 2, 2026, with co-founder and CEO Salman Paracha joining as SVP of AI.
+A Rust data plane built on Envoy by Katanemo Labs, a team whose founders previously built Envoy at Lyft, the AWS API Gateway, and safety infrastructure at Meta, owned by DigitalOcean since April 2026.
+You configure it from one YAML file declaring your agents and model providers, point apps at its OpenAI-compatible gateway endpoint, and it routes to your providers with fallbacks, rate limiting, and traffic shaping, with its own small preference-aligned routing models picking the agent and the model.
+Free and open source under Apache-2.0: your provider keys bill you directly.
 
 ## Status
 
@@ -81,6 +79,7 @@ My disagreeable claim: as a model-access product Plano is a side quest inside an
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched live (repository API, README, the product site, the DigitalOcean announcement, both Hacker News URLs, and the releases feed) with every claim held, 0.4.40 still the latest release and the repo pushed 2026-12-13 unchanged; the DigitalOcean post rendered its body text this time (Vinay Kumar, April 2, 2026), so the acquisition claim now stands on that page as well as the product site's banner and footer; the README no longer states the default gateway port, so the note drops the port-12001 detail; stars stand at their 2026-10-14 verification.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (repository API, README, the product site, the DigitalOcean announcement, both Hacker News queries, and the releases feed) with every claim held, 0.4.40 still the latest release and the repo pushed 2026-12-13 unchanged; the product site's banner still at v0.4.40 Signals beside the unchanged acquisition banner and footer; the DigitalOcean post rendering its body text (Vinay Kumar), so the acquisition claim stands on that page as well as the product site's banner and footer; stars stand at their 2026-10-14 verification.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the launch-name history and the acquisition role detail; the facts and the references that still ground claims are unchanged (the three-launches reference went with the removed history).
 
 ## See also
 
@@ -96,5 +95,4 @@ My disagreeable claim: as a model-access product Plano is a side quest inside an
 - https://planoai.dev - positioning as AI-native proxy and data plane, the DigitalOcean acquisition banner and footer
 - https://www.digitalocean.com/blog/digitalocean-acquires-katanemo-labs-inc - DigitalOcean's announcement of the April 2, 2026 Katanemo Labs acquisition
 - https://hn.algolia.com/api/v1/items/44546265 - the 118-point archgw Show HN: the Envoy-pedigree founding team and the Kong crowding objection with the founders' reply
-- https://hn.algolia.com/api/v1/search?query=katanemo&hitsPerPage=10 - the three HN launches: the archgw Show HN, the Arch-Router announcement, and the Plano relaunch
 - https://api.github.com/repos/katanemo/plano/releases?per_page=5 - the releases feed: 0.4.40 (2026-11-30) the latest release

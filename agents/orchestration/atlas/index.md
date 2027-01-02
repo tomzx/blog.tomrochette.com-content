@@ -1,7 +1,7 @@
 ---
 title: Atlas
 created: 2026-09-29
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, llm=glm-5.4, orchestration, multi-agent, coding-agents, source-control, rust]
 readability: 3
@@ -16,14 +16,9 @@ Atlas is the Apache-2.0 Tauri desktop app for macOS, Windows, and Linux that bil
 
 ## What it is
 
-A desktop workspace where you run Claude Code, Codex, Atlas's own native agent, or anything from the ACP registry side by side against the same codebase, with shared memory so switching agents mid-task does not reset context (README, docs.tryatlas.cc).
-Around the agents it adds an Explorer, a Spaces spatial board for notes and their connections, up to three resizable split-view columns, and a filterable activity log that survives restarts.
-The README now also sells the team layer: an organization timeline where every member's sessions land, comment threads anchored to a session, prompt, tool call, or checkpoint, team chat and calls, and remote control of a running session from a browser or phone (README, as of 2026-11-08).
-The repo sits at 8,558 stars with 341 forks, Apache-2.0, created 2026-05-14 (GitHub API, as of 2026-10-02).
-It is a Tauri v2 app with a React 19 TypeScript frontend over a Rust backend, built from source with Bun and Rust (README, docs/architecture.md, as of 2026-11-08).
-The vendor also ships Atlas CLI (tryatlas/cli, Apache-2.0): a headless Go binary that hooks the agents you already run, records every session into the same `.atlas/` folder as the app, and gives every agent one shared memory served by a local embedding model, on macOS and Linux (README, cli README, as of 2026-11-08).
-In the app's chat layer a session starts in and stays bound to a project worktree, and each worktree shows and acts on its own branch (docs.tryatlas.cc product chat docs, as of 2026-11-08).
-It surfaced as an entrant from the owner's GitHub stars.
+A desktop workspace for macOS, Windows, and Linux where you run Claude Code, Codex, Atlas's own native agent, or anything from the ACP registry side by side against the same codebase, with shared memory so switching agents mid-task does not reset context.
+Every agent run becomes a checkpoint that links commits to the session, prompts, tool calls, and reasoning that produced them, sessions bind to project worktrees, and a team layer adds a shared timeline, comments, and remote control of a running session from a browser or phone.
+Apache-2.0, from the tryatlas organization, which also ships a headless Atlas CLI that records sessions from the agents you already run into the same local store.
 
 ## Status
 
@@ -114,6 +109,7 @@ Not for teams needing a stable 1.0 or a tool with independent community validati
 - 2026-12-17 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); alpha-0.6.0 (2026-12-09) still the latest release with main pushed 2026-12-10, no factual drift.
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations re-read through gh api; the pricing block re-read); the Team tier was cut from $29 to $9.99 per seat per month with Community and Enterprise unchanged; alpha-0.6.0 (2026-12-09) still the release head with main pushed 2026-12-18.
 - 2026-12-29 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations re-read through gh api; the pricing block re-read at Team $9.99 per seat, Community free for up to three members, Enterprise usage-metered); alpha-0.6.0 (2026-12-09) still the release head with main pushed 2026-12-09 and the repository pushed 2026-12-28 on side branches, no factual drift.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the fetch trails, the star and fork figures, the stack and feature detail, and the entrant-provenance line; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

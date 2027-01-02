@@ -16,11 +16,9 @@ OpenAPPA (archestra-ai/OpenAPPA) is an MIT-licensed Rust policy engine, built on
 
 ## What it is
 
-Policy is one `appa.toml` describing data sources, audiences, trust levels, and authorities; every trajectory carries a security label (audience × trust) that only narrows as the agent reads.
-The engine runs in-process or as a sidecar, decides from the event log alone with no network or file calls, and answers a block with a machine-readable remedy plan: sanitizers that redact a payload so it can flow to a wider audience, one-action authorities, or a disposable child branch that absorbs untrusted reads without poisoning the parent trajectory.
-A Claude Code plugin (`appa plugin install claude-code`) is the fastest integration, and the sponsor's Archestra LLM proxy implements the same enforcement for any agent that talks to a model through it, including Claude Code, Claude Desktop, Cursor, Codex, OpenCode, Copilot CLI, and n8n.
-`appa describe --check` and `appa replay` validate policy coverage in CI, so a team can block merges that leave tool paths uncovered.
-Recorders shipped in v0.39.0 (2026-11-08, PR 790): a file-tracker keeps a label on every file, so a secret copied into another file keeps its label in every later session, and each Claude Code Bash call declares its input files, output files, and network hosts and runs inside Claude Code's own sandbox; the runtime preload is pinned to Claude Code 2.1.266 at its last full read (2026-12-29; the 2026-12-30 fetch finds the README rewritten as a short page carrying no recorder detail), network hosts carry no label effect yet, and the change is breaking (the old file-tracking configuration and MCP tools are removed).
+A policy engine that labels everything an agent reads with an audience and a trust level, checks every tool call against declarative policy before it runs, and answers a block with a machine-readable remedy plan.
+It runs in-process or as a sidecar next to your agent, with a Claude Code plugin and the sponsor's Archestra LLM proxy as the main integration surfaces.
+Free and open source under MIT, built by Archestra.
 
 ## Status
 
@@ -91,6 +89,7 @@ Not for teams that need budgets, org models, or fleet approvals, because OpenAPP
 - 2026-12-29 - Volatile refresh: the default branch moved to the 0.53.0 release chore (#1164) and the yell feature sending reports to a Sentry project (#1185) with the release train holding at v0.52.0; the counters refreshed by type (3 open issues, 36 open pull requests as of 2026-12-29).
 - 2027-01-01 - Volatile refresh: the default branch moved to the archestra rules for the secret request tool (#1205) and the service account owned-resources tool (#1203); the counters refreshed by type (4 open issues, 40 open pull requests as of 2027-01-01).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the plugin install command, the recorder release history, and the fetch and pin trails; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -10,14 +10,13 @@ audience_notes: >
   with reading a product whose brand changed twice in nine months.
 ---
 
-Graphite Diamond was the AI code review agent Graphite launched alongside its $52M Series B in March 2025; the Diamond name was deprecated on October 8, 2025 in favor of Graphite Agent, and Graphite itself joined Cursor on December 19, 2025.
+Graphite Diamond is the AI code review agent of the Graphite stacked-PR platform, launched in 2025, renamed Graphite Agent, and Cursor-owned since December 2025.
 
 ## What it is
 
 **Diamond is a case study in brand churn around one capability: AI review inside the Graphite stacked-PR platform, now owned by Cursor.**
-At launch, TechCrunch described Diamond as spun out as a standalone product to catch coding bugs automatically, on top of a review platform whose customers included Shopify, Snowflake, Figma, and Perplexity.
-The current surface is graphite.com's AI Reviews page (the graphite.dev domain now redirects there), advertising Graphite Chat with instant reviews, one-click fixes, custom rules, and a claimed sub-5% negative comment rate from benchmark tests.
-The page still carries legacy copy ("Diamond analyzes every pull request in seconds"), while the homepage no longer mentions Diamond at all.
+Graphite Diamond is the AI review agent inside Graphite's stacked-PR platform, now surfaced on graphite.com as Graphite Agent with instant reviews, one-click fixes, and custom rules.
+It is proprietary SaaS from Graphite, which Cursor acquired in December 2025.
 
 ## Status
 
@@ -79,6 +78,7 @@ My disagreeable take: independent reviewers were always borrowing the code host'
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (both removed vendor posts still 404 with the archived joins-Cursor capture live); prices unchanged (Hobby free, Starter $20, Team $40, Enterprise custom), the Cursor Cloud Agents banner, the legacy Diamond copy, and the less-than-5-percent negative-comment-rate claim all standing, the docs Agents section persisting beside AI Reviews, and the three HN threads unchanged (276 points, 167 points, 5 points); no factual drift.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live; prices unchanged (Hobby free, Starter $20, Team $40, Enterprise custom), the Cursor Cloud Agents banner, the legacy Diamond copy, and the less-than-5-percent negative-comment-rate claim all standing, the docs Agents section persisting beside AI Reviews, and the three HN threads unchanged (276 points with 253 comments, 167 points, 5 points); recorded the return of both vendor announcement posts, 404 from 2026-11-05 through 2026-12-28 and live again on 2027-01-01 (the Series B post again carrying the October 8, 2025 deprecation banner, the joins-Cursor post again carrying the definitive-agreement text), correcting the Cautions line and removing the two 404-on-purpose markers.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the launch history, the customer enumeration, and the legacy-copy commentary, and shortened the run-on definition sentence; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

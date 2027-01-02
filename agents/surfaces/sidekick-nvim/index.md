@@ -14,12 +14,10 @@ sidekick.nvim is an Apache-2.0 Neovim plugin by the folke account that pairs Cop
 
 ## What it is
 
-Next Edit Suggestions come from the official copilot-language-server: the plugin fetches suggestions when you pause typing or move the cursor, shows them as inline and block-level diffs with Treesitter highlighting, and lets you jump hunk by hunk before applying with `<Tab>`.
-The integrated AI CLI terminal opens any coding agent CLI inside Neovim, pre-configured for Claude, Gemini, Grok, Codex, and Copilot CLI, with context-aware prompts that attach the file content, cursor position, and diagnostics.
-A prompt library holds reusable prompts, sessions stay alive through tmux or zellij integration, and a file watcher reloads buffers the agents modify.
-A statusline integration shows the Copilot LSP status, request progress, and preview text.
-It requires Neovim 0.11.2 or newer and a working Copilot LSP configuration (sign in with `:LspCopilotSignIn`); the agent CLIs, tmux or zellij, and `lsof` and `ps` for session detection are optional.
-A plugin API lets other plugins integrate with it and build custom workflows.
+The next-edit suggestions come from GitHub's official Copilot language server, shown as inline and block-level diffs you apply hunk by hunk.
+The integrated terminal opens any coding agent CLI inside Neovim with context-aware prompts that attach file content, cursor position, and diagnostics.
+Agent sessions stay alive through tmux or zellij integration, and a file watcher reloads buffers the agents modify.
+It is a Neovim plugin needing a Copilot LSP sign-in, free under Apache-2.0 from the folke account.
 
 ## Status
 
@@ -74,6 +72,7 @@ Not for anyone who wants structured agent output in the editor or a plugin on a 
 - 2026-12-22 - Volatile re-verification on the pushed signal: the repository pushed December 21, 2026 (a `--mode` to `--renderer` flag rename in the Zaly support work, Apache-2.0, not archived), the release train unchanged at v2.3.0 (March 20).
 - 2026-12-29 - Rotation re-verification, every cited URL re-fetched live: the repository unchanged since the December 21 push (Apache-2.0, not archived), the release train still headed by v2.3.0 (March 20, 2026), the README and release pages standing on the recorded feature set, and the two-thread HN footprint standing.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star and fork figures and the adoption commentary, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the CLI-name list, the feature enumerations, the version and sign-in requirements, and the keybinding detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

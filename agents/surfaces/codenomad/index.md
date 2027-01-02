@@ -17,9 +17,10 @@ CodeNomad is an MIT desktop and browser workspace for OpenCode V2: projects, nes
 
 ## What it is
 
-A native Rust desktop app on the OpenCode team's Rune UI framework plus a WebAssembly browser client, with native Android and iOS remote clients (stable 2.0.0 replaced the Electron and Tauri builds and the 1.3.0 Rune preview), built by the NeuralNomadsAI organization (created 2025-11-14), speaking to one shared OpenCode V2 background service (the 2.0 README requires OpenCode V2 2.4.2 or later with 2.5.1 recommended, after v1.1.0 required 2.3.0 minimum and recommended and v0.20.1 validated 2.0.7 minimum and 2.0.21 recommended); OpenCode owns the sessions, messages, and agent execution, and closing CodeNomad leaves the service running.
-The surface covers projects with per-window tabs and drafts, full-history session search with a timeline and forks, worktree creation and session moves, rich conversations (markdown, diffs, tool-result images, reasoning visibility, a `/btw` side question), background shells, MCP connection and plugin management, agent-driven browser previews, live voice conversations (OpenAI Realtime and Gemini Live), sandboxed JS/TS panel extensions installed from the CodeNomad-Panels catalogue, and SideCars, tabs that proxy trusted local or remote web tools on the server host.
-The standalone Rust server (`codenomad-rs`, one-command install scripts and a `codenomad-rs upgrade` self-upgrade over stable, preview, and alpha feeds) replaced the Node.js backend in 2.0 and serves the same workspace from your machine with password or bootstrap-token authentication, HTTPS pairing for direct LAN access, and signed service installations, and Remote Control pairs a phone or another computer through an OpenTunnel relay without opening ports; the old `npx @neuralnomads/codenomad` package froze at 1.3.0.
+A native Rust desktop app plus a WebAssembly browser client, with native Android and iOS remote clients, built by the NeuralNomadsAI organization as a cockpit for OpenCode V2.
+OpenCode's shared background service owns the sessions, messages, and agent execution, so closing CodeNomad leaves the work running.
+Around the sessions sit projects with per-window tabs, full-history search, worktree management, diff review, live voice conversations, sandboxed panel extensions, and SideCars that put trusted web tools from the server host into tabs.
+Free and open source under MIT, deployed as the desktop and browser clients or a self-hosted server with authenticated remote access, a phone pairing through an OpenTunnel relay without opening ports.
 
 ## Status
 
@@ -98,6 +99,7 @@ My disagreeable claim: two serious cockpits around one harness is the correct ma
 - 2026-12-31 - Volatile re-verification on the pushed signal, the dev train's newest build advancing to v2.1.2-dev-20261231-014536-bfea9f69 (December 31, CI incomplete on the exact commit, the commit before it passing Windows, macOS, and Ubuntu with formatting, lint, and two unit-test failures); the stable line unchanged at v2.1.2.
 - 2027-01-01 - Volatile re-verification on the pushed signal: the repository pushed January 1, 2027 (MIT, not archived), the dev train unchanged at v2.1.2-dev-20261231-014536-bfea9f69 (December 31) and the stable line at v2.1.2 (December 26).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version-train history, the install commands, and the feature enumeration; the facts are unchanged and the npm-frozen and v1.3.0 references grounding only removed history went with them.
 
 ## See also
 
@@ -113,6 +115,4 @@ My disagreeable claim: two serious cockpits around one harness is the correct ma
 - https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/main/packages/server-rs/README.md - the standalone Rust server: launch and workspace-root flags, password and bootstrap-token authentication, pairing and tunnel invitations, HTTPS host binding with generated certificates, the upgrade feeds, and the Rune client to codenomad-rs to OpenCode daemon architecture, read 2026-12-17 (the 1.x packages/server/README.md this line cited is 404 since the v2.0.0 restructure), re-fetched 2026-12-18 (200)
 - https://api.github.com/repos/NeuralNomadsAI/CodeNomad/releases?per_page=40 - the GitHub releases list grounding the latest-release fact (re-fetched 2026-12-22)
 - https://api.github.com/repos/NeuralNomadsAI/CodeNomad/releases/tags/v2.0.0 - the December 17, 2026 release notes: the Rust rewrite on Rune, the standalone Rust server replacing the Node backend, the WebAssembly browser workspace, native Android and iOS clients, Missions 3.0 with playbooks, sandboxed panel extensions from the CodeNomad-Panels catalogue, voice over OpenAI Realtime and Gemini Live, and multi-backend workspaces, read 2026-12-17
-- https://registry.npmjs.org/@neuralnomads/codenomad - the npm package frozen at dist-tag latest 1.3.0 while 2.0 ships from GitHub releases and the install scripts
-- https://api.github.com/repos/NeuralNomadsAI/CodeNomad/releases/tags/v1.3.0 - the December 5 release notes: the coexistence release with CodeNomad Rune, the Android and iPhone builds, and the standalone `codenomad-rs` server, fetched 2026-12-05
 - https://hn.algolia.com/api/v1/search?query=CodeNomad&tags=story - the footprint scan finding no dedicated story (2026-10-11, re-fetched 2026-11-07, 2026-12-01, 2026-12-04, and 2026-12-18 with the same absence: three substring matches, none about the project)

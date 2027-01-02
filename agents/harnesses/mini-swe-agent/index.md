@@ -14,10 +14,9 @@ Mini-SWE-agent is the SWE-bench team's deliberately minimal coding agent, a roug
 
 ## What it is
 
-A terminal CLI (`mini`), a batch SWE-bench runner, a trajectory inspector, and Python bindings, all MIT-licensed and installed from PyPI as `mini-swe-agent`.
-It is built by the Princeton and Stanford team behind SWE-bench and SWE-agent, and its design point is subtraction: the model gets a shell, a fixed system template, and nothing else, so the harness disappears from the measurement.
-Models arrive through litellm, OpenRouter, or Portkey, and execution runs locally or inside docker/podman, singularity/apptainer, bubblewrap, Contree, or Modal environments.
-This is version 2, a rewrite documented in a migration guide from the v1 that first made the hundred-line claim.
+An MIT-licensed Python package on PyPI from the Princeton and Stanford team behind SWE-bench, offering a terminal CLI, a batch SWE-bench runner, a trajectory inspector, and Python bindings.
+Its design point is subtraction: the model gets a shell and a fixed system template and nothing else, so the harness disappears from the measurement.
+Models arrive through the major routing libraries and aggregators, and execution runs locally or in containerized and cloud batch environments.
 
 ## Status
 
@@ -80,6 +79,8 @@ Not for daily driving, and not for anyone who needs subagents, MCP, or editor in
 - 2026-12-27 - Rotation re-verification, re-fetching every cited reference (all live; the api.github.com references answered the plain fetcher's 403 and were re-read through the authenticated API): the default branch's last commit still 2026-12-18 (the v3.1.0 commit) with the repository-level push at 2026-12-21 on side branches, v3.1.0 still the newest release, the overview re-read holding the hundred-line pitch, the over-74-percent SWE-bench Verified claim, and the Ramp SWE-bench news item, and the monthly PyPI download figure re-read at 15,692,959 as of 2026-12-27, against the GitHub API, the docs site, and pypistats.
 - 2027-01-01 - Rotation re-verification, re-fetching every cited reference (all live; the dark chart variant answered the sweep's 403 while sibling charts answered 200 the same minute, transient rate limiting): the default branch's last commit still 2026-12-18 with the repository-level push at 2026-12-21 on side branches, v3.1.0 still the newest release, the overview re-read holding the hundred-line pitch, the over-74-percent SWE-bench Verified claim, and the adoption list, and the monthly PyPI figure refreshed to 16,316,502 (from 15,692,959), against the GitHub API, the docs site, and pypistats.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the tool-name enumerations, and the version-rewrite history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

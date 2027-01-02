@@ -16,10 +16,10 @@ Memoryfields is a portable file format for agent memory: a zip of flat Markdown 
 
 ## What it is
 
-A memoryfield is a named collection of files (zip, directory, git repo, S3 bucket, HTTP) of Markdown pages with frontmatter (title, created, updated, uuid, summary, plus optional status and status_reason flags), and an optional derived vector index that can be deleted and regenerated at any time.
-The spec (draft version 0.3, 2026-09, RFC 2119 keywords) requires flat directories of `.md` pages and deliberately allows any embedding model, with version-pinned model codes so indexes never conflate.
-Pages carry a soft limit of about 8KB (roughly 2000 tokens), which the author defends as a feature: add another page instead of bloating one.
-Tooling is minimal: memoryfield-tool, a Python CLI (AGPL-3.0, 42 stars), and memoryfield-skill, an installable skill (MIT, 21 stars), both created 2026-08-24/25, plus a demo corpus (soapstones.memoryfield.zip), and the spec repository itself holds 39 stars, as of 2026-10-16.
+A memoryfield is a portable collection of flat Markdown pages with frontmatter and an optional derived vector index, held as a zip, directory, git repo, S3 bucket, or over HTTP.
+The spec requires flat directories and lets any embedding model serve the index, with version-pinned model codes so indexes never conflate, and keeps pages small (a soft limit of about 8KB).
+Minimal tooling exists beside the spec: a Python CLI and an installable skill, both free and open source.
+It was specified by Cal Paterson, is free and open (AGPL-3.0 CLI, MIT skill and spec), and has no hosted tier, which is the point.
 
 ## Status
 
@@ -86,6 +86,7 @@ My disagreeable claim: the tooling does not matter yet, and adopting it now buys
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the spec repository and SPEC.md, the tool and skill repositories, and the essay's HN thread), no facts changed (the spec frozen at v0.3 since September 17, the tool quiet since November 8); the spec's push date re-check refreshed to 2026-09-17.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the field-name and tool enumerations, the version dates, and the star figures; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

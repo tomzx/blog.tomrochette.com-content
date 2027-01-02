@@ -17,12 +17,9 @@ GBrain is Garry Tan's MIT-licensed personal agent-memory daemon: it stores expli
 
 ## What it is
 
-A local-first daemon ("your hardware, your DB, your keys") published under garrytan on GitHub, built in public to run the author's own OpenClaw and Hermes deployments, with a hosted team-workspace service at gbrain.io beside it.
-Pages are explicit markdown with sources; durable preferences and facts can be shared across agents while transient task state stays local.
-Retrieval starts keyless with keyword search, then layers semantic search, a typed knowledge graph with no-LLM auto-linking, and a synthesis layer that returns cited answers plus an explicit account of what the brain does not know yet.
-Remote access ships as one command: `gbrain mcp expose` publishes the brain over MCP on a Tailscale tailnet (with a funnel mode for cloud agents such as Grok Bot and ChatGPT).
-Guides cover Claude Code, Claude Desktop, Claude Cowork, Codex, Grok, Hermes, Muse, OpenClaw, OpenCode, Perplexity, and ChatGPT (the install docs' client list as of 2026-12-07), plus a company-brain tutorial where remote clients are constrained by source and operation grants and visibility filters.
-A shared-brain skill catalog lets approved editors publish memory skills beside the knowledge.
+A local-first agent-memory daemon ("your hardware, your DB, your keys") published under garrytan on GitHub, with a hosted team-workspace service at gbrain.io beside it.
+It stores memory as explicit markdown pages that carry their sources, treats corrections and withdrawal as first-class operations, and serves one brain to all of a person's agents over MCP, including Claude Code, Codex, OpenCode, OpenClaw, and Hermes.
+The daemon is free and MIT-licensed, made by Garry Tan, and the hosted service sells Personal and Team plans.
 
 ## Status
 
@@ -130,6 +127,7 @@ Not for teams needing supported infrastructure, contractual isolation, or a mult
 - 2027-01-01 - Volatile re-verification: recorded v0.60.897.0 (December 31, published after the December 31 pass read the train at v0.60.896.0, the lead moved): faster large-brain answers with kept saves (#15094), sync-restored committed text (#15045), attachments deleted with their page (#15043), and longer-interval Autopilot; 31 commits sit past the new tag (December 31 to January 1, the 1Password sync resuming after a restore at its head); the push date refreshed to 2027-01-01.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the retrieval pipeline walkthrough, the remote-access command, the client-guide enumeration, and the skill-catalog detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

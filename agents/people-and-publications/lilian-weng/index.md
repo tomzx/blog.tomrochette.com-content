@@ -17,8 +17,8 @@ Lil'Log, the blog of Lilian Weng, is the reference-quality written map of how la
 ## What it is
 
 A long-running technical blog by Lilian Weng, a machine learning researcher who served as Vice President of Research and Safety at OpenAI and now works at OpenAI on alignment and safety.
-She has documented her learning notes there since 2017.
-The famous [LLM Powered Autonomous Agents](https://lilianweng.github.io/posts/2023-06-23-agent/) post from June 2023 lays out the planning, memory, and tool use components of an agent with the LLM as its controller.
+She publishes dense, reference-laden survey-style learning notes there on how large language models and autonomous agents work, a practice she has kept up since 2017.
+Free to read.
 
 ## Status
 
@@ -76,6 +76,7 @@ Not for practitioners who want current tooling guidance or a daily feed.
 - 2026-12-20 - Rotation re-verification, every cited URL re-fetched: the homepage post list still ends at "Harness Engineering for Self-Improvement" (2026-07-04), so the two-2026-posts cadence and every dated claim hold unchanged; the Antoine Buteau profile was read through the webfetch tool again this run under its standing preflight-allow marker.
 - 2026-12-29 - Rotation re-verification, every cited URL re-fetched: the homepage post list still ends at "Harness Engineering for Self-Improvement" (2026-07-04), so the two-2026-posts cadence and every dated claim hold unchanged; the Antoine Buteau profile was read through the webfetch tool again this run under its standing preflight-allow marker.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the flagship-post sentence and its reception wording; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

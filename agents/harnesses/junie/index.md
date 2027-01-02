@@ -17,11 +17,10 @@ Junie is JetBrains' coding agent: an LLM-agnostic CLI that also ships in JetBrai
 
 ## What it is
 
-The `junie` CLI runs from the terminal, in any IDE, in GitHub Actions (via `/install-github-action`), and in GitLab CI/CD.
-Junie plans before it edits: advanced plan mode writes structured requirements, design, and delivery stages into `.junie/plans` files you can edit and commit, with live prompting to steer mid-task and human-in-the-loop execution allowlists.
-**Guidelines and Agent Skills are shared across the CLI and the IDEs via ACP, which JetBrains co-created.**
-Remote control lets you start work on your laptop and review the PR from your phone.
-BYOK covers Anthropic, OpenAI, Google, xAI, OpenRouter, Copilot, and local models.
+JetBrains' coding agent as a CLI that runs from the terminal, in any IDE, in GitHub Actions, and in GitLab CI/CD, proprietary under JetBrains' AI Service Terms.
+It plans before it edits, writing reviewable plan artifacts into your repository, and shares guidelines and agent skills across the CLI and the IDEs over ACP.
+Remote control lets you start work on your laptop and review the result from your phone.
+BYOK covers the major providers and local models at provider rates with no markup.
 
 ## Status
 
@@ -115,6 +114,8 @@ Not for anyone who needs an open client or a large community ecosystem today.
 - 2026-12-25 - Recorded the installer train reaching 4433.1 (published December 23) past the recorded 4428.1, with 4429.1 and 4430.1 (both published December 23) between, and the 4327.12 and 4327.13 backports (both published December 23) riding the old 4327 train, against the GitHub releases API.
 - 2026-12-29 - Rotation re-verification, re-fetching every cited reference (all live except the three blog posts, which answered 202 to the plain fetcher this run and were re-confirmed present on the blog's RSS feed): 4433.1 (published December 23) still the newest installer tag with the 4327 backport train unmoved, and the JetBrains AI store page re-read at AI Pro US $100.00 and AI Ultimate US $300.00 per user per year on yearly billing, against the GitHub API and the fetched pages.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command and file names and the provider enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

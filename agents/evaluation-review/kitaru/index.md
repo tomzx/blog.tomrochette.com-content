@@ -16,10 +16,9 @@ Kitaru is ZenML's Apache-2.0 replay-based eval platform: it turns recorded or im
 
 ## What it is
 
-A self-hosted platform from ZenML GmbH, the ML-pipelines company: one FastAPI + Postgres server you run in Docker or Helm, plus workers that execute replays inside your own environment, with Python and TypeScript SDKs, a CLI, and an MCP server and agent skills so a coding assistant drives the loop.
-Sessions arrive two ways: recording adapters that wrap your agent once (PydanticAI, LangGraph, OpenAI Agents SDK, Claude Agent SDK, Mastra, Vercel AI SDK), or importers for the traces you already collect from Langfuse, LangSmith, Braintrust, Logfire, Arize Phoenix, and MLflow.
-Replays answer tool calls from the recording under per-tool policies (history, static, or passthrough), so the re-run issues no second refund and touches no live system.
-Evaluations start from you: an investigation has your coding assistant interview you over the sessions that matter and pin your verdicts to exact trace locations, and those judgments calibrate the evaluators that later gate changes.
+Kitaru is a self-hosted replay-based eval platform from ZenML GmbH that re-executes recorded or imported production agent sessions against your next prompt, model, or code change, so you see what improved and what broke before shipping.
+It runs as a server plus workers inside your own environment, takes sessions either by recording your agent directly or by importing traces from the observability platforms you already run, and replays touch no live system because tool calls are answered from the recording.
+Open source under Apache-2.0, with Python and TypeScript SDKs, a CLI, and agent skills so a coding assistant drives the loop.
 
 ## Status
 
@@ -99,6 +98,7 @@ Not for prototypes (its own docs say it will feel like more machinery than you n
 - 2026-12-29 - Refreshed the activity line: pushed moved to 2026-12-29 with the default branch's 12-29 dependabot batch only (the mcp bump from 2.2.0 to 2.4.0, PR 1783, the minor-and-patch, typescript-dev-tooling, all-actions, and plugins-dev-tooling groups, PRs 1787, 1761, 1785, and 1765), develop otherwise unchanged since 12-24; typescript/kitaru/v0.11.0 with PyPI 0.31.0 still the newest coordinated release.
 - 2026-12-30 - Refreshed the activity line: pushed moved to 2026-12-30 with the default branch's 12-29 batch completed (the gpt-6 example and docs updates, the rate-limit retry fix, PR 1782, and the Langfuse import-failure messages, PR 1597, beside the dependabot groups); typescript/kitaru/v0.11.0 with PyPI 0.31.0 still the newest coordinated release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the framework and trace-store enumerations and the policy and investigation walkthroughs; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

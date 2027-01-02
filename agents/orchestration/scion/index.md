@@ -16,10 +16,9 @@ Scion is GoogleCloudPlatform's Apache-2.0 "hypervisor for agents": a Hub control
 
 ## What it is
 
-A container-first orchestration platform that runs each agent in its own container with its own git worktree, configuration, and credentials, so parallel agents cannot corrupt each other's work.
-The control plane is the Hub; the execution layer is runtime brokers managing containerized agents over Docker, Podman, Apple Container, Kubernetes, or Cloud Run.
-Run modes ladder from Local (CLI only, no server) through Workstation (a combo server on your own machine) to Single-node and HA hosted (Cloud Run plus GKE), and the same `scion` CLI drives all of them.
-It ships Gemini CLI and Claude Code harnesses by default, with Codex, OpenCode, and Antigravity available as opt-in bundles, the first two only partially supported.
+A container-first orchestration platform that runs each coding agent in its own container with its own git worktree, configuration, and credentials, so parallel agents cannot corrupt each other's work.
+It runs those containers over Docker, Podman, Apple Container, Kubernetes, or Cloud Run, drives Gemini CLI and Claude Code by default with Codex, OpenCode, and Antigravity as opt-in bundles, and scales from a laptop with no server to highly available hosted deployments.
+Free and open source under Apache-2.0, made by GoogleCloudPlatform.
 
 ## Status
 
@@ -82,6 +81,7 @@ Not for anyone who needs a supported product with a roadmap commitment, or whose
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the preview line's renumber from v0.5.0-preview.2 (2026-12-18) to v0.6.0-preview.1 (2026-12-28) recorded beside v0.4.0 (2026-12-07) still the newest stable and the nightly train through nightly-20261230; the README re-read still carrying the not-officially-supported disclaimer and the VRP ineligibility.
 - 2026-12-31 - Recorded the stable head moving to v0.5.0 (2026-12-28) past v0.4.0 (GitHub API and releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the control-plane architecture walkthrough and the run-mode ladder detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

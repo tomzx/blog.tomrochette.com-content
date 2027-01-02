@@ -16,10 +16,9 @@ Omnigent is Databricks' open-source meta-harness: an orchestration layer that wr
 ## What it is
 
 **It sits above the harness, not beside it: sessions, policies, and history live in Omnigent, while the model-carrying harness underneath stays swappable with one-line changes.**
-A runner wraps any agent in a sandboxed session with a uniform API, a local or deployed server provides policies and shared history, and every session is reachable from the terminal, the web, mobile, or the macOS desktop app.
-Policies stack across server, agent, and session levels to cap spend, pause risky actions for approval, and broker credentials through an egress proxy so the agent never sees the token.
-Agents are short YAML files (prompt, harness, tools, sub-agents); the same file runs on any supported harness, and example agents include Polly, a coding orchestrator that delegates to parallel worktree sub-agents and routes each diff to a reviewer from a different vendor.
-Apache-2.0, Python 3.12+, installed via installer, uv, pip, or Homebrew; built by the Databricks AI team with Neon and contributors, announced June 13, 2026 by Matei Zaharia, Kasey Uhlenhuth, and Corey Zumar, in alpha.
+A runner wraps any supported harness and your own YAML-defined agents in sandboxed sessions with one uniform API, and every session is reachable from the terminal, the web, mobile, or the macOS desktop app.
+Policies stack across server, agent, and session levels to cap spend, pause risky actions for approval, and broker credentials so the agent never sees the token, and agents are short YAML files that run unchanged on any supported harness.
+It is Apache-2.0 open source on Python 3.12 or later, built by the Databricks AI team with Neon and contributors.
 
 ## Status
 
@@ -92,6 +91,7 @@ Not for developers happy inside one harness, and not for Windows-first setups th
 - 2026-12-27 - Refreshed the push date to 2026-12-27 (GitHub API), with v0.27.0 (published December 23) still the newest release.
 - 2027-01-01 - Rotation re-verification, re-fetching every cited reference (all live, with omnigent.ai answering 200 again): v0.27.0 still the newest release on the feed and on PyPI (published December 23), 3,134 open issues and pull requests (GitHub API, as of 2027-01-01), the README still wearing its alpha badge, the top HN thread still at 15 points with resubmits at 6, and the pushed date refreshed to 2027-01-01 (GitHub API), against the GitHub API, PyPI, and the fetched pages.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install methods, the example-agent walkthrough, and the announcement history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

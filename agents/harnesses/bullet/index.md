@@ -10,17 +10,15 @@ audience_notes: >
   model routing, and BYOK mean, and who care about latency more than feature depth.
 ---
 
-Bullet began as a closed-source coding agent (desktop app plus npm CLI) from a YC S26 startup whose entire pitch was latency: route simple tasks to fast models, search instead of embedding the repo, run tool calls in parallel, and kill stuck loops; its vendor site now advertises industry research through personal AI agents instead, and the coding agent has been frozen at v1.4.23 since September 23, 2026.
+Bullet is a closed-source coding agent (desktop app plus npm CLI) from a YC S26 startup built around latency, frozen since its vendor pivoted the site to industry-research AI agents.
 
 **Bullet is the first harness to compete on speed rather than capability, and its benchmark write-up is the most transparent vendor self-report in the category, which makes the closed source the only thing standing between it and a serious look.**
 
 ## What it is
 
-Built by a YC S26 team (the site says "Backed by Y Combinator") whose founders' note describes the origin as frustration waiting on Claude Code at their previous company.
-The loop has three moves: route straightforward work to fast models and escalate only hard tasks, acquire context through targeted file reads (08% of the repo, by its own example) instead of embedding it, and execute independent tool calls in parallel while intercepting duplicates and stuck loops.
-It runs GPT-5.6 Sol underneath, per its benchmark write-up, with an optional Jev Mode since September 22, 2026 that hands loop decisions (inspect, edit, test, done) to the Jev decision model.
-Distribution is a desktop app (macOS, Linux, Windows) plus a Node 18+ CLI (`@trybullet/cli`, `npm install -g`, then `bullet`).
-It is closed source: the npm package is marked UNLICENSED, its declared repository URL is dead, and only a releases-only GitHub repository is public.
+Bullet is a closed-source coding agent from a YC S26 startup, distributed as a desktop app for macOS, Linux, and Windows plus a Node CLI.
+Its pitch was latency: simple tasks route to fast models, context comes from targeted file reads instead of embedding the repository, and independent tool calls run in parallel while stuck loops are killed.
+It was free to use with no API key required, and its npm package is unlicensed, so the client cannot be audited.
 
 ## Status
 
@@ -88,6 +86,7 @@ I think speed is the wrong axis for buying a coding agent, and a 119-second mean
 - 2026-12-27 - Rotation re-verification, re-fetching every cited reference (all live): the npm package re-read at 1.4.23 latest, UNLICENSED, with the dead repository URL unchanged, the two fixed npm download windows re-read at 330 and 132 unchanged against their dated annotations, the vendor home page re-read still carrying the industry-research pivot, and the desktop release feed still ending at v1.4.23 (published September 23) with the coding agent frozen, against the npm registry, the npm downloads API, the vendor site, and the GitHub API.
 - 2026-12-30 - Rotation re-verification, re-fetching every cited reference (all live): the vendor site re-read still advertising industry research through personal AI agents with no coding-agent surface on it, and the release feed still ending at v1.4.23 (published September 23) with the repository pushed 2026-09-23, against the vendor site and the GitHub API.
 - 2027-01-02 - Reduced the Status section to the pivoted verdict, the last-activity and frozen-release facts per the owner's Status ruling, removing the npm download figures, the HN-traction prose, and the Jev Mode and archive-detail clauses, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the loop walkthrough, and the feature-arrival history; the Jev Mode reference grounding only that removed content went with it.
 
 ## See also
 
@@ -100,7 +99,6 @@ I think speed is the wrong axis for buying a coding agent, and a 119-second mean
 
 - https://www.codewithbullet.com - product surface, YC badge, CLI install, free access as of 2026-12-03
 - http://web.archive.org/web/20260911091305/https://www.codewithbullet.com/blog/benchmark-results.html - the SWE-bench Verified run: 479/500, 119 s mean, $0.73 per instance (the page left the live site, 404 on 2026-12-10; read from the archived copy, September 11, 2026 snapshot)
-- http://web.archive.org/web/20261118235335/https://www.codewithbullet.com/blog/jev-in-bullet.html - the September 22, 2026 Jev Mode announcement: the decision model runs the agent loop, free (the page left the live site, 404 on 2026-12-10; read from the archived copy, November 18, 2026 snapshot)
 - https://registry.npmjs.org/@trybullet%2Fcli - CLI version, UNLICENSED marker, and dead repository URL (re-verified 2026-12-03)
 - https://github.com/trybullet/bullet-releases - desktop release channel, v1.4.23 still the newest, published September 23, 2026 (verified via the GitHub API, most recently 2026-12-03); no LICENSE file in the repository, re-checked 2026-12-01, the npm package stays UNLICENSED <!-- preflight-license: unknown -->
 - https://news.ycombinator.com/item?id=49283063 - 121-point Launch HN with YC S26 in the title and community skepticism

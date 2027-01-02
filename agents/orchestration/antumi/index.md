@@ -16,10 +16,8 @@ Antumi (安图米) is an AGPL-3.0 desktop workbench that stands in front of the 
 
 ## What it is
 
-The README's headline list has four behaviors: triage incoming bugs from GitHub, Jira, Linear, or ZenTao through plugins, with automation that investigates reports, creates fix tasks, or posts findings back to the issue; a scheduled weekday routine that code-reviews yesterday's commits and hands the follow-up to another agent or team; chat answers on Slack, Feishu, Lark, DingTalk, or WeCom when a colleague mentions the agent, reading only the projects you choose; and a switch to another account when a quota limit hits, with the conversation handed to another agent.
-Bigger work goes to a team (a lead splits the work, frontend and backend developers build in parallel, a tester checks the result, and a read-only reviewer reports back in the original thread) or to a group chat whose conclusion turns into a task.
-The README's icon row lists 24 agents, among them Claude Code, Codex, Cursor, OpenCode, Pi, Gemini CLI, Kimi Code, DeepSeek Harness, Antigravity, Kiro CLI, and OpenClaw.
-It ships as macOS, Windows, and Linux desktop installers with phone pairing for Android, a HarmonyOS PC build, and browser access, as AGPL-3.0 code from flyhero and 23 other contributors; the root README is now English with a Simplified Chinese translation, and the architecture and remote-machine documents it links are marked Chinese only.
+Antumi is an AGPL-3.0 desktop workbench (macOS, Windows, and Linux installers, with phone pairing, a HarmonyOS build, and browser access) that triages incoming bug reports, hands work to an agent or a lead-plus-team hierarchy, answers colleagues in team chat, and switches accounts when a provider quota runs out.
+It drives 24 coding agents from its supported list, and comes from flyhero and 23 other contributors.
 
 ## Status
 
@@ -80,6 +78,7 @@ Not for anyone who needs full English operational documentation, a stable versio
 - 2026-12-28 - Volatile refresh: recorded the calendar renumber to v2026.12.1 (2026-12-28) as the stable head past v0.24.0 (GitHub releases feed).
 - 2026-12-29 - The dead README.en.md citation re-grounded on the root README.md, which an in-repo rewrite made the English primary with the Simplified Chinese translation at README.zh-CN.md; the What-it-is behaviors, the 24-agent icon row, and the language and Chinese-document cautions re-read against the rewritten README.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the behavior walkthrough, the tool and agent-name lists, the README commentary, and the documentation-language note; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,10 +16,9 @@ Squad is Brady Gaster's MIT-licensed CLI that assembles persistent, human-led AI
 
 ## What it is
 
-A CLI (`npm install -g @bradygaster/squad-cli`) whose `squad init` creates a `.squad/` directory holding `team.md`, member files, charters, and routing rules; each member runs in its own context, reads only its own knowledge, and writes back what it learned so the work stays inspectable (README).
-Sessions run inside GitHub Copilot CLI (`copilot --agent squad`) by default, and `--client` projects the same team into Claude Code, Kiro, OpenCode, Cursor, OpenAI Codex, or Google Antigravity, each host getting a native coordinator file plus MCP wiring; GitHub authentication stays wired for issues and PRs, and a `--preset default` flag gives a configured team instantly (README, fetched 2026-12-30).
-The repo sits at 3,282 stars with 507 forks, MIT, created 2026-02-06, TypeScript (GitHub API, as of 2026-10-15).
-It entered this pile from the Awesome Multi-Agent Orchestrators directory's new entries.
+A CLI by Brady Gaster that assembles persistent, human-led AI agent teams as Markdown files inside your repository, where each member runs in its own context and writes back what it learned so the work stays inspectable.
+Sessions run inside GitHub Copilot CLI by default, and the same team projects into Claude Code, Kiro, OpenCode, Cursor, OpenAI Codex, or Google Antigravity, with GitHub authentication wired for issues and PRs.
+Free and open source under MIT.
 
 ## Status
 
@@ -80,6 +79,7 @@ Not for anyone who needs a stable, community-validated API today or independent 
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verification with a product change: the README no longer locks Squad to Copilot CLI, projecting the same team files through `--client` into Claude Code, Kiro, OpenCode, Cursor, OpenAI Codex, and Google Antigravity beside Copilot, with a Claude Code plugin and a live `squad dashboard`; the Copilot-lock caution rewritten and the What-it-is and Bottom line updated (README re-read 2026-12-30); v2.0.0 (2026-11-19) still the latest release, the repository pushed 2026-12-30, and npm's trailing month re-read at 15,596 (to 2026-12-28).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the file and flag names, the star figures, and the directory provenance; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

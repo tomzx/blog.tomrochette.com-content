@@ -16,11 +16,9 @@ Pad is an Apache-2.0, single-binary project tracker with a CLI, an embedded web 
 
 ## What it is
 
-A Go binary (Cobra CLI, chi REST API, embedded SvelteKit UI) over SQLite with FTS5, installed by Homebrew, Docker, or Nix, with Postgres plus Redis for multi-instance deployments and Pad Cloud as the hosted option.
-Work lives in typed collections: tasks, ideas, plans, docs, plus two agent-facing ones, conventions (trigger-based rules such as "run tests before marking a task done") and playbooks (multi-step workflows invocable as `/pad ship PLAN-42`).
-Agents get the `/pad` skill, a Claude Code plugin with typed shortcuts, live item notifications, and a side panel, plus installs for Cursor, Windsurf, Codex, OpenCode, Copilot, Amazon Q, and JetBrains Junie, and an MCP server whose catalog is versioned (`tool_surface_version` 0.140 as of 2026-12-05, twelve resource-action tools plus `pad_set_workspace`).
-Coordination is built in: `pad item claim` takes an atomic lease with a TTL where a 409 names the live holder, named agents (`PAD_AGENT`, `pad session register`) put the agent's name on its writes, and consent-gated `pad push` injects direction into a running Claude Code session only after that session opts in.
-Perpetual Software LLC maintains it; every change is versioned per item with the actor recorded, person or named agent.
+Pad is a single Go binary project tracker over SQLite that humans run in a browser or a CLI while agents work the same items, plans, conventions, and playbooks through a versioned MCP server and plugins for the major coding agents.
+Conventions and playbooks are tracked items like the work itself, coordination is built in with atomic claim leases, named agents, and consent-gated pushes into running sessions, and every change records its actor.
+Self-hosted free under Apache-2.0, with Postgres plus Redis for multi-instance deployments, or hosted as Pad Cloud, maintained by Perpetual Software LLC.
 
 ## Status
 
@@ -109,6 +107,7 @@ My disagreeable claim: conventions-as-items is a bigger idea than the task board
 - 2026-12-31 - Raised main's unreleased count past v0.31.0 to 110 commits dated 2026-12-29 to 12-31 (re-derived from the compare) and refreshed counts (11 open issues and pull requests, 7 issues and 4 pull requests by the search API, pushed 2026-12-31 on main); v0.31.0 still the newest stable tag.
 - 2027-01-01 - Raised main's unreleased count past v0.31.0 to 161 commits dated 2026-12-29 to 2027-01-01 (the earlier 110 joined by the new year's bug-fix wave: an unfinished comment kept when the item is expanded or left, a bundle import recovered when the server did not live to finish, and webhook filters matching comma-separated stored lists, among them) and refreshed counts (10 open issues and pull requests, 8 issues and 2 pull requests by the search API, pushed 2027-01-01 on main); v0.31.0 still the newest stable tag.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the tool and command enumerations, and the versioned-catalog detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

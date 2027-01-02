@@ -17,10 +17,9 @@ R2R is SciPhi's MIT-licensed Python RAG engine that serves multimodal ingestion,
 
 ## What it is
 
-A `pip install r2r` server (default port 7272) with an `r2r-js` npm SDK and a Docker compose full mode over Postgres plus Neo4j.
-The feature set covered the full engine checklist early: multimodal ingestion (text, PDF, JSON, images, audio), hybrid semantic and keyword search with reciprocal rank fusion, automatic entity and relationship extraction into a knowledge graph, user and collection management, and a Deep Research API for multi-step retrieval plus reasoning.
-It launched on Show HN twice, first as a framework in February 2024 (167 points), then repositioned in June 2024 (251 points) with the V2 post explicitly citing the LangChain abstraction backlash and declaring the switch to "a RAG engine instead of a framework".
-Made by SciPhi, a startup founded by Owen Colegrove, which pitched a hosted cloud at sciphi.ai in both launches.
+A deployable Python RAG engine that serves multimodal ingestion, hybrid search, automatic knowledge graphs, and agentic retrieval behind a REST API, deployed over Docker with Postgres plus Neo4j.
+Free and open source under MIT.
+Made by SciPhi, a startup founded by Owen Colegrove, whose hosted cloud no longer answers.
 
 ## Status
 
@@ -81,6 +80,7 @@ My disagreeable claim: R2R's silence is the market's verdict that a REST-wrapped
 - 2026-12-28 - Rotation re-verification re-fetched every cited URL live (the repository API still pushed 2025-11-07, now 135 open issues, PyPI still at 3.6.6 across 225 releases, the HN launch footprint unchanged with its three R2R stories still at 167, 251, and 1 points, the py README unchanged and still linking the dead docs domain, the docs domain still 404 on root and quickstart, sciphi.ai still unreachable, and the awesome-rag-production entry still carrying no dormancy warning with its neutral description intact); all claims unchanged, with the open-issue figure aligned to 135.
 - 2026-12-30 - Rotation re-verification re-fetched every cited URL live (the repository API still pushed 2025-11-07 with 135 open issues, PyPI re-verified at 3.6.6 across 225 releases, the HN launch footprint unchanged with its three R2R stories still at 167, 251, and 1 points, the py README unchanged and still linking the dead docs domain, the docs domain still 404 on root and quickstart, sciphi.ai still unreachable, and the awesome-rag-production entry still carrying no dormancy warning with its neutral description intact); all claims unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command and the launch and feature-list narration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

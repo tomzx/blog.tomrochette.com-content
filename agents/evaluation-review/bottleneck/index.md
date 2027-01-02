@@ -14,9 +14,9 @@ Bottleneck is a free MIT desktop app, an Electron client for GitHub pull request
 
 ## What it is
 
-A native Electron app (TypeScript, React 18, Monaco editor) that reproduces the GitHub PR experience with near-instant navigation: incremental sync over the GitHub GraphQL API, a SQLite local cache for offline work, multi-select bulk actions (merge, close, label), automatic grouping of PRs by prefix (feat/, fix/), and branch comparison for reading several agents' attempts at one ticket side by side.
-The maker is Alex Reibman (Bottleneck Labs, San Francisco), the repository is MIT, and installers ship for macOS (Apple Silicon and Intel) and Windows through GitHub releases, with development being fork-and-run-from-source.
-It is explicitly review-only: no AI analysis, no checks, no verdicts; the features are speed, grouping, and bulk triage for the PR flood that parallel agents produce, including the bake-off case where you throw multiple agents at one ticket and pick the best branch.
+Bottleneck is a free desktop client for reviewing GitHub pull requests, built for AI-native teams whose queues fill with PRs from several background coding agents.
+It recreates the GitHub PR experience with faster navigation, bulk merge and close actions, grouping, and side-by-side branch comparison for picking between multiple agents' attempts at one ticket, and it deliberately renders no AI analysis or verdicts of its own.
+Installers ship for macOS and Windows, the repository is MIT, and the maker is Alex Reibman of Bottleneck Labs in San Francisco.
 
 ## Status
 
@@ -73,6 +73,7 @@ Not for Linux users, not for anyone who needs support or fixes, and never as the
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the dark-theme star-history chart's batch 403 settled 200 image/svg+xml on a solo retry), and everything re-confirmed unchanged (still pushed 2025-12-04 with v0.1.19 the newest of twelve releases, 56 open issues, the Show HN thread still 2 points with zero comments, and the maker's site live).
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (the dark-theme star-history chart's batch 403 settled 200 image/svg+xml on a solo retry), and everything re-confirmed unchanged (still pushed 2025-12-04 with v0.1.19 the newest of twelve releases, 56 open issues, and dormancy unbroken).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the stack and feature enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

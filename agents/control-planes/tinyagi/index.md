@@ -16,9 +16,9 @@ TinyAGI (formerly TinyClaw) is a MIT-licensed multi-agent, multi-team orchestrat
 
 ## What it is
 
-A 24/7 assistant runtime that runs multiple teams of agents collaborating through chain execution and fan-out, each agent in an isolated workspace, coordinated through a SQLite queue with atomic transactions, retry logic, and dead-letter management.
-The [TinyOffice](https://office.tinyagicompany.com/) web portal covers chat, agents, teams, tasks, logs, and settings, a live TUI dashboard visualizes teams, and providers include Claude, Codex, and any OpenAI or Anthropic-compatible endpoint with per-provider key storage.
-It began life as jlia0's TinyClaw, a tiny Claude Code wrapper for a 24/7 personal assistant, and grew the multi-team story before renaming to TinyAGI in the TinyAGI organization.
+A 24/7 multi-team agent orchestrator for the one-person company: isolated role agents across Discord, WhatsApp, and Telegram collaborate through chain execution and fan-out, coordinated by a SQLite work queue with retries and dead-letter handling.
+Its TinyOffice web portal and a terminal dashboard run the teams, and it works with Claude, Codex, and any OpenAI or Anthropic-compatible endpoint.
+Free and open source under MIT, created by GitHub user jlia0 as TinyClaw and hosted in the TinyAGI organization.
 
 ## Status
 
@@ -82,6 +82,7 @@ The disagreeable claim I will defend: TinyAGI's death was not failure of executi
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live (the TinyOffice portal, the TinyClaw origin still redirecting, the 1-point launch thread, the repository and its API read through the authenticated API), the stall re-confirmed (last push 2026-03-30, v0.0.20 still the final release), the counters held (505 forks, 72 open items of which 46 issues and 26 pull requests by the search API), stars exempt.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the TinyOffice portal still serving the TinyAGI Office shell, the TinyClaw origin still redirecting to the TinyAGI repository, the 1-point launch thread still zero comments, the repository and its API read through the authenticated API), the stall re-confirmed (last push 2026-03-30, v0.0.20 still the final release), the counters moved to 502 forks with the open items refreshed by type (46 issues and 26 pull requests), stars exempt.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the portal enumeration and the origin history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

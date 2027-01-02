@@ -17,10 +17,10 @@ deja (published as the deja-vu repository) is an MIT-licensed local memory tool 
 
 ## What it is
 
-A Go CLI from Vladislav Shulcz (curl script, Homebrew, Scoop, winget, npm, or go install) that parses each harness's own store in place (Claude Code JSONL, Codex sessions, Cursor's SQLite, and 49 more per its format registry) and builds a local inverted index under ~/.cache/deja with incremental per-file state.
-Recall is lexical by default with no model and no network; an optional semantic sidecar points at any local Ollama or OpenAI-compatible embedding endpoint.
-The MCP server exposes a single tool (the README counts its definitions at 477 tokens per turn) covering recall, blame, fix, how, orient, remember, and handoff modes, and `deja install` wires recall hooks and guidance blocks into the 53 supported harnesses.
-Beyond search it adds `deja promote` (curated notes with accepted and rejected lifecycle states that outrank raw hits), credential redaction with a scrub command, ssh sync between your own machines, and a docs site carrying per-harness memory guides.
+A local memory tool from Vladislav Shulcz, shipped as a single Go binary: it indexes the session transcripts your coding agents already write to disk, across about fifty harness formats, and serves recall back to any of them over MCP, hooks, and a search skill.
+Recall is lexical by default with no model and no network, with an optional semantic sidecar pointed at your own embedding endpoint.
+Beyond search it adds curated notes, credential redaction, and sync between your own machines.
+Free and open source under MIT, fully local.
 
 ## Status
 
@@ -111,6 +111,7 @@ Not for teams needing multi-user memory, audited third-party evaluation, or reca
 - 2026-12-31 - Volatile re-verification: recorded v0.27.0 (December 30, published after the December 30 pass read the pending batch at 101 commits, shipping that batch and more, the lead moved, it had stayed at v0.26.2 through the v0.26.3 record): Pi Roam and PI-Desktop harness support bringing the registry to 57 coding agents, the MCP `show` session paging with role filters recorded December 27, Orca `agent-session-domain.db` and `agy-sessions` discovery, QoderWork desktop transcript indexing, and persistent `deja stats` caching with cold-directory mtime skips; 12 commits sit past the new tag (December 30-to-31: the case-insensitive exported batch matching #7092 and upper-case Codex rollout recognition #7093 at the head); the push date refreshed to 2026-12-31.
 - 2027-01-01 - Volatile re-verification: recorded v0.27.1 (December 31, published after the December 31 pass recorded v0.27.0, the lead moved): split ingest sidecars with lazy sessions.bin cold reads, lower-allocation multi-word relevance scoring, stronger stats cache invalidation, linked Git worktree root resolution, Pi-family extension protection, and case-insensitive file discovery; 31 commits sit past the new tag (December 31 to January 1, the manifests pinned to 0.27.1 and MCP protocol 2026-07-28 support at its head); the push date refreshed to 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install-method and file-name enumerations, the tool-mode list, the harness-count commentary, and the docs-site line; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

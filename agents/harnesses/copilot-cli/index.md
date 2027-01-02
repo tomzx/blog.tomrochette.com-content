@@ -16,14 +16,9 @@ Copilot CLI is GitHub's terminal coding agent: a proprietary `copilot` command t
 
 ## What it is
 
-An interactive TUI with a default ask/execute mode and a plan mode (Shift+Tab), plus steering through queued follow-up messages and inline feedback when you reject a tool call.
-The programmatic form is `copilot -p` with `--allow-tool`, `--deny-tool`, and `--allow-all-tools` flags scoping what runs unattended.
-The feature surface is platform-class: MCP servers, combined custom instruction files, custom agents it delegates common tasks to, hooks, skills, Copilot Memory for repository facts, computer use on macOS and Windows local sessions, and automatic compaction at 95 percent of the context window.
-First-party sandboxing is built in: local sandboxing via `/sandbox enable`, and whole cloud-hosted sessions via `copilot --cloud` that inherit Copilot cloud-agent firewall policies.
-Models are a multi-vendor roster (Claude through Opus 5.5 and Fable 5.1, GPT-6.x, Gemini 3.8 Flash, Grok 4.7, Kimi K3, and Microsoft's MAI), selected with `/model` and metered in GitHub AI Credits, with 1M-token context and reasoning levels on supported models.
-BYOW works through environment variables (`COPILOT_PROVIDER_*`) for any OpenAI-compatible endpoint including Ollama and vLLM, plus Azure and Anthropic, provided the model supports tool calling and streaming.
-An ACP server lets ACP-speaking editors host it, and GitHub's own plans page lists Zed as a destination.
-Distribution is npm (`@github/copilot`), a Homebrew cask, WinGet, an install script, and direct downloads; the `github/copilot-cli` repository hosts releases and documentation, not source.
+Copilot CLI is GitHub's proprietary terminal coding agent, distributed through npm and direct downloads and included in every Copilot plan from the Free tier up, metered in GitHub AI Credits.
+It runs interactively or headlessly with first-party local and cloud sandboxing, and its differentiator is first-party GitHub reach: it works your issues, pull requests, and Actions workflows as you.
+It draws on a multi-vendor model roster, accepts your own OpenAI-compatible endpoint, and can be hosted by ACP-speaking editors such as Zed.
 
 ## Status
 
@@ -127,6 +122,7 @@ Not for teams with open-client mandates, and not for untrusted repositories unti
 - 2026-12-29 - Repaired this Changes section's ordering, which had the 2026-12-27 recording of the 1.0.130-7 through -9 prereleases sitting above the 2026-12-25 bullet that recorded the same burst first; both bullets kept, with the releases feed re-read this run still headed by the 1.0.130-9 prerelease past the unchanged 1.0.129 stable, against the GitHub releases API.
 - 2027-01-01 - Recorded the burst continuing: v1.0.130-10 and v1.0.130-11 (December 25), v1.0.130-12 (December 26), v1.0.130-13 and v1.0.130-14 (December 28), v1.0.130-15 through v1.0.130-17 (December 29), v1.0.130-18 and v1.0.130-19 (December 30), v1.0.130-20 through v1.0.130-22 (December 31), and v1.0.130-23 (January 1), all prereleases past the unchanged v1.0.129 stable (published December 18), with npm's registry answering without a usable dist-tags document this run so the stable claim stands on the releases feed, against the GitHub releases API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the flag, feature, and distribution-channel enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

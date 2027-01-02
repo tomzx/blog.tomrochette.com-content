@@ -18,12 +18,9 @@ Ripwire is a zero-dependency C++23 CLI with an opt-in MCP server, built by Red H
 
 ## What it is
 
-**One binary, two jobs: orient, then check.**
-`ripwire .` prints a ranked map of subsystems, entry points, and symbols, and the question verbs answer from the same graph (`--for`, `--callers`, `--impact`, `--defs`, `--dead-code`, `--from-trace`, `--recall`, `--pack-task`).
-The checking verbs watch the edit: `--edit-check` names the callers a signature change breaks, `--quality-delta` reports the sixteen quality kinds a change made worse and exits 2 on a gating finding, and `--test-gate` names the tests that reach it.
-Parsing runs on 27 vendored tree-sitter grammars (C/C++ through CUDA, Metal, Lua, Clojure, and Markdown), the references resolve into a name-based call graph, Personalized PageRank ranks it, and the answer streams as minified XML to stdout.
-Because resolution runs on names, the output grades itself: ambiguity counts, counts labelled floors, unresolved sites, and skipped files all ship disclosed, and `--scip` can replace name-based guesses with compiler-grade edges.
-It is Apache-2.0 under Red Hat's Emerging Technologies organization (redhat-et), with 45 contributors on the REST contributors API default list.
+A command-line tool that crawls a repository into a ranked, deterministic call graph and answers orientation, call-site, blast-radius, and test-selection questions from it, and that also checks an edit for the callers and tests a change breaks.
+It runs locally as a single binary, parsing about thirty languages through tree-sitter, with an opt-in MCP server exposing the same answers to coding agents.
+Free and open source under Apache-2.0, built by Red Hat's Emerging Technologies organization.
 
 ## Status
 
@@ -91,6 +88,7 @@ My disagreeable claim: the label discipline, not the speed, is the contribution 
 - 2026-12-30 - Recorded the 2026-12-29 evening to 12-30 round above v0.7.3 (the query-depth overflow fix #1155, the opencode v2 install fix #1167 with the opencode plugin's host-version detection covered in the port checks, the Zed MCP support #1148, the Windows skill-installer fix #1147, the near-miss and given-relation performance work #1108, and the QD-KINDS refactor steps five and six), 201 commits above the tag at the compare re-check (was 137); no release since v0.7.3 (feed re-checked); pushed refreshed to 2026-12-30 and forks and open issues and pull requests refreshed (205 and 224).
 - 2027-01-01 - Recorded the 2026-12-31 round above v0.7.3 (the Swift params= fix with kParserVer 480 to 484 #1185, the Rust keyword-rooted path-call binding #1161, the --uses Go-call lanes #1162, the shardmatch hardlink fix #1180, the folded raw-band lane #1187, the gpu entry-name bound fix with its disclosure round #1193, and the docs claims-corrections round correcting five published claims per the project's own audit #1156, with the --pack-task and --callers token rows re-measured 2026-12-28), 362 commits above the tag at the compare re-check (was 201, the jump reading as the day's lanes folding their spans into main); no release since v0.7.3 (feed re-checked, the 2027-01-01 push reading as off-main activity); the note's cited README figures re-read on the current README and intact (126 of 213, 57 of the 135, the 4.7-second and 21-second cold indexes, 22.6 percent over-hedging, and the LocBench 73.4 and 18.2 figures); forks and open issues refreshed (210 and 224).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the flag enumerations, the parsing pipeline walk-through, and the contributor count; the facts are unchanged and the contributors reference grounding only the removed count went with it.
 
 ## See also
 
@@ -106,7 +104,6 @@ My disagreeable claim: the label discipline, not the speed, is the contribution 
 - https://raw.githubusercontent.com/redhat-et/ripwire/main/README.md - mechanism, command surface, the six-tool comparison tables, the token table, the label vocabulary, and the published negatives (fetched 2026-12-11)
 - https://raw.githubusercontent.com/redhat-et/ripwire/main/INSTALL.md - installer platforms, RHEL 8+ baseline, x86-64-v3 CPU floor, source-build requirements (fetched 2026-12-11)
 - https://api.github.com/repos/redhat-et/ripwire/releases - the releases feed (fetched 2026-12-11, v0.7.1 newest at the time)
-- https://api.github.com/repos/redhat-et/ripwire/contributors?per_page=100 - 45 contributors on the REST contributors API default list (fetched 2026-12-11)
 - https://api.github.com/orgs/redhat-et - the maker: Red Hat Emerging Technologies (fetched 2026-12-11)
 - https://hn.algolia.com/api/v1/items/49593050 - the 19-point 2026-09-07 thread with 10 distinct non-submittee commenters, the independent-discussion and critical source (fetched 2026-12-11)
 - https://hn.algolia.com/api/v1/items/50609921 - the second 1-point story, 2026-11-23, zero comments (fetched 2026-12-11)

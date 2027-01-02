@@ -16,12 +16,10 @@ Nimbalyst is an MIT-licensed open-source desktop workspace where you and coding 
 
 ## What it is
 
-A visual workspace built around WYSIWYG editors for markdown, CSV, mockups, Monaco code, Excalidraw, data models, Mermaid, mind maps, and an embedded browser, nearly all of them implemented on the product's own extension SDK, and an extension can register an agent provider, which is how Gemini support arrives without a release.
-Parallel agent sessions run with one-click worktree isolation, tracked on a session kanban linked to the files each session touched, and integrated task trackers sit in the same workspace for agents to read and update.
-MCP servers connect with tool results rendered as widgets rather than raw JSON, content stays in plain files in your git repo, and an iOS companion handles approvals and replies on the go (Android in development).
-The desktop and iOS apps are MIT and free for individuals on macOS, Windows, and Linux; the collaboration server is AGPL, with Teams multiplayer free during beta.
-Since mid-October 2026 the product presents as three surfaces on the same files: the Nimbalyst Wiki, a free standalone plugin for Claude Code, Codex, Cowork, Cursor, VS Code, or any MCP agent that distills agent work into wiki pages of markdown in your repo (no app or account needed) and now leads the site, Wiki Teams multiplayer as the paid tier (free during beta), and the desktop app.
-It is built by a four-person team and continues the lineage of Crystal, the orchestration member this section tracks as deprecated in Nimbalyst's favor.
+A visual workspace built around WYSIWYG editors for documents, diagrams, mockups, and code, where parallel agent sessions run with one-click worktree isolation on a session kanban.
+Content stays in plain files in your git repo, an iOS companion handles approvals on the go, and a standalone Wiki plugin distills agent work into wiki pages in the same repo.
+The desktop and iOS apps are MIT and free for individuals on macOS, Windows, and Linux; the collaboration server is AGPL.
+It is built by a four-person team and continues the lineage of Crystal.
 
 ## Status
 
@@ -96,6 +94,7 @@ Not for terminal-first developers, and not for teams that need an independently 
 - 2026-12-27 - Volatile re-verification on the pushed signal, the releases re-read catching the same-day publish, recorded prerelease v0.88.0 (December 27, the command palette, cross-project task delegation under Settings > Project Permissions, iOS session pins syncing with the desktop, and Remote hosts in alpha with multi-folder hosts) as the new head above v0.87.2; the repository pushed December 27, 2026 (MIT, not archived).
 - 2026-12-31 - Volatile re-verification on the pushed signal, recorded prerelease v0.88.1 (December 30, the iOS message-box and photo pass with queued prompts staying in the queue strip and missing Thinking indicators fixed) as the new head above v0.88.0; the repository pushed December 30.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star figures and the run-by-run release-train chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the editor-type enumeration, the three-surfaces arrival history, and the paid-tier beta detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

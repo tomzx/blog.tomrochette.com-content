@@ -16,11 +16,9 @@ AgentTrace is an MIT-licensed local-first Rust TUI and CLI that reads the sessio
 
 ## What it is
 
-One Rust binary gives both interfaces: run `agenttrace` with no action to open the TUI, or pass flags such as `--overview`, `--audit`, `--recommend`, `--mcp-governance`, `--context-trends`, and `--delivery-evidence` for CLI and JSON output.
-It parses about 13 named coding-agent formats (Claude Code, Codex CLI, Qwen Code, Cline, Aider, Cursor exports, Hermes Agent, OpenCode, OpenClaw, Pi, Oh My Pi, Kimi CLI, Copilot-style logs) plus generic JSON and JSONL traces; v0.10.1 removed Gemini CLI (discontinued upstream), and Antigravity sessions under `~/.gemini/antigravity-cli` are still read.
-Install paths are Homebrew, npm, curl, and cargo; v0.10.0 dropped winget, added checksum-verified installers, and added an `agenttrace update` self-updater.
-Everything runs locally: no hosted backend is required, and tool steps keep metadata and duration without storing prompt, response, result, or tool-argument bodies.
-Reports render as JSON, Markdown, or self-contained HTML, and `--overview` can gate a CI job on session health, critical sessions, and tool-failure rate.
+AgentTrace is one Rust binary that works as a TUI or a CLI with JSON output, parsing about 13 named coding-agent formats, among them Claude Code, Codex CLI, OpenCode, and Cline, plus generic JSON and JSONL traces.
+It reports cost, tokens, latency, failures, and session health, renders reports as JSON, Markdown, or self-contained HTML, and can gate a CI job on session health and tool-failure rate.
+Everything runs locally with no hosted backend, and tool steps keep metadata and duration without storing prompt, response, or tool-argument bodies.
 Made by an independent developer (luoyuctl) under MIT.
 
 ## Status
@@ -91,6 +89,7 @@ Not for live observation, transcript search, or line-level provenance.
 - 2026-12-28 - Volatile re-verification: no release after v0.11.0 (read from the per_page=100 releases feed) and no default-branch commit after it, the 2026-12-28 push landing off the default branch; npm still distributes 0.10.1 with v0.11.0 unpublished there; open issues unchanged at 1 through the issues-only search with the repos endpoint reading 3 counting two open pull requests, forks unchanged at 10, the pushed date moved to 2026-12-28.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines answered 403 to the unauthenticated batch and were read through the authenticated API per the transient-403 ruling); no release after v0.11.0 (read from the per_page=100 releases feed) and no default-branch commit after it, master's newest commit still 2026-12-13 so the README coverage list and governance claims stand on the 12-13 read, and the pushed date unchanged at 2026-12-28; npm still distributes 0.10.1 with v0.11.0 unpublished there (re-read); the empty Hacker News footprint unchanged; open issues unchanged at 1 through the issues-only search with the repos endpoint reading 3 counting two open pull requests, forks unchanged at 10; the Compared-to agentsview figure swept from 75 supported-agent rows to the current 79 listed session sources per the sibling-count ruling (owed by the 12-30 recount).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the CLI flags, the format enumeration, the file path, and the install and version history; the facts and the references are unchanged.
 
 ## See also
 

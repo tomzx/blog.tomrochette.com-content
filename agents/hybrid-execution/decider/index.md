@@ -16,9 +16,9 @@ Decider is Mapika's Apache-2.0 family of one-pass typed decision models on Qwen3
 
 ## What it is
 
-A family of fine-tuned Qwen3.5 decoders that read a state plus typed questions and return one probability distribution per question from one forward pass, Choice over 2 to 255 options, Score over 2 to 10 described levels, and Noul as the probability of yes.
-The code is Apache-2.0 with a tests badge, the pip package pulls weights on first use (CUDA, else MPS, else CPU), and the family spans decider-2b (3,241 downloads and 115 likes on Hugging Face as of 2027-01-01), decider-4b, decider-12b (created 2026-09-29), and a 35B-A3B, plus GGUF loading for llama.cpp-class runtimes.
-The README leads with game demos (Tetris, Breakout, Pong, Snake, Connect Four at one forward pass per move) and a three-line decide call, with demos, seeds, and windows documented in docs/DEMOS.md.
+A family of fine-tuned Qwen3.5 decoders that read a state plus typed questions and return one probability distribution per question (Choice, Score, or Noul) from a single forward pass with no decoding.
+Mapika publishes it as Apache-2.0 code with open checkpoints on Hugging Face in four sizes (2B, 4B, 12B, and 35B-A3B), plus GGUF exports for llama.cpp-class runtimes.
+It deploys as a pip package with an HTTP server that pulls weights on first use and runs on CUDA, MPS, or CPU.
 
 ## Status
 
@@ -87,6 +87,7 @@ The disagreeable claim I will defend: decider-4b v2's fall from first to 41.24 i
 - 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live: the repository unchanged (pushed 2026-10-20), the 2B checkpoint's counts re-read at 4,042 downloads and 114 likes (4,210 and 114 on 2026-12-19, the rolling window down), the JevBench re-read extended to the v1.8.79 same-draw addendum chain (pool epochs 1 and 2, no new systems and no method change) holding every Mapika row and rank unchanged (decider-12b v2 still official #39 at 73.73, the 4B v2 at 43.08, the 2B at 8.01), and the Decision Index's 2026-12-21 regeneration (407 configurations) crowd-shifting the family's unchanged scores (the 31B (NVFP4) sixty-ninth, pplx v1.2 forty-seventh, the v1.3 rows fifty-first and 158th, Flash v1.2 163rd, chat ninety-eighth, the second chat 162nd, the 35B 210th, the 4B 267th, the 2B 337th, Jev 1.14 to one hundred sixth); fetched and re-cited.
 - 2027-01-01 - Rotation re-verification, every cited URL re-fetched and live: the repository unchanged (pushed 2026-10-20), the 2B checkpoint's counts re-read at 3,241 downloads and 115 likes (4,042 and 114 on 2026-12-25, the rolling window down with the like count up one), the JevBench re-read extended along the same-draw addendum chain to the v1.8.99 artifact (pool epochs 1 and 2, no new systems and no method change) holding every Mapika row and rank unchanged (decider-12b v2 still official #39 at 73.73, licence fields intact), and the Decision Index's 2026-12-31 regeneration (443 configurations, thirty-six new configurations among them third-party decider-named rows from other vendors) crowd-shifting the family's unchanged scores (the 31B (NVFP4) eighty-first, pplx v1.2 fifty-eighth, the v1.3 rows sixty-second and 182nd, Flash v1.2 187th, chat one hundred fourteenth, the second chat 186th, the 35B 239th, the 4B 300th, the 2B 371st, Jev 1.14 to one hundred twenty-fourth); the Ollaya citation re-pointed from the redesigned home page to the /search enumeration per the 2026-12-19 ruling; fetched and re-cited.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the download and like figures, the checkpoint dates, the tests-badge note, and the game-demo and README enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

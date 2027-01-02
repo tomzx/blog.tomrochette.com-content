@@ -16,10 +16,10 @@ AutoContext is Grey Haven's Apache-2.0 recursive self-improvement harness that r
 
 ## What it is
 
-A Python and TypeScript CLI (`autoctx`, PyPI `autocontext`, npm `autoctx`) from Grey Haven LLC, an applied AI venture studio, with a Pi extension, an MCP server, and a TUI.
-Give it a goal or a saved scenario and it drives an agent from Anthropic, OpenAI-compatible, OpenRouter, Claude Code, Codex, Pi, or your own vLLM, Ollama, or MLX endpoint through generations scored by the scenario's evaluator, keeping the useful lessons and discarding the rest.
-The kept lessons are context bundles, immutable manifests of playbook, hints, routing, and validation state whose components each carry a SHA-256 digest, promoted only through an outcome-gated pipeline under a campaign false-promotion budget.
-The `train` surface closes the loop's second leg: it distills verifier-scored trajectories into a LoRA adapter that the next run auto-resolves and serves, and kernel-evolution studies extend the same evidence discipline to GPU-kernel work.
+A self-improvement harness that runs your task against an evaluator through generations driven by the major model providers, Claude Code, Codex, or your own local endpoint, keeping the lessons that measurably helped and discarding the rest.
+Kept lessons are immutable context bundles promoted only through an outcome-gated pipeline, and a training command distills scored trajectories into a LoRA adapter the next run serves.
+It ships as a CLI with a Pi extension, an MCP server, and a TUI, and you run it on your own machine with your own API keys or GPU.
+Free and open source under Apache-2.0 from Grey Haven LLC, an applied AI venture studio.
 
 ## Status
 
@@ -80,6 +80,7 @@ Not for anyone expecting independently verified performance claims, and not as a
 - 2026-12-30 - Volatile re-verification: the 2026-12-30 pushed_at read through the events API as pull-request and issue-comment events with no commit behind them, main still quiet since the November 7 merge; no other drift (the PyPI re-read still at 0.18.0, the README's 0.19.1 pin still unresolvable).
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the package-name and provider enumerations and the pipeline detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

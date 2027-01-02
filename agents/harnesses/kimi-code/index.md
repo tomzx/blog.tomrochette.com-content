@@ -14,10 +14,10 @@ audience_notes: >
 
 ## What it is
 
-A terminal AI coding agent that reads and edits code, runs shell commands, searches files, fetches pages, and picks its next step from the feedback.
+A terminal AI coding agent from Moonshot AI, shipped as a single binary with a purpose-built TUI that reads and edits code, runs shell commands, and picks its next step from tool feedback.
 It works out of the box with Moonshot's Kimi models and can be pointed at other compatible providers.
-Distribution is a single binary (install script or npm), with a purpose-built TUI, video input in chat, conversational `/mcp-config` editing, a plugin marketplace with per-install trust levels, built-in `coder`, `explore`, and `plan` subagents, lifecycle hooks, and ACP support so Zed or JetBrains can drive a session.
-The code lives in two repositories: the original `MoonshotAI/kimi-cli` (Apache-2.0, created 2025-10-15, archived on GitHub as of 2026-10-02) and the newer canonical `MoonshotAI/kimi-code` (MIT, created 2026-05-22).
+Its feature surface adds a plugin marketplace, subagents, lifecycle hooks, and ACP support so editors such as Zed or JetBrains can drive a session.
+It is open source under MIT, with the older Apache-2.0 codebase archived and no longer maintained.
 
 ## Status
 
@@ -187,6 +187,8 @@ Not for teams that need local models, or anyone who needs more than one independ
 - 2026-12-29 - Extended the canary burst into December 29: both heads moved to the ad911e3 build (the desktop line through kimi-code-desktop@1.9.0-canary.20261229022333-ad911e3 and the npm line through 2.12.0-canary.20261229020126-ad911e3), npm latest still 2.11.1 and desktop stable still 1.8.1 (both December 27), and the pushed date refreshed to 2026-12-29 (GitHub API), against the GitHub releases API.
 - 2027-01-01 - Recorded the npm train's 2.12.0 stable (published December 30: `/undo` in `kimi acp`, so a session in an editor can go on after the provider rejects a message, with a skill named `undo` or `compact` running only as its slash command) and the desktop 1.9.0 stable (published December 30: the Changes tab replaced by a read-only review panel showing diffs inline across files), closing the canary burst that ran through December 29, with npm's dist-tags reading latest 2.12.0 beside a 2.13.0 canary line continuing through January 1 and the pushed date refreshed to 2027-01-01 (GitHub API), against the GitHub releases API and the npm registry.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install methods, the subagent and command names, and the repository-split history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

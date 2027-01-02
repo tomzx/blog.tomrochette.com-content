@@ -15,10 +15,9 @@ OpenConnector (oomol-lab/open-connector) is a source-available auth gateway from
 
 ## What it is
 
-A self-hosted TypeScript runtime (Node.js 22 or later in Docker, as a single binary, on Helm, Fly.io, or Cloudflare Workers) with SQLite or PostgreSQL state and local or S3-compatible file transit, offered also as OOMOL's hosted runtime.
-It handles API keys, OAuth 2.1 through its own authorization server with dynamic client registration and PKCE S256, custom credentials, and no-auth providers.
-The governance surface is four controls: scopes that partition connections and run history per tenant, runtime tokens minted with an immutable scope, action allow/block policies, and redacted run logs.
-The repository was created 2026-06-29 and carries 36 releases as of 2026-12-01, v1.11.0 on 2026-11-27 the latest.
+A self-hosted auth gateway (Docker, a single binary, or serverless platforms, also offered hosted) that brokers SaaS credentials: providers connect once, and agents act through governed tools while the underlying API keys and OAuth grants never leave the runtime.
+Its governance controls are per-tenant scopes, revocable runtime tokens minted with a fixed scope, per-action allow or block policies, and redacted run logs.
+Source-available under a modified Apache-2.0 license (free to self-host, a commercial license required to offer it as a hosted service), published by OOMOL.
 
 ## Status
 
@@ -77,6 +76,7 @@ Not for teams that need an OSI-approved license, a policy engine over arbitrary 
 - 2026-12-29 - Volatile refresh: the default branch moved to the 2026-12-29 commits (the Slack list_channels cursor fix, #1260, beside the provider-test prune and the star-history chore); the counters refreshed by type (2 open issues, 10 open pull requests as of 2026-12-29).
 - 2027-01-01 - Volatile refresh: the default branch moved to the ScreenshotRun, WatchCron, and SnapshotArchive provider additions (#1305 through #1307); the counters refreshed by type (3 open issues, no open pull requests as of 2027-01-01).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the release history and the OAuth-protocol enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

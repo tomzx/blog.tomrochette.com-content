@@ -16,10 +16,9 @@ Hive is Aden's Apache-2.0 Python runtime for "colonies" of agents: a persistent 
 
 ## What it is
 
-A zero-setup, model-agnostic runtime (OpenAI, Anthropic, and Gemini are the documented providers) where you describe an outcome in natural language and the Queen grows a colony of specialized clones to run it, coordinating through a shared ledger and a persistent plan with crash-safe park/resume and cost enforcement.
-Human oversight is built in as Sentinel, an out-of-band human-in-the-loop channel, alongside three-level observability.
-Surfaces are a CLI (`hive run`, `hive tui`, `hive deploy`), Docker self-host, and Aden Cloud for managed deployment, with a documented Claude Code integration (`/hive`) for building the agents.
-It is made by Aden, a five-person San Francisco company from Y Combinator's Winter 2020 batch that previously built the Acho data-worker app.
+A model-agnostic Python runtime where you describe an outcome in natural language and a persistent Queen agent grows a colony of specialized clones to run it, coordinating through a shared ledger and a persistent plan with crash-safe pause and resume, cost enforcement, and human oversight through Sentinel.
+It runs as a CLI, self-hosted in Docker, or managed on Aden Cloud, with a documented Claude Code integration for building the agents.
+It is made by Aden, a five-person San Francisco company from Y Combinator's Winter 2020 batch that previously built the Acho data-worker app, and it is free under Apache-2.0.
 
 ## Status
 
@@ -80,6 +79,7 @@ My disagreeable claim: **the 11.1k stars measure the colony pitch, not the artif
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; the default branch's latest commit stays 2026-12-10 with v1.0.16 (2026-11-29) still the latest release (GitHub API).
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v1.0.16 (2026-11-29) still the latest release, pushed 2026-12-11 unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the provider enumerations and the command mentions; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

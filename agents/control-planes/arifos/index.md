@@ -16,12 +16,9 @@ arifOS (ariffazil/arifOS) is an AGPL-3.0 governance kernel for MCP agents that e
 
 ## What it is
 
-A single-maintainer kernel you self-host or reach as the maintainer's public MCP endpoint (streamable HTTP, eight canonical verbs, published schemas), installable with `pip install arifos` and calendar-versioned (PyPI 1!2026.12.8).
-The federation assigns roles so no component holds all the power: AAA does discovery and attention, arifOS judges, A-FORGE executes (file, service, and git mutations gated by per-action-class budgets, HMAC-signed requests, and a receipt per run), FRAME witnesses, and VAULT999 remembers, with proposer-judge-executor-witness separation stated as an invariant.
-The thirteen floors are the policy gates, the pinned independent audit naming F2, F11, F12, and F13 as the ones failing, and the wire contract answers with seven verdicts rather than a boolean.
-Since 2026-10-30 the kernel's init envelopes also carry a model-governance card naming the model provenance of each response, minted server-side only and answering UNKNOWN fail-closed when absent, which took the enforcement surface from 32 to 33.
-Verdicts land in VAULT999 (457,000-plus append-only records per the repository's own manifest) with decision context, evidence references, and provenance hashes, and an A2A v1.0 agent card exposes the kernel to agent-to-agent discovery.
-The maintainer positions it as the layer between "agent wants to act" and "action is permitted", explicitly not a model, not an agent framework, and not a sandbox.
+A governance kernel that judges each proposed MCP agent action against thirteen policy floors before it executes, answering with one of seven verdicts and recording each verdict in an append-only hash-chained ledger.
+You can self-host it or reach the maintainer's public MCP endpoint.
+Free and open source under AGPL-3.0, maintained by a single developer, GitHub user ariffazil.
 
 ## Status
 
@@ -95,6 +92,7 @@ Not for anyone who needs verified actor identity, measured floors, or a communit
 - 2026-12-29 - Volatile refresh: the default branch moved to the 2026-12-29 boundary merges (#1174 and #1173, the EX-ARIFOS-002-001 exception expiry extended to 2027-01-21); the counters refreshed by type (9 open issues, 15 open pull requests as of 2026-12-29).
 - 2027-01-01 - Volatile refresh: the default branch moved to the 2026-12-31 merges (the F13-approved README/state re-stamp close-out, #1193, beside the OSV-confirmed cross-spawn, fast-uri, and hono dependency overrides, #1190); the counters refreshed by type (9 open issues, 24 open pull requests as of 2027-01-01).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the component enumerations, the audit-floor history, and the version and record-count figures; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -15,9 +15,8 @@ OpenReview is Vercel Labs' beta, self-hosted AI code review bot: deploy it on Ve
 ## What it is
 
 **It is the vendor-labs demo pattern in miniature: four days of commits, 1,696 stars, then silence.**
-The bot triggers on an @openreview mention, runs Claude inside an isolated Vercel Sandbox (a Firecracker microVM product that has since gone generally available) with full repository access, and posts line-level comments with GitHub suggestion blocks for one-click fixes.
-It can fix formatting, lint errors, and simple bugs itself, then commit and push to the PR branch.
-The README states it was "built as an internal project to help the Vercel team test their technologies together", warns of rough edges and breaking changes, and ships as a one-click deploy wired to Upstash KV storage.
+OpenReview is a beta self-hosted review bot from Vercel Labs: mention @openreview on a pull request and it runs Claude inside an isolated Vercel Sandbox with full repository access, posting line-level comments with one-click suggestion blocks and fixing formatting, lint, and simple bugs itself.
+You deploy it yourself on Vercel with Upstash KV storage, and its repository declares MIT but ships no license file.
 
 ## Status
 
@@ -76,6 +75,7 @@ My disagreeable take: a one-word MIT line with no license file is barely better 
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched live; dormancy re-confirmed (still pushed March 6, still zero releases, the license endpoint still 404, the README's bare MIT line unchanged at lines 5 and 177 to 179, the Sandbox docs still describing microVM isolation and Active CPU pricing, the Show HN still 4 points and one comment); the fork count read 123 and is dated in Status.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live; dormancy re-confirmed (still pushed March 6, still zero releases, the license endpoint still 404, the README's bare MIT line unchanged at line 179, the Sandbox docs still describing microVM isolation and Active CPU pricing, the Show HN still 4 points and one comment); the fork count re-read 123, the same as the 2026-12-25 reading; no factual drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the README quotations and commentary and the product-history parenthetical; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

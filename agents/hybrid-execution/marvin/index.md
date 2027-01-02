@@ -16,10 +16,8 @@ Marvin is Prefect's Apache-2.0 Python framework for producing structured outputs
 
 ## What it is
 
-A pip-installable Python framework by Prefect (the workflow-orchestration company), MIT of workflow tools rather than an AI vendor, Apache-2.0 licensed, currently at PyPI 3.3.2 (2026-12-01).
-The structured-output half is the 2.x API kept at the package's top level: `marvin.extract` pulls native types from text, `marvin.cast` converts input into a TypedDict or Pydantic model, `marvin.classify` picks an enum label, and `marvin.generate` produces n typed objects from a description.
-The agentic half arrived with 3.0, ported from ControlFlow, Prefect's separate agent framework whose repository is now archived: discrete `Task` objects describe objectives, `Agent`s (one per specialty) are assigned to them, and `Thread`s compose tasks into larger flows.
-Under the model layer it is Pydantic AI all the way: the README states Marvin natively supports every model Pydantic AI supports, so the provider surface is that library's, OpenAI by default.
+Marvin is an Apache-2.0 Python framework by Prefect, the workflow-orchestration company, that turns unstructured input into typed Pydantic values through four plain functions covering extraction, casting, classification, and generation.
+It adds a task-agent-thread layer that composes those calls into agent flows, it runs on Pydantic AI's provider surface, and it installs as a pip package you self-host.
 
 ## Status
 
@@ -83,6 +81,7 @@ The disagreeable claim I will defend: Marvin's four-function API is the correct 
 - 2026-12-23 - Rotation re-verification, every cited URL re-fetched and holding (repository, README, PyPI at 3.3.2, the releases feed still ending at v3.3.2 of 2026-12-01, the project site at /welcome, the archived ControlFlow, both HN threads at 127 and 20 points): the repository still pushed 2026-12-15 with no default-branch commit past the #1481 turbopuffer bump and no release past v3.3.2; forks re-read at 436 and open issues at 172 on the repository endpoint, which counts pull requests too; nothing else changed.
 - 2026-12-29 - Rotation re-verification, every cited URL re-fetched and live (repository, README, PyPI at 3.3.2, the releases feed still ending at v3.3.2 of 2026-12-01, the project site at /welcome, the archived ControlFlow, both HN threads at 127 and 20 points): the repository pushed 2026-12-23 on branch activity with the default branch head still the #1481 turbopuffer bump and no release past v3.3.2; forks re-read at 437 and open issues at 179 on the repository endpoint, which counts pull requests too; nothing else changed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the function enumeration, the version history, and the release figure; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

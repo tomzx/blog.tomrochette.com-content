@@ -17,10 +17,9 @@ Anthropic structured outputs is the Claude API feature that constrains responses
 
 ## What it is
 
-**Two independent halves that compose in one request.**
-JSON outputs put a `json_schema` in `output_config.format` so Claude's text response is guaranteed schema-valid, with `messages.parse()` helpers over Pydantic models and Zod schemas in the Python and TypeScript SDKs.
-Strict tool use adds `strict: true` to a tool definition so tool names and inputs are grammar-validated at sampling time.
-Before the native feature, the documented workaround was forcing a tool via `tool_choice` and reading its arguments, and every model older than Sonnet 4.5 still has to work that way.
+Two independent halves of the Claude API from Anthropic that compose in one request: JSON outputs and strict tool use.
+JSON outputs guarantee that Claude's text response matches a JSON Schema, and strict tool use validates tool names and inputs at sampling time, so an agent loop stops failing on malformed tool arguments.
+Both run on Anthropic's hosted Claude API through its official SDKs, with nothing to install, as a proprietary feature of the paid platform.
 
 ## Status
 
@@ -82,6 +81,7 @@ Not for schemas that lean on numeric constraints, recursion, or dozens of option
 - 2026-12-26 - Rotation re-verification: all six cited URLs re-fetched and live, and the supported-model list moved from nineteen models to twenty-one (the Opus 5.6 and Sonnet 5.6 point releases joining the metadata, twenty slugs against eighteen, the first movement since the 5.2 point releases joined between the 2026-11-08 and 2026-11-15 reads), with the examples now leading with Opus 5.6 and the tool-use token table gaining Opus 5.6 and Sonnet 5.6 rows at 285 tokens beside the 286-for-Opus-5-and-5.5 and 675-for-Opus-4.7 figures holding; the schema-rules sub-page's limits re-read unchanged, the rendered page still carrying no Mythos Preview tier and still naming Sonnet 4.5 only by text, and the launch blog and Willison post holding.
 - 2027-01-01 - Rotation re-verification, all six cited URLs re-fetched and live, with one change the current docs forced: the schema-rules sub-page replaced its published complexity numbers with a single explicit limit of 256 strict tools per request plus undocumented internal compiled-schema size limits (the 400 "Schema is too complex for compilation" error) and the same 180-second compilation timeout, so the Cautions' 20-tools, 24-optional, and 16-union figures are corrected as no longer documented, while the JSON-schema subset itself re-read unchanged (no recursion, minItems only 0 or 1, additionalProperties false, regex without backreferences); the supported-model list unchanged at twenty-one models (the same twenty slugs, the rendered page still carrying no Mythos Preview tier and Sonnet 4.5 still text-only), the examples still leading with Opus 5.6, and the tool-use token table still reading 285 for the 5.6 rows, 286 for Opus 5 and 5.5, and 675 for Opus 4.7 with auto; the launch blog and Willison post holding.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the SDK helper enumeration and the pre-feature workaround history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

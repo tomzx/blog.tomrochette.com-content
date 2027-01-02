@@ -14,9 +14,9 @@ Conor Bronsdon's Chain of Thought is a podcast-plus-newsletter operation that fo
 
 ## What it is
 
-The Chain of Thought podcast (chainofthought.show) has run past episode 95 with guests from NVIDIA, Google DeepMind, AMD, and beyond, hosted by Bronsdon (per the podcast site, fetched this run).
-The Substack newsletter (newsletter.chainofthought.show) publishes up to four free emails a month: essays with a point of view on AI infrastructure, developer tools, and consolidation, plus the ideas from the interviews that deserve more time.
-The about page grounds his vantage: evaluation and infrastructure experience at Modular, Galileo AI, and LinearB, so the analysis comes from the eval-and-DevEx side of the industry rather than from a lab or a platform vendor.
+The Chain of Thought podcast, hosted by Conor Bronsdon, plus a Substack newsletter publishing up to four free emails a month.
+The podcast interviews builders about AI-agent adoption decisions, reliability, and cost, and the newsletter publishes essays with a point of view on AI infrastructure and developer tools.
+Bronsdon's background is evaluation and infrastructure engineering at Modular, Galileo AI, and LinearB, so the analysis comes from the eval-and-DevEx side of the industry rather than from a lab or a platform vendor.
 
 ## Status
 
@@ -64,6 +64,7 @@ Not for hands-on harness technique or model-layer depth; the register is adoptio
 - 2026-12-24 - Created from the alternbits/awesome-ai-newsletters wiring run's handoff, admitted on the named-voice check (Bronsdon hosts and signs) and active cadence (twelve 2026 posts through 2026-12-09).
 - 2027-01-01 - Rotation re-verification, every cited URL re-fetched and live, no claim moved: the feed still ends at the 2026-12-09 essay with twelve 2026 posts and the counter still reads over 1,000 subscribers.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the newest-essay evidence per the owner Status ruling, removing the cadence train, the topic list, and the subscriber line.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the fetch trail, the guest-organization enumeration, and the episode count; the facts are unchanged.
 
 ## See also
 

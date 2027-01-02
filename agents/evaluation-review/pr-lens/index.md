@@ -16,11 +16,9 @@ PR Lens draws every pull request as animated architecture and data-flow diagrams
 
 ## What it is
 
-An MIT tool from the coldtea organization (prlens.dev) with four delivery surfaces: a GitHub App that comments on every push, a GitHub Action, an npm CLI (`@coldtea/pr-lens-cli`, 0.15.1 published 2026-11-08) that renders a diff into a schema-valid graph with your own model key, and an agent skill installed with `npx skills add coldteadotai/pr-lens`.
-The renderer is custom rather than Mermaid, and draws a blast-radius view (green new, amber changed, red removed components against the surrounding system), step-by-step data-flow animations, payload panels on every arrow, folding sections for zoom, and a full-size interactive canvas with walkthroughs.
-Your coding agent can also connect to the canvas live: questions in the terminal come back as annotated diagram steps.
-The hosted App's comment now goes beyond the drawing: the product site's setup flow says the App posts the diagrams plus a code review that flags bugs and security problems ranked by risk, with autofix and agent prompts, while the Action, CLI, and skill draw only (the site tells would-be Action users the code review "only comes with" the hosted App).
-The README documents none of that, only the drawing surfaces plus GitLab and Bitbucket support alongside GitHub, so the judging layer lives in the closed hosted tier, not this MIT repository.
+PR Lens is an MIT-licensed tool from the coldtea organization (prlens.dev) that draws every pull request as animated architecture and data-flow diagrams, posted as a comment on the pull request itself.
+It ships as a hosted GitHub App, a GitHub Action, a command-line tool, and an agent skill, with a custom renderer that draws blast-radius views and step-by-step data-flow animations rather than stock diagrams.
+The open-source surfaces draw only; the hosted App adds model-authored code-review findings (risk-ranked bug and security flags), so the judging layer is closed while the drawing core is open.
 
 ## Status
 
@@ -85,6 +83,7 @@ Not for defect detection from the open-source core (it renders, not judges), and
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the two api.github.com endpoints read through the authenticated API per the shared-pool ruling), all claims re-confirmed unchanged (the default branch last moved 2026-12-03, v0.15.0 still the newest GitHub release, the npm CLI still 0.15.3 from 2026-11-24, the product site still leading with the vendor-run Martian bench claim, Martian's README still not listing PR Lens, and the three Show HN threads unchanged).
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (the two star-history chart URLs answered 503 to the batch fetcher and settled 200 image/svg+xml on solo retries per the 2026-12-02 ruling), all claims re-confirmed unchanged (the default branch last moved 2026-12-03 with v0.15.0 the newest GitHub release, and npm still 0.15.3 from 2026-11-24 re-read from the registry).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures, the adoption commentary, and the accuracy-saga prose, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the version references, and the README and product-site commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

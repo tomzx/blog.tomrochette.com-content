@@ -16,10 +16,9 @@ Letta is the company and platform built by the MemGPT creators: a memory-first c
 
 ## What it is
 
-Out of UC Berkeley's Sky Computing Lab (founders Charles Packer and Sarah Wooders, advised by Ion Stoica and Joey Gonzalez), the team shipped the MemGPT paper, then a stateful-agent server, and now Letta Code: an Apache 2.0 npm harness where agents persist across sessions and rewrite their own context.
-Memory is explicit and white-box: editable "memory blocks", a `/remember` command, sleep-time consolidation ("dreaming"), and MemFS, which tracks agent context in git.
-**The design bet is that memory belongs inside the harness as tokens the agent can edit, not in a retrieval service beside it.**
-Surfaces now include the CLI, desktop app, chat.letta.com, messaging channels, an Agent SDK, and Letta Cloud.
+Letta, out of UC Berkeley's Sky Computing Lab (founders Charles Packer and Sarah Wooders, advised by Ion Stoica and Joey Gonzalez), makes Letta Code, a memory-first coding harness from the MemGPT creators where agents persist across sessions and rewrite their own context.
+Memory is explicit and white-box: editable memory blocks, sleep-time consolidation, and git-tracked context the agent edits itself, on the bet that memory belongs inside the harness rather than in a retrieval service beside it.
+It runs as a CLI, a desktop app, chat.letta.com, messaging channels, and an Agent SDK beside Letta Cloud, with the code Apache 2.0 and a free-to-enterprise hosted ladder.
 
 ## Status
 
@@ -98,6 +97,7 @@ Not for teams wanting stable infrastructure: the V1 server burial proves the roa
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (letta.com and the launch post answered 403 again, the site-wide wall of the 2026-11-13 ruling with the citations standing; the docs pricing page served its navigation shell with no plan text on this fetch, the ladder standing on its 2026-12-28 read); the landing-page repository still quiet since 2026-10-18 with no release after 0.16.8; the letta-code train extended to v0.34.140 (2027-01-01), thirteen cuts past the recorded v0.34.127.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the ship-order history narrative, the command enumeration, and the feature list; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

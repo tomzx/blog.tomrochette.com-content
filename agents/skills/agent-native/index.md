@@ -16,10 +16,9 @@ Agent-Native is Builder.io's two-piece ecosystem: an MIT TypeScript framework (g
 
 ## What it is
 
-The framework defines each capability once as an action with a schema: the agent calls it as a tool, the UI calls it from code, and both paths get the same validation and permissions, exposed over HTTP, MCP, A2A, and a CLI.
-The apps built on it (Slides, Plans, Mail, and a wider gallery) are what the bridge skills drive: `/an` opens a granted app beside the conversation, `/webmcp` prefers a page's MCP tools over browser automation.
-The rest of the pack is portable doctrine: `/agent-watchdog` audits another agent's work, `/plan-arbiter` chooses between competing plans, `/read-the-damn-docs` forces a docs pass before guessing, `/stay-within-limits` pauses execution at 95% usage, with `/visual-plan` and `/visual-recap` as human review surfaces, and a nine-entry "factory" family (added by 2026-10-09) experiments with autonomous delivery, turning product and maintenance signals into gated, reviewed changes.
-Install is `npx @agent-native/skills@latest add`, which writes to the shared `.agents` path (Codex, Pi, Cursor, OpenCode, Copilot) plus Claude Code's native path, and the catalog repo doubles as a Claude Code and Cowork plugin marketplace; the npm package itself publishes from the framework monorepo.
+Agent-Native is Builder.io's two-piece stack for making apps agents can work inside: a TypeScript framework where the agent and the app UI call the same validated actions, and a curated pack of 30 skills that wires coding agents into Builder.io's apps and adds portable workflow disciplines like plan review and docs-first checks.
+The skills run in any harness that reads the Agent Skills standard, including Claude Code, Codex, Pi, Cursor, OpenCode, and Copilot.
+Both pieces are free and open source under MIT, made and published by Builder.io.
 
 ## Status
 
@@ -123,6 +122,8 @@ My disagreeable claim: the apps and the framework are the least durable half, th
 - 2027-01-01 - Volatile refresh on the pushed and released signals: the 12-31 evening train crossed the npm stable to 0.4.45 (published 2026-12-31T20:43Z) with releases/latest keying @agent-native/agentkit@0.249.1 (published 2026-12-31T20:54:47Z), the nightlies on the 0.4.46 train, pinned downloads at 20,752 over 2026-12-26 to 2027-01-01 (after 21,388 over 12-25 to 12-31), mod's registry latest at 0.2.11 beside release tags still keying the an-mod spelling (an-mod@0.2.11 tagged 2026-12-31T20:54Z), the pack repo still at its 2026-12-18 #136 sync, and the 12-31 evening and 2027-01-01 framework pushes remaining app development and docs with no skills-surface touch and no pack export.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the skill and app enumerations, and the factory-family feature history; the facts and the references that still ground claims are unchanged.
+
 ## See also
 
 - [skills.sh](../skills-sh/index.md) - the registry layer this pack sits alongside

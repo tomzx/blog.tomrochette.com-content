@@ -18,11 +18,9 @@ CodeAlive is a hosted context engine that builds a code graph and hybrid retriev
 
 ## What it is
 
-A cloud service that indexes connected repositories into a code graph (files, symbols, calls, dependencies, tests) refreshed on every push, then answers queries with hybrid retrieval, semantic search plus lexical match plus graph traversal, returning cited results.
-Agents reach it through a hosted MCP endpoint (`https://mcp.codealive.ai/api/`, OAuth or API key), a local Docker MCP server that still authenticates to the cloud, or a REST API; an `npx @codealive/installer` command wires Claude Code, Cursor, VS Code, Windsurf, Cline, Codex, and, as of the 2026-12-16 re-check, OpenCode.
-Tool API v3 (shipped 2026-07-11) exposes eleven read-only operations from search through relationship traversal to a stateless `chat` synthesis fallback, and CodeAlive 3.0 (announced 2026-07-17) added a read-only ContextResearchAgent and the vendor's own RepoContextBench.
-The core is closed-source software from a small London company, sold as cloud SaaS by default.
-A sales-assisted self-hosted deployment (Docker Compose or Kubernetes/Helm inside your VPC, bring-your-own OpenAI-compatible LLM, indexing against your own Git server) is also offered as of 2026-10-06, while the cloud product's local Docker MCP server still authenticates to the cloud.
+A cloud service from a small London company that indexes connected repositories into a code graph refreshed on every push and answers queries with hybrid retrieval, semantic plus lexical plus graph traversal, returning cited results.
+Agents reach it through a hosted MCP endpoint or a REST API, and a sales-assisted self-hosted deployment inside your own VPC (bringing your own OpenAI-compatible LLM) is also offered.
+The core is closed-source software, sold as cloud SaaS by default.
 
 ## Status
 
@@ -85,6 +83,7 @@ My disagreeable claim: CodeAlive's pricing model, the engine unbundled from the 
 - 2026-12-28 - Full rotation re-verification: every cited URL re-fetched and intact (the homepage tier table re-read unchanged at Free $0, Hobby $15, Pro $50, and Team from $100 with the per-action rates confirmed on the page at $0.02 search, $0.15 chat, $0.30 deep analysis, and $0.50 code review, the self-hosted page still carrying its no-SOC-2-badge statement by its own text, the pricing URL alive, the quickstart, the MCP docs live with the tool surface present, the 3.0 announcement re-read with Tool API v3, the ContextResearchAgent, and RepoContextBench all present, the installer package still at 1.0.8 since 2026-02-16, and the HN search returning only unrelated keep-your-code-alive-class titles); no claim changed.
 - 2027-01-01 - Full rotation re-verification: every cited URL re-fetched and intact (the homepage tier table re-read unchanged at Free $0, Hobby $15, Pro $50, and Team from $100 with the per-action rates confirmed on the page at $0.02 search, $0.15 chat, $0.30 deep analysis, and $0.50 code review, the self-hosted page still carrying its no-SOC-2-badge statement by its own text, the pricing URL alive, the quickstart, the MCP docs live with the tool surface present, the 3.0 announcement with Tool API v3, the ContextResearchAgent, and RepoContextBench present, the installer package still at 1.0.8 since 2026-02-16, and the title-restricted strict HN search returning zero stories); no claim changed.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner Status ruling, removing the adoption commentary, the vendor-only-evidence recap, and the fetch trails, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the host-tool enumeration, the release history, and the endpoint details; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

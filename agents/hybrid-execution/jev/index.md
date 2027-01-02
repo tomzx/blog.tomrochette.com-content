@@ -16,11 +16,10 @@ Jev is TypeSafe AI's first "System One model": a frontier-class model that gener
 
 ## What it is
 
-A closed early-access API from TypeSafe AI, a two-years-in-stealth lab founded by Diogo Almeida, whose prior work at OpenAI was the instruction-following research behind ChatGPT.
-You send a state and typed questions across three primitives, Choice (pick an option, cardinality up to 255), Score (grade against a rubric), and Noul (a 0-1 truth value), and one request evaluates every question in parallel against the same state, returning typed answers with probability distributions and confidence.
-The model was trained with a new method the lab calls Reinforcement Learning for Calibrated Decisions (RLCD), and the launch post claims 70-500ms end-to-end latency (40-200x faster than frontier LLM calls), $0.042 per million input tokens, and free output, with the workflow evals site claiming up to 193.6x faster and 444.6x cheaper than LLM reference calls.
-Those two multiples no longer appear in the evals site's served content as of 2026-10-06, which now leads with accuracy-versus-cost charts, so I read them as a past reading rather than a live claim.
-The only open artifact is the MIT [system-one-adapter-python](https://github.com/typesafe-ai/system-one-adapter-python) wrapper (about 390 stars as of 2026-10-10, created 2026-08-08) that gives competing LLMs the same structured-decision API for benchmarking.
+A closed, early-access API from TypeSafe AI, a two-years-in-stealth lab founded by Diogo Almeida, whose prior work at OpenAI was the instruction-following research behind ChatGPT.
+You send a state and typed questions across three primitives, Choice (pick an option), Score (grade against a rubric), and Noul (a 0-1 truth value), and one request evaluates every question in parallel against the same state, returning typed answers with probability distributions and confidence.
+The vendor trains it with a method it calls Reinforcement Learning for Calibrated Decisions and prices it per million input tokens, with output free.
+The only open artifact is the MIT [system-one-adapter-python](https://github.com/typesafe-ai/system-one-adapter-python) wrapper that gives competing LLMs the same structured-decision API for benchmarking.
 
 ## Status
 
@@ -115,6 +114,7 @@ The disagreeable claim I will defend: this category's four existing members all 
 - 2026-12-31 - Rotation liveness-and-drift pass (every cited URL re-fetched and live, the slice already rotation-verified 2026-12-25): the JevBench read moved to the v1.8.82 artifact (the same-draw addendum chain continued through v1.8.80 and v1.8.81, pool epoch e2, both vendor rows holding API composite nineteenth and twenty-third at unchanged 71.45 and 70.15) and the pricing page re-read unchanged ($0.042 per million input tokens, output free, the 50-percent-off Launch Celebration still running through 2026-12-31 UTC); fetched and re-cited.
 - 2027-01-01 - Out-of-rotation board re-fetch at the coordinator handoff: the Decision Index's 2026-12-31 regeneration (443 configurations, generated 2026-12-31T02:12:48Z) crowd-shifted the three vendor rows at unchanged scores, the 1.16 sixty-seventh to seventy-ninth, the 1.14 one hundred sixth to one hundred twenty-fourth, and the 1.13 reference one hundred eighteenth to one hundred thirty-sixth; fetched and re-cited.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the launch-post latency multiples, the evals-site fetch trail, and the adapter star and creation figures; the evals-site reference grounding only the removed multiples went with it.
 
 ## See also
 
@@ -129,7 +129,6 @@ The disagreeable claim I will defend: this category's four existing members all 
 - https://typesafe.ai/blog/introducing-system-one-models-and-jev - the launch post: claims, RLCD, primitives, pricing, admitted nuances
 - https://docs.typesafe.ai/ - the three primitives (Choice, Score, Noul), parallel evaluation, decompose-and-compose patterns
 - https://typesafe.ai/pricing - the vendor's pricing page: Jev 1.14 and Jev 1.13 at $42 per billion input tokens ($0.042 per million) with 64k per-request and 32k per-question context lengths (fetched 2026-11-29)
-- https://evals.typesafe.ai/ - the workflow evals site behind the 193.6x/444.6x claims (fetched 2026-10-06; the served content no longer carries those figures and now leads with accuracy-versus-cost charts, and the Wayback availability API rate-limited both attempts)
 - https://github.com/typesafe-ai/system-one-adapter-python - the MIT adapter, the only open artifact (stars, dates via the GitHub API)
 - https://news.ycombinator.com/item?id=49717558 - the launch thread (1,989 points as of 2026-10-06), its skepticism the critical source
 - https://github.com/vinnylarouge/jevlike - the community reverse-engineering of a Jev-like model within a day

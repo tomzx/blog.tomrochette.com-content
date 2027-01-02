@@ -17,12 +17,9 @@ Concord MCP is an MIT-licensed MCP server and CLI that gives coding agents shari
 ## What it is
 
 **Concord coordinates the agents you already run instead of adding another runtime.**
-Concord AI's TypeScript MCP server installs from npm as `@concord-ai/concord-mcp` and keeps its state in a local SQLite database under `.concord/` at the repository root, beside human-readable `HANDOFF.md` and `REVIEW_PACKET.md` artifacts.
-Agents coordinate through five MCP tools: `start_work` registers presence, claims a task, and reports scope overlaps before editing, `inspect_work` reads workspace and task state, inboxes, and durable prompt/reply threads, `update_work` records context or sends live messages, `transfer_work` handles assignment, acceptance, handoffs, and reassignment, and `finish_work` records evidence and marks tasks review-ready, complete, or closed.
-Humans inspect the same workspace through a `concord` CLI with `status`, `dashboard` (a live TUI), `tasks`, `handoff`, and `review-packet` commands.
-`concord setup` registers the server and merges instructions into Claude Code, Codex, Cursor, Gemini CLI, Grok Build, Goose, GitHub Copilot CLI, and Antigravity configs.
-A hosted cloud tier in early access syncs the same work-state across machines.
-The project states explicitly that it is not an orchestrator, code reviewer, hosted sync service, or autonomous agent.
+A TypeScript MCP server plus a companion CLI from Concord AI that gives coding agents sharing one repository a shared work-state of task claims, live agent-to-agent messaging, ownership handoffs, and review packets, with humans inspecting the same state from the terminal.
+It plugs into MCP-aware harnesses such as Claude Code, Codex, Cursor, and Gemini CLI, keeps its state locally, and a hosted cloud tier in early access syncs that state across machines.
+Free and open source under MIT, with paid cloud and team tiers.
 
 ## Status
 
@@ -92,6 +89,7 @@ Not for single-agent workflows, for teams needing enforced isolation rather than
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the pricing page re-read unchanged at $15 per seat per month, npm re-read at 0.29.1 across 43 versions with the trailing-month window re-queried at 4,621, the FollowAgents review page 403 to scripted clients again with its recorded facts standing); v0.29.1 (2026-12-16) still the release head, the push recorded at 2026-12-18.
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository, pricing re-read unchanged at $15 per seat per month, npm, the Hlido review); the FollowAgents review page 403 to both scripted clients and curl with a browser UA, now serving a Cloudflare challenge, its recorded facts standing.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner Status ruling, removing the star and download figures and the run-by-run release-train chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the MCP-tool and CLI-command enumerations, the npm install naming, and the setup steps; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,11 +16,9 @@ Kanzo is an AGPL-3.0 single Rust binary that serves a kanban board in your brows
 
 ## What it is
 
-One 5.0 MB program (SQLite included) that starts in about 3 milliseconds and holds the whole board in `~/kanzo`: `kanzo.db` for tasks and `config.toml` for port, bind address, and MCP-over-HTTP settings, measured at 5 MB idle and 12 MB with 3,000 tasks on an Apple M4.
-You get three doors onto the same store: the browser board at `localhost:4242`, the `kanzo` CLI for terminals and scripts, and MCP for agents, either stdio (`kanzo mcp`, wired up for Claude Code and Codex in the README) or HTTP at `/mcp` on the running board.
-The agent surface is deliberately small: ten tools (`list_projects`, `create_project`, `link_repo`, `list_tasks`, `get_task`, `create_task`, `update_task`, `add_comment`, `next_task`, `delete_task`), about 1,000 tokens of schema read once per session, with an agent's project found from the git remote of the repo it works in.
-Beyond one machine: `kanzo share on` and `kanzo join` put several computers and their agents on one live board over the network or a VPN with no logins, a private git repo you own syncs the board between machines you use one at a time, and `kanzo export` prints the board as Markdown or JSON.
-Emanuele Micheletti (the emanuele-em identity) maintains it, with GitHub-signed release artifacts checkable through `gh attestation verify`, a crates.io package, and installer scripts for macOS, Linux including the Raspberry Pi, and Windows.
+Kanzo is a single Rust binary that serves one shared task board over a local SQLite file: humans watch and move cards on a browser board or a CLI, while coding agents work the same cards through an MCP server with ten small tools.
+It runs locally with no account, no server, and no setup, and several machines can join one live board over a trusted network.
+Free and open source under AGPL-3.0, maintained by Emanuele Micheletti (the emanuele-em identity).
 
 ## Status
 
@@ -86,6 +84,7 @@ My disagreeable claim: the shared visual board is the underused primitive here, 
 - 2026-12-28 - Rotation re-verification with every cited URL re-fetched live (README with the VS Code extension link intact, API, releases, CHANGELOG with 0.4.3 still at the head, the ten-tool MCP surface intact in src/mcp.rs, crates.io, the HN search still at zero project story hits): pushed_at moved to 2026-12-28 off main (main's newest commit still 2026-12-17, the 47-commit unreleased count unchanged) and counts refreshed (155 forks, 6 open issues, 12 open issues and pull requests by the repository API, crates.io at 378 total downloads); v0.4.3 still the newest release.
 - 2027-01-01 - Rotation re-verification with every cited URL re-fetched live (README with the 5.0 MB line and the VS Code extension link intact, API, releases with v0.4.3 still the newest, CHANGELOG with 0.4.3 still at the head, the ten-tool MCP surface intact in src/mcp.rs, crates.io, the HN search still at zero project story hits): the 47-commit unreleased count past v0.4.3 unchanged from the compare with main's newest commit still 2026-12-17 and pushed_at still 2026-12-28 off main, and counts refreshed (156 forks, 6 open issues and 12 open issues and pull requests by the repository API, the search split 6 and 6, crates.io at 386 total downloads); v0.4.3 still the newest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the file and tool enumerations and the install and sharing commands; the facts and the references that still ground claims are unchanged, and the crates.io reference grounding only the removed install detail went with it.
 
 ## See also
 
@@ -101,5 +100,4 @@ My disagreeable claim: the shared visual board is the underused primitive here, 
 - https://api.github.com/repos/emanuele-em/kanzo/releases - the release history through v0.4.3 (2026-11-29), the newest release
 - https://raw.githubusercontent.com/emanuele-em/kanzo/main/CHANGELOG.md - the v0.4.1 notes: agent self-update, the board restart, markdown tables
 - https://raw.githubusercontent.com/emanuele-em/kanzo/main/src/mcp.rs - the ten-tool MCP surface, the next_task handout-by-move, and comment authorship defaults
-- https://crates.io/api/v1/crates/kanzo - the cargo package, newest version 0.4.3 as of 2027-01-01
 - https://hn.algolia.com/api/v1/search?query=kanzo&tags=story - zero story hits as of 2027-01-01, the missing independent footprint

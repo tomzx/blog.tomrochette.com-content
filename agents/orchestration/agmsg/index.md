@@ -16,9 +16,8 @@ audience_notes: >
 ## What it is
 
 Each agent gets a mailbox, and messages are rows in a local SQLite database, so the basics need only bash and sqlite3, with no daemon, no network, and no MCP server.
-An optional resident service, agmsgd, pushes new-message notices directly into Claude Code and Codex sessions, and per-agent delivery modes cover agmsgd, monitor (legacy), turn-end pull, both, and off.
-Teams can sync between computers through a server you host.
-fujibee maintains it as plain bash scripts under the MIT license, with installs through npx, a Claude Code plugin marketplace entry, or a curl one-liner that lands a skill file at ~/.agents/skills/agmsg/.
+An optional resident service pushes new-message notices directly into agent sessions, and teams can sync between computers through a server you host.
+fujibee maintains it as plain bash scripts under the MIT license.
 
 ## Status
 
@@ -67,6 +66,7 @@ Not for teams needing an auditable coordination ledger (Concord MCP), hosted roo
 
 - 2027-01-01 - Created.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the delivery-mode enumeration and the install commands; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

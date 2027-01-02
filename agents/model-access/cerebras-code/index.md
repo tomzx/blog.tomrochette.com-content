@@ -14,9 +14,8 @@ Cerebras Code is a subscription from chipmaker Cerebras that sells fast inferenc
 
 ## What it is
 
-A hosted coding-inference plan on Cerebras wafer-scale hardware, consumed by pointing any OpenAI-compatible editor or agent (Cline, OpenCode, Crush, Cursor) at a Cerebras API key.
-It launched August 1, 2025 with Qwen3-Coder-480B advertised at up to 2,000 tokens per second and a 131k context window.
-As of 2026-10-02 the product page promotes GLM 4.7 at "1,000 tokens+ per second", so the headline model has already been swapped once.
+A hosted coding-inference plan from chipmaker Cerebras, running its coding models on the company's wafer-scale hardware and selling flat daily token quotas as $50/month (Pro) and $200/month (Max) subscriptions.
+Any OpenAI-compatible editor or agent consumes it by pointing at a Cerebras API key, with no proprietary IDE lock-in.
 
 ## Status
 
@@ -79,6 +78,7 @@ Claim to disagree with: at the documented throttles, Max at $200 was worse value
 - 2026-12-25 - Rotation re-verification: every cited source re-fetched live and unchanged (the product page still selling GLM 4.7 at 1,000+ tok/s with Pro $50 and Max $200 both marked sold out and the free trial open, both launch posts, the HN launch thread at 449 points and 172 comments, and both InfoWorld reviews), while the Reddit limits report's Arctic Shift archive retrieval returned 500 this run with no Wayback snapshot available, so its figures stand at their dated reads; the sold-out as-of dates in Status and Pricing moved to 2026-12-25.
 - 2026-12-31 - Rotation re-verification: every cited source re-fetched live and unchanged (the product page still selling GLM 4.7 at 1,000+ tok/s with Pro and Max both marked sold out, both launch posts, the HN launch thread at 449 points and 172 comments, and both InfoWorld reviews), while the Reddit limits report's retrieval was not re-attempted this run after the 2026-12-25 archive 500, its figures standing at their dated reads; the sold-out as-of dates in Status and Pricing moved to 2026-12-31.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the launch and model-swap history, the fetch-date trails, and the editor enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

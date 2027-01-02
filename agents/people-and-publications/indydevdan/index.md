@@ -16,10 +16,9 @@ IndyDevDan (Dan, GitHub disler) runs the YouTube channel that named and normaliz
 
 ## What it is
 
-A YouTube channel (156K subscribers and 226 videos as of 2026-12-10, created 2020-12-23) run by Dan, a 15+ year engineer whose GitHub bio reads "Betting the next 10 years of my career on AGENTIC software."
-Videos fall into three lanes: concept frameworks (the core four of context, model, prompt, and tools, the operating-level model, software factories, agent swarms, model fusion), release-adjacent builds (fixing Opus 5's verbosity with system prompts, benchmark re-rankings), and devlogs that ship a real repo such as a self-compacting Pi agent.
-Every video pairs with open source under github.com/disler, including claude-code-hooks-mastery (3.9K stars), pi-vs-claude-code (1.7K stars), and super-simple-software-factory (887 stars).
-The commercial engine is agenticengineer.com, which sells Principled AI Coding (phase 1) and Tactical Agentic Coding (phase 2), with a phase 3 ("Agentic Engineering", pitched as living software) now live as the "Infinite Agentic Engineering" landing page, still unpriced in its fetchable text as of 2026-12-19.
+A YouTube channel run by Dan (GitHub disler), a 15+ year engineer, where he publishes weekly videos teaching an "agentic engineering" stack of concept frameworks alongside devlog builds that ship real repos.
+Every video pairs with open source on his GitHub, and the commercial side is agenticengineer.com, which sells the Principled AI Coding and Tactical Agentic Coding courses.
+Free to watch, with the courses paid.
 
 ## Status
 
@@ -85,6 +84,7 @@ Not for someone allergic to hype framing, or who wants vendor-neutral depth with
 - 2026-12-19 - Rotation re-verification, every cited URL re-fetched and live: the Monday streak extended to 27 (through the 2026-12-14 upload "My Post Quantum Cryptography Guide", 19,795 views), view counts refreshed, the channel's about page answered empty this run so the 156K-and-226 figures keep their 2026-12-10 as-of, course prices hold at $299 and $599 in the condensed text this time, and phase 3 went live as the "Infinite Agentic Engineering" landing page (fetched, still unpriced in its fetchable text).
 - 2026-12-27 - Rotation re-verification, every cited URL re-fetched and live: the Monday streak extended to 28 (through the 2026-12-21 upload "GPT 6.3 Astra vs Fable 5.2 vs DeepSeek: Who's BETTER At RuneScape?", 30,254 views), view counts refreshed, the channel's about page answered empty again so the 156K-and-226 figures keep their 2026-12-10 as-of, and course prices hold at $299 and $599 per the raw page HTML (the only other dollar figure is a testimonial quote).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the subscriber counts, the repo and lane enumerations, and the phase history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

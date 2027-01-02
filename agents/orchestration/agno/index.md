@@ -17,8 +17,7 @@ Agno is the Apache-2.0 Python agent framework formerly known as Phidata, reposit
 ## What it is
 
 A framework plus runtime for building agents and multi-agent teams with memory, knowledge, tools, and reasoning, serving them through AgentOS, and managing them from a control plane with sessions, traces, and a no-code studio.
-It came out of the Phidata project (repo created 2022-05-04) and rebranded to Agno in early 2025, declaring general availability on 2025-04-01 (agno.com).
-The repo sits at 42,559 stars with 6,100 forks, Apache-2.0, Python 3.9+ (GitHub API, PyPI, as of 2026-10-05).
+Apache-2.0 and Python-first, from the company behind the former Phidata project, with the runtime free to self-host and the control plane as the paid tier.
 
 ## Status
 
@@ -97,6 +96,7 @@ Not for teams allergic to benchmark-driven marketing, or anyone needing a vendor
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through gh api behind the shared unauthenticated limit); the push refreshed to 2026-12-29 with v3.3.6 (2026-12-23) still the release head on GitHub and PyPI.
 - 2026-12-31 - Recorded the release head moving to v3.3.7 (2026-12-31) past v3.3.6 (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the rebrand history, the star and fork figures, and the fetch date; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

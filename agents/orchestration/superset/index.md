@@ -16,12 +16,10 @@ Superset is an MIT-licensed, YC-backed agentic IDE that runs many CLI coding age
 
 ## What it is
 
-An Electron desktop app that gives every task an isolated worktree with its own branch, terminal, environment, and detected ports, plus a built-in terminal with sessions that survive restarts (a background daemon keeps them alive), a diff viewer and editor, per-workspace browser previews, scheduled automations, and beta remote workspaces.
-It is agent-agnostic and terminal-first, deliberately built on no vendor SDK: presets exist for Claude Code, Codex, Cursor Agent, Gemini CLI, OpenCode, Amp, Copilot, Grok, Droid, Kimi, Kiro, Antigravity, Devin, Hermes, Mastra Code, Mistral Vibe, and more, with 21 named presets in the README, and any CLI agent works without configuration.
-A standalone CLI, a TypeScript SDK, and an MCP server let humans and other agents drive it; the pricing page now lists a mobile app among Pro features as of 2026-09-22, where iOS had been described as coming.
-macOS is the primary platform, Linux is experimental, Windows has no build.
-MIT (the repository relicensed from Elastic License 2.0 on 2026-11-04, commit #9356, a change the preflight license check caught on 2026-11-29), by Superset Inc., three ex-YC-company CTOs, YC P26, $11M raised.
-**The repository renamed to ParadevAI/Paradev in late October 2026 (the old superset-sh/superset path now redirects there), and the README's own headline reads "Paradev (formerly Superset)", so the product identity is in motion even though this profile keeps the Superset name.**
+An Electron desktop app for macOS that runs many CLI coding agents in parallel, each in an isolated git worktree with its own terminal and diff viewer.
+It works with any CLI agent, with about twenty built-in presets including Claude Code and Codex, and can be driven back from a standalone CLI, a TypeScript SDK, or an MCP server; Linux support is experimental and there is no Windows build.
+Free and open source under MIT from Superset Inc., a YC-backed team of three ex-YC-company CTOs, with paid cloud tiers above the free local core.
+The product is also named Paradev (the repository now lives at ParadevAI/Paradev).
 
 ## Status
 
@@ -121,6 +119,7 @@ Not for Windows or Linux-primary teams, and not for anyone who needs coordinated
 - 2026-12-28 - Volatile refresh: recorded desktop-v2.1.0 (2026-12-28), the v2.1 line opening, as the desktop head (GitHub releases feed).
 - 2026-12-29 - Volatile refresh: recorded desktop-v2.2.0 (2026-12-29) as the newest desktop release with cli-v2.2.0 riding as a prerelease.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the preset-name enumeration, the pricing-page and relicensing history, the funding figure, and the rename narrative; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

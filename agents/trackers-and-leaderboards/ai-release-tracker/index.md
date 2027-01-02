@@ -16,11 +16,10 @@ AI Release Tracker is a free timeline of major frontier AI model releases since 
 
 ## What it is
 
-A timeline site whose FAQ describes "a free, continuously updated timeline of every major AI model release from the world's leading AI labs", tracking 270 models from 11 companies as of the 2026-11-02 archived homepage (OpenAI, Anthropic, Google, Meta, SpaceXSI, DeepSeek, Mistral, Moonshot AI, Z.ai, Qwen, NVIDIA).
-Each entry records the release date, benchmark scores as published at launch (GPQA Diamond, SWE-Bench Verified, MMMU, Terminal-Bench, and others), parameter counts, context windows, license tier, and first-party API pricing where the lab publishes one.
-Scores are framed as historical records, not live standings, and third-party-leaderboard figures are marked with their source.
-The site also publishes "Expected" next-release dates per lab, which the author described as an average of the intervals between previous releases.
-Surfaces: the timeline, per-benchmark ranking pages, model compare pages, analytics, pricing comparison, free email notifications on new releases, and flat-file exports: `/models.json` and a `llms-full.txt` corpus described as "plain text for LLM ingestion", free to use with an attribution link.
+A timeline website logging every major AI model release since ChatGPT's November 2022 launch, with each entry recording the release date, launch-day benchmark scores, parameters, context window, license tier, and published pricing.
+Scores are framed as historical records of what labs claimed at launch, not live standings.
+It runs as a free hosted site with per-benchmark rankings, model compare pages, and free email notifications, and it publishes machine-readable flat files that are free to use with an attribution link.
+It is built and run by solo operator Peter Assentorp of Denmark under his registered company To sider ApS.
 
 ## Status
 **Active.**
@@ -77,6 +76,7 @@ My disagreeable claim: this is the most valuable site in the category for agents
 - 2026-12-23 - Rotation re-verification with every cited URL re-fetched (the live homepage and models.json keep their standing 429 readings): no archive capture of any page since the 2026-11-02 crawl (the domain-wide CDX re-pulled whole on 2026-12-23, now 5,134 lines, newest timestamp still 2026-11-02), the corpus flat files still captured only 2026-08-25/26 (re-checked through 2026-12-23), the Business Insider article (still naming Assentorp), the Show HN thread (still 2 points and 6 comments), the three archived homepages, and the HN footprint (still exactly two stories) re-verified unchanged.
 - 2026-12-29 - Rotation re-verification with every cited URL re-fetched (the live homepage and models.json keep their standing 429 readings, and the Wayback snapshot host answered 503 on four solo tries each for the five archived pages this run, so their claims stand on the 2026-12-23 verified reads): no archive capture of any page since the 2026-11-02 crawl (the domain-wide CDX re-pulled whole on 2026-12-29, 5,228 lines, newest timestamp still 20261102160209, zero captures after it), the corpus flat files still captured only 2026-08-25/26 (the llms-full.txt window re-checked through 2026-12-29, still exactly two captures), and the Business Insider article (still naming Assentorp), the Show HN thread (still 2 points and 6 comments by the search API), the Algolia thread JSON, and the HN footprint (still exactly two stories) re-verified unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the FAQ quote, the lab and benchmark enumerations, and the archive fetch trail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

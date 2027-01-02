@@ -16,10 +16,9 @@ OpenShell is NVIDIA's Apache-2.0, Rust-based runtime that runs AI coding agents 
 
 ## What it is
 
-A Rust CLI plus gateway control plane that runs each agent in its own Docker or Podman container, MicroVM, or Kubernetes pod, with four policy domains: filesystem via Landlock, process via unprivileged identity and seccomp, network via an L7 proxy that can allow GET but deny POST per destination, and inference via an `inference.local` endpoint that intercepts model API traffic so keys stay outside.
-Claude Code, OpenCode, Codex, and Copilot CLI work out of the box, OpenClaw and Hermes through NVIDIA's NemoClaw, plus bring-your-own-container and a community catalog.
-Policies are versioned YAML files you commit, telemetry is anonymous and can be compiled out, and a Python SDK exists.
-Linux, macOS (Apple Silicon), and Windows via WSL 2 (experimental); Apache-2.0, built by NVIDIA with maintainers from Red Hat, Docker, and Canonical involved since the project's start and contributed to the CNCF as a Sandbox project in November 2026, adopting the CNCF Cedar policy language.
+A Rust CLI plus gateway control plane that runs each agent in its own Docker or Podman container, MicroVM, or Kubernetes pod, governed by declarative YAML policies covering filesystem, process, network, and inference, so model API keys never enter the sandbox.
+Claude Code, OpenCode, Codex, and Copilot CLI work out of the box, OpenClaw and Hermes through NVIDIA's NemoClaw, with bring-your-own-container and a Python SDK beyond that.
+Linux, macOS (Apple Silicon), and Windows via WSL 2 are supported; Apache-2.0, built by NVIDIA and contributed to the CNCF as a Sandbox project.
 
 ## Status
 
@@ -110,6 +109,7 @@ Not for production-critical paths this quarter, or shops that cannot run Docker 
 
 - 2027-01-01 - Volatile refresh: main ran on through 2027-01-01 (sandbox templates setting CPU and memory requests in Kubernetes, watch-mode agents woken on demand, tmachine composing K3s deployments from ordered features, the network forwarding WebSocket marker text when rewriting is off), open issues and PRs at 821 by the repository API (597 issues only by the search API), v0.1.15 still the newest release, and the repository pushed 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, tightening the policy-domain walkthrough and the governance history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -15,9 +15,9 @@ Kodus is an open-source AI code reviewer named Kody (AGPL-3.0 plus a commercial 
 ## What it is
 
 **The pitch is control: your model, your keys, your costs, with zero markup on tokens.**
-The README frames Kody as learning your team's workflow and reviewing for quality, security, and performance, with custom rules written in plain language.
-Surfaces are PR comments on five git providers (GitHub, GitLab, Bitbucket, Azure Repos, and Forgejo/Gitea per the docs and homepage FAQ), a CLI for local and CI runs, and Kodus Cloud (app.kodus.io) for teams that do not want to operate it.
-BYOK covers OpenAI, Anthropic, Google Gemini, Vertex AI, Novita, and any OpenAI-compatible endpoint, and the README names Claude, GPT-5, Gemini, Llama, GLM, and Kimi as options.
+Kody, its reviewer agent, learns your team's workflow and reviews pull requests for quality, security, and performance, with custom rules written in plain language.
+It posts PR comments on GitHub, GitLab, Bitbucket, Azure Repos, and Forgejo/Gitea, runs from a CLI locally or in CI, or comes hosted as Kodus Cloud for teams that do not want to operate it.
+It is open source under AGPL-3.0 with a commercial enterprise edition, from the Kodus team.
 
 ## Status
 
@@ -125,6 +125,7 @@ My disagreeable take: I trust a reviewer whose business model survives zero toke
 - 2026-12-29 - Volatile re-verification: the push moved to December 29 with main's latest commit the December 28 #3231 merge (the browser-probe sign-in fix for an app calling its API on another port), beside the #3223 secret-store-start and #3228 capture-path fixes; no release has followed selfhosted-2.2.17.
 - 2026-12-30 - Volatile re-verification: recorded 2.2.31 and 2.2.32 (both published December 29, 2.2.32 now GitHub's latest release: the merged Bedrock routing, org-token-budget, and Proof-Run fixes, then the prod Runtime images built on a native arm64 runner); the push and main's latest commit moved to December 30 (the Anthropic automatic-caching fix for agent loops).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the provider and model enumerations and the docs citations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,10 +16,9 @@ open-codebase-index is an MIT-licensed local semantic code index (TypeScript plu
 
 ## What it is
 
-Install is `npm install open-codebase-index` (or `-g` for the `ocbi` CLI), then an OpenCode plugin entry, a Codex or Claude Code marketplace plugin, or an MCP registration for Jcode, Cursor, Windsurf, and other clients; a Pi extension and a bundled `codebase-search` skill cover Pi and omp.
-The pipeline is git-aware file discovery, tree-sitter parsing and chunking (TypeScript, Python, Rust, Go, Java, C#, Ruby, and more, with text fallback), embedding generation with content-hash reuse (Ollama, OpenAI, Google, or any OpenAI-compatible endpoint), and a SQLite plus usearch plus BM25 store.
-The tool surface is 20 portable tools (`codebase_context`, `codebase_search`, `implementation_lookup`, `call_graph`, `call_graph_path`, `pr_impact`, `architecture_context`, `code_communities`, four `repository_history_*` tools, and neighbors) plus 3 knowledge-base tools, so 23 tools on MCP clients, Pi, and omp and 24 on the OpenCode plugin (one OpenCode-native tool more), with 5 MCP prompts on MCP clients (docs re-read 2026-11-25).
-The docs carry a host-surface matrix spelling out which client gets which tools, the kind of integration documentation most tools in this slot never write.
+A self-hosted semantic code search engine: open-codebase-index indexes your repository with embeddings, keyword search, and call-graph lookup, and serves that index to coding agents as about twenty retrieval tools.
+It plugs into OpenCode, Claude Code, Codex, Cursor, Windsurf, Pi, and any MCP client, and keeps the index current as branches and edits land, storing everything in a local SQLite database.
+Free and open source under MIT, maintained by GitHub user Helweg.
 
 ## Status
 
@@ -105,6 +104,7 @@ My disagreeable claim: a five-thousand-installs-a-month npm package with zero di
 - 2026-12-30 - Rotation re-verification re-fetched every cited URL live (the repository API, README, tools doc with the host matrix still reading 20 portable tools, 3 knowledge-base tools, 5 prompts, and 24 on the OpenCode plugin, the npm registry re-counted at 44 versions, the download endpoints, and the zero-hit Algolia query) and refreshed the repository activity (pushed 2026-12-29 with the default branch's latest commit the OpenCode-1.x v2-setup location guard, #617, dated 2026-12-29, an earlier-numbered PR merging after #623, 3 open issues); npm still at 0.41.1 and re-read the trailing-month installs at 5,006 to 2026-12-28 (point endpoint), up about 2 percent against the 4,918 reading, with the explicit range window 2026-11-30:2026-12-29 reading 5,097 with no zero days.
 - 2027-01-01 - Refreshed the repository activity (pushed 2026-12-31 with the default branch's latest commit the Pushgateway embedding-request-telemetry export, #628, dated 2026-12-31, 3 open issues) and re-read the trailing-month installs at 5,238 across the completed range window 2026-12-01:2026-12-31, up about 3 percent against the 5,097 reading; npm still at 0.41.1 across 44 versions.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the tool enumeration, and the docs commentary; the tools-matrix reference grounding only that removed content went with it.
 
 ## See also
 
@@ -118,7 +118,6 @@ My disagreeable claim: a five-thousand-installs-a-month npm package with zero di
 - https://github.com/Helweg/open-codebase-index - repository: pushed 2026-12-31, 3 open issues, PRs still landing, the latest #628 (GitHub API, as of 2027-01-01)
 - https://github.com/Helweg/open-codebase-index/commit/cd4ac31 - the final-dual-npm-release announcement (#596): the CHANGELOG upgrade note stating it is the last release to publish and support both `open-codebase-index` and `opencode-codebase-index`, subsequent releases shipping only as `open-codebase-index`, pinned legacy versions remaining installable with npm not redirecting or upgrading them, and the installation doc's migration section replacing the aliases-remain-supported wording (fetched 2026-12-14 through the GitHub API)
 - https://github.com/Helweg/open-codebase-index/releases/tag/v0.41.1 - the v0.41.1 release notes: Linux GNU x64 compatibility restored on Ubuntu 22.04 and 24.04 (the 0.41.0 addon's newer GLIBC and CXXABI symbols had broken those LTS installs, now pinned and checked before publication), and the statement that this is the final release under both npm names with future releases and fixes shipping only as `open-codebase-index` (fetched 2026-12-28 through the GitHub API)
-- https://raw.githubusercontent.com/Helweg/open-codebase-index/main/README.md - hosts, highlights, pipeline, embedding providers, legacy package aliases (re-fetched 2026-12-23: the host list, the ocbi CLI, and the legacy package alias unchanged)
-- https://raw.githubusercontent.com/Helweg/open-codebase-index/main/docs/tools.md - the host surface matrix: 20 portable tools, 3 knowledge-base tools, 5 MCP prompts, 24 tools on the OpenCode plugin (re-fetched 2026-12-23: still 20 portable tools, 3 knowledge-base tools, 5 prompts, 24 on the OpenCode plugin; previously 2026-12-15)
+- https://raw.githubusercontent.com/Helweg/open-codebase-index/main/README.md - hosts, deployment model, embedding providers, and the legacy package alias
 - https://registry.npmjs.org/open-codebase-index - latest 0.41.1 published 2026-12-27, 44 versions since 2026-07-30 (re-read unchanged 2027-01-01)
 - https://hn.algolia.com/api/v1/search?query=%22open-codebase-index%22&tags=story - the zero-hit footprint scan grounding the Cautions zero-discussion line (re-verified zero hits 2026-12-23)

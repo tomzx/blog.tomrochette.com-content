@@ -16,12 +16,10 @@ abtop is a free, MIT-licensed terminal monitor, in the manner of btop, that show
 
 ## What it is
 
-abtop discovers Claude Code, Codex CLI, and OpenCode sessions from local process and file state, so several active profiles show at once on macOS, Linux, and Windows.
-Its feature table gives Claude Code all ten rows (session discovery, token tracking, context window percentage, status, current task, rate limit, git status, child processes and ports, sub-agents, and a memory status line), Codex CLI eight, and OpenCode five.
-OpenCode support reads the local SQLite database at `~/.local/share/opencode/opencode.db`, so Linux users need `sqlite3` installed for those sessions to appear.
-It runs as a TUI by default, with `--once` and `--json` printing one snapshot for scripts, twelve built-in themes of which four are colorblind-friendly, and mouse capture off by default so terminal selection still works.
-A terminal jump binds `Enter` to the terminal running the selected agent, through cmux, tmux, or iTerm2 on macOS.
-It installs through a release script or `cargo install abtop`, and Tae Hwan Jung (graykode) holds the MIT copyright.
+abtop discovers Claude Code, Codex CLI, and OpenCode sessions from local process and file state and shows every active session in one terminal panel, with token usage, context window fill, rate limits, child processes, and open ports.
+Claude Code gets the fullest support, with narrower support for Codex CLI and OpenCode, and it runs on macOS, Linux, and Windows.
+It runs as a terminal UI by default and can print one snapshot as JSON for scripts, with a jump key that opens the terminal running the selected agent.
+It is free and open source under MIT, with the copyright held by Tae Hwan Jung (graykode).
 
 ## Status
 
@@ -77,6 +75,7 @@ Not for anyone who needs a record of past sessions, since abtop keeps no history
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-09-14, v0.5.5 the newest release, no default-branch commit after it); forks 354 to 355, open issues unchanged at 26 through the issues-only search with the repos endpoint reading 45 (19 open pull requests per the count ruling), crates.io rolling-90-day downloads refreshed 606 to 536 (the window now starting 2026-10-02, the September launch days fully out), and the empty Hacker News footprint unchanged.
 - 2027-01-01 - The Compared-to Tokscale figure moved from 69 to the current 70 named local sources (owed by the 2026-12-31 recount sweep).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the feature-table enumeration, the file path, the setup requirement, the CLI flags, and the install command; the facts and the references are unchanged.
 
 ## See also
 

@@ -16,10 +16,9 @@ cmux is Manaflow's open-source macOS terminal built on libghostty for running ma
 
 ## What it is
 
-**A native macOS terminal (built on libghostty, not an Electron app and not a Ghostty fork) whose features target the many-agents-at-once workflow**: vertical and horizontal tabs, workspaces, split panes, notification rings around panes that need you, a notification panel that jumps to the most recent unread agent, and an in-app browser with a scriptable API ported from agent-browser.
-It is programmable through a socket API and a `cmux notify` CLI, ships local session history, and runs Claude Code, Codex, Gemini, and any CLI agent on your own keys.
-A paid subscription (Pro or Max) adds Cloud VM agents and the iOS app; the CodeRouter pitch that was on the pricing page in August has since disappeared from it.
-The LICENSE splits the tree: GPL-3.0-or-later for the project's material, with six server-side directories (web/, workers/ci-artifacts/, workers/iroh-v2/, workers/presence/, services/iroh-relay-minter/, and cmux-tui/relays/cloudflare-do/) instead under BUSL-1.1, which requires a commercial license from Manaflow for production use, including self-hosting (LICENSE file, read 2026-11-29).
+cmux is a native macOS terminal built for running many coding agents at once, with notification rings and an unread panel that point you at the agent waiting for you.
+It runs any CLI agent on your own keys, is programmable through a socket API, and a paid subscription adds cloud VM agents and an iOS app.
+The client is open source under GPL-3.0-or-later with the cloud server side under a commercial license (BUSL-1.1), made by Manaflow.
 
 ## Status
 
@@ -111,6 +110,7 @@ Not for Linux or Windows users, copyleft-restricted shops, or anyone who needs a
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; the `cmux-app-ffi` commit-hash prerelease builds continue daily (newest 2026-12-20) with the v2.0.0 and v1.38.x bare tags still standing unpublished past the v0.65.2.2 semver head (GitHub API).
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the feature enumeration, the pricing-page history, the directory-level license list, and the fetch date; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

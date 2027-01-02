@@ -16,10 +16,9 @@ Ruflo is an MIT-licensed, npm-installed meta-harness that wraps Claude Code and 
 
 ## What it is
 
-A layer around Claude Code and Codex from rUv Cohen's Cognitum.One: one `npx ruflo init` installs 100+ agents, swarm coordination, a learning loop, vector RAG, and security guardrails on top of the CLIs you already run.
-The README's own framing is "Agent = Model + Harness", with Ruflo as the harness: an execution layer that routes work from CLI and MCP surfaces through a router into swarms, memory, and model providers.
-Federation lets installations on different machines talk to each other without leaking data, a claim no other column in this category's matrix makes at the agent level.
-It ships under MIT, installs from npm, and drives the Claude Code and Codex accounts you already have.
+A meta-harness layer around Claude Code and Codex from rUv Cohen's Cognitum.One: it adds 100+ prebuilt specialized agents, swarm coordination, a self-learning memory loop, vector RAG, security guardrails, and cross-machine federation on top of the CLIs you already run.
+It installs from npm, drives the Claude Code and Codex accounts you already have, and is reachable from CLI and MCP surfaces.
+Free and open source under MIT.
 
 ## Status
 
@@ -99,6 +98,7 @@ Not for teams that need an independently verified adoption history, a stable API
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-31 - Recorded the train head moving to v3.88.7 (2026-12-30) past v3.88.5 (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the documentation commentary, the routing walkthrough, and the matrix-comparison aside; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

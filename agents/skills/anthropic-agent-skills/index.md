@@ -16,10 +16,9 @@ Agent Skills is Anthropic's format for packaging reusable agent capabilities: a 
 
 ## What it is
 
-A skill's frontmatter requires only `name` and `description`; the body holds instructions, and the folder can bundle scripts, references, and assets.
-Loading follows progressive disclosure: metadata (about 100 tokens per skill) sits in the system prompt, the body loads when the model decides the skill is relevant, and bundled files load only when referenced.
-**The same folder works across claude.ai paid plans, Claude Code (personal, project, enterprise, and plugin locations), and the API.**
-The `anthropics/skills` repository ships the spec, a template, and example skills under Apache 2.0, and since 2026-11-06 the production document skills (docx, pdf, pptx, xlsx) are Apache-2.0 too, their per-skill LICENSE.txt files added in the repo's 2026-11-06 commit (18 per-skill LICENSE.txt files as of 2026-12-02).
+A skill is a folder of markdown instructions with optional scripts and references, loaded by progressive disclosure so only the relevant part spends context.
+The same folder works across claude.ai paid plans, Claude Code, and the API, and Anthropic ships a repository of example skills under Apache 2.0.
+The format is free, made by Anthropic and released as the open standard the other major harnesses adopted.
 
 ## Status
 
@@ -90,6 +89,8 @@ The claim I will defend: for most teams skills matter more than plugins or MCP s
 - 2027-01-01 - Rotation re-verification with every cited URL re-fetched live and all claims held (the launch post still redirecting to claude.com/resources/articles/skills with the launch and open-standard dates, the engineering post's untrusted-skill guidance, the Claude Code skills docs with the same extension frontmatter, the Skills API guide's code-execution and container framing, agentskills.io's roster, and the repository unchanged at 67 commits with main pushed 2026-12-22, PR #2448 the newest, forks re-read at 24,996); the changelog still reaches 2.1.358 with no new version, while its published 2.1.353 and 2.1.354 sections now carry skill lines the 2026-12-28 pass did not record (a Bedrock/Vertex/Foundry session-model change and a VSCode rewind-skills fix under 2.1.354, an ant CLI install offer folded into its /claude-api line, and a disableSkillShellExecution settings-precedence line under 2.1.353).
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the frontmatter detail, the loading pipeline, and the license history with its file counts; the facts and the references that still ground claims are unchanged.
+
 ## See also
 
 - [Claude Code](../../harnesses/claude-code/index.md) - the harness that gave this format its largest distribution surface

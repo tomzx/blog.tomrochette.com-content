@@ -16,9 +16,9 @@ OpenSpec is Fission AI's MIT-licensed spec-driven development toolkit for AI cod
 
 ## What it is
 
-An npm package (`@fission-ai/openspec`) whose philosophy block reads fluid not rigid, iterative not waterfall, easy not complex, built for brownfield not just greenfield.
-The artifact workflow runs as skills any assistant can drive, and since v2.0 they install once into a shared `.agents/skills/` folder (with links from a tool's own folder where the tool needs one) instead of one copy per tool: `openspec-explore` to think, `openspec-propose` to write `proposal.md`, specs, `design.md`, and `tasks.md` into `openspec/changes/<change>/` (`/openspec-propose`, or `$openspec-propose` in Codex), `openspec-apply-change` to implement the checklist, and `openspec-archive-change` to fold the delta into the standing spec; v2.0 removed the `/opsx:*` command files each command used to install beside the skills, retired the `delivery` setting, and dropped Amazon Q Developer support because it cannot load skills.
-The docs live at [openspec.dev](https://openspec.dev/), with a Discord for support, and OpenSpec Desktop, a desktop app for exploring changes and reviewing specs beside your existing coding agents, has been in early beta since 2026-10-31 (it needs the CLI installed in the project).
+A spec toolkit from Fission AI that versions an existing codebase's specifications as change deltas: each change is proposed, implemented, and archived into a living spec ledger the repository keeps.
+It runs as a lightweight CLI and as skills any coding assistant can drive, with a desktop companion app in early beta and documentation at openspec.dev.
+Free and open source under MIT.
 
 ## Status
 
@@ -100,6 +100,7 @@ My disagreeable claim: the delta-archive idea is the one durable invention this 
 - 2026-12-31 - Volatile refresh: pushed 2026-12-31 with main carrying the Six Pillars community-schema addition (#2450) past the v2.5.0 cut, v2.5.0 (2026-12-29) still the newest release, and the npm figure re-read (8,318,295 last month, window 2026-11-30 to 2026-12-29).
 - 2027-01-01 - Volatile refresh: pushed_at 2027-01-01 with main still at the Six Pillars commit (#2450) and nothing past it, v2.5.0 (2026-12-29) still the newest release, and the npm figure re-read (8,229,056 last month, window 2026-12-02 to 2026-12-31).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the philosophy commentary, the skill and file-path walkthrough, and the v2.0 feature history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

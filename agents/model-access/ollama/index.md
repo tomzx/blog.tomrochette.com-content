@@ -16,9 +16,9 @@ Ollama is the most popular local model runtime, a free open-source app that runs
 
 ## What it is
 
-A Go server (MIT) that downloads and runs open models such as Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, and Gemma on laptop and desktop hardware, fronted by a CLI, a desktop app, and a local API that speaks Ollama, OpenAI, and Anthropic formats.
-It launched in 2023 as "Docker for LLMs" out of a Y Combinator W21 team, and ollama.com now claims 9M+ monthly installs, 1B+ model downloads, and 200T+ tokens served (re-verified unchanged 2026-10-23).
-The registry curates quantizations of each model, and `ollama run <model>` is the one-command experience that agent integrations (Claude Code, Codex, OpenCode) build on.
+A free open-source Go server (MIT) built by a Y Combinator W21 team that downloads and runs open-weight models such as Kimi, GLM, MiniMax, DeepSeek, Qwen, and Gemma on your own laptop and desktop hardware.
+It ships a CLI, a desktop app, and a registry of curated quantizations on macOS, Windows, and Linux, with a local API speaking Ollama, OpenAI, and Anthropic formats so coding agents connect with a base URL change.
+A paid cloud subscription pairs the local runtime with hosted open models.
 
 ## Status
 
@@ -112,6 +112,7 @@ My disagreeable claim: for coding agents on 16GB laptops, local quantized models
 - 2026-12-28 - Push refresh: the 12-27 late and 12-28 pushes tightened the `ollama run -x` readout and shell-output encoding, kept credentials and home paths out of logs, added Nemotron Cascade 3 support, and served /metrics, with v0.40.26 (2026-12-24) still the latest stable release (as of 2026-12-28); stars stand at their 2026-10-16 verification.
 - 2026-12-30 - Push refresh: the 12-29 and 12-30 default-branch pushes rebuilt the desktop app on native windows with an agent-backed core (settings preserved across retries and applied in commit order, transcripts kept, models ranked by available memory), moved macOS to a Squirrel installer, gave the agent follow-ups, worktrees, and Windows tools behind an ask-first outside-workdir gate, shipped CUDA kernels as machine code, and constrained Gemma 4 tool calls with a grammar, with v0.40.26 (2026-12-24) still the latest stable release (as of 2026-12-30); stars stand at their 2026-10-16 verification.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the launch history, the adoption counters, the fetch trail, and the command enumeration; the facts and the references that still ground claims are unchanged (the homepage-claims reference went with the removed counters).
 
 ## See also
 
@@ -125,7 +126,6 @@ My disagreeable claim: for coding agents on 16GB laptops, local quantized models
 
 - https://api.github.com/repos/ollama/ollama - repository metadata: MIT, Go, latest push 2027-01-01
 - https://api.github.com/repos/ollama/ollama/releases - the releases feed: v0.40.26 (2026-12-24) the latest stable release
-- https://ollama.com/ - homepage claims: 9M+ monthly installs, 1B+ model downloads, 200T+ tokens served
 - https://ollama.com/pricing - all tiers, included credits, per-token model table, off-peak terms, concurrency caps
 - https://docs.ollama.com/ - local API surface: Ollama, OpenAI, and Anthropic-compatible clients
 - https://ollama.com/blog/mlx - MLX preview in 0.19, M5 benchmarks, NVFP4 support

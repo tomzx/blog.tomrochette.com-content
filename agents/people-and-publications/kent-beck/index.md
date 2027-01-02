@@ -16,10 +16,9 @@ Kent Beck, creator of Extreme Programming and test-driven development, publishes
 
 ## What it is
 
-A weekly newsletter (over 126,000 subscribers as of 2026-09-24) backed by a forty-year methodology portfolio: Extreme Programming Explained, Test-Driven Development by Example, Implementation Patterns, the 2023 book Tidy First?, and co-creating JUnit with Erich Gamma.
-His AI arc runs from the April 2023 essay "90% of My Skills Are Now Worth $0" (the repricing thesis: "the value of 90% of my skills just dropped to $0. The leverage for the remaining 10% went up 1000x") to June 2025's "Augmented Coding: Beyond the Vibes", which separates augmented coding, where you still care about code, tests, and design, from vibe coding, where you only care about behavior.
-He grounds that distinction in a real project, a B+ tree library in Rust and Python built with agents over about four weeks, with his full system prompt and intervention habits published in the post.
-Around the newsletter sit consulting, speaking (topics like "Beyond Vibes: What Augmented Coding Actually Requires"), a Still Burning podcast, and Tidy Together, the in-progress third book of his Empirical Software Design series.
+A weekly newsletter on software design and AI-era practice by Kent Beck, creator of Extreme Programming and test-driven development, backed by a forty-year methodology portfolio (Extreme Programming Explained, Test-Driven Development by Example, Tidy First?, and co-creating JUnit).
+His essays separate augmented coding, where you still care about code, tests, and design, from vibe coding, where you only care about behavior.
+It is freemium on Substack, with consulting, speaking, a Still Burning podcast, and the in-progress Tidy Together book around it.
 
 ## Status
 
@@ -77,6 +76,7 @@ Not for readers who want tool comparisons, model benchmarks, or news.
 - 2026-12-20 - Rotation re-verification, every cited URL re-fetched live: three December entries added to Status and References, "Human Need: Beauty" (2026-12-14, free), "Tired: Build/Buy, Wired: Own/Rent" (2026-12-16, paid teaser), and "Human Need: Mastery" (2026-12-17, free), now the newest entry as of 2026-12-20 (feed fetched this run).
 - 2026-12-28 - Rotation re-verification, every cited URL re-fetched live: a fifth December entry added to Status and References, "Human Need: Significance" (2026-12-22, free, the significance entry of the human-needs series), now the newest entry as of 2026-12-28 (feed fetched this run).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the subscriber figure, the essay-arrival history, and the project walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

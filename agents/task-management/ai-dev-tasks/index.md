@@ -16,10 +16,9 @@ AI Dev Tasks is two Apache-2.0 markdown prompt files, `create-prd.md` and `gener
 
 ## What it is
 
-A repository holding two markdown rule files rather than software: `create-prd.md` (81 lines) makes the assistant ask three to five clarifying questions and draft a PRD, and `generate-tasks.md` (70 lines) turns the PRD into `tasks/[feature].md` with numbered parent tasks, sub-tasks, a Relevant Files section, a mandatory task 0.0 create-feature-branch, and a hard pause for the user's "Go" before sub-tasks are generated.
+A repository of two markdown prompt files rather than software: one prompt turns a feature idea into a product requirements document, and the other turns the PRD into a checkbox task list an AI coding assistant works through one sub-task at a time, pausing for the user's go-ahead before generating the sub-tasks.
 There is no CLI, no MCP server, no database, and no runtime state: the generated checklist is the tracker, and its checkboxes are the only record of progress.
-The workflow runs in any AI IDE or CLI that can read a file (the README names Amp, Claude Code, and Windsurf alongside its Cursor origins), and the fork count shows it was personalized everywhere.
-It is maintained by the snarktank identity under Apache-2.0, with 65 commits in the repository's life.
+It runs in any AI IDE or CLI that can read a file, and it is maintained by the snarktank identity under Apache-2.0.
 
 ## Status
 
@@ -82,6 +81,7 @@ My disagreeable claim: ai-dev-tasks was never a tool at all, and its 7.8k stars 
 - 2026-12-23 - Rotation re-verification with every cited URL re-fetched live (repository API, README with the How I AI link intact, both prompt files re-read unchanged at 81 and 70 lines, the podcast link, the HN story search still returning only the unrelated status-app hit); still dormant with the last push at 2025-11-05, no release or tag ever, and counts refreshed (1,688 forks).
 - 2026-12-30 - Rotation re-verification with every cited URL answering 200 (repository API, README, generate-tasks.md, the HN search, the podcast link); still dormant with the last push at 2025-11-05, no release or tag ever, and counts refreshed (1,678 forks), with the story search's single hit still the unrelated status app.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the file-name, line-count, and tool-name enumerations and the commit count; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

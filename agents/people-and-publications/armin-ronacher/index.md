@@ -16,9 +16,9 @@ Armin Ronacher is the creator of Flask and Jinja2, the founder of the agent comp
 
 ## What it is
 
-A personal blog ("Armin Ronacher's Thoughts and Writings") plus a large open-source footprint: Flask (74.8k stars as of 2026-09-24), Jinja, Click, MiniJinja, and co-stewardship of Pi, the minimal coding agent from his own company Earendil, where the section's Pi note records him as the second-largest contributor after Mario Zechner.
-The essays are first-person, roughly one to three a month, and argue from hands-on evidence: tool-call internals, token invoices, and failed experiments rather than press releases.
-He also ships agent tooling himself, including the agent-stuff repository of commands he uses with agents (about 3.2k stars as of 2026-09-24).
+A personal blog plus a large open-source footprint, maintained by Armin Ronacher, creator of Flask and Jinja2 and founder of the agent company Earendil.
+His open-source work includes co-stewardship of Pi, the minimal coding agent from Earendil, and agent tooling he ships and uses himself.
+The essays are first-person, roughly one to three a month, and argue from hands-on evidence rather than press releases.
 
 ## Status
 
@@ -79,6 +79,7 @@ Not for daily tool churn, model news, or anyone who wants enthusiasm without inv
 - 2026-12-22 - Rotation re-verification, every cited URL re-fetched and live: the newest essay moved to "A Language For Nobody" (2026-12-13, agents now build languages for agents), making eighteen between July 4 and December 13; "Bob's Company" now reads 520 points and 305 comments on Hacker News as of 2026-12-22; the GitHub profile still reads about 26.9k followers.
 - 2026-12-29 - Rotation re-verification, every cited URL re-fetched and live: the newest essay moved to "Endings and Beginnings" (2026-12-27), his year-in-review reversing the January call that models had peaked, with humans no longer the bottleneck as work increasingly leaves the loop, making nineteen between July 4 and December 27; the GitHub profile now reads about 27.0k followers.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the newest-essay evidence per the owner Status ruling, removing the essay-by-essay train, the Hacker News point counts, and the Pi 1.0 shipment line, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the star figures, the project-name enumeration, and the cross-note contributor commentary; the facts are unchanged.
 
 ## See also
 

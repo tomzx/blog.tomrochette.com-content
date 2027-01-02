@@ -18,12 +18,10 @@ EverOS is EverMind's Apache-2.0 local-first memory runtime for agents: conversat
 
 ## What it is
 
-A Python library and local server (pip install everos, Python 3.12+), startable keyless for the demo and with a single OpenRouter key for the full loop; the local stack is Markdown plus SQLite plus LanceDB with no external database.
-Memory is organized on two first-class tracks: user episodes and profiles, and agent cases and skills distilled from trajectories, retrieved through ids scoped by user, agent, app, project, and session.
-A reflection pass merges episode clusters and refines profiles and skills between sessions, and a knowledge-wiki surface exposes editable, source-backed Markdown pages.
-Ingestion is multimodal through the vendor's mRAG layer (PDFs, images, documents, URLs).
-Distribution leans on harness plugins: DeepSeek Harness, Hermes, and OpenClaw carry official EverOS plugins, Dify is supported, and EverOS is built into the vendor's own Raven agent.
-EverMind also sells EverOS Cloud, a managed deployment of the same engine, and publishes a research line (EverCore, with the EverMemOS and HyperMem papers) behind the architecture.
+A Python library and local server from EverMind where conversations, files, and agent trajectories are stored as editable Markdown files that stay the source of truth, with SQLite and LanceDB indexes built beside them for retrieval.
+Memory runs on two tracks, user episodes and profiles, and agent cases and skills distilled from trajectories, with a reflection pass refining them between sessions and multimodal ingestion for PDFs, images, documents, and URLs.
+Official plugins carry it into DeepSeek Harness, Hermes, and OpenClaw, and EverMind sells EverOS Cloud, a managed deployment of the same engine.
+Free and open source under Apache-2.0.
 
 ## Status
 
@@ -105,6 +103,7 @@ Not for teams needing published hosted pricing, independent benchmark evidence, 
 - 2026-12-30 - Volatile re-verification: no release after mcp-v0.2.1 on the plugin train and none past v1.8.0 on the product line; the pending batch extended from 151 to 152 commits past the tag (December 29: heavy core checks routed by changed paths in CI #918); the push date refreshed to 2026-12-30.
 - 2026-12-31 - Volatile re-verification: no release after mcp-v0.2.1 and no product release after v1.8.0; the pending batch extended from 152 to 153 commits past the tag (December 30-to-31: the MCP Registry listing everos-mcp 0.2.1 #914 and the README slimming with the SDK quickstart folded in #919); the push date refreshed to 2026-12-31.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the key-setup detail, the scoping enumeration, and the research-line paper names; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

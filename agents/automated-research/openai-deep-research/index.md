@@ -16,10 +16,9 @@ Deep Research is OpenAI's ChatGPT agent that autonomously browses the web for fi
 
 ## What it is
 
-An agent inside ChatGPT, launched February 3, 2025 on a specialized version of the o3 reasoning model.
-It finds, analyzes, and synthesizes hundreds of online sources across text, images, and PDFs, cites the source for each claim, and produces a structured report.
-A lightweight o4-mini-based variant followed in April 2025 for free users, and a February 2026 update rebased it on GPT-5.2 with source picking, site limiting, and connections to your own data through MCP servers.
-As of 2026-09-18, access is plan-gated: limited on Free and Go, included on Plus, Business, and Enterprise, and at a higher "maximum" allowance on Pro.
+OpenAI's Deep Research agent inside ChatGPT: it autonomously browses the web for five to thirty minutes at a time across text, images, and PDFs, and returns a structured report that cites a source for each claim.
+Access is plan-gated within ChatGPT: limited on Free and Go, included on Plus, Business, and Enterprise, and at a higher maximum allowance on Pro.
+It is a closed product running entirely on OpenAI's own models, with no self-hosted option.
 
 ## Status
 
@@ -78,6 +77,7 @@ Not as a source of established fact: treat every report as a hypothesis list wit
 - 2026-12-19 - Rotation re-verification: every reference re-fetched, the two Wikipedia pages answering 429 to the batch and solo scripted clients and 200 to a browser-user-agent request (a rate limit), status unchanged; the merged ChatGPT article's Deep Research section re-read present, a liveness pass with the recorded claims standing on the 2026-12-03 re-read.
 - 2026-12-27 - Rotation re-verification: every reference re-fetched, all live to the scripted client, status unchanged; a liveness pass with the recorded figures standing.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the launch and model-generation history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

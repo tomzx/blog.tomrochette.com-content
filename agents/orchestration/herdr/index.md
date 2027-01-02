@@ -16,10 +16,9 @@ herdr is a Rust terminal-multiplexer daemon that owns coding agents' terminals: 
 
 ## What it is
 
-A tmux-lineage multiplexer rebuilt for agents: workspaces, tabs, and panes where every agent pane is marked working, blocked, or idle, and the daemon keeps everything running when you close the client or lose SSH, then restores the saved layout on reattach or restart.
-Agents drive it through `herdr agent start`, `agent prompt --wait`, `agent wait`, and `agent read` over 24 supported agent kinds (Claude Code, Codex, OpenCode, Gemini, Cursor, Devin, Amp, Grok, Kimi, Kilo, Pi, and more), so a script or one agent can spawn panes, prompt other agents, and wait until another agent is genuinely blocked, with alternate-screen transcript reads for full-screen harnesses.
-One Rust binary, no Electron, with a plugin marketplace the YC announcement credits at more than 500 plugins one month after launch.
-It is made by Can Celik, who built it solo, joined Y Combinator's F26 batch in August 2026, and raised a $6M seed led by Bessemer Venture Partners in September 2026; the runtime switched from AGPL to Apache-2.0 at the YC announcement.
+herdr is a free Apache-2.0 terminal multiplexer built for coding agents: its daemon owns the panes, keeps sessions running when the client closes or SSH drops, and restores the saved layout on reattach, and agents drive it and each other through a CLI and socket API.
+It ships as a single Rust binary with no Electron and supports about two dozen agent kinds, including Claude Code, Codex, and OpenCode.
+It is made by Can Celik, a solo founder whose YC F26-backed company raised a $6M seed led by Bessemer Venture Partners.
 
 ## Status
 
@@ -80,6 +79,7 @@ My disagreeable claim: **herdr is the first column in this category whose produc
 - 2026-12-17 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit and re-read through `gh api`); the default branch's latest commit moved to 2026-12-05 with the preview train at preview-2026-12-05, the desktop changelog re-read still ending at 0.1.21 (2026-12-08), and herdr-core pushed 2026-12-16.
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v0.9.5 still the latest stable with the preview train at preview-2026-12-05, and herdr-core pushed 2026-12-26 past the 2026-12-23 recorded here.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command and agent-kind enumerations, the plugin-marketplace count, and the license-switch narrative; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

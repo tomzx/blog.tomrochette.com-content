@@ -18,7 +18,7 @@ Simon Willison's Weblog is the densest real-time record of what software enginee
 
 A long-running personal blog, plus a companion TIL site and a monthly sponsor-funded digest, written by Simon Willison, the Django co-creator and author of Datasette and the LLM CLI.
 He writes first-person, every day, about models, coding agents, MCP, sandboxing, and Python tooling, usually from direct hands-on use rather than press releases.
-He coined the widely quoted framing of LLMs as a "weird, over-confident intern" and maintains an [Agentic Engineering Patterns](https://simonwillison.net/tags/agentic-engineering/) stream that distills working practice.
+He coined the framing of LLMs as a "weird, over-confident intern" and maintains an [Agentic Engineering Patterns](https://simonwillison.net/tags/agentic-engineering/) stream that distills working practice.
 
 ## Status
 
@@ -92,6 +92,7 @@ Not for people who prefer periodic synthesis over daily volume, or who want a ve
 - 2026-12-18 - Rotation re-verification, every cited URL re-fetched and live: posting recency refreshed to daily posts through 18 December 2026, now led by 18 December's Hang Xu design-tools quote, the llm-openai-via-codex 0.1a1 release, and the Gilad Edelman literary-industry quote, with 17 December's Grand Canyon video and Datasette Advent Day 17 behind them; homepage fetched this run.
 - 2026-12-27 - Rotation re-verification, every cited URL re-fetched and live: posting recency refreshed to daily posts through 26 December 2026, now led by 26 December's Sholto Douglas quote on Opus 5.6's over-compliance, with 25 December's pelican scene, Advent Day 25 plugin video, datasette-sparklines 0.1, and 24 December's dbshare.town entry behind them; homepage fetched this run.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the reception commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

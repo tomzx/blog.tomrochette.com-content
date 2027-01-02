@@ -16,8 +16,8 @@ Andrej Karpathy names the eras: he coined "vibe coding", drew the line between v
 
 ## What it is
 
-A founding member of OpenAI, former Director of AI at Tesla, and now (May 2026) a member of Anthropic's pre-training team.
-He publishes conceptual essays (Software 2.0, Software 3.0, the LLM-as-OS point) and open-source teaching projects (micrograd, nanoGPT, AutoResearch), and ran the AI-education startup Eureka Labs before joining Anthropic.
+A founding member of OpenAI, former Director of AI at Tesla, and now a member of Anthropic's pre-training team.
+He publishes conceptual essays and open-source teaching projects, and ran the AI-education startup Eureka Labs before joining Anthropic.
 His public output is the canonical reference for how software engineering itself is being reorganized around agents.
 
 ## Status
@@ -79,6 +79,7 @@ Not for people who need a current-events feed or want vendor-neutral, non-fronti
 - 2026-12-19 - Rotation re-verification, every cited URL re-fetched and live (the Bear blog served the scripted fetch again): the post list still ends at "HackerTube" (2026-10-31), the nanochat repo's latest push remains 2026-09-07 (per the GitHub API), and no new output surfaced in the window.
 - 2026-12-27 - Rotation re-verification, every cited URL re-fetched and live (the Bear blog served the scripted fetch again): the post list still ends at "HackerTube" (2026-10-31), the nanochat repo's latest push remains 2026-09-07 (per the GitHub API), and no new output surfaced in the window.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the last-activity evidence per the owner Status ruling, removing the blog-flap fetch trail and the post-by-post train, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the essay and project-name enumerations; the facts are unchanged.
 
 ## See also
 

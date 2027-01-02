@@ -15,10 +15,9 @@ Mysti is DeepMyst's Apache-2.0 VS Code extension that runs Claude Code, Codex, G
 ## What it is
 
 The pitch is one shared workflow: you address several agents in one message and see who said what, or ask one agent to finish a task and then have another review it with the result as context.
-Sixteen provider adapters sit behind it: Claude Code, OpenAI Codex, Google Gemini CLI, GitHub Copilot CLI, Cline, Cursor, OpenClaw, OpenCode, Qwen Code, Hermes, Continue, Kimi Code, Ollama, LocalAI, OpenRouter, and MiniMax, plus a Mysti coordinator that runs through the DeepMyst gateway or a direct OpenRouter key.
-Each chat panel keeps its own context (files, selected text, diagnostics, Git context), work that may change the shared workspace runs serially, and an explicit then makes the next assignment wait for a successful result.
-Beyond chat it carries Canvas artifacts with live previews, Visual Test for a running app, Brainstorm for decisions, conversation forks and checkpoints, personas and reusable skills, and a Proactive inbox of observed repository changes.
-It needs VS Code 1.86 or newer, a trusted local workspace on Windows, macOS, or Linux, and one configured provider, and it installs from the Marketplace or a VSIX.
+Sixteen provider adapters sit behind it, plus a Mysti coordinator that runs through the DeepMyst gateway or a direct OpenRouter key.
+Each chat panel keeps its own context, and work that may change the shared workspace runs serially.
+It is a VS Code extension for Windows, macOS, and Linux, free under Apache-2.0 from DeepMyst.
 
 ## Status
 
@@ -75,6 +74,7 @@ Not for anyone who needs parallel writes into one workspace, a production-suppor
 - 2026-12-26 - Rotation re-verification, every cited URL re-fetched live: the release train stands at six releases with v2.0.3-beta.4 (November 10) the newest, the repository still pushed December 1 (Apache-2.0, not archived, 6 open issues), and the Marketplace listing at 4,697 unique installations, up from 4,688 on December 20, the version figure again not re-readable so the 2.0.3 reading stands dated.
 - 2026-12-31 - Rotation re-verification, every cited URL re-fetched live: the repository unchanged since its December 1 push with v2.0.3-beta.4 (November 10) still the newest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the adapter-name enumeration, the feature list, and the version and install requirements; the facts and the references that still ground claims are unchanged, and the provider-guide reference grounding only the removed setup requirement went with it.
 
 ## See also
 
@@ -87,7 +87,6 @@ Not for anyone who needs parallel writes into one workspace, a production-suppor
 ## References
 
 - https://raw.githubusercontent.com/DeepMyst/Mysti/HEAD/README.md - the README: the workflow pitch, the 16 adapters and coordinator, the serial-workspace and then handoff rules, the FAQ, and the VS Code 1.86 requirement, read 2026-12-05
-- https://raw.githubusercontent.com/DeepMyst/Mysti/HEAD/docs/PROVIDERS.md - the provider guide: one configured provider is enough for chat, and collaboration needs each participant configured
 - https://raw.githubusercontent.com/DeepMyst/Mysti/HEAD/docs/PRODUCTION_READINESS.md - the November 6, 2026 readiness checklist: it remains a beta, 130 feature cases, the 36 agents-and-runtime cases not run
 - https://github.com/DeepMyst/Mysti/blob/main/LICENSE - the Apache License 2.0 text, read through the repository's license endpoint on 2026-12-05
 - https://api.github.com/repos/DeepMyst/Mysti - creation and push dates, the Apache-2.0 license field, and open issues, read 2026-12-05, re-read at 6 open issues on 2026-12-26

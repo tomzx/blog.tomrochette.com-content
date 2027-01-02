@@ -16,11 +16,8 @@ SemIf, until 2026-09-18 called OpenJev, is an MIT research project that reproduc
 
 ## What it is
 
-An MIT repository by TheoLeeCJ (about 4,800 stars as of 2026-10-15) plus a WebGPU site at openjev.com whose tagline, "Wow! No waitlist", aims directly at Jev's early-access queue.
-The method needs no training: runtime criteria and typed options go into a frozen open model (Qwen3 0.6B, MiniCPM5 2B, or Qwen3.5 4B), one forward pass per question reads the declared option logits, and a shared state is prefilled once, then branched across many criteria in parallel.
-Every output row carries timing, the exact model revision, and a prompt hash, and the fixtures, runners, and raw results are committed to the repository.
-A llama.cpp backend scores the same prompts from a local GGUF checkpoint with no CUDA device (prompt hashes stay pinned to the reference tokenizer, so rows match the Torch backend), and an Apple Silicon MLX backend landed as a community PR on 2026-09-19, and the browser demo runs the same comparison entirely client-side with weights cached in the browser.
-The rename is part of the artifact: after its launch thread debated trademark risk, the project added an independence disclaimer ("not affiliated with or endorsed by TypeSafe") in commits dated 2026-09-18, and the old `TheoLeeCJ/openjev` URL now redirects here.
+SemIf is an MIT-licensed research project by TheoLeeCJ that gets typed decision answers from frozen open-weight models by reading the option probabilities straight off their logits, with no training and no answer tokens.
+It runs entirely on hardware you control: a browser demo that executes client-side over WebGPU, plus local CPU and Apple Silicon backends for the same prompts, with a public site at openjev.com.
 
 ## Status
 
@@ -90,6 +87,7 @@ I run the browser demo before I believe any latency claim in this category, and 
 - 2026-12-22 - Rotation re-verification: all seven references re-fetched and live; repository unchanged (last push 2026-09-23), the launch thread steady at 722 points, the /openjev redirect re-verified, only the fork count moved (358 to 359), and nothing else changed.
 - 2026-12-28 - Rotation re-verification: all seven references re-fetched and live; repository unchanged (last push 2026-09-23), the launch thread steady at 722 points, the /openjev redirect re-verified, only the fork count moved (359 to 358), and nothing else changed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the star count, the rename history, and the backend and row-detail walkthroughs; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

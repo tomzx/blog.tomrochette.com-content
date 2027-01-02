@@ -16,9 +16,8 @@ Von is wfzyx's Apache-2.0 non-autoregressive decision model, a 395M ModernBERT e
 
 ## What it is
 
-A ModernBERT encoder (about 3 GB of weights on Hugging Face) that reads option descriptions against a shared state and scores them in one pass: Choice over K described options with a probability over all of them, Noul as a probability, and Score as a calibrated position on an ordinal scale.
-It ships as `von-sdk` for Python and TypeScript, a Docker image (`ghcr.io/wfzyx/von:cpu`), and runtimes for CPU (OpenVINO), CUDA, ROCm, and Apple MPS, speaking TypeSafe's `/v1/systemone` wire protocol so SDK code written against the hosted contract runs unchanged.
-The README leads with a Doom demo whose every action is one forward pass scoring six option descriptions against a text-rendered depth buffer, on the same shipped weights that answer routing questions, and the model card carries the training data and the benchmark record.
+Von is wfzyx's Apache-2.0 open decision model, a small encoder that answers choice, yes/no, and score questions in one forward pass with no generated tokens.
+It ships as Python and TypeScript SDKs, a Docker image, and CPU and GPU runtimes, speaking TypeSafe's wire protocol so code written against the hosted contract runs unchanged.
 
 ## Status
 
@@ -85,6 +84,7 @@ The disagreeable claim I will defend: Von's near-bottom accuracy and its early s
 - 2026-12-25 - Out-of-rotation board re-fetch at the coordinator handoff: the Decision Index's 2026-12-21 regeneration (407 configurations, generated 2026-12-21T21:31:30Z) moved the unchanged 11.65 from rank 365 of 384 to 388 of 407; fetched and re-cited.
 - 2026-12-30 - Rotation re-verification, every cited URL re-fetched and live: the archive holds, PyPI still serving von-sdk 1.3.7 (re-read 2026-12-30), the checkpoint's rolling window re-read at 2,329 downloads and 64 likes (from 2,511 and 64 on 2026-12-20) with the weights untouched (the card still last modified 2026-10-19), the JevBench re-read moved to the v1.8.179 chain member (a same-draw addendum chain from v1.8.33, roster 380, 325 ranked, 15 not measured) still listing von-395m as not measured with no composite row, the local-jev-bench README re-read holding the English-only boundary (Von, Ollaya-td, and coba losing 55-66 points in Korean on MASSIVE), and the Decision Index's 2026-12-30 regeneration (441 configurations, generated 06:42 UTC) moved the unchanged 11.65 from rank 388 of 407 to 422 of 441; fetched and re-cited.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the question-type walkthrough and the runtime and packaging enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

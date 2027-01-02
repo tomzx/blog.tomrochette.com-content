@@ -17,10 +17,9 @@ ZCode is Z.ai's (Zhipu AI's) official AI coding workbench for GLM models: an Ele
 
 ## What it is
 
-A workbench rather than a pure terminal tool: desktop, web, and the `zcode` CLI share one TypeScript monorepo (6,973 files, about 1.03M lines in the open-source drop).
-The pitch is multi-agent development on GLM-5.4 (GLM-5.3 until the v4.0.0 release of November 23, 2026) with Goals for long-running tasks, skills, bot control from WeChat, Feishu, and Telegram, and GLM-5.3-Flash built in for multimodal input.
-It is tuned for and sold through the GLM Coding Plan, which also covers 20+ third-party agent tools.
-The repository publishes Apache-2.0 source, but as a two-commit dump with flattened history, locked PRs, and disabled issues, so it is open code with a closed process.
+Z.ai's (Zhipu AI's) official AI coding workbench for GLM models: a desktop app, a browser workspace, and a terminal CLI sharing one TypeScript codebase, tuned for and sold through the GLM Coding Plan (which also covers 20+ third-party agent tools).
+The pitch is multi-agent development on GLM with Goals for long-running tasks, skills, chat-app bot control, and multimodal input through GLM-5.3-Flash built in.
+Its repository publishes Apache-2.0 source, but as a two-commit dump with flattened history and locked contributions, so it is open code with a closed process.
 
 ## Status
 
@@ -96,6 +95,7 @@ I would watch whether the open repository becomes a real project or stays a pres
 - 2026-12-20 - Rotation re-verification, re-fetching every cited reference (all live): the vendor changelog re-read moving to 4.2.1 as released December 15, 2026, while the GitHub releases feed still stops at v4.0.0 (published November 23) and the pushed 2026-12-07 state re-read as of 2026-12-20, against the GitHub API and the vendor changelog.
 - 2026-12-27 - Rotation re-verification, re-fetching every cited reference (all live; the zcode light-variant star-history chart answered 403 in the sweep and 200 on retry, transient per the standing ruling): the vendor changelog re-read still topping at 4.2.1 (December 15), the GitHub releases feed still stopping at v4.0.0 (published November 23), and the pushed date still 2026-12-07 (GitHub API, as of 2026-12-27), against the GitHub API and the vendor changelog.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the file and line counts, the model-version history, and the chat-app name enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

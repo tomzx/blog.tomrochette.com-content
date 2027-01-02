@@ -14,8 +14,8 @@ Oh My Pi (omp) is a batteries-included fork of the Pi harness, built by Stencil 
 
 ## What it is
 
-A TypeScript CLI on Bun with a native Rust core of roughly 80,000 lines, MIT-licensed, distributed through an install script at omp.sh, Homebrew, bun/npm (`@oh-my-pi/pi-coding-agent`), Nix, and a Windows PowerShell script.
-It is a fork of Mario Zechner's Pi (the `badlogic/pi-mono` line), and it keeps Pi's extensibility while adding what Pi refuses to ship: 60-plus providers, 31 built-in tools, LSP operations wired into every write, DAP debugger control (lldb, dlv, debugpy), first-class subagents that fan out into worktrees and return typed results, an advisor model that watches every turn, live session sharing over `/collab`, and native Windows without WSL.
+A TypeScript CLI on Bun with a native Rust core, MIT-licensed, and a fork of Mario Zechner's Pi, made by Stencil Labs.
+It keeps Pi's extensibility while adding what Pi refuses to ship: more than sixty model providers, IDE-grade grounding through language-server edits and debugger control, first-class subagents, an advisor model that watches every turn, live session sharing, and native Windows support without WSL.
 The hook is the name of the design: everything your IDE knows, the agent knows.
 
 ## Status
@@ -112,6 +112,7 @@ Not for anyone who needs a small core they can fully audit, and not for ToS-caut
 - 2026-12-30 - Recorded the 19.9.0 release (published December 29, 22:29 UTC, hours after the same-day 19.8.16 recording: serving-priority tiers on Stencil models that offer them, `/usage` showing the omp pass media budget as a separate 30-day limit whose exhaustion switches image and speech requests to another Stencil login or reports when the budget resets while chat stays on the original login, speech results identifying the actual audio container, fal's image, speech, and video models listed under the `stencil/fal/` prefix, and a breaking cut making media generation require eval with `generate_image` and `tts` replaced by the `media.image.gen` namespace), sweeping the Status head from 19.8.16 and the pushed date to 2026-12-30 (GitHub API), with the npm latest grounded on the scoped package's registry dist-tags reading 19.9.0 latest on a registry now answering 200 after its Unauthorized streak, against the GitHub releases API and the npm registry.
 - 2027-01-01 - Recorded the 19.9.1 release (published December 30, 21:49 UTC: telemetry cost estimation and usage events for direct Anthropic turns reporting the served tier instead of the requested Fast tier when a turn is downgraded or unattested, and remote compaction no longer splitting an emoji when shortening a kept user message, which made every later request fail with HTTP 400), sweeping the Status head from 19.9.0 and the pushed date to 2027-01-01 (GitHub API), with npm's dist-tags re-read at 19.9.1 latest, against the GitHub releases API and the npm registry.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install channels and the tool-name enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

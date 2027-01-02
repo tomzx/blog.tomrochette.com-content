@@ -17,12 +17,9 @@ bestvaluemodel is a single-page, automatically refreshed view that plots every m
 
 ## What it is
 
-A static page (bestvaluemodel.terrydjony.workers.dev) plus a public repository, built by a solo developer publishing as terryds and deployed on Cloudflare Workers.
-A GitHub Actions workflow fetches Artificial Analysis's free data API every six hours, commits the snapshot to the repository only when something changed, and redeploys only on change, so the git history doubles as a dated diff log of the market.
-The page computes the frontier client-side (sort by price ascending, keep every model that outscores everything cheaper, ties to the higher score then the lower price) and renders it three ways: a price-versus-score scatter, a budget lookup table with a pick and a runner-up per price rung, and a full sortable table with one row per reasoning setting.
-A "What changed" card renders changelog.json, a per-run diff of added, removed, re-scored, and re-priced models, capped at 90 entries.
-Every number on the page belongs to one source, Artificial Analysis's Intelligence Index and prices, attributed per that API's terms, with AA's cost-per-task figures taken as published.
-The operator credits a hand-maintained predecessor (vps.sonnylab.com's "Which model is worth it" chart) as the inspiration this project automates.
+A free static page plus a public repository that plots every model on Artificial Analysis's Intelligence Index against its API price and computes the value frontier, the models that nothing cheaper also beats, rendered as a price-versus-score scatter, a budget lookup, and a sortable table.
+It is deployed on Cloudflare Workers and refreshes itself automatically from Artificial Analysis's free data API, with a what-changed diff log of every move.
+It is built by a solo developer publishing as terryds, attributes every number to Artificial Analysis, and carries no license file.
 
 ## Status
 **Active.**
@@ -89,6 +86,7 @@ My disagreeable claim: this one-page derivative is more useful to a buyer than m
 - 2026-12-29 - Volatile re-verification after the 2026-12-28 and 12-29 data-refresh commits: the 2026-12-28 entry added DeepSeek V4.1 Flash 1214 (Low) at an index of 35 and a blended $0.525 while trimming Beam 1.0's prices (blended $0.538 to $0.523, input $0.35 to $0.33, cost per task $0.39 to $0.38), and the 2026-12-29 entry added six rows in one sweep (DeepSeek V4.1 Flash 1214 (Non-reasoning) at 25, all four Kimi K3.2 Flash settings Xhigh 41 through Low 28, all at a blended $0.525, and Ling 3.3 Flash at 41 and $0.612), 90 entries held, at the feed's cap; the bot cadence and the unlicensed reading hold.
 - 2027-01-01 - Volatile re-verification after the 2026-12-30 and 12-31 data-refresh commits: the 2026-12-30 entry moved 15 cost-per-task figures only (Gemini 4 Carbon (High) $8.75 to $8.74 and (Medium) $7.45 to $7.44 among them), the first 2026-12-31 entry cut the Grok 4.7 settings' cost per task (High $13.13 to $11.60, Low $4.38 to $4.28, Xhigh $16.07 to $14.48), and the day's second entry added all four Grok 5 settings at a blended $3 (High 60, Max 60, Medium 57, Low 48), 90 entries held, at the feed's cap; the bot cadence and the unlicensed reading hold.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pipeline walkthrough, the tie-breaking algorithm detail, and the predecessor credit; the vps.sonnylab.com reference that grounded only that removed content went with it, and the facts are unchanged.
 
 ## See also
 

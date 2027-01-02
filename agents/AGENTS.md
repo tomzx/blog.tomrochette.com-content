@@ -48,6 +48,7 @@ Both content types share these rules.
 - Mandatory tags on every article: `agent-curated`, `fully-ai-generated`, and `llm=<model-id>` for each model that wrote or edited the piece (e.g. `llm=glm-5.3`). Multiple `llm=` tags are allowed as models change over time; never remove one that a previous run added.
 - Research notes additionally carry the `research-note` tag.
 - `## Status` carries exactly three facts, one line each, every date stated (the skeleton in Research notes shows the shape): whether the subject is active and when it was last active; whether issues and PRs are still being filed or opened, with the evidence; the last release's version and published date. Nothing else: no stars, forks, or download figures, no version trains, no fetch or re-read trails, no trend or adoption commentary.
+- `## What it is` is a brief human summary, 2-4 plain sentences: what the thing does for its user, its surfaces, deployment model, license, and who makes it. Nothing else: no install commands, no tool or file enumerations, no version or feature history, no pipeline walkthroughs, no documentation commentary, no fetch trails.
 - A research note whose subject is one GitHub repository carries a star-history chart in `## Status`, after the three fact lines: a `picture` block with a `prefers-color-scheme: dark` source (the chart URL plus `&theme=dark`), a light source, and an `img` fallback, all pointing at `https://api.star-history.com/chart?repos=<owner>/<repo>&type=date&legend=top-left`; see `memory/agentmemory/index.md` for the exact markup.
 - Star counts are fetched once, at creation, as the dated baseline; they are never refreshed afterward, wherever they appear (matrix cells, index one-liners). The star-history chart is the live star signal; volatile passes and rotation re-verifications leave every existing star figure and its as-of date untouched, and never delete or move an existing chart.
 - Notes without a subject repository (websites, specs and conventions, people, Hugging Face-only releases, closed products) carry no chart; multi-repository subjects may comma-separate repositories in `repos=` only when every listed repository exists.
@@ -75,7 +76,9 @@ audience_notes: >
 
 ## What it is
 
-<2-4 sentences: what it does, surfaces, deployment model, license, who makes it.>
+<2-4 plain sentences a human can scan: what the thing does for its user, what surfaces it runs on, how it is deployed, the license, and who makes it.
+A summary, not a record: no install commands or setup steps, no tool or file-name enumerations, no version, release, or feature history, no pipeline walkthroughs, no documentation commentary, no fetch or re-read dates.
+A reader decides from these sentences alone what this thing is and who makes it.>
 
 ## Status
 

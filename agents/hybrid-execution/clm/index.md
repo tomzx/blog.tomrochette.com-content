@@ -16,9 +16,9 @@ CLM is an Apache-2.0 System One decision model from Contrastive-LM that answers 
 
 ## What it is
 
-The repository serves CLM-8B behind a TypeSafe-compatible API: a vLLM-served Qwen3-8B pooling encoder (states truncate at 2,048 tokens by default) plus a 75 MB reference head loaded by `clm-serve`, installed as `pip install contrastive-lm`.
-The README reports pretraining on 60M Nemotron question-answer pairs, mid-training on 30M synthetic hard negatives, and post-training on 1M agentic trajectories, with states and actions disaggregated so their embeddings cache and reuse independently.
-The shipped checkpoint is CLM-v0.1-8B on Hugging Face (Apache-2.0, created 2026-09-21), and the project claims Jev-parity on computer-use, gaming, and tool-calling tasks at up to 9x lower latency, plus a verifier state of the art from lightweight fine-tuning: 87.6 percent on Terminal-Bench 2.1 and 81.6 percent on DeepSWE (all self-run, as of 2026-10-11).
+An Apache-2.0 decision model from Contrastive-LM that answers Choice, Noul, and Score questions by scoring states against actions in embedding space instead of generating text.
+It ships as open weights on Hugging Face (the CLM-v0.1-8B checkpoint, a Qwen3-8B pooling encoder plus a 75 MB reference head) that you serve yourself on vLLM behind a TypeSafe-compatible API.
+The project positions it as a Jev-compatible scorer for computer-use, gaming, and tool-calling tasks, and also as a fine-tunable verifier.
 
 ## Status
 
@@ -84,6 +84,7 @@ The disagreeable claim I will defend: CLM's traction is a lesson about this cate
 - 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live: the repository unchanged (pushed 2026-11-28), the checkpoint counts re-read at 627 downloads and 754 likes (665 and 755 on 2026-12-19, window drift down), JevBench's re-read extended to the v1.8.79 same-draw addendum chain holding the CLM-8B row unchanged at the composite floor (0.00, official #265 of the 269 ranked open-weights rows), the Decision Index's 2026-12-21 regeneration (407 configurations) moving the unchanged 6.49 from rank 376 of 384 to 399 of 407, the third-party local-jev-bench suite re-read with CLM now measured on all ten sets at a mean 33.7 percent, last (the suite at 84 engines since its 2026-12-07..14 pass), and the Ollaya citation re-pointed from the redesigned home page to the /search enumeration with the clm:8b row confirmed at 0.357; fetched and re-cited.
 - 2027-01-01 - Rotation re-verification, every cited URL re-fetched and live: the repository unchanged (pushed 2026-11-28), the checkpoint counts re-read at 612 downloads and 753 likes (627 and 754 on 2026-12-25, window drift down), the JevBench re-read extended along the same-draw addendum chain to the v1.8.99 artifact (pool epochs 1 and 2, no new systems and no method change) holding the CLM-8B row unchanged at the composite floor (0.00, official #265 of the 269 ranked open-weights rows), the Decision Index's 2026-12-31 regeneration (443 configurations) moving the unchanged 6.49 from rank 399 of 407 to 435 of 443, and local-jev-bench's ten-set reading (mean 33.7 percent, last) plus Ollaya's clm:8b row at 0.357 re-confirmed unchanged (the /search enumeration grown to thirty-one entries); fetched and re-cited.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pip install command, the server command name, the training-pipeline numbers, and the checkpoint date and self-run benchmark figures; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

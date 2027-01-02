@@ -11,17 +11,15 @@ audience_notes: >
   embeddings, and MCP.
 ---
 
-Semble is a MIT-licensed local code search tool built for coding agents: it chunks a repository along syntax boundaries, indexes it with static Model2Vec embeddings plus the learned sparse Shimmer model (BM25 until v0.9.0), and answers natural-language queries with only the relevant snippets.
+Semble is a MIT-licensed local code search tool built for coding agents: it chunks a repository along syntax boundaries, indexes it with static Model2Vec embeddings plus the learned sparse Shimmer model, and answers natural-language queries with only the relevant snippets.
 
 **Semble's bet is that a code-specialized index small enough to run in under a second on any CPU can replace the most expensive thing an agent does, which is grep-failing its way through full-file reads.**
 
 ## What it is
 
-**One Python tool, four delivery surfaces, zero setup.**
-`semble install` detects installed agents (Claude Code, Codex, OpenCode, Pi, and others) and wires any combination of an MCP server, CLI usage instructions in AGENTS.md or CLAUDE.md, a dedicated `semble-search` sub-agent, or (since 2026-10-24) a `semble` skill with a one-line pointer replacing the full instructions; `semble uninstall` reverses it.
-The engine splits files into tree-sitter chunks, scores queries with static blink-code-16M-int8 embeddings and the learned sparse Shimmer model (which replaced BM25 in v0.9.0, 2026-12-05; the embedding model itself switched from potion-code-16M-v2 in v0.7.4, 2026-11-25), fuses the rankings with reciprocal rank fusion, then reranks with code-aware signals retuned for Shimmer; everything runs on CPU with no API keys or external services.
-It ships as a CLI (`semble search`, `find-related`, a docs/config/all content switch), a two-tool MCP server (`search`, `find_related`; stdio, with an opt-in HTTP transport since v0.7.1), and a Python library, with gitignore-aware filtering, local path or git-URL inputs, and cached indexes invalidated on file change.
-It is built by MinishLab, the two-person team (Stephan and Thomas, per the launch post) behind the Model2Vec static-embedding project.
+A local code search tool for coding agents: it splits files into syntax-aware chunks, indexes them with static embeddings plus a learned sparse model, and answers natural-language queries with only the relevant snippets, entirely on CPU with no API keys or external services.
+It ships as a CLI, a two-tool MCP server, and a Python library, with installers that wire it into agents like Claude Code, Codex, OpenCode, and Pi.
+Free and open source under MIT, built by MinishLab, the two-person team behind the Model2Vec static-embedding project.
 
 ## Status
 
@@ -93,6 +91,7 @@ Not for small repos where a Repomix pack or plain grep is already enough, and no
 - 2026-12-25 - Full rotation re-verification: every cited URL re-fetched and intact (the repository and README, the release-tag objects from v0.7.1 through v0.9.0 standing from their earlier reads with the releases feed re-checked to v0.9.2, the #340 and #341 pull bodies, the 445-point launch thread, the PyPI package page at 0.9.2, PyPIstats, the Hugging Face model pages, and the benchmarks README with its methodology); no release since v0.9.2 and main still one commit above the tag (the #353 shebang-indexing feature, commits feed re-checked); refreshed the trailing-month PyPI figure (138,362) and the fork count (302); the no-paid-plan claim unchanged.
 - 2026-12-29 - Recorded main's unreleased 2026-12-28 and 12-29 commits (the language and path filters enforced in search and find_related, #356, and the MCP server returning the current code after the CLI updates the index, #360), three commits above the v0.9.2 tag at the compare re-check (was one); no release since v0.9.2 (releases feed re-checked); pushed refreshed to 2026-12-29 and the fork count refreshed (303); the trailing-month PyPI figure refreshed (128,550, beside the 138,362 read on 2026-12-25).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install steps, the version history, and the engine pipeline walk-through, and shortened the definition; the facts are unchanged and the reference grounding only the removed model-switch history went with it.
 
 ## See also
 
@@ -106,7 +105,6 @@ Not for small repos where a Repomix pack or plain grep is already enough, and no
 - https://github.com/MinishLab/semble - repo, README (architecture, installer with the MCP, instructions, sub-agent, and skill options, CLI, MCP, savings counter), activity as of 2026-12-25
 - https://api.github.com/repos/MinishLab/semble/releases/tags/v0.9.0 - the v0.9.0 release notes: the literal-Unicode output change (#340) and BM25 replaced by Shimmer (#341), published 2026-12-05 (fetched 2026-12-08)
 - https://api.github.com/repos/MinishLab/semble/pulls/341 - the pull request replacing BM25 with Shimmer and retuning the reranker, with its benchmark table (NDCG@10 0.850 to 0.856, index 155 to 121 ms), merged 2026-12-05 (fetched 2026-12-08)
-- https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.4 - the v0.7.4 release notes: the embedding model switched to blink-code-16m with int8 quantization (re-fetched 2026-12-08)
 - https://api.github.com/repos/MinishLab/semble/releases/tags/v0.7.1 - the v0.7.1 release notes: the skill option, the opt-in MCP HTTP transport, and the Hub-download error fix (re-fetched 2026-12-08)
 - https://news.ycombinator.com/item?id=48169874 - the 445-point launch thread, including the founders' no-agent-level-claim statement and the baseline criticisms (re-verified via the Algolia search API 2026-12-08)
 - https://pypi.org/project/semble/ - the package page at version 0.9.2 (re-fetched 2026-12-15)

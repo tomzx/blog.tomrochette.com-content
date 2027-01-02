@@ -18,12 +18,10 @@ claude-obsidian is Agrici Daniel's MIT Claude Code plugin that turns a folder of
 
 ## What it is
 
-A plugin installed from the Claude Code marketplace (Python 3.11+ required, Obsidian for the visual side), also runnable in Codex, OpenCode, Gemini, ZCode, Cursor, and Windsurf as a set of Agent Skills via a setup script.
-Sources go into `inbox/`, where each is kept as an untouched content-addressed copy before anything is summarized; `wiki-ingest` drafts linked pages with the source hash it expects each target to have.
-`wiki-query` answers from the vault read-only with citations, `save` keeps an answer as a note only when you ask, `wiki-lint` finds dead links, orphan pages, and gaps, and `wiki-retrieve` is local BM25 with optional reranking that requires your explicit consent.
-Three agents (wiki-ingest, wiki-lint, verifier) are read-only; only one place, the transaction core, ever writes: it records a SHA-256 fingerprint of every note it will touch, merges drafts into one plan, applies it as a single transaction with a journal for rollback, and stops with a conflict if your own edit changed a fingerprint mid-plan.
-`wiki-mode` files new notes as Generic (default), LYT, PARA, or Zettelkasten, and never moves existing ones; an existing vault can be adopted in place.
-Everything stays local: no cloud database, no telemetry, and web research or anything leaving the machine is a separate consent-gated step.
+A Claude Code plugin that turns a folder of captured sources into a self-organizing Obsidian vault: the agent files, links, and answers from your reading in plain markdown, with citations back to untouched copies of every original.
+It also runs in Codex, OpenCode, Gemini, ZCode, Cursor, and Windsurf as a set of Agent Skills.
+Everything stays local: no cloud database, no telemetry, and web research is a separate consent-gated step.
+Free and open source under MIT, by Agrici Daniel.
 
 ## Status
 
@@ -87,6 +85,7 @@ Not for product memory (no API to call), for agent-experience memory (it files s
 - 2026-12-26 - Volatile re-verification: no release after v3.1.1 and no commit past the tag (the pushed_at movement to 2026-12-24 sits outside the default branch, quiet since the December 17 release); no facts changed.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the repository, raw README, CHANGELOG, the install guide, and the HN search), no facts changed (no release after v3.1.1, the default branch quiet since the v3.1.1 release commit); the push date re-check refreshed to 2026-12-24.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install and setup steps, the tool-name walkthrough, and the transaction-core pipeline detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

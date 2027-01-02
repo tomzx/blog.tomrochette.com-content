@@ -16,9 +16,9 @@ Mastra is the TypeScript agent framework built by the team behind Gatsby, now a 
 
 ## What it is
 
-A TypeScript framework providing agents, workflows, tools, memory, evals, and tracing, with the Mastra platform (launched 2026-04-09) adding Studio for evaluation and observability, Server for deployment, and Memory Gateway for cross-framework agent memory.
-It was founded by Sam Bhagwat, Shane Thomas, and Abhi Aiyer, the Gatsby leadership, went through YC, and launched in early 2025.
-The repo sits at 28,829 stars with 2,984 forks, created 2024-08-06; the core is Apache-2.0 with `ee/` directories under a commercial license (GitHub API, LICENSE, as of 2026-10-15).
+Mastra is a TypeScript agent framework from the team behind Gatsby, providing agents, workflows, tools, memory, evals, and tracing, with a commercial platform layered on top for observability, deployment, and agent memory.
+It was founded by Sam Bhagwat, Shane Thomas, and Abhi Aiyer, went through Y Combinator, and is made by Mastra AI.
+The framework core is Apache-2.0, with some enterprise directories under a commercial license.
 
 ## Status
 
@@ -99,6 +99,7 @@ Not for security-strict environments that cannot accept a recent npm supply-chai
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api`); `@mastra/core` 1.91.0 (2026-12-18) still the newest release, npm's trailing month re-read at 15,944,451 (to 2026-12-28), and the pricing page answered its browser-UA fetch with the $25 Starter tier visible, the four tiers standing as last renderer-read.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the launch dates, the star and fork counts, and the fetch trail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

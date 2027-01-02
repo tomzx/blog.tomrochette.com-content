@@ -16,13 +16,10 @@ K-Dense BYOK is K-Dense Inc.'s MIT desktop research assistant, Kady, that runs o
 
 ## What it is
 
-You describe a task in plain language (analyze a dataset, review a manuscript, search the literature, build a figure), and Kady writes and runs the code, reads sources, creates figures and reports, and keeps a record of what it did.
-Each project is an ordinary folder on your machine, so the data, the code, the results, and the record stay there and can be read without the application.
-The scaffolding is a library of written scientific procedures (the README counts 177 scientific skills), 326 guided workflow templates across 22 disciplines, catalogs of 229 data resources, and 23 specialists the agent can hand work to.
-Two records are kept as it works: Kady writes a Living Lab Notebook whose entries link into an argument and are added to but never erased, and the application separately writes a provenance log by watching the agent's tool activity, so each file a notebook entry cites can be reported as current, stale, or unverified.
-Models are yours: a prepaid OpenRouter balance, a supported AI subscription, or free local models, and a README section covers choosing the model and compute for each task.
-The repository is K-Dense-AI/k-dense-byok, created 2026-03-19, MIT with the copyright held by K-Dense, and its topics name Google ADK and LiteLLM as its base.
-The same vendor sells K-Dense Web, Faraday, and K-Dense Enterprise beside this free app.
+A local desktop research assistant from K-Dense Inc. in which an agent named Kady turns plain-language scientific tasks into executed work: it writes and runs code, reads sources, and builds figures and reports.
+It runs on your own machine over models you choose (a prepaid OpenRouter balance, a supported AI subscription, or free local models), and each project is an ordinary folder on disk.
+Its signature is the record-keeping: Kady writes an add-to-only lab notebook, while the application separately writes a provenance log the agent has no tool to edit, marking each cited file current, stale, or unverified.
+Free and open source under MIT, in beta, made by K-Dense Inc.
 
 ## Status
 
@@ -77,6 +74,7 @@ The provider charges are yours, through a prepaid OpenRouter balance, a supporte
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, v0.15.0 still the latest release with main quiet since 2026-10-16, and the open counts restated (19 by the repository API, 14 issues and 5 pull requests by the search API, against 18 on 2026-12-07).
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live, v0.15.0 still the latest release with main quiet since 2026-10-16, and the open counts unchanged (19 by the repository API); no drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the skill and template counts, the repository trivia, and the sibling-products line; the vendor-site reference that grounded only that removed content went with it.
 
 ## See also
 
@@ -96,5 +94,4 @@ The provider charges are yours, through a prepaid OpenRouter balance, a supporte
 - https://api.github.com/repos/K-Dense-AI/k-dense-byok/contributors?per_page=100 - six contributors: timothykassis at 456 commits, ahuserious at 11 (fetched 200 through the authenticated API, 2026-12-05)
 - https://arxiv.org/abs/2610.00074 - the paper's abstract page: submitted 2026-09-04, the four authors, the two records, and the twenty-prompt reading (fetched 200, 2026-12-05)
 - https://www.k-dense.ai/blog/compbiobench-three-runs - the vendor's own CompBioBench write-up: the three runs, the tied 94 and 92 percent, and the isolated-project setup (fetched 200, 2026-12-05)
-- https://www.k-dense.ai - the vendor site: the paid products beside the free and open-source ones (fetched 200, 2026-12-05)
 - https://hn.algolia.com/api/v1/search?query=k-dense-byok&tags=story&hitsPerPage=6 - the zero-story footprint for the repository (fetched 200, 2026-12-05)

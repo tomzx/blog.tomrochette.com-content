@@ -17,10 +17,9 @@ aider is AI pair programming in your terminal: a Python, Apache-2.0, bring-your-
 
 ## What it is
 
-You add files to the chat, aider edits them, and every change lands as an automatic git commit you can diff, manage, and undo.
-A tree-sitter repo map gives the model a view of the whole codebase without loading it, supporting 100+ languages.
-Lint and test hooks run after each edit, images and web pages can join the chat, there is a voice mode, and a copy/paste mode for driving web chat UIs instead of APIs.
-It connects to nearly any LLM, including local models.
+Aider is a terminal pair-programming tool: you add files to the chat, it edits them, and every change lands as an automatic git commit you can diff and undo.
+A repo map gives the model a view of the whole codebase without loading it, and it works with nearly any LLM through your own API keys, including local models.
+Free and open source under Apache-2.0, made by Paul Gauthier (Aider-AI).
 
 ## Status
 
@@ -86,6 +85,7 @@ Not for long autonomous tasks, hands-off refactors, or teams that need an active
 - 2026-12-25 - Rotation re-verification, re-fetching every cited reference (all live): the leaderboard's newest results still the DeepSeek v3.2 entries dated October 3, 2025, and the repository still stalled with no default-branch commits after 2026-05-22 and v0.86.0 still the newest release, against the leaderboard page and the GitHub API.
 - 2026-12-28 - Rotation re-verification, re-fetching every cited reference (all live): the repository still unpushed since 2026-05-22 and not archived (GitHub API), the leaderboards page still led by the DeepSeek v3.2 entries, and the launch and critical threads re-read through their pages, against the fetched pages and the GitHub API.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the stalled-activity and last-release facts per the owner's Status ruling, removing the star, fork, and leaderboard staleness prose, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the feature list and the pipeline detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

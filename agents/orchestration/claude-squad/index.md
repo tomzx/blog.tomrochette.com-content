@@ -17,11 +17,9 @@ Claude Squad is a free, AGPL-3.0 terminal app (command `cs`) that manages multip
 
 ## What it is
 
-A Go TUI from the smtg-ai organization, installed with `brew install claude-squad` (it is in homebrew-core, v1.0.20 as of 2026-08-24).
-**The whole architecture is three primitives you already know: tmux for sessions, git worktrees for isolation, and a TUI for navigation.**
-Each task runs in the background (an experimental auto-accept "yolo" mode included), you review diffs in a preview tab, and you commit, push, checkout, or resume from a keyboard menu.
-Profiles let you launch any program per session, with Claude Code as the default and Codex, Aider, and Gemini as documented alternatives.
-Prerequisites are just tmux and the GitHub CLI.
+Claude Squad is a Go terminal app that manages multiple coding agents in tmux sessions, each isolated in its own git worktree.
+Tasks run in the background while you review diffs in a preview tab, and profiles let you launch any coding program per session, with Claude Code as the default.
+It needs only tmux and the GitHub CLI, is free and open source under AGPL-3.0, is packaged in Homebrew, and is made by the smtg-ai organization.
 
 ## Status
 
@@ -81,6 +79,7 @@ For most engineers, Claude Squad plus a small setup script covers 90 percent of 
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-11-13, not archived; the homebrew formula re-read at 1.0.20 with 5,032 installs over the last 365 days); the dormant record stands unchanged, v1.0.20 still the latest release.
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository, the homebrew formula through its JSON API, still at 1.0.20 with the 30-day install analytics present); the repository quiet since 2026-11-13.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command and version, the prerequisites restatement, and the tool enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

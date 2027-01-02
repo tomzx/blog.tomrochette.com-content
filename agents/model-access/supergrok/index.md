@@ -16,9 +16,9 @@ The consumer subscription this note tracks under the SuperGrok name is the ladde
 
 ## What it is
 
-A five-step consumer ladder sold through X Subscription Corp: Free, Plus $8, Premium $30, Super $100, and Ultra $200 per month, with Teams from $30 per user and Enterprise custom. Until the October 2026 restructure the ladder was Free, SuperGrok Lite ($10, announced in testing), SuperGrok ($30), SuperGrok Plus ($100), and SuperGrok Heavy ($300), and the SuperGrok plan names have since left the pricing page.
-The tiers meter the Grok products (chat, Imagine image and video generation, Voice, and Grok Bot; Grok Build is included per tier with limits from the same pool) and bundle X Premium features (checkmark, reduced ads, creator tools) and Cursor (agent, cloud agents, code hosting via Origin, Bugbot reviews), with third-party Cursor models billed at API list prices outside the pool.
-Above the ladder sits the pay-per-token API: paid plans include Grok API access, but per the pricing FAQ as of 2026-10-29 API usage is billed separately at standard model rates and does not draw from the plan's usage pool, and every tier's dollar figure is published on the page.
+A five-step consumer subscription ladder sold through X Subscription Corp under the SpaceXSI brand: Free, Plus, Premium, Super, and Ultra monthly tiers, with Teams and Enterprise above them.
+The tiers meter the Grok products (chat, Imagine, Voice, Bot, and the Grok Build coding agent) from one shared weekly pool and bundle X Premium features and Cursor.
+Paid plans include Grok API access billed separately at standard model rates, outside the pool.
 
 ## Status
 
@@ -89,6 +89,7 @@ My disagreeable claim: Super at $100 is still a media-creator tier wearing an en
 - 2026-12-20 - Rotation re-verification: the ladder page answered 403 through both fetch paths again, so the ladder, the SpaceXSI branding, and the FAQ's pool scope stand at their 2026-11-29 read with the 403 re-recorded; Warp's doc republished (updated 2026-12-15) still stating chat, Build, and API access draw the same pool, so the divergence stands; on the developer pricing page the grok-4.6/4.7 rates ($2/$6 under 200k, $4/$12 above, $0.50 cached), the 1.1x US-endpoint row, and the absent grok-build-0.1 row re-verified; the critical guide still updated December 12, 2026 with the annual-price reporting standing; the Lite announcement page unchanged; codeagentswarm rate-limited (429) a ninth time.
 - 2026-12-27 - Rotation re-verification: the ladder page answered 403 through both fetch paths again, so the ladder, the SpaceXSI branding, and the FAQ's pool scope stand at their 2026-11-29 read with the 403 re-recorded; Warp's doc re-fetched still stating chat, Build, and API access draw the same pool, so the divergence stands; on the developer pricing page the grok-4.6/4.7 rates ($2/$6 under 200k, $4/$12 above, $0.50 cached) re-verified with the grok-build-0.1 row still absent and the 1.1x US-endpoint row outside this read's condensed text; the critical guide moved to a December 26, 2026 update; the Lite announcement page re-fetched at 200; codeagentswarm rate-limited (429) a tenth time.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the ladder-restructure history and the feature enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

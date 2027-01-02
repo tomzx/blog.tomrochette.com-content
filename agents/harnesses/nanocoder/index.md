@@ -17,10 +17,10 @@ Nanocoder is the Nano Collective's open-source terminal coding agent: a BYOM, lo
 
 ## What it is
 
-A TypeScript CLI installed by npm, Homebrew, or Nix flake (`@nanocollective/nanocoder`), running fullscreen or inline in the terminal, with `nanocoder review` for branch and PR review and an ACP server mode so Zed or its native VS Code sidebar extension can host it.
-The extension surface is the modern harness set: five development modes (normal, auto-accept, yolo, plan, architect), an AGENTS.md written by `/init` and auto-loaded every session, skills as the unified extension model (commands, subagents, custom tools, and event triggers in one `.nanocoder/skills/` bundle format), lifecycle hooks that deny tool calls on non-zero exit, MCP servers, semantic memory, checkpointing, and an optional OS sandbox for shell commands.
-Model access is the widest BYOK roster in this section: roughly 30 documented providers including OpenRouter, Anthropic, Google, Groq, Mistral, MiniMax, Requesty, Kimi Code, Z.ai, GitHub Copilot, and ChatGPT Codex device-code sign-in, plus seven local engines (Ollama, LM Studio, vLLM, llama.cpp, llama-swap, MLX, LocalAI), each with its own provider page.
-It is made by the Nano Collective, a self-described home for privacy-first, local-first AI tools funded through sponsorships (the program newly launched on Open Collective, with sponsors listed automatically as they join; Atlas Cloud, the named sponsor at the 2026-12-01 reading, no longer appears on the site) rather than a company, and its site currently features the sister project Roster in beta, with Nanotune and Sentinel no longer named in its fetchable text.
+A TypeScript terminal coding agent running fullscreen or inline, with a review command for branches and pull requests and an ACP server mode so editors like Zed or its native VS Code sidebar extension can host it.
+It ships the modern harness surface: development modes, an auto-loaded AGENTS.md, skills, lifecycle hooks, MCP servers, semantic memory, checkpointing, and an optional OS sandbox for shell commands.
+Model access is BYOK throughout, with roughly 30 documented providers plus seven local engines, each with its own provider page.
+It is free and open source under MIT, made by the Nano Collective, a sponsor-funded home for privacy-first, local-first AI tools rather than a company.
 
 ## Status
 
@@ -92,6 +92,7 @@ My disagreeable claim: governance is currently Nanocoder's only hard moat, and a
 - 2026-12-30 - Recorded the v1.33.0 release (published December 29, breaking the monthly cadence: ACP sessions firing the `session-start`, `user-prompt-submit`, and `session-end` lifecycle hooks the TUI and `run`/`--plain` already fire, each editor chat its own session with a `user-prompt-submit` hook exiting non-zero blocking the prompt before any model call, `_nanocoder/models/list` letting an ACP client show the provider and model choice before a session opens, `session/new` starting on a provider and model given in `_meta["nanocoder/startWith"]`, and trusted ACP clients appending provider presets), sweeping the Status release sentence from v1.32.0 and the pushed date to 2026-12-30 (GitHub API); repaired the Changes ordering this recording found (the 2026-12-27 bullet sat above the 2026-12-23 and 2026-12-25 bullets, with a stray blank line splitting the section) per the 2026-11-22 ordering-repair ruling, against the GitHub releases API.
 - 2027-01-01 - Refreshed the pushed date to 2027-01-01 (GitHub API), with v1.33.0 (published December 29) still the newest release, against the GitHub API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the provider and file-name enumerations, and the sponsor and sister-project history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

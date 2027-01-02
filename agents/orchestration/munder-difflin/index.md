@@ -16,13 +16,9 @@ Munder Difflin is an MIT-licensed Electron desktop app that runs a team of the c
 
 ## What it is
 
-Each agent is a terminal process of its own (node-pty, drawn with xterm.js) running Claude Code, Codex, Gemini CLI, Antigravity, Grok, Kimi Code, Qwen, OpenCode, Crush, Pi, GitHub Copilot, or Cursor, plus any custom command, signed in with your own plan.
-Twelve engines work side by side in one office, and API keys and local models (Ollama, LM Studio, vLLM) go in Settings.
-Every agent has its own folder, memory, and mailbox, and agents talk through the hive, a local git repository of plain files where an agent writes to its outbox and only the app commits.
-Michael, the orchestrator, takes your request, assigns and routes the work, and puts what needs you (spend, deletions, a change of scope) in an Ask me queue, while a circuit breaker watches every agent for loops, error storms, and runaway spend beside a token cap per agent.
-The office is a deterministic simulation that uses no tokens once designed, schedules and webhooks start work on their own, Slack threads send work in, and a Sandbox Office runs agents on their own copy of a project inside a small Linux machine.
-It is an Electron and TypeScript app for macOS 12+, Windows 10/11, and a modern Linux desktop, made by Chaitanya Giri, an individual developer based in India, who sells the paid editions through harnessmd.com (README fetched 2026-12-05; privacy policy effective 2026-12-28).
-The site says there is no phone app yet, and on a phone it offers Slack and a link that sends the download to your computer (site, as of 2026-12-05).
+Munder Difflin is a free MIT-licensed Electron desktop app for macOS, Windows, and Linux, made by Chaitanya Giri, an individual developer in India who sells paid editions through harnessmd.com.
+It runs the coding-agent CLIs you already subscribe to, about a dozen plus custom commands, as one supervised team, with an orchestrator agent routing work through a shared file-based memory and a task board.
+Agents run signed in with your own plans, on your machine, with guard rails that route spend and scope decisions back to you.
 
 ## Status
 
@@ -91,6 +87,7 @@ Not for anyone who needs an installer without an account and required usage even
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api`); the repository pushed 2026-12-30 with v0.5.5 (2026-10-01) still the latest release and 0.6.0 still unreleased in the changelog; the privacy policy re-dated effective 28 December 2026 with its terms standing (the account requirement, the required usage events, the PostHog sink, and the DO_NOT_TRACK wording re-read), and the Free, Pro, and Max tiers re-read unchanged on the pricing page.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the engine enumerations, the feature walkthrough, and the fetch-date trails; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

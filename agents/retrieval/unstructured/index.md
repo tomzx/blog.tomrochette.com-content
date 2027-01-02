@@ -17,10 +17,9 @@ Unstructured is an Apache-2.0 Python document-parsing library whose `partition` 
 
 ## What it is
 
-A `pip install unstructured` toolkit of per-format `partition` functions that return typed elements (titles, narrative text, tables) with metadata, plus chunking, cleaning, and staging utilities, installable directly, from Docker images for x86_64 and Apple silicon, or via conda on Windows.
-The company around it sells hosted products the documentation site lists beside the library: Unstructured Transform, an MCP server and API that parses, enriches, chunks, and embeds documents inside an agent session, and Unstructured Pipelines, the enterprise platform for chunking, embedding, and image and table enrichment.
-The README no longer headlines the hosted products: a note under the library description promises the open-source library stays completely free, then points readers to the Transform v2 API for higher-quality output, with a vendor table claiming 2x table content accuracy, 58 percent less invented content, and 0.878 text accuracy against the library's 0.715 (re-read 2026-12-18).
-The open-source docs are one of three product tabs on the documentation site, beside Transform and Pipelines, and describe the library as "designed as a starting point for quick prototyping" with production scenarios pointed at Pipelines.
+A Python library of per-format parsing functions that turn PDFs, HTML, Office files, emails, and images into typed elements with metadata for LLM pipelines.
+Free and open source under Apache-2.0, installable as a library or from container images.
+The company behind it, Unstructured, sells hosted companions: Transform, an MCP server and API for in-session document parsing and enrichment, and Pipelines, the enterprise platform.
 
 ## Status
 
@@ -111,6 +110,7 @@ My disagreeable claim: cutting the README's hosted pitch down to one note that p
 - 2026-12-30 - Refreshed the repository activity (pushed 2026-12-30 with the default branch's latest commit the chunk-section-title recording feature, #5098, 337 open issues); PyPI 0.27.40 remains latest across 252 releases; the pepy badge re-read at 2M with pypistats at 2,330,013 for the last month, up about 1 percent against 2,312,933, a second consecutive up-about-1-percent reading, no trend called; the Docling download ratio re-read at about 2.1x (4.9M against 2.3M, both as of 2026-12-30).
 - 2026-12-31 - Refreshed the repository activity (pushed 2026-12-31 with the default branch's latest commit the metrics-helpers rounding fix, #4852, 341 open issues); PyPI 0.27.40 remains latest across 252 releases; the pepy badge re-read at 2M with pypistats at 2,295,575 for the last month, down about 1 percent against 2,330,013, no trend called; the Docling download ratio re-read at about 2.1x (4.9M against 2.3M, both as of 2026-12-31).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the README and docs commentary, and the vendor benchmark figures; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,10 +16,9 @@ Academic Commercialization Assessment Agent is Jason Chai's MIT-licensed CrewAI 
 
 ## What it is
 
-You submit a topic or a paper PDF, pick a report language and a scoring profile, and the pipeline retrieves academic, patent, and market sources, validates them, freezes them into a registry, and then runs three parallel evidence nodes (academic, patent, and market analysis) into a sequential writer, reviewer, and scorer.
-The stack is CrewAI for the agent stages and FastAPI for the server, with a browser, CLI, and resume surface, and an interrupted run resumes from the last verified checkpoint as a new linked run rather than overwriting the original.
-The repository is shuxiachai/academic-commercialization-agent, created 2026-06-25, MIT with a LICENSE file naming Jason Chai, and the author runs a hosted workbench at academic-agent.cc beside a local quick start.
-The stated audience is technology transfer offices, founders, and investors, and the reports are decision support for research triage, not legal, regulatory, technical, or investment advice.
+You submit a research paper or topic and get back a cited commercialization readiness report that scores its technology, manufacturing, patent, and market evidence, with every cited source frozen into an auditable registry.
+It runs through a browser or a CLI on your own machine with your own LLM and search keys, or on the author's hosted workbench at academic-agent.cc.
+Free and open source under MIT, made by Jason Chai and aimed at technology transfer offices, founders, and investors.
 
 ## Status
 
@@ -88,6 +87,7 @@ Free and MIT; the hosted workbench needs a free account on top of your own LLM a
 - 2027-01-01 - Volatile re-verification: recorded the December 31 and January 1 batches (the opt-in programmatic access tokens #1766, the local read-only MCP server #1788, /llms.txt #1763, the home-page topic ask #1857, and the Korean-label, Traditional-Chinese, verdict-conclusion, DOI-topic, and citation-figure fixes through #1877), with v2.2.0 still the latest release and the push date moved to January 1.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pipeline walkthrough, the stack detail, the creation date, and the quick-start commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

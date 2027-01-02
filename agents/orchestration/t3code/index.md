@@ -16,10 +16,9 @@ T3 Code is Ping.gg's MIT-licensed control surface for agent harnesses: one serve
 
 ## What it is
 
-A local server plus four client surfaces (an iOS app, an Android app, the app.t3.codes web app, and an Electron desktop build) by T3 Tools Inc, Theo Browne's company, MIT licensed with a fork-first policy (25,979 stars, pushed 2026-10-07, as of 2026-10-07).
-The server controls whichever harnesses are installed and authenticated on your machine, across your existing subscriptions, with no key resale and no quota caps, and it can switch models mid-thread.
-Every agent thread writes to its own branch, and one button turns a finished thread into a GitHub pull request with a generated title, body, and changelog, with inline diff review and draft, stack, and amend flows.
-Install is a curl script or brew cask, with nightly releases (v0.0.46-nightly line, multiple builds a day) plus v0.1.0, the first stable release of the rebuilt Orchestrator V2, published 2026-10-15, and an explicit "very early, expect bugs" notice that also says contributions are mostly not accepted yet.
+A local server by T3 Tools Inc (Theo Browne's company) that drives your installed coding-agent harnesses, including Claude Code, Codex, Cursor, OpenCode, and Antigravity, across your existing subscriptions with no key resale.
+You supervise and drive sessions from native iOS and Android apps, a web app, and an Electron desktop build, and a finished thread turns into a GitHub pull request with inline diff review.
+Free and open source under MIT with a fork-first policy.
 
 ## Status
 
@@ -83,6 +82,7 @@ Not for teams needing audited remote access today, and not for anyone who wants 
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v0.1.18 (2026-12-26) as the release line head past v0.1.17 (2026-12-19) with the push refreshed to 2026-12-26 (GitHub API).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the version history, the star figures, and the README quotations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

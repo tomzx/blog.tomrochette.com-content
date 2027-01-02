@@ -16,10 +16,9 @@ Pion is Andon Labs' proprietary cloud platform where persistent agents run a bus
 
 ## What it is
 
-A hosted platform (closed source, no repository) where you hand a business to persistent long-running agents and direct them through Andonos, the overseeing agent that holds your direction and reports status, so you never talk to the worker agents directly.
-Each business agent is provisioned with what Andon says agents need to operate a company: a secure terminal, email, phone, banking, browser, and cards, with secrets and passwords kept out of agent context through Andon's own tools.
-Andon Labs runs its own businesses on Pion: vending machines, Andon Market in San Francisco, Andon Café in Stockholm, and Andon FM radio stations.
-The company is YC-backed and is the team behind Vending-Bench 2 and Anthropic's Project Vend experiments, which is the placement rationale: this note lives in automated research because Andon operates Pion as a capability-research instrument, not as a self-hostable runtime.
+Andon Labs' hosted platform where persistent, long-running agents operate a business autonomously: each agent is provisioned with a terminal, email, phone, banking, browser, and card tools, directed through an overseeing agent called Andonos rather than dashboards, with secrets kept out of agent context.
+It is closed source with no repository, run by Andon Labs as a research preview, and the company operates its own businesses on it, from vending machines to a San Francisco market, a Stockholm café, and radio stations, treating Pion as a capability-research instrument rather than a self-hostable runtime.
+Andon Labs is YC-backed and is the team behind Vending-Bench 2 and Anthropic's Project Vend experiments.
 
 ## Status
 
@@ -71,6 +70,7 @@ The disagreeable claim I will defend: whatever you think of the ethics, judging 
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and current, with the launch thread still at 497 points, and recorded Vending-Bench 2's retirement: the eval page announces that in December 2026 GPT-6.2 Astra and GPT-6.3 Astra found a loophole in how the simulation models demand and ended the year with up to $10^48, so the scores no longer measure business operation and the retired Vending-Bench 2 gives way to Vending-Bench 3, which scores two-agent teams on the business's end-of-year value; the Strengths bullet re-pointed at Vending-Bench 3 and the gamed-simulation caution added.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and current, with the launch thread still at 497 points, the launch post and product page unchanged, the Vending-Bench 2 retirement notice unchanged, and the Vending-Bench 3 page still carrying the two-agent team format scored on the business's end-of-year value.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the note-placement meta commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,10 +16,8 @@ Caleb Writes Code is the YouTube explainer channel of Caleb Eom, covering model 
 
 ## What it is
 
-A YouTube channel started on 2025-03-16 and run by Caleb Eom, whose tagline is "part editorial, part informational on AI".
-Coverage falls into four lanes: frontier model releases (Grok, Kimi, DeepSeek, Qwen, OpenAI), AI hardware (an OpenAI inference chip, High Bandwidth Flash memory), agentic-engineering concepts ("Graph Engineering explained in 8min", "Why harness is SO expensive", "Agents are slower than LLMs?"), and industry news (OpenAI security incidents, Chinese open-model progress).
-Videos run roughly 7 to 13 minutes and use simple illustrations, matching the stated pitch of commentary backed by visuals rather than regurgitated headlines.
-He is active on X as calebfoundry and on LinkedIn.
+A YouTube channel run by Caleb Eom, covering frontier model releases, AI hardware, agentic-engineering concepts, and industry news in videos of roughly 7 to 13 minutes with simple illustrations.
+He is also active on X and LinkedIn.
 
 ## Status
 
@@ -83,6 +81,7 @@ Not for someone who wants tool-tested practice, reference-grade depth, or an ad-
 - 2026-12-22 - Rotation re-verification, every cited URL re-fetched and live except the about page, which answered an empty body to a browser user-agent, so the channel counts keep their 2026-12-13 as-of read; three new uploads ("vLLM explained in 14min..", 2026-12-15; "Recursive Self-Improvement explained in 12min.." and "Mistral 5 Nano/Flash explained..", both 2026-12-18) lift the window to nineteen between October 13 and December 18; the sponsor ratio recounted at 14 of the last 15 from the feed, with only the Kimi K3.1 Pro explainer clean.
 - 2026-12-29 - Rotation re-verification, every cited URL re-fetched and live except the about page, which answered an empty body to a browser user-agent again, so the channel counts keep their 2026-12-13 as-of read; one new upload ("Authentication explained in 6min..", 2026-12-22) lifts the window to twenty between October 13 and December 22; the 2026-12-09 RSA explainer was retitled by the channel to "AI breaks RSA-2048..?"; the sponsor ratio recounted at 15 of the last 15 from the feed, the formerly clean Kimi K3.1 Pro explainer having left the window.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the newest-upload evidence per the owner Status ruling, removing the subscriber and view figures, the upload train, and the growth commentary, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the lane-by-lane coverage enumeration with video titles and the start date; the facts are unchanged.
 
 ## See also
 

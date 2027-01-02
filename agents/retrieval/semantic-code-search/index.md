@@ -17,11 +17,9 @@ Semantic code search is retrieval over a codebase by meaning (vector similarity 
 
 ## What it is
 
-Each shipping implementation differs in where the index lives.
-Cursor's retrieval docs (the former codebase-indexing page, retitled Search) lead with Instant Grep, a custom local index claimed to outperform ripgrep, plus an Explore subagent that runs parallel searches in its own context window, and the page now states Cursor does not store embeddings of your codebase for search; the encrypted server-side embeddings design this note originally documented is gone from the docs as of 2026-10-05; since the 2026-12-20 fetch the same page brands the product Grok Build across its navigation and prose, page dated November 23, 2026, with the Instant Grep, Explore, and no-stored-embeddings text intact.
-VS Code Copilot exposes `#codebase` semantic search backed by an index built remotely by GitHub (per repository, shared) or Azure DevOps (automatic), or, for other workspaces, by external ingest, which uploads indexable workspace files to GitHub when your account's policy permits, while the same agent also runs grep, text search, file search, and usages tools.
-Continue's legacy `@Codebase` provider computed embeddings locally with transformers.js, hybrid keyword search, and LLM reranking (25 retrieved, 5 final) into a local sqlite index.
-Devin Desktop (the former Windsurf) documents a RAG context engine that indexes the local codebase and, for Teams and Enterprise, remote repositories, using M-Query retrieval.
+A workspace index a coding tool builds so retrieval runs by meaning over your codebase instead of literal match.
+The shipping implementations differ in where the index lives: Cursor builds a local index and stores no codebase embeddings, VS Code Copilot builds its index remotely on GitHub or Azure DevOps, Devin Desktop indexes the local codebase with a RAG context engine, and Continue deprecated its local embeddings provider in favor of agent file exploration.
+It is not a standalone product: the capability ships inside tool subscriptions (Cursor, VS Code Copilot, Devin Desktop) or as a self-built pipeline.
 
 ## Status
 
@@ -80,6 +78,7 @@ The Devin and VS Code platform bets are the counterargument, and they may well w
 - 2026-12-28 - Rotation re-verification re-fetched every cited URL live and re-checked the grounded claims in the fetched page text (Cursor's Search docs still lead with Instant Grep and the Explore subagent, still state the tool does not store codebase embeddings, and still brand the product Grok Build across navigation and prose; VS Code's workspace-context page still marks semantic search as requiring a workspace index with external ingest covering other workspaces, carries no dated heading, and still lacks the former "still provide great results" sentence; Continue's deprecated-provider and replacement guides, Devin's RAG context engine page, and Aider's repo-map page unchanged); all claims unchanged.
 - 2026-12-31 - Rotation re-verification re-fetched every cited URL live and re-checked the grounded claims in the fetched page text (Cursor's Search docs still lead with Instant Grep and the Explore subagent, still state the tool does not store codebase embeddings, and still brand the product Grok Build across navigation and prose; VS Code's workspace-context page still marks semantic search as requiring a workspace index with external ingest covering other workspaces, carries no dated heading, and still lacks the former "still provide great results" sentence; Continue's deprecated-provider and replacement guides, Devin's RAG context engine page, and Aider's repo-map page unchanged); all claims unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the docs-history narration and the fetch-dated survey detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

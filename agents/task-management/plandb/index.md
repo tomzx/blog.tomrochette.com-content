@@ -16,11 +16,9 @@ PlanDB is an Apache-2.0, single-binary Rust issue tracker for coding agents: one
 
 ## What it is
 
-A Rust binary that creates a `.plandb.db` file and treats it as the entire coordination layer: the task graph, the dependency engine, the work queue, the handoff protocol, and the audit log.
-Three surfaces share that one store: a CLI for shell agents, an MCP server (`plandb mcp`) for Claude Code, Cursor, and Windsurf, and an HTTP API (`plandb serve`) for custom agents and dashboards.
-Planning is built to change mid-flight: `split` decomposes a stuck task into parallel subtasks, `insert` adds a step between two existing ones with dependencies rewired, `pivot` abandons a subtree, and `go` claims the next unblocked task through an atomic operation two agents cannot both win.
-Conditions travel with tasks (`--pre`, `--post`), `context` records discoveries and blockers that BM25 search surfaces to whichever agent claims a related task later, and `critical-path` and `bottlenecks` read the graph instead of a flat list.
-The installer (`curl agentfield.ai/plandb/install | bash`) auto-configures Claude Code, Cursor, Codex, Gemini CLI, OpenCode, Windsurf, and Aider with planning instructions and a `/plandb` skill, and the AgentField org maintains it under Apache-2.0 as the task-planning layer of its agent stack.
+PlanDB is a single Rust binary that keeps an issue tracker for coding agents in one SQLite file with no daemon, no config, and no network: the task graph, the atomic claims, and the audit log all live in that file.
+Tasks can be split, inserted, or pivoted mid-flight, conditions and discovered context travel with the work, and agents claim the next unblocked task over a CLI, an MCP server, or an HTTP API.
+Free and open source under Apache-2.0, maintained by the AgentField org as the task-planning layer of its agent stack.
 
 ## Status
 
@@ -81,6 +79,7 @@ My disagreeable claim: the stalled-train length matters less than it looks, beca
 - 2026-12-23 - Rotation re-verification with every cited URL re-fetched live (repository API, releases, README, ARCHITECTURE, agentfield.ai with its pricing page, HN search, CodeAF): nothing material changed, the stall holds (v0.2.1 still the newest tag, no commit since 2026-09-24, eleven forks, six open issues), the HN no-story claim re-confirmed to 2026-12-23 (the fuzzy hits still Plandex, PlanBags, PlanD, and Plandemic), and the parent org still moving (agentfield pushed 2026-12-21, SWE-AF 2026-12-16, CodeAF 2026-12-23) with the $0 one-tier pricing unchanged.
 - 2026-12-30 - Rotation re-verification with every cited URL answering 200 (repository API, releases, README, ARCHITECTURE, agentfield.ai with its pricing page, HN search, CodeAF): nothing material changed, the stall holds (v0.2.1 still the newest tag, no commit since 2026-09-24, eleven forks, six open issues), the HN no-story claim re-confirmed to 2026-12-30 (the fuzzy hits still Plandex, PlanBags, PlanD, and Plandemic), and the parent org still moving (agentfield pushed 2026-12-30, SWE-AF 2026-12-16, CodeAF 2026-12-30 with v0.9.0 still its newest release) with the $0 one-tier pricing unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the file names, the command enumeration, the pipeline walkthrough, and the install command; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

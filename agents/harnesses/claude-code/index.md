@@ -17,11 +17,9 @@ Claude Code is Anthropic's agentic coding tool: a terminal-first harness that al
 
 ## What it is
 
-The CLI (`claude`) runs the edit-test-commit loop locally with permissions, hooks, skills, subagents, and MCP support.
-The same engine surfaces in VS Code and JetBrains extensions, a desktop app, the web (claude.ai/code), mobile, and Slack.
-**Sessions move between them (`claude --teleport` pulls a web session back to the terminal).**
-Routines run scheduled tasks in the cloud, and the Agent SDK wraps the harness for custom agents.
-The npm install is deprecated in favor of a native installer; third-party providers (Bedrock, Vertex) work in the CLI and IDE extensions.
+Claude Code is Anthropic's agentic coding harness: a terminal CLI running the edit-test-commit loop with permissions, hooks, skills, subagents, and MCP support, shipped as a closed-source client.
+The same engine surfaces in VS Code and JetBrains extensions, a desktop app, the web, mobile, and Slack, with sessions portable between them, cloud routines for scheduled tasks, and an Agent SDK for building custom agents.
+It is included in Anthropic's Claude subscription plans or billed per token, and third-party providers such as Bedrock and Vertex work in the CLI and IDE extensions.
 
 ## Status
 
@@ -138,6 +136,7 @@ Not for the token-frugal or for anyone who needs an open, auditable client.
 - 2026-12-25 - Recorded the v2.1.358 release (published December 24): Windows auto mode checking an `rm` in Git Bash whose target isn't written out, such as `cd out && rm -rf *`, instead of asking or refusing, with npm latest and next at 2.1.358 and the stable dist-tag still parked at 2.1.352, and the repository pushed 2026-12-25, against the GitHub releases API and npm's dist-tags endpoint.
 - 2026-12-28 - Rotation re-verification, re-fetching every cited reference (all live): the changelog train ending at 2.1.358, npm's dist-tags re-read with latest and next at 2.1.358 and the stable dist-tag still parked at 2.1.352, the releases feed still headed by v2.1.358 (December 24), the HN threads re-read at 486 and 2,095 points, and the repository pushed 2026-12-28, with the models-overview figures standing from the December 3 read after both re-fetches returned no readable payload, against the GitHub releases API, npm's dist-tags endpoint, and the fetched pages.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star figure, the ecosystem-evidence paragraphs, and the model and field-report prose, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command enumerations and the install guidance; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

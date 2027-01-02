@@ -17,11 +17,9 @@ The bet is young, self-benchmarked, and wrapped in a YC company's funnel.
 
 ## What it is
 
-One command builds `graphify-out/`: an interactive `graph.html`, a `GRAPH_REPORT.md` with god nodes and communities, and `graph.json` with the full graph, which you then query through `graphify query`, `path`, and `explain` instead of grepping.
-Code is parsed with tree-sitter across 36 code languages (the project site's count as of 2026-09-18), resolving calls, imports, and inheritance edges deterministically with no LLM; docs, PDFs, and images go through a semantic pass using your assistant's model or a configured API key.
-Every edge is tagged EXTRACTED, INFERRED, or AMBIGUOUS, so readable facts are distinguishable from guessed ones, and queries return subgraphs with file:line citations.
-A skill installer targets the 17 coding assistants the vendor documents (Claude Code, Cursor, Codex, Gemini CLI, OpenCode, and 12 more), plus an MCP server and exports to Neo4j and Obsidian.
-Made by Graphify Labs, a YC Summer 2026 company of two people in London, Apache-2.0, with the PyPI package named `graphifyy`.
+Graphify is an Apache-2.0 Python CLI from Graphify Labs, a two-person YC Summer 2026 company in London, that turns a codebase (plus its docs, SQL schemas, and PDFs) into a queryable knowledge graph, built with one command and queried instead of grepping.
+Code is parsed deterministically with tree-sitter across 36 languages with no LLM, while docs, PDFs, and images go through a semantic pass using your own model or API key, and every edge is tagged extracted, inferred, or ambiguous, with queries returning subgraphs with file:line citations.
+A skill installer targets the seventeen coding assistants the vendor documents, plus an MCP server, with exports to Neo4j and Obsidian.
 
 ## Status
 
@@ -134,6 +132,7 @@ Not for small repos where grep and packing are enough, or for buyers who need in
 - 2026-12-30 - Recorded release v0.9.138 (published 2026-12-29 20:33 UTC): the Python import-alias resolution wave (#6400 keeping every alias of a module with returned and assigned import aliases resolved and the lookup narrowed to string names, capitalized packages resolved, and a capitalized receiver's module binding matched case-sensitively) beside the bare-call filter covering C++ header inline methods with its schema and changelog updated; main's unreleased state above the new tag recorded (seventeen commits at the compare re-check: the version bump to 0.9.139 with its changelog and plugin-manifest sync, the history-batch fix #6415, and the #6384, #6385, #6405, and #6406 merges, no release object yet, feed re-checked); PyPI tracks 0.9.138 across 304 releases; forks and open issues and pull requests refreshed (16,118 and 2,119).
 - 2026-12-31 - Caught release v0.9.139 (published 2026-12-30 18:31 UTC, hours after the same-day read recorded no release object yet): the release body shipping the recorded unreleased seventeen beside additions it had not named (the AST cache schema bumped 73 to 74, since the Python import-rebinding change, the C++ Qt QML macro fix, and the nested-type-versus-same-cased-method node-id fix alter AST-cached extraction output, with cached extractions re-running on the first build after upgrading; the constructor-resolution and non-ASCII name-matching fixes running in post-cache passes with no rebuild; a stable order for graph diffs; and the #6404 note to re-run `graphify history export-sqlite` on a store exported by 0.9.137 or earlier so its times are UTC like the queries); the default branch v8 even with the new tag at the compare re-check; PyPI tracking 0.9.139 across 305 releases; forks and open issues and pull requests refreshed (16,159 and 2,121).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the output-file and command enumerations, the assistant-name list, and the fetch date; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

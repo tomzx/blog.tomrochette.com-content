@@ -16,11 +16,9 @@ Paperclip (paperclipai/paperclip) is an MIT-licensed, self-hostable control plan
 
 ## What it is
 
-Install with a checksummed script from [paperclip.ing](https://paperclip.ing) or `npx paperclipai onboard`; one Node.js process runs the API, a React UI (with a phone-served variant), and an embedded PostgreSQL, no account required.
-**The unit of work is the ticket agents check out from, with actual conflict semantics (a checkout owned by another agent returned 409 at the 2026-12-29 read; the 2026-12-30 README describes checkout with execution locks and states no status code), and the unit of life is the heartbeat: agents wake on schedules and events (assignment, comments, @-mentions), act, and exit, rather than running continuously.**
-The README's four pillars are the task manager, an org chart for mixed human and agent roles, employee training (Skill Studio, evals, agent performance reviews), and an agentic OS layer with sandboxed cloud execution (e2b, Cloudflare, Daytona, Modal, Novita, self-hosted Kubernetes) plus SSO, RBAC, and cost controls.
-The v2026.1023.0 and v2026.1106.0 releases (October 23 and November 6) moved new Claude, Codex, OpenCode, and Pi agents onto the native Paperclip Runner by default on qualified hosts, added GitHub Copilot as a native harness, import repositories attached to a project as version-pinned skill sources re-checked every five minutes, and brought bring-your-own model gateways beside a model-backed prompt injection check.
-Any agent that can receive a heartbeat is hirable, OpenClaw, Claude Code, Codex, Cursor, plain HTTP, and one deployment can run multiple companies with data isolation.
+A self-hostable agent-company platform: agents check tickets out of a board on scheduled heartbeats, and the plane wraps the work in org charts for humans and agents, budgets that cap spend per agent, approvals, skills and evals, and an audit log.
+It runs as one Node.js process with an embedded PostgreSQL and a web UI (including a phone-served variant), no account required, and works with any agent that can receive a heartbeat, with sandboxed cloud execution, SSO, RBAC, and cost controls above the free core.
+Open source under MIT, maintained by Paperclip AI, with a hosted cloud in waitlist.
 
 ## Status
 
@@ -108,6 +106,7 @@ The disagreeable claim I will defend: "manage business goals, not pull requests"
 - 2026-12-29 - Volatile refresh: the default branch moved to the 2026-12-29 commits (the skills fix keeping skill identity in follow-up file reads, #27764, beside the pnpm lockfile refresh, #27774); the counters refreshed by type (4,342 open issues, 2,384 open pull requests as of 2026-12-29) with no release past v2026.1221.0.
 - 2027-01-01 - Volatile refresh: the default branch moved to the records feature letting humans grant low-trust agents database schema and create permissions (#28455); the counters refreshed by type (4,376 open issues, 2,493 open pull requests as of 2027-01-01) with no release past v2026.1221.0.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the release history, the checkout read-dates, and the harness enumeration; the reference grounding only the removed release content went with it.
 
 ## See also
 
@@ -124,4 +123,3 @@ The disagreeable claim I will defend: "manage business goals, not pull requests"
 - https://docs.paperclip.ing - official documentation
 - https://api.github.com/repos/paperclipai/paperclip/releases - v2026.1221.0, released 2026-12-22, the latest release
 - https://api.github.com/repos/openclaw/openclaw - OpenClaw scale for the comparison
-- https://api.github.com/repos/Agent-Analytics/awesome-multi-agent-orchestrators/contents/src/content/news/paperclip-2026-1106-runner-default-private-tasks.md - the Awesome Multi-Agent Orchestrators 2026-11-13 catch-up grounding the Runner-default, Copilot-harness, skill-source, model-gateway, and prompt-injection-check release content

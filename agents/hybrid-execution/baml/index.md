@@ -17,10 +17,9 @@ BAML is an Apache-2.0, Rust-implemented programming language for agent code from
 
 ## What it is
 
-A TypeScript-flavored language with runtime types and no `any` ("opne" fails before runtime when a status field says open or closed), typed error sets, exhaustive pattern matching, Go-style green threads without function coloring, filesystem-based namespaces with no imports, and tests and testsets as code, including quorum runners that rerun nondeterministic calls and require a majority of passes.
-The toolchain: `brew install baml`, then `baml init`, `baml agent install` (a version-matched BAML skill for Claude Code and Codex), `baml run` (any function becomes a CLI), `baml describe` (AST-aware discovery for agents), `baml test`, `baml pack` (standalone binaries, 12.1 MB against Bun's 63.1 MB), an LSP for Zed and JetBrains, VS Code and Cursor support, and a browser playground.
-`baml generate` emits typed Python and TypeScript SDKs, so an existing application calls BAML functions through Pydantic v2 models; `baml-py` and the `@boundaryml/baml` npm package carry the runtime.
-Boundary, a Seattle company, ran Agent Tries BAML, thousands of simulated agents measuring how hard the language is for agents to use, until the pipeline, its app-feedback UI, and its deploy workflow were deleted from the repository (#6062, 2026-12-17, shipped in the 20261216.a nightly) and boundaryml.com/explore.md stopped naming the arena.
+An Apache-2.0 programming language for agent code from Boundary, a Seattle company, implemented in Rust, where an LLM call is a native function whose return type is the schema.
+It ships as a local toolchain (a CLI, a language server, and tests as code) that generates typed Python and TypeScript SDKs, so an existing application calls BAML functions through Pydantic models, with an optional hosted trace store in Boundary Cloud.
+Typed values come from validating and repairing the model's output after the fact, the same class as Instructor, expressed in a language instead of a library.
 
 ## Status
 
@@ -127,6 +126,7 @@ My disagreeable claim: BAML is the strongest bet in this category that the struc
 - 2026-12-30 - Volatile re-verification after the pushed-date move to 2026-12-30 (no stable past 0.28.0, no nightly build past the 20261227.a): forty-plus commits landed on main past the 2026-12-29 read, all unreleased, among them macros written in BAML that change or add declarations (BEP-10010, #6211), self-contained Go and Rust SDKs built without the external baml-go module and baml_native crate (#6252, #6246), typed @tags on functions and methods (#6245), multiple generated native SDKs isolated in one host process (#6279), a breaking `let type` rejection of an associated-type pin that breaks the interface's bounds, and a bad `+=` on a field made a type error instead of a compiler crash (#6289); npm's trailing-month window re-read at 1,618,460 (2026-11-29 to 2026-12-28, up from 1,606,775).
 - 2026-12-31 - Volatile re-verification after the pushed-date move to 2026-12-31 (no stable past 0.28.0, the 20261227.a nightly still the newest tag): the breaking #6323 to #6326 batch (union naming in the generated Go and Rust clients #6326, dead settings undocumented #6325, `baml agent install` and `baml build -e` removed #6324, banned-dependency detection catching renames in stow #6323) joining unreleased; pushed date moved to 2026-12-31.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the CLI and language-feature enumerations, and the Agent Tries BAML history narrative; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

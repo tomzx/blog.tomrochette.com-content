@@ -16,11 +16,10 @@ Delta is Zed Industries' multiplayer environment for coding with agents, in publ
 
 ## What it is
 
-A desktop app (macOS, Linux, Windows), a web client, a mobile browser view, and, since late October 2026, a beta CLI whose Claude Code plugin shares a session's conversation and unfinished changes as a thread a teammate can join from either side, built by Zed Industries on DeltaDB, the version-control layer the company announced on 2026-06-11.
-DeltaDB records every operation between commits as a delta with a stable identity, keeps conversation messages and the edits they produced side by side, and stores conflict-free replicated worktrees, so a commit remains the checkpoint you push while the work between checkpoints becomes addressable history.
-Your repository stays a normal Git repository: commits, branches, and remotes work as before, and teammates who never open Delta see a normal Git clone.
-Threads run in parallel, each with its own Delta worktree, are revertible to any earlier point (conversation and files rewind together), and are shareable, so a reviewer joins the thread, sees the same worktrees, and can ask the same agent why a decision was made.
-Zed disabled pull requests on Delta's own repository at launch and reports building it entirely inside Delta, 33 people landing 570 changes to main as of the beta announcement.
+A desktop app for macOS, Linux, and Windows, a web client, a mobile browser view, and a beta CLI whose Claude Code plugin shares a session as a thread a teammate can join from either side, built by Zed Industries on DeltaDB, its version-control layer that keeps conversation messages and the edits they produced side by side as addressable history.
+The unit of work is the thread, a conversation bundled with its own conflict-free worktree copy: threads run in parallel, rewind to any earlier point with conversation and files together, and are shareable, so a reviewer joins the thread and can ask the same agent why a decision was made.
+Your repository stays a normal Git repository, so teammates who never open Delta see a normal Git clone.
+Closed source and hosted on Zed's servers, free during the public beta with paid plans promised, from Zed Industries.
 
 ## Status
 
@@ -82,6 +81,7 @@ The disagreeable claim I will defend: the durable idea here is not replacing Git
 - 2026-12-22 - Rotation re-verification, every cited URL re-fetched live: the pricing ladder re-read unchanged (Personal $0, Pro $10 with $5 of tokens included), the blog index still headed by the December 8 Pull Requests post, and the homepage still pitching the agents' code forge from the creators of Zed.
 - 2026-12-28 - Rotation re-verification, every cited URL re-fetched live: the pricing ladder re-read unchanged (Personal $0, Pro $10 with $5 of tokens included), the blog index still headed by the December 8 Pull Requests: The Good Parts post, the homepage still pitching the agents' code forge from the creators of Zed, the core-concepts and data-storage docs re-read with the email-only deletion and Delete Locally caveats intact, and the beta thread still reading 154 points.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the arrival dates, the dogfooding statistics, and the announcement history; the facts and the references are unchanged.
 
 ## See also
 

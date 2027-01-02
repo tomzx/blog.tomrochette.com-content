@@ -17,13 +17,9 @@ Vibeyard is an MIT-licensed open-source desktop IDE (Electron) built around agen
 
 ## What it is
 
-An Electron and TypeScript desktop app where each agent session runs in its own PTY, with a drag-and-drop project dashboard (AI Readiness, Kanban, Team, Sessions, Provider Tools, live GitHub PRs and Issues widgets), a swarm-mode grid of every session at once, and a keyboard-first shortcut layer.
-The kanban loop is the differentiator: a card spawns or resumes a CLI session in one click, and tasks auto-move to Done when their session completes, so the board tracks what the agents actually finished.
-Multiple Claude profiles run side by side (work and personal licenses), each session backed by its own isolated config directory so credentials, settings, and history never mix.
-Cost, token, and context-window tracking run per session, the inspector (Cmd+Shift+I) adds a timeline, cost breakdown, and tool-usage stats, and smart alerts flag missing tools, context bloat, and session health issues.
-Sessions share over encrypted peer-to-peer WebRTC with PIN authentication, read-only or read-write, no server in between, and an embedded browser tab can feed an element's selector, text, and URL to the agent as edit context.
-An opt-in tab-control server rounds the loop out: with "Allow tabs to control tabs" on, every agent tab gets `$VIBEYARD_CTL` and a per-tab token, so an agent running inside Vibeyard can spawn, rename, close, and list tabs, with the README stating plainly that the token is not a security boundary since every process the tab starts inherits it.
-It is an independent one-maintainer project by elirantutia, distributed through signed and notarized macOS builds, Windows installers, Linux packages, and an npm one-liner, and the README states it is not affiliated with or endorsed by Anthropic.
+Vibeyard is an independent one-maintainer desktop app by elirantutia that wraps agent CLIs such as Claude Code, Codex CLI, and Gemini CLI in managed sessions, with a kanban board that spawns and closes those sessions and per-session cost, token, and context tracking.
+It is an Electron app for macOS, Windows, and Linux, and sessions share over encrypted peer-to-peer WebRTC with no server in between.
+Free and open source under MIT, with no affiliation to or endorsement from Anthropic.
 
 ## Status
 
@@ -88,6 +84,7 @@ Not for anyone who needs a cockpit whose release notes explain what shipped in f
 - 2026-12-20 - Rotation re-verification, all cited URLs re-fetched live: the repository stands pushed 2026-11-26 and not archived, the release train unchanged at v0.3.11 (November 21), the README standing with the vibeyard-ctl token caveats and the coming-soon providers still unshipped (now phrased "More AI CLI providers coming soon"), and the HN search still returning the lone 2-point Show HN among the vineyard noise.
 - 2026-12-28 - Rotation re-verification, all cited URLs re-fetched live: the repository stands pushed 2026-11-26 and not archived, the release train unchanged at v0.3.11 (November 21), the README standing with the vibeyard-ctl token caveat and the coming-soon providers still unshipped, and the Show HN thread (2 points, zero comments) still the only project thread in the Algolia search.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star and fork figures and the version-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the feature walkthroughs, the tab-control detail, and the install paths; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

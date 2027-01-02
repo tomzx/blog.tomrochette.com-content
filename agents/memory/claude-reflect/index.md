@@ -15,11 +15,10 @@ claude-reflect is an open-source self-learning layer for Claude Code that captur
 
 ## What it is
 
-A hook watches your sessions, queues every correction and piece of positive feedback, and a review step promotes them into durable rules synced into CLAUDE.md and AGENTS.md.
-It ships in two forms: a Python plugin installed from a Claude Code plugin marketplace, where you review the queue later with `/reflect`, and a `reflect-mod` (new in v3.3, early access) that runs on Claude Code 2.1.286 and later and surfaces each correction for approval in a band above the prompt as it happens.
-The plugin's AGENTS.md sync carries the same rules to Codex and Cursor, so the memory lives in files those tools already read.
-A second command, `/reflect-skills`, mines your session history for repeating tasks and proposes a slash command for each, which you approve or drop.
-It is MIT-licensed, single-maintainer (Bayram Annakov), runs on macOS, Linux, and Windows, and had 2,020 stars and 188 forks as of 2026-12-12.
+A hook watches your Claude Code sessions and queues your corrections and positive feedback, and a review step promotes them into durable rules synced into CLAUDE.md and AGENTS.md, which carries the same rules to Codex and Cursor.
+It ships as a Python plugin, with the queue reviewed after the fact, and as an early-access mod that surfaces each correction for approval as it happens.
+It also mines session history for repeating tasks and proposes a slash command for each.
+Free and open source under MIT, maintained by Bayram Annakov, running on macOS, Linux, and Windows.
 
 ## Status
 
@@ -72,6 +71,7 @@ Not for teams needing audited, multi-user memory, and not for anyone unwilling t
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched live (the repository and releases endpoints re-read through authenticated gh api where the anonymous fetches answered 403, the raw README, and the Show HN thread), no facts changed (the default branch and the newest release both still date to 2026-10-03, v3.3.1 still the newest tag); the dormancy as-of clause refreshed to 2026-12-27.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched live (the repository and releases endpoints re-read with the default branch and v3.3.1 both still dating to 2026-10-03, the raw README re-read, the Show HN thread intact), no facts changed; the dormancy as-of clause refreshed to 2026-12-30.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the version history, and the star and fork figures; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -17,11 +17,10 @@ PageIndex is Vectify AI's MIT-licensed Python engine that replaces the vector in
 
 ## What it is
 
-A `pip install pageindex` SDK with two modes.
-Local mode (added August 2026) builds the tree on your machine with your own LLM key, needs no server, no vector database, and no PageIndex API key, and uses the Flash engine, the fast tree-index generator that is the local default (`mode="standard"` keeps the classic LLM pipeline); it works with text-based PDFs, and retrieval runs agentically through the tree with full conversation context and page-level citations.
-Cloud mode moves parsing, OCR, image understanding, tree construction, and storage to the vendor, upgrades citations to block level, and exposes an MCP server plus an API, with folders extending tree indexing across whole corpora.
-Since 0.7.5 the local and cloud clients are one surface (`PageIndexLocalClient` matches the cloud client call for call), and the README's November 2026 launches add PageIndex Agent, a vectorless, OCR-free, multimodal mode with line-level citations, and the Page Extract API.
-The maker pitches it at financial reports, legal documents, filings, and technical manuals.
+A Python SDK for vectorless document retrieval: it builds a hierarchical tree index per document and answers queries by LLM reasoning through the tree, with citations tracing to pages and blocks.
+Local mode builds the tree on your machine with your own LLM key, needing no server and no vector database.
+Cloud mode moves parsing, OCR, and storage to the vendor and exposes an API plus an MCP server.
+MIT-licensed and made by Vectify AI, pitched at financial reports, legal filings, and technical manuals.
 
 ## Status
 
@@ -114,6 +113,7 @@ My disagreeable claim: PageIndex is less a retrieval system than a claim that re
 - 2026-12-30 - Refreshed the repository activity (pushed 2026-12-30 at the repository level, another push off main, with the default branch's latest commit still the extract() docstring docs update of 2026-12-17, 224 open issues); PyPI still at 0.8.13.
 - 2026-12-31 - Refreshed the repository activity (pushed 2026-12-31 at the repository level, another push off main, with the default branch's latest commit still the extract() docstring docs update of 2026-12-17, 225 open issues); PyPI still at 0.8.13.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the feature-arrival dates, and the version and launch history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

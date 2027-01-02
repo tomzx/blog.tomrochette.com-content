@@ -17,10 +17,9 @@ OKF Agent Memory is an MIT-licensed, zero-dependency Go implementation of Google
 
 ## What it is
 
-A single Go binary and library from the okf-memory org, installable through brew, that pairs two layers: a push layer capping AGENTS.md at 400 tokens of behavioral codex written in the project's own Agent Action Grammar (an RFC'd ASCII micro-syntax), and a pull layer holding OKF knowledge bundles (new bundles default to `okf_version: "0.3"` since v0.9.0, and v0.2 bundles keep working through compatibility fallbacks) that consume zero baseline tokens.
-The OKF objects carry typed metadata the spec defines: sources for provenance, trust tiers separating human-verified from agent-generated entries, and lifecycle fields like status and stale_after.
-Tools surface over a stdio MCP server (okf_search, okf_show, okf_create, okf_validate) plus the CLI and Go library, so Claude Code, Codex, and Cursor can query the bundle without any embedding API or external database.
-It implements, rather than defines, the format: the normative spec lives in GoogleCloudPlatform's knowledge-catalog repository, which makes this note the category's first member built on someone else's published standard.
+A zero-dependency Go binary and library from the okf-memory org, MIT-licensed, that implements Google's published Open Knowledge Format: agent memory lives as a git-tracked knowledge bundle, with a 400-token rules layer always in front of the agent and a queryable knowledge layer that costs no baseline context.
+Claude Code, Codex, and Cursor reach it through a built-in MCP server, a CLI, and the Go library, with no embedding API or external database, and the bundle's objects carry provenance sources, trust tiers, and lifecycle fields from the spec.
+It implements rather than defines the format: the normative spec lives in GoogleCloudPlatform's knowledge-catalog repository.
 
 ## Status
 
@@ -86,6 +85,7 @@ Not for cross-user or cross-app memory (one repo bundle, no multi-user API), and
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched live (the repository and releases state unchanged with v0.9.2 the newest object and the push date still 2026-12-10, the raw README re-read still fronting OKF v0.3, the docs site and ecosystem repositories intact, the upstream spec re-read at the GoogleCloudPlatform knowledge-catalog), no facts changed.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the version history, and the MCP tool enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

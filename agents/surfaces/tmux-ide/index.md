@@ -15,13 +15,9 @@ tmux-ide is an MIT-licensed workspace for coding agents that runs on top of the 
 
 ## What it is
 
-Thijs Verreck's open-source project (the docs brand it Prototyper) pitches itself as the tmux GUI/TUI for your coding agents: run and coordinate a team of agents such as Claude Code and Codex in the tmux sessions you already use, with tmux keeping ownership of every process and pane, so closing tmux-ide never stops an agent.
-The Home screen (`F1`) lists every agent across your local and SSH machines with All, Working, and Needs attention filters; Terminals (`F2`) mirrors the live tmux session with window tabs and mouse controls, and its splits, resizes, renames, and closes are ordinary tmux operations.
-Per-pane agent status reads working, blocked, done, or idle, sourced from an installed Claude Code hooks integration, from any agent's one-line `@agent_state` tmux option, or from reading the screen as a fallback.
-Around that sit notifications when an agent blocks or finishes, remote machines over SSH side by side with local sessions, restore after a tmux crash or reboot including Claude Code, Codex, Cursor, and opencode conversations, and `tmux-ide adopt`, which adds a status bar and sidebar to plain tmux clients.
-Scripting covers `send`, `wait`, and `team --json` from the CLI, plus scoped pane reads and sends over MCP and an SDK, and the site publishes an agents.md setup manual written for the agents themselves.
-Install is `curl -fsSL https://tmux-ide.com/install.sh | sh` or `npm install -g tmux-ide`, bundling tmux 3.7c and its own Node.js so no sudo or system tmux is needed; it runs on macOS (26+ Apple silicon, 15+ x64), glibc Linux, and WSL on Windows, with an alpha Mac app at 0.1.25.
-The README draws the line explicitly: tmux-ide shows and connects the agents, it does not orchestrate them.
+tmux-ide is Thijs Verreck's open-source cockpit for coding agents: it lays agent status, notifications, and light team coordination over the tmux sessions you already run, on macOS, glibc Linux, and WSL, with tmux keeping ownership of every process and pane so closing the cockpit never stops an agent.
+It shows and connects the agents but does not orchestrate them.
+Free and open source under MIT.
 
 ## Status
 
@@ -81,6 +77,7 @@ Not for anyone who wants a GUI-first editor, cannot accept a pipe-to-sh installe
 - 2026-12-30 - Volatile re-verification on the released signal, recorded v2.9.37 and v2.9.38 (both December 29, the latter the daemon security fix keeping another Mac program from stopping tmux-ide in the background) above v2.9.36 as the train's head and native alphas 0.1.29 and 0.1.30 (both December 29, built from v2.9.37 and v2.9.38, the latter carrying the security fix) above 0.1.28; the repository pushed December 29, 2026 (MIT, not archived).
 - 2027-01-01 - Volatile re-verification on the pushed and released signals, recorded v2.9.39 (December 31, architecture cleanup part 1 with the installers serving Mac app 0.1.30) above v2.9.38 and the native alpha 0.1.31 (December 31, built from v2.9.39's code, working while tmux is busy, the duplicate-session try-again fix, and the session list holding past 125 panes) as the newest alpha; the repository pushed January 1, 2027 (MIT, not archived).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the screen-by-screen walkthrough, the status-source enumeration, the version detail, and the README commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

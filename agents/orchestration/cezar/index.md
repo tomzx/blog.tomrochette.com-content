@@ -16,12 +16,10 @@ Cezar is an MIT control center that runs Claude Code, Codex, OpenCode, Pi, and o
 
 ## What it is
 
-A Node 20+ app installed from npm (`@open-mercato/cezar`) or a desktop-app track, using your existing CLI logins rather than API keys (claude, codex, copilot, cursor, agy, junie, opencode, pi).
-Every task runs in its own full checkout, with a bounded worktree disk (retention default ten, per-row delete, a reclaim button) so a busy server stays clean.
-Parallel agents can race the same task in separate worktrees: you compare diffs side by side and pick one, and the losers are archived with their worktrees cleaned up.
-A finished run with changes waits at a review gate: read the diff, then push a draft PR; the cockpit carries a live event stream of agent text, tool calls, and screenshots, per-step token and cost usage, and scheduled starts keyed to a date, a time, or the account's observed usage-limit reset.
-A GitHub panel reads issues and pull requests through your logged-in `gh` and hands an issue straight to an agent, GitHub Enterprise included; point a browser (laptop or phone) at the VPS and the team keeps working.
-By open-mercato, the OpenMercato ERP team, repository created 2026-05-19.
+Cezar is a control center that runs multiple coding agents around the clock on your machine or a VPS, steered from a web cockpit that works from a laptop or phone.
+Tasks run in isolated git checkouts with worktree cleanup, agents can race the same task in parallel so you pick the best diff, and finished work waits at a review gate before it becomes a draft PR.
+It drives your existing coding-agent CLI logins rather than API keys, with a live view of agent activity, per-step token and cost usage, and scheduled starts.
+Free and open source under MIT, self-hosted, made by open-mercato, the OpenMercato ERP team.
 
 ## Status
 
@@ -77,6 +75,7 @@ Not for GUI-desktop-first users, and not for teams needing a hosted control plan
 - 2026-12-17 - Recorded desktop-v0.1.18 (2026-12-16) on the desktop track past desktop-v0.1.17 (2026-11-25), v0.20.0 still the newest stable.
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the push refreshed to 2026-12-25 with desktop-v0.1.18 (2026-12-16) still the desktop track head and v0.20.0 (2026-11-15) the newest stable.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install specifics, the CLI enumeration, the cockpit walkthrough, and the repository-history line; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

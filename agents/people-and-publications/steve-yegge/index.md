@@ -18,7 +18,7 @@ Steve Yegge is one of the loudest and most hands-on voices arguing that coding a
 
 A prolific engineer (Amazon, Google, then Sourcegraph, now independent) whose site, yegge.ai, combines long-form essays with shipped agent projects.
 He coined or popularized the "death of the junior developer" and "revenge of the junior developer" agent-era framings, and wrote "Agentic Coding" laying out why developers must adopt agents.
-His best-known build is the [Gas Town](../../orchestration/gastown/index.md) workspace manager, which implemented his supervision-at-scale thesis directly; in September 2026 he shut it down.
+His best-known build is the [Gas Town](../../orchestration/gastown/index.md) workspace manager, which implemented his supervision-at-scale thesis and is now shut down.
 
 ## Status
 
@@ -80,6 +80,7 @@ Not for readers who prefer neutral synthesis or who object to the chaotic, credi
 - 2026-12-19 - Rotation re-verification, every cited URL re-fetched and live: the feed still ends at "The Counting House" (2026-10-27) with the recent list unchanged since the 2026-11-24 podcast and 2026-11-11 talk, the atlas holds at 170 essays and roughly 725,000 words, and the Gas Town repo pushed again (latest push 2026-12-18, per the GitHub API).
 - 2026-12-28 - Rotation re-verification, every cited URL re-fetched and live: the feed still ends at "The Counting House" (2026-10-27) and the homepage's recent list still holds the 2026-11-24 CSI Chat #57 podcast and the 2026-11-11 talk as its newest entries, and the Gas Town repo's latest push is still 2026-12-18 (per the GitHub API).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the dated shutdown narrative; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

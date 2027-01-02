@@ -16,9 +16,9 @@ ChatGPT plans are OpenAI's consumer and team subscriptions, and every tier from 
 
 ## What it is
 
-The 2026 lineup: Free ($0), Go ($8/month), Plus ($20/month), Pro from $100/month in $100, $200, and $500 versions, Business ($25/user/month, $20 annual, minimum 2 seats), and Enterprise custom.
-Codex ships on web, CLI, IDE extension, and iOS, with cloud integrations (GitHub code review, Slack, Linear) from Plus up, and ChatGPT Work usage draws the same pool and rates as Codex.
-The 2026 lineup (Astra, Sol, Luna) carries the plans, with GPT-6.1 Sol added to the rate table by October 2026 and GPT-6.1 Terra joining the rate table and the Work/Codex feature matrix by late October (both available in Work and Codex, not Chat); GPT-6.2 Astra and GPT-6.2 Sol joined the rate table, the Plus message-range table, and the feature matrix by the 2026-11-22 read (available in Work and Codex, off by default in Enterprise and Edu workspaces); GPT-6.3 Astra is named among the developer pricing page's model options by the 2026-12-23 read, supporting Fast without Ultrafast per the Pro tiers article; GPT-5.5 retired from ChatGPT, Work, and Codex on all plans on October 14, 2026, and its retirement notice has left the pricing page by the 2026-11-22 read.
+ChatGPT plans are OpenAI's consumer and team subscriptions in six tiers from Free to Enterprise, and every tier carries Codex, making them the subscription path to OpenAI's coding models.
+Codex runs on web, the CLI, IDE extensions, and iOS, with hosted cloud tasks and code-review integrations from Plus upward.
+One shared usage pool covers Codex, ChatGPT Work, and image and voice use, metered by published message ranges and purchasable credits.
 
 ## Status
 
@@ -89,6 +89,7 @@ My disagreeable claim: the published message ranges are more concrete than Anthr
 - 2026-12-23 - Rotation re-verification: every plan price held on the developer pricing page (Free $0, Go $8, Plus $20, Pro $100/$200/$500) with the Business card's $20 monthly and $25 billed-monthly figures present; the Pro tiers help article, updated within days of this read, now leads with the weekly shared ChatGPT-and-Codex allowance ladder (no five-hour limit), states Ultrafast on Pro 200 and Pro 500 for GPT-6.2 Sol Work with Pro 500 extending it to GPT-6.1 Sol and the Astra rows, and names GPT-6.3 Astra among the pricing page's model options supporting Fast without Ultrafast, while the doubled-allowance wording of the earlier reads is not in this fetch's text (both readings recorded); the consumer pricing page served the same six CA-dollar figures again and the rate card answered directly again; no price moved, so no price history row.
 - 2026-12-29 - Rotation re-verification: every cited source re-fetched live with the plan prices held on the developer pricing page (Pro at $100, $200, or $500 USD per month and Business $25 per user billed monthly present in the page's own markdown), the Pro tiers help article re-fetched at 200 after another update within days and still leading with the weekly shared ChatGPT-and-Codex allowance ladder and its no-five-hour statement (the doubled-allowance wording still absent), the consumer pricing page again serving the CA-dollar storefront ($0, $11, $25, $136, and $680 re-read, the $250 rung past this fetch's window), automationatlas and the rate card both answering 200; no price moved, so no price history row.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the model-by-model arrival history and its fetch-date trails; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

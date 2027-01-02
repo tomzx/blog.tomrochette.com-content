@@ -17,10 +17,9 @@ Waku is a GPL-3.0 native desktop app, written in Rust on GPUI, that drives the c
 
 ## What it is
 
-A desktop application for macOS (a signed, auto-updating `.dmg` via Sparkle), Linux (an install script into `~/.local`, no root), and Windows (a per-user installer plus a portable `.zip`), with a browser client that talks to the same daemon.
-Each agent connects over its strongest native interface, stream-json, JSON-RPC, or live events, normalized into one provider-neutral model, so sessions, transcripts, tool activity, and checkpoints land in one timeline.
-The architecture splits the desktop (an RPC client) from a standalone `waku-daemon` that owns task SQLite data, provider session forks, and all workspace filesystem and Git operations; every prompt checkpoints your working tree under a hidden git ref, so a rewind restores the code and the provider conversation together.
-It is built by EGOIST, a long-standing open-source author (14,206 GitHub followers and 852 public repositories as of 2026-12-22, the CEO of ChatWise), and the site jokes "Not backed by Y Combinator".
+A native desktop app (Rust on GPUI) for macOS, Linux, and Windows, with a browser client beside it, that drives the coding-agent CLIs you already run from one local window.
+Each agent connects over its own structured protocol into one provider-neutral session model, and the app is local by architecture with no account.
+GPL-3.0, built by EGOIST.
 
 ## Status
 
@@ -79,6 +78,7 @@ Not for teams that need remote access, mobile surfaces, or a vendor to call, and
 - 2026-12-22 - Rotation re-verification, every cited URL re-fetched live: the dormancy record stands with v0.1.20 (October 2) still the latest release and pushed_at still December 4, the README and waku.sh standing with the native pitch and the Not-backed-by-Y-Combinator line unchanged, the Show HN thread live, the author record refreshed (14,206 followers, 852 public repositories), and the wakujs/waku name-collision caution standing (GPL-3.0, not archived).
 - 2026-12-29 - Rotation re-verification, every cited URL re-fetched live: the dormancy record stands with v0.1.20 (October 2) still the latest release and pushed_at still reading December 4, the README and waku.sh standing, the Show HN thread live, the author record refreshed (14,256 followers, 853 public repositories), and the wakujs/waku name-collision caution standing at 6,516 stars (GPL-3.0, not archived).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star figure and the adoption commentary, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install packaging, the daemon walkthrough, and the follower counts; the author-record reference grounding only those counts went with it.
 
 ## See also
 
@@ -95,5 +95,4 @@ Not for teams that need remote access, mobile surfaces, or a vendor to call, and
 - https://waku.sh - the product site: the native pitch, GPUI, keyboard-first controls, local-by-architecture, and the "Not backed by Y Combinator" line (fetched 2026-10-23)
 - https://api.github.com/repos/egoist/waku/releases/latest - v0.1.20 (2026-10-02) as the latest release (fetched 2026-10-23)
 - https://hn.algolia.com/api/v1/items/49315709 - the August 15, 2026 Show HN (39 points): the author's Electron-frustration motivation and the skeptical "wrapper over the existing agents" thread (fetched 2026-10-23)
-- https://api.github.com/users/egoist - the author record: 14,206 followers, 852 public repositories, CEO of ChatWise (read 2026-12-22)
 - https://github.com/wakujs/waku - the React framework of the same name (6,516 stars as of 2026-12-29) behind the disambiguation caution

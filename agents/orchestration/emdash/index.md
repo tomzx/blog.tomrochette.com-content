@@ -17,10 +17,9 @@ Emdash is an Apache-2.0 "agentic development environment" from General Action (Y
 
 ## What it is
 
-An Electron app that auto-detects installed agent CLIs (Claude Code, Codex, OpenCode, Cursor, Amp, Gemini, Droid, Copilot, and more) and runs each task in its own worktree with terminal, diff, and review state kept together.
-Issues arrive from Linear, Jira, GitHub, GitLab, Asana, Notion, and other trackers; diffs, PRs, CI checks, and merges happen in-app; a built-in browser previews running apps; and scheduled automations run recurring agent work.
-State is local-first in SQLite, and the team kept a reserve pool of worktrees so new tasks start in roughly 0.5 to 1 second instead of 5.
-**The distinctive design decision is SSH: projects connect to remote machines where your code actually lives, with credentials in the OS keychain.**
+A desktop app for macOS, Windows, and Linux from General Action (YC W26) that runs parallel coding agents in git worktrees, locally or over SSH on the remote machines where your code actually lives.
+It auto-detects installed agent CLIs (25-plus supported, including Claude Code, Codex, and OpenCode), takes issues in from popular trackers, and keeps diffs, PRs, CI checks, and merges in-app.
+Free and open source under Apache-2.0.
 
 ## Status
 
@@ -99,6 +98,7 @@ My disagreeable claim: Emdash's SSH support matters more than any feature matrix
 - 2026-12-29 - Volatile refresh: recorded v1.2.31 (2026-12-29) as the newest stable with the canary line riding.
 - 2026-12-31 - Recorded the newest stable at v1.2.35 (2026-12-30) (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the tracker and CLI enumerations, the performance detail, and the keychain aside; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

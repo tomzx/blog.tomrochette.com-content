@@ -14,11 +14,10 @@ OpenBitFun is an open-source (MIT) desktop-and-CLI agent workspace for software 
 
 ## What it is
 
-A desktop app and CLI sharing one Rust runtime (the native NSH framework), with the interface repeated on iOS, Android, and HarmonyOS apps, in any browser at super.openbitfun.com, and through WeChat, Feishu, and Telegram bots.
-Machines sign in to each other over OpenBitFun Link, an end-to-end-encrypted connection that is direct P2P on one network and hole-punched or relayed elsewhere, with the relay self-hostable.
-The workspace covers local folders, SSH hosts, Docker containers, and WSL, with remote workspaces, detached dispatch of long jobs to an always-on machine, and OS-authenticated remote desktop.
-Agent work runs in four modes (Minimal, Standard, Ultimate, Creative) plus specialist modes for Deep Review, Deep Research, Computer Use, and Personal Assistants, with `/goal` for sustained runs and session forking; tools extend through MCP servers, Skills, Hooks, and scheduled Routines, and a Creative-mode agent can build Mini Apps with their own UI for a public marketplace.
-It is built by a small team under the openBitFun organization, first shipped as BitFun in early 2026.
+A desktop app and CLI that host your own coding agent CLIs side by side, with the same sessions on iOS, Android, and HarmonyOS apps, in any browser, and through chat bots.
+Machines connect over end-to-end-encrypted links with a self-hostable relay, covering local folders and remote workspaces on SSH hosts, Docker containers, and WSL.
+It is free and open source under MIT.
+It is built by a small team under the openBitFun organization.
 
 ## Status
 
@@ -72,6 +71,7 @@ Not for anyone who needs a stable release today or an independently verifiable c
 - 2026-12-27 - Created.
 - 2027-01-01 - Rotation re-verification with every cited URL re-fetched live, and volatile re-verification on the pushed and released signals: recorded v2.0.0-preview.3 (December 31, a downloads-table body) as the newest release, the README's seven hosted CLIs standing, the site re-read through a headless render now pitching an open-source distributed AI workspace that teams your favorite agents up with no paid tier on the site or the download page, the HN search still returning zero stories, and the repository pushed December 31, 2026 (MIT, not archived).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the mode and extension enumerations, the Link connection walkthrough, and the BitFun shipping history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

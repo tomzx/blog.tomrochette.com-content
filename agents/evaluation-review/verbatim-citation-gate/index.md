@@ -16,11 +16,9 @@ Verbatim Citation Gate is an MIT two-stage citation auditor that catches fabrica
 
 ## What it is
 
-A pip-installable Python package (on PyPI as verbatim-citation-gate since 2026-11-16, after a git-URL-only start) with stage one in `gate.py`: pure `re` plus substring matching over a normalized form (case, smart quotes, dashes, and whitespace folded, numbers and percent preserved), returning `not_found` or `misattributed` with no network and no model.
-Stage two in `judge.py` takes any `(system, user) -> str` callable, so it wires to Claude, GPT, Gemini, Mistral, Cohere, or a local Qwen without adapters, and returns `supports`, `partial`, `unrelated`, or `contradicts`.
-The judge's prompt encodes three rules: default-refute (the verdict starts at unsupported and ties break against the claim), outside knowledge is inadmissible (a claim can be true and still unsupported by this source), and full-strength support or the verdict caps at `partial`.
-Each named failure mode has its own test, including `test_audit_fabrication_never_calls_judge`, which proves a fabricated quote costs zero model calls.
-The docs page describes the maintainer as the Palo Alto AI Research Lab, a self-styled name; the repository itself belonged to a personal GitHub account (tonydzi), and no GitHub organization of that lab name exists as of 2026-10-11.
+An MIT-licensed, pip-installable Python library that audits RAG citations in two stages: a deterministic verbatim matcher first, which rejects fabricated, stitched, and misattributed quotes with no model and no network, then a skeptical LLM judge that verifies only the quotes that exist.
+The judge stage attaches to any LLM provider, and fail-closed defaults mean an unparseable verdict never counts as support.
+It is a small library published from a personal GitHub account (tonydzi), free under MIT, with the verbatim stage costing zero tokens.
 
 ## Status
 
@@ -88,6 +86,7 @@ Not for paraphrase-tolerant citation systems; the upstream went dark for six day
 - 2026-12-29 - Recorded the reversal: the tonydzi account was restored by this re-check with the repository, all eight releases, and the docs page intact (the user record keeping its 2025-01-14 creation date), the default branch's head now the 2026-12-22 docs commit correcting statements the code does not support, and the status moved from dead back to dormant with the star-history chart restored and the death-window references re-annotated; PyPI still at 0.3.5, HN still at zero threads.
 - 2026-12-30 - Refreshed the Status activity: the default branch moved 2026-12-30 with the minimum-evidence enforcement for normalized quote matches merged from an outside contribution (PR 25), added to the outside-contribution list; v0.3.5 stays the newest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the file and test-name references, the matching-normalization detail, and the maintainer-branding commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

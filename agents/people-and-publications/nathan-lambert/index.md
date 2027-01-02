@@ -17,8 +17,8 @@ Interconnects, the Substack of former AI2 post-training lead Nathan Lambert, is 
 ## What it is
 
 A Substack newsletter, website, and interview podcast by Nathan Lambert, a machine learning researcher who was a post-training lead at the Allen Institute for AI (Ai2) and co-led the OLMo open-model effort.
-The newsletter describes itself as the cutting edge of AI from inside the frontier labs, minus the hype.
-His [Get Good at Agents](https://www.interconnects.ai/p/get-good-at-agents) (2026-01-21) piece and his [Claude Code](https://www.interconnects.ai/p/claude-code-hits-different) reviews document how he actually operates coding agents in his own RL research.
+It covers post-training, reasoning models, and the open-model ecosystem from inside the labs, minus the hype, and is free to read with paid subscriptions.
+He also teaches the layer directly through his paid RLHF Book and its companion course.
 
 ## Status
 
@@ -84,6 +84,7 @@ Not for anyone who wants a mostly-vendor-neutral or application-level overview; 
 - 2026-12-22 - Rotation re-verification, every cited URL re-fetched and live: three new pieces added to Status and References, "Anthropic's guardrails against open science will rapidly increase AI risk" (2026-12-19, the open letter answering Anthropic's expanded safeguards policy), "Can you trust Hugging Face downloads as a metric of success?" (2026-12-15, paid, downloads questioned as an adoption metric), and "Latest open artifacts (#26)" (2026-12-14, paid, with Florian Brand), making nineteen between September 19 and December 19; the homepage counter reads 93,000 subscribers (URLs fetched this run).
 - 2026-12-29 - Rotation re-verification, every cited URL re-fetched and live: no piece newer than the 2026-12-19 open letter (feed fetched this run); the homepage counter reads 94,000 subscribers as of 2026-12-29.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the dated essay citations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,11 +16,9 @@ cc-sdd is a solo-maintained, MIT-licensed npm installer that sets up a 17-skill 
 
 ## What it is
 
-An npm package (`npx cc-sdd@latest`, MIT, 14 UI languages) that installs the same 17 skills into Claude Code, Codex, Cursor, Copilot, Devin Local / CLI, OpenCode, Gemini CLI, and Antigravity (the first two stable, the rest beta), with the older Windsurf / Cascade integration deprecated and kept only as a migration path to the Devin adapter, using each host's native subagents when available and inline review otherwise.
-The workflow opens with `/kiro-discovery`, which routes new work to extending a spec, implementing with no spec, one new spec, or a multi-spec decomposition (`/kiro-spec-batch` writes specs by dependency wave with cross-spec review), so ceremony is a routing outcome rather than a fixed ritual.
-Specs are boundary-first: `design.md` carries a File Structure Plan, tasks carry `_Boundary:_` and `_Depends:_` annotations, and review checks boundary violations rather than style.
-`/kiro-impl` then runs one task per iteration, each behind a fresh implementer doing TDD, an independent reviewer running `git diff` and the test suite, and an auto-debug pass bounded to two rounds; `/kiro-validate-impl` closes with a GO, NO-GO, or MANUAL_VERIFY_REQUIRED verdict.
-Made by Gota (gotalab), an agentic-AI engineer in Japan; the project is Kiro-inspired and keeps existing Kiro specs compatible and portable.
+A solo-maintained, MIT-licensed npm installer from Gota (gotalab) in Japan that sets up a 17-skill spec-driven workflow inside eight coding agents' native skill systems, among them Claude Code, Codex, Cursor, Copilot, Devin, OpenCode, and Gemini CLI.
+The workflow routes each request to the right ceremony size, then builds one task per iteration with a fresh implementer and an independent reviewer checking the diff and the tests.
+It is Kiro-inspired and keeps existing Kiro specs compatible and portable.
 
 ## Status
 
@@ -82,6 +80,7 @@ The disagreeable claim I will defend: a fresh-context reviewer per task is a str
 - 2026-12-28 - Rotation re-verification of every cited source (all alive, the release train unchanged at v3.1.0 with the repository still pushed 2026-10-22, the when-you-do-not-need list, the 17-skill and 8-host claims, and the deprecated Windsurf and legacy /kiro:* modes confirmed in place, the Algolia story search still returning only the unrelated web-agent post); the npm figure moved to 63,238 downloads last month (the 2026-11-28 to 2026-12-27 window).
 - 2026-12-31 - Rotation re-verification of every cited source (all alive, the release train unchanged at v3.1.0 with the repository still pushed 2026-10-22, the when-you-do-not-need list, the 17-skill and 8-host claims, and the deprecated Windsurf and legacy /kiro:* modes confirmed in place, the Algolia story search still returning only the unrelated web-agent post); the npm figure moved to 61,043 downloads last month (the 2026-12-01 to 2026-12-30 window).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the host status and deprecation history, and the command walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -15,11 +15,9 @@ CrowdStrike Falcon Guardian is a commercial AI detection and response (AIDR) cap
 
 ## What it is
 
-Falcon Guardian launched at Fal.Con 2026 as CrowdStrike's agent-security layer: shadow-AI discovery, prompt-to-action tracing, governance controls, and runtime protection against prompt injection and poisoned tools.
-It connects AI activity with endpoint telemetry, so a user prompt can be followed into the downstream processes and system actions it caused.
-Coverage is pitched across endpoint, cloud, and SaaS.
-At Fal.Con Europe on 2026-11-03 the vendor made the Falcon AI Gateway generally available and included it with Guardian, made agent-level hooks available for Claude Code, OpenAI Codex, GitHub Copilot, OpenCode, and Cursor, and shipped an AI kill switch that cuts model access off at the gateway; cloud coverage (Linux, cloud workloads, Kubernetes, Amazon Bedrock AgentCore) and a Claude Cowork integration are pre-beta.
-There is no public repo, no version number, and no public price; distribution is the Falcon platform and its sales motion.
+A commercial agent-security layer from CrowdStrike that discovers AI agents in use, turns AI usage policy into enforceable controls, and protects agents at runtime, anchored in the Falcon endpoint sensor.
+It connects AI activity with endpoint telemetry, so a prompt can be traced to the processes and system actions it caused, with coverage pitched across endpoint, cloud, and SaaS.
+Closed and quote-priced through the Falcon platform; there is no public repo, version, or price.
 
 ## Status
 
@@ -76,6 +74,7 @@ Not for teams whose agents run outside managed endpoints, and not for anyone who
 - 2026-12-22 - Full rotation re-verification: every reference re-fetched and live (the Reddit thread 403 again to scripted fetch, the docs path still a client-rendered shell), the launch blog and the Europe announcement re-grounded on re-reads, and the product page re-read with drift: the TaxSlayer customer-story logo is gone again as of 2026-12-22 while Cogentrix and SafeMind remain and the NVIDIA attribution and the 99-percent and sub-100-millisecond claims stay absent.
 - 2026-12-27 - Full rotation re-verification: every reference re-fetched and live (the Reddit thread 403 again to scripted fetch and to a browser user agent, its content carried from the 2026-12-05 search-result read, the docs path still a client-rendered shell), the launch blog, the Europe announcement, the gateway explainer's routed-traffic-only limit, and the Fiddler acquisition post (Falcon Observe for AI agent observability, generally available in Q4 FY27 per the page) re-grounded on re-reads, and the product page re-read with drift: the TaxSlayer customer-story logo is gone again as of 2026-12-27 while Cogentrix and SafeMind remain and the NVIDIA attribution and the efficacy claims stay absent.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the vendor-activity dates, and the no-releases line per the owner Status ruling, removing the product-page re-read trail and the community-response commentary, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the launch and conference-announcement history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

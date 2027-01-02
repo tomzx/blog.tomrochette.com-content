@@ -17,11 +17,10 @@ That admission is why I trust the project and discount the marketing at the same
 
 ## What it is
 
-A single dependency-free Rust binary that sits between the agent and the shell: a pre-tool-use hook (or rules file) rewrites commands like `git status` to `rtk git status`, and rtk returns a filtered, grouped, truncated, and deduplicated version, with the README now claiming under 25 ms per command (checked 2026-12-18, replacing the under-10-milliseconds overhead this note carried from the earlier README).
-Coverage is per-command strategy: git status/diff/log, grep and ripgrep, find, test runners (pytest, cargo test, jest, vitest, playwright), linters and typecheckers, package managers, docker and kubectl, AWS CLI, and generic wrappers for anything else; git push becomes one line.
-Full raw output is tee'd to disk when a filtered command fails, `rtk proxy` gives raw passthrough, and `rtk gain` reports measured savings. The README also headlines pipelines now, one agent-agnostic file handing heavy reads to a cheaper model, with its best community entry cutting total cost by 20.2 percent in its author's own benchmark.
-Hooks ship for 16 tools including Claude Code, Codex, OpenCode, Cursor, Gemini CLI, Copilot, Windsurf, and Cline.
-Licence: the repository root stays Apache-2.0, but the README's editions section (checked 2026-12-23) splits the default `rtk` edition as Apache-2.0 + BUSL-1.1 (hook core, every command filter, and the pipeline engine), a pure Apache-2.0 `rtk-oss` edition without the engine, and a BUSL-1.1-only proxy daemon, with production use free across all three; built by a small French team with a commercial Pro product alongside.
+A dependency-free Rust binary that sits between a coding agent and the shell: a pre-tool-use hook rewrites the agent's commands and rtk returns a filtered, grouped, truncated, and deduplicated version of their output.
+It covers common development commands (git, search, test runners, linters, package managers, containers, cloud CLIs) with a generic wrapper for anything else, keeps the full raw output on disk when a filtered command fails, and reports its measured savings; hooks ship for sixteen coding tools including Claude Code, Codex, and Cursor.
+The licence is split across editions: the default edition is Apache-2.0 plus BUSL-1.1 with production use free, a pure Apache-2.0 edition drops the pipeline engine, and the proxy daemon is BUSL-1.1.
+Built by a small French team with a commercial Pro product alongside.
 
 ## Status
 
@@ -113,6 +112,7 @@ Not for sessions driven by built-in Read/Grep tools, or anyone whose agents cann
 - 2026-12-29 - Recorded the dev-1.4.1 train advancing to rc.741 (published 2026-12-26 12:11 UTC, after the 12-26 read recorded rc.739 and rc.740) and the default branch's clippy fix (use then_some in cache_hit_ratio, #5609, merged 2026-12-26 11:57 UTC), with v1.4.0 still the stable release (releases feed re-fetched); the 2026-12-28 pushed signal resolved as off-develop activity (develop's commits feed empty above the clippy merge); forks and open issues and pull requests refreshed (5,960 and 1,781, the combined figure falling while the trains move, recorded as-is), pushed refreshed to 2026-12-28.
 - 2026-12-31 - Recorded the dev-1.4.1 candidate train advancing to rc.742 (published 2026-12-30 18:17 UTC, after the 12-29 read recorded rc.741) and rc.750 (2026-12-31 00:34 UTC), with rc.743 through rc.749 absent from the releases feed (re-fetched), v1.4.0 still the stable release; recorded the default branch's 2026-12-30 to 12-31 round as dependency maintenance (the dependabot cargo and GitHub Actions bumps) beside the community read-stream memory-bound fix (#3132, merged 2026-12-30); forks and open issues and pull requests refreshed (5,980 and 1,781, the combined figure unchanged), pushed refreshed to 2026-12-31.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the fetch-and-re-read trails, the per-command enumeration, and the README and pipeline commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

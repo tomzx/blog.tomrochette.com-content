@@ -16,10 +16,9 @@ OpenRouter Rankings ranks models by the tokens actually processed through the Op
 
 ## What it is
 
-A rankings surface inside openrouter.ai, the LLM gateway founded in early 2023 that claims 1100T+ monthly tokens (raised from 500T+ in October 2026 to 700T+ by 2026-10-28, 800T+ by 2026-11-29, 1000T+ by 2026-12-10, and 1100T+ by 2026-12-16), 15M+ users, 100+ providers, and 800+ models (as of 2026-12-23; the catalog claim read 500+ at this note's creation).
-The page states plainly what it does not measure: "They do not rank models by accuracy, reasoning ability, or benchmark performance", and it excludes private requests while bucketing usage into daily UTC aggregates per model variant.
-Views include top models (today, week, month, each with a text summary of the board), top models by task share of spend, cost per session for coding agents, an open-versus-closed weekly token split that excludes stealth models, a benchmarks view that ranks by Artificial Analysis and Design Arena scores plus benchmarks OpenRouter runs itself (GPQA Diamond named), market share by model author, fastest models, and top apps (Hermes Agent, Claude Code, and Kilo Code led in tokens as of 2026-10-11).
-Data access is unusually open: rankings are CC BY 4.0 with a required citation format, and the Data API serves `rankings-daily` (top 50 public models per day, history back to 2025-01-01, 30 requests/minute, live-updating) to any inference key.
+A rankings page inside openrouter.ai, the LLM gateway, that ranks models by the tokens actually processed through the gateway, with views by task, cost per session, market share, and top apps.
+It runs as a hosted web page with a public Data API, and the rankings are free to query and licensed CC BY 4.0 with a required citation format.
+It is made by OpenRouter, the commercial LLM gateway founded in early 2023 that monetizes inference rather than the rankings.
 
 ## Status
 **Active.**
@@ -71,6 +70,7 @@ My disagreeable claim: this is the most misused ranking in the category, cited a
 - 2026-12-23 - Rotation re-verification with every cited URL re-fetched live: the week board re-shuffled over data through Dec 22 (DeepSeek V4.1 Flash 1214 first at 131T tokens, up 956 percent; 1017 second at 39.5T, down 53 percent; Nemotron 3.5 Super VL (free) new at tenth; Muse Ember 1.1 down to eighth), the month board led by 1017 at 331T with 1214 new at second, the page's banner swapped to an OpenRouter Universe 2026 promotion, and the about page raised its model-catalog claim to 800+ (from 700+); the Stripe-announcement page still expects closure in the coming weeks four months after the announcement.
 - 2026-12-29 - Rotation re-verification with every cited URL re-fetched live: the week board re-shuffled over data through Dec 28 (DeepSeek V4.1 Flash 1214 first at 125T tokens, up 3 percent; 1017 second at 27.6T, down 37 percent; Tencent's new asterisked Hy4.1 flash third at 18.2T, new to the leaders; Claude Opus 5.5 down to ninth, 4.58T), the month board's lead narrowed to 1017 at 272T with 1214 new at second (247T), Kimi K3.2 Flash surfaced in the today board's tenth slot and the week's trending second, the about page's token, user, provider, and model claims all hold, the Data API docs' endpoint families are unchanged, and the Stripe announcement still expects closure in the coming weeks more than four months after announcing.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the gateway-scale claim history, the view-by-view enumeration, and the API parameter detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

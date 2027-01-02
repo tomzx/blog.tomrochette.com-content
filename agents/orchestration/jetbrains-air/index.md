@@ -16,11 +16,9 @@ JetBrains Air is a standalone desktop (and organization-web) application from Je
 
 ## What it is
 
-A standalone desktop app for macOS, Windows, and Linux, plus a web version at air.jetbrains.cloud that is currently organization-only, tagged "Multitask with agents, stay in control" and called an Agentic Development Environment.
-Each task picks one of four run environments: local workspace (no isolation), git worktree, Docker container, or JetBrains-managed cloud, with changes landing on an `air/<task>` branch for review and apply.
-Workspaces scope sessions, git state, and tools to a single project, and review is language-aware, with IntelliJ-powered Java and Kotlin code intelligence since July 2026.
-Built-in agents are Codex, Claude Agent, Gemini CLI, and Junie, and any ACP-compatible agent can be added (GitHub Copilot, OpenCode, and 17 more at introduction, including local models via Ollama).
-**The division of labor is JetBrains' own FAQ line: "Air handles the agent-powered development; your IDE handles the rest", with an Open In IDE action bridging the two.**
+JetBrains Air is a proprietary desktop app for macOS, Windows, and Linux, plus an organization-only web version, from JetBrains.
+It runs coding agents like Codex, Claude Agent, Gemini CLI, and Junie as parallel task loops, each isolated in a git worktree, a Docker container, or a JetBrains-managed cloud environment, with changes landing on a branch for review.
+It is included with a JetBrains AI Pro or Ultimate subscription, and an Open In IDE action hands work to your regular IDE.
 
 ## Status
 
@@ -79,6 +77,7 @@ My disagreeable claim: the isolation-plus-oversight bundle Air sells is now tabl
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live; the help-site changelog's weekly console entries now run through December 13, 2026 with no desktop version numbers, so 262.834.41 (2026-09-11) remains the last verifiable release.
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live; the site-page record stands unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the marketing tagline, the feature-arrival history, and the agent enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

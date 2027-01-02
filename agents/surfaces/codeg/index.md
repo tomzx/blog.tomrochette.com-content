@@ -16,10 +16,10 @@ Codeg is an Apache-2.0 multi-agent coding workspace, in Rust, that aggregates se
 
 ## What it is
 
-A workspace that renders every supported agent as the same structured conversation instead of a terminal: Claude Code, Codex, OpenCode, Pi, Grok Build, and fifteen more built in (twenty total as of 2026-11-25), plus any ACP-speaking agent.
+A workspace that renders every supported agent as the same structured conversation instead of a terminal, with twenty agents built in and any ACP-speaking agent welcome.
 The session layer is the differentiator: Codeg imports, searches, and resumes the history each agent keeps on disk, and hands a session to a different agent to continue.
-On top of that sit a main-agent delegation model (Claude Code calling Codex or Gemini as its own subagent session), Project Boot scaffolding, chat channels over Telegram, Lark (Feishu), and iLink (Weixin), office document work through a bundled officecli, research skills, and cron automations.
-It is written in Rust, licensed Apache-2.0, and deployed as a desktop app, a self-hosted server, or Docker.
+Around the sessions sit delegation to sub-agent sessions, chat channels, cron automations, and office document work.
+Free and open source under Apache-2.0, written in Rust by the spacering-net organization, deployed as a desktop app, a self-hosted server, Docker, or the native iOS and Android clients.
 
 ## Status
 
@@ -103,6 +103,7 @@ Not for anyone who needs an independently reviewed tool, a 1.0 release, or an ed
 - 2026-12-31 - Volatile re-verification on the pushed and released signals: recorded v0.62.0 (December 30, questions and sub-agents opening beside the conversation in a resizable panel, Codex settings changeable mid-work, sign-in and question-card fixes) above v0.61.0 as the new head.
 - 2027-01-01 - Volatile re-verification on the pushed and released signals, recorded v0.62.1 (January 1, account sign-in easier to follow with the login folder chosen at sign-in and conversation history kept across account and provider switches, plus Codex automatic-review tidy-ups) above v0.62.0 as the main train's new head, the speech-engine build-artifact pre-release noted beside the companion tags, and the repository pushed January 1, 2027 (Apache-2.0, not archived).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the agent-name enumeration, the feature list, and the fetch date; the facts and the references are unchanged.
 
 ## See also
 

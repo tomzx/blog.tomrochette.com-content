@@ -16,10 +16,9 @@ Mole is Lajos Deme's Apache-2.0 deep-research agent for the terminal: a single G
 
 ## What it is
 
-A static Go binary (`mole` plus `mole-mcp`, Apache-2.0) with a SQLite store created on first use, installable by a checksum-verified script, a Homebrew tap, or the AUR.
-The loop decomposes a question into leads, searches, reads sources, extracts claims, discards any claim whose quote does not appear verbatim in the page it was mined from, checks the survivors for contradictions, and writes a cited answer, or a structured dataset when `--schema` asks for rows instead of prose.
-Toolkit mode inverts the control: your coding agent's model does the reasoning while mole supplies the deterministic half (search, fetch, extraction) over MCP, and `mole crossings` reports exactly what left the machine.
-The privacy boundary covers local data too: point it at a CSV or a folder and the model only chooses a hypothesis template and column names, the SQL runs locally, and only aggregates over five or more records are allowed back.
+Mole is Lajos Deme's deep-research agent for the terminal: a single Go binary that takes a question, searches and reads sources, and returns a cited answer whose surviving claims each carry a verbatim quote from their source, all under a hard budget ceiling you set.
+It runs locally as a command-line tool with a companion MCP server, and in toolkit mode it supplies the search-and-extraction half to your own coding agent while the agent's model reasons.
+Free and open source under Apache-2.0, made by Lajos Deme.
 
 ## Status
 
@@ -78,6 +77,7 @@ Not for anyone needing a mature, independently evaluated tool: the project is on
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, main still quiet since November 8 with v0.3.0 the latest release; no drift.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live, main still quiet since November 8 with v0.3.0 the latest release; no drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install channels and the step-by-step loop walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

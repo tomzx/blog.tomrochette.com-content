@@ -17,12 +17,10 @@ Frink is a free, MIT-licensed desktop app (macOS and Linux) that runs up to four
 
 ## What it is
 
-A desktop application from benord-labs, TypeScript under MIT, with its repository created 2026-09-26.
-The main window splits into up to four panes, each pane an agent (Claude Code, Codex, OpenCode, GitHub Copilot, or Cursor) with its own model and its own diff to review, and each chat can run in a worktree that copies untracked files like `.env` and runs setup commands from a committed `.frink/worktrees.json`.
-Flows are the automation half: exactly one trigger (manual, webhook, schedule, or post-task) starts a graph of agent, command, approval, condition, and custom JavaScript steps, with data passing between blocks through `{{previous.*}}` templates.
-Every run from every project lands in a Work Queue with states from Pending through Plan Ready, Needs Attention, and Ready for review, so approvals and agent questions wait behind a badge.
-Plugins connect Linear, Shortcut, ClickUp, Sentry, PostHog, Vercel, GitHub, Notion, and Slack as chat tools and Flow triggers, and MCP servers attach the usual way.
-It is local-first: chats, Flows, and tasks live in SQLite on your machine, no account is needed, agent logins stay with the tools themselves, and the telemetry doc lists exactly what official builds send.
+A desktop app for macOS and Linux from benord-labs that runs up to four coding agents side by side in worktrees and turns plain-language routines into Flows, multi-step workflows that start on a schedule, a webhook, or an event from tools like Linear or Sentry.
+Agent runs collect in a work queue where approvals and agent questions wait for you.
+It is local-first with no account needed, storing everything on your own machine.
+Free and open source under MIT.
 
 ## Status
 
@@ -82,6 +80,7 @@ Not for headless or server-side automation, and not for anyone who needs a track
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api`); frink.dev and its pricing page still dark (Vercel 402 DEPLOYMENT_DISABLED, browser-UA curl included), the default branch and the repository both pushed 2026-12-30, and 0.4.0 (2026-10-16) still the latest release; the flows.md re-read still grounds the exactly-one-trigger rule.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the repository-creation date, the feature and plugin enumerations, the file names, and the pipeline walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

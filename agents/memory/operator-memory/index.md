@@ -17,11 +17,9 @@ Operator Memory is a BSD-3-Clause, harness-agnostic documentation brain for codi
 
 ## What it is
 
-A TypeScript system installed through the @aerovato/operator-helper npm package (26 releases from 1.0.0 on 2026-08-16 to 1.14.1 on 2026-11-26, shipped through a coordinated batch publisher alongside its adapter plugins, the Codex adapter at 0.5.0), with adapter plugins for Claude Code, Codex, OpenCode (V2 the default install since 2026-10-20, V1 kept as legacy), Pi, DeepSeek Harness, and Kiro.
-Knowledge lives in three markdown partitions: ~/.operator/user/ for personal rules across projects, .operator/ for private project knowledge, and .operator-shared/ for knowledge published with the repository, with conflicts resolving private over user over shared.
-Every session starts from a deterministic preamble: fixed framework rules, each partition's operator.md, a catalog mapping each Brain document, and a project index whose entries carry read_if conditions, so the agent deliberately opens deeper material instead of receiving similarity-ranked injections.
-There is no vector database, no embedding model, no background maintenance agent, and no retrieval step; the author's comparison doc argues every capture-replay memory plugin shares one broken architecture.
-It came out of the author's August 2025 internal/ folder convention and ships with the essay Agents Don't Need Memory. They Need Documentation. as its public argument.
+A BSD-3-Clause TypeScript system from pseudonymous solo author aerovato (liao.gg) that gives coding agents a documentation brain: the working agent stores project knowledge as markdown documents in git-tracked partitions and consults and updates them as a structural phase of every task.
+Adapter plugins cover Claude Code, Codex, OpenCode, Pi, DeepSeek Harness, and Kiro, and knowledge splits into three partitions (personal rules that follow you across projects, private project knowledge, and shared knowledge published with the repository), with private resolving over user over shared.
+Sessions start from a deterministic catalog of the documents instead of similarity-ranked retrieval, so there is no vector database, no embedding model, and no retrieval step.
 
 ## Status
 
@@ -85,6 +83,7 @@ Not for teams needing measured retrieval quality (none exists here), enterprise 
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched live (the repository quiet since the December 14 deepseek@v0.5.1 release, the raw README, architecture, and comparison docs re-read, the registry re-verified with the helper still at 1.14.1, the essay site answering 200), no facts changed.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the npm install line with its release history, the file-path enumerations, the preamble walkthrough, and the origin story; the npm publish-history reference grounding only that removed content went with it.
 
 ## See also
 
@@ -100,7 +99,6 @@ Not for teams needing measured retrieval quality (none exists here), enterprise 
 - https://raw.githubusercontent.com/aerovato/operator-memory/main/docs/architecture.md - the deterministic preamble, catalogs and read_if indexes, the no-RAG argument, and the partition authority order
 - https://raw.githubusercontent.com/aerovato/operator-memory/main/docs/comparison.md - the anti-replay comparison and the five failure modes of capture-based memory
 - https://raw.githubusercontent.com/aerovato/operator-memory/main/LICENSE - the BSD-3-Clause license text
-- https://registry.npmjs.org/@aerovato%2Foperator-helper - publish history: 26 releases, 1.0.0 (2026-08-16) to 1.14.1 (2026-11-26)
 - https://liao.gg/blog/agents-dont-need-memory - the author's essay (2026-10-03, updated 2026-10-05), the project's public argument (the site served a site-wide 403 bot wall to non-browser fetches as of 2026-11-13, recorded per the bot-wall ruling; it answered 200 again on the 2026-12-27 rotation read)
 - https://news.ycombinator.com/item?id=49945933 - the essay's thread (392 points, 312 comments, 2026-10-03), the critical engagement with the documentation-over-recall position
 - https://api.github.com/repos/aerovato/operator-memory/issues/comments/5979061413 - the benchmark exchange in issue #48: the counterparty's position that current memory benchmarks test RAG wrappers, not memory systems

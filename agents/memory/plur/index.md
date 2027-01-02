@@ -17,10 +17,9 @@ PLUR is a local-first shared-memory engine for AI coding agents: one store of pl
 
 ## What it is
 
-Open-source Apache-2.0 TypeScript packages from plur-ai (@plur-ai/core, @plur-ai/cli, @plur-ai/mcp on npm) that store each memory as a typed YAML assertion validated against a published JSON Schema, with activation decay, hierarchical scopes, do/don't polarity, associations, optional temporal validity windows, and append-only episode records for what happened when.
-Adapters (hooks plus plugins, not just tools) auto-inject memory for Claude Code, Codex, Cursor, OpenCode, OpenClaw, Hermes, Antigravity CLI, and DeepSeek Harness, while other MCP clients such as Windsurf and Gemini CLI get tools only; a Python SDK (published on PyPI as plur-memory since v0.25.1, imports still plur_ai) bridges LangChain and scripts to the same store.
-Recall is fully local hybrid search (BM25 plus BGE embeddings plus reciprocal rank fusion) with a BM25 fallback when the embedder is slow, and a `plur dashboard` command serves a read-only loopback viewer in English and Chinese.
-Sync is git over your own remotes, with scope-filtered pushes (shared remotes never receive personal or private engrams), and a PLUR Enterprise tier for team scopes is referenced without published prices.
+An Apache-2.0 shared-memory engine from plur-ai that keeps every agent's memory as plain-text YAML "engrams" in one local store, with typed assertions, scopes, decay, validity windows, and episode records defined by a published JSON Schema.
+Auto-injection adapters cover Claude Code, Codex, Cursor, OpenCode, OpenClaw, Hermes, Antigravity CLI, and DeepSeek Harness, while other MCP clients get tools only, and a Python SDK bridges LangChain and scripts to the same store.
+Recall is fully local hybrid search, sync is git over your own remotes with personal and private entries filtered out of shared pushes, and a PLUR Enterprise tier for team scopes is referenced without published prices.
 
 ## Status
 
@@ -96,6 +95,7 @@ Not for multi-user products needing server-side per-user isolation, and not for 
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (the repository, README, the engram spec, the benchmark page, plur-bench, npm, the awesome-claude-code listing); no release after v0.26.0 with zero commits past the tag (the pushed_at movement to 2026-12-31 sits outside the default branch), npm in sync at 0.26.0 (2026-12-28), and plur.ai/pricing still answering 404.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the npm package enumeration, the PyPI version history, and the command mentions; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

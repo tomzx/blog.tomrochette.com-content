@@ -10,16 +10,15 @@ audience_notes: >
   Assumes you know what a coding harness is and what context compaction costs.
 ---
 
-SoL-Pi is NVIDIA Research's MIT-licensed extension for the Pi coding harness that packages context-efficiency mechanisms from scaled auto-research loops: Action Fusion, ObservationPack paged recall, an evidence-preserving reducer with verbatim-quote verification, online context compaction, Model Switch (since the 2026-12-17 v2 release) handing a session's execution steps to a cheaper model, and, since 2026-12-25, SoL-Studio linking several skills into one local MCP call.
+SoL-Pi is NVIDIA Research's MIT-licensed extension for the Pi coding harness that packages the context-efficiency mechanisms its team built running scaled auto-research loops, keeping a long loop's token cost flat.
 
 **Its argument is that harness efficiency is a scaling problem: the mechanisms exist because the team ran auto-research loops long enough to watch token cost grow with loop length, and each one attacks a measured waste site rather than the context window in general.**
 
 ## What it is
 
-A standalone TypeScript extension published by NV Labs (with the accompanying paper, arXiv 2609.20519) that installs beside an unmodified Pi harness.
-Action Fusion collapses repeated tool sequences into single replayable actions; ObservationPack pages old tool output out of the live window into recallable chunks; the reducer compresses history while preserving verbatim quotes that downstream verification can check; and online compaction rewrites the working context mid-loop instead of at overflow.
-SoL-Studio (added 2026-12-25) links skills through a local MCP server for Claude Code, Codex CLI, and Pi so one call runs several, rebuilds and previews the project with one `look()` call after an edit, and ships its own benchmark, CrossSkill-Bench, at 50 tasks.
-The project page reports the efficiency results from the paper's auto-research benchmarks, and the harness keeps running ordinary Pi sessions when the extension is off.
+A standalone TypeScript extension published by NV Labs that installs beside an unmodified Pi harness and keeps a long autonomous loop's token cost flat through context fusion, paging, verified compression, and online compaction.
+Its SoL-Studio component links skills through a local MCP server so Claude Code, Codex CLI, and Pi run several skills in one call.
+Free and open source under MIT.
 
 ## Status
 
@@ -90,6 +89,7 @@ Not for other harnesses (port the ideas instead), or for teams needing independe
 - 2026-12-31 - Full rotation re-verification: every cited URL re-fetched and intact (the repository, the README with the SoL-Studio news, the v2 section, and the v1 mechanism structure unchanged, the v2 project page, the paper abstract, the NVIDIA project page, the Pi harness repo, and the HN search); the 2026-12-31 push resolved as star-history branch activity with main's commits feed empty above the recorded state, the sol-pi-v2-exp compare reading 0 ahead and 14 behind main's tip (unchanged from the 2026-12-27 check), and no release since voxt-fast-v0.4.0; forks and open issues and pull requests refreshed (313 and 98).
 - 2027-01-01 - The 2027-01-01 pushed signal resolved as off-main branch activity with main's commits feed empty above the recorded 2026-12-25 state and no release since voxt-fast-v0.4.0 (feed and events re-checked); forks and open issues and pull requests unchanged (313 and 98), as of 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the mechanism walk-through, the feature-arrival dates, and the project-page commentary, and shortened the definition; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,9 +16,8 @@ Windsurf was the agentic IDE that survived an aborted $3 billion OpenAI acquisit
 
 ## What it is
 
-The editor was a VS Code fork from the Codeium lineage, with the Cascade agent at its core; its package infrastructure still lives under codeiumdata.com.
-Under Cognition it became Windsurf 2.0 with an Agent Command Center and Devin inside, then **Devin Desktop, introduced June 2, 2026 as "the next generation of Windsurf"**: agent management as the default IDE surface, Spaces for shared agent context, and ACP support so any ACP-compatible agent runs alongside Devin.
-The docs now ship the product as `devin-desktop`, authenticate with a Devin account, and run Devin Local, the harness shared with Devin CLI.
+A VS Code fork from the Codeium lineage that Cognition turned into Devin Desktop, an IDE whose default surface is agent management, with Spaces for shared agent context and ACP support so any ACP-compatible agent runs alongside Devin.
+Devin is the built-in agent, and Cognition makes and sells the product under a Devin account.
 
 ## Status
 
@@ -90,6 +89,7 @@ Not for new adoption: picking a brand mid-retirement means betting on one compan
 - 2026-12-22 - Rotation re-verification, cited URLs re-fetched live: the Devin pricing page re-read with the ladder unchanged (Free $0, Pro $20, Max $200, Team $80 with up to 100 users, Enterprise by sales contact, no per-full-dev-seat add-on returning) and the Bloomberg wall answering 403 to both fetchers again.
 - 2026-12-29 - Rotation re-verification, cited URLs re-fetched live: the redirect chain re-confirmed by header (windsurf.com and docs.windsurf.com both answering 308 into the devin.ai surfaces), the Devin Desktop docs, both Cognition posts, and the funding record standing; the devin.ai/pricing route served 200 with the four headline prices unchanged (Free $0, Pro $20, Max $200, Teams $80 for up to 100 members, no per-full-dev-seat add-on returning), the page also carrying a free-offer row advertising a Devin-powered-by-ChatGPT plan at $0 with $200 of cloud credit for 30 days (a $0 offer, no ladder price changes); the Bloomberg page answering 403 to both the scripted fetch and the alternate fetcher again (its wall, standing on the 2026-12-02 full read).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the acquisition and funding narrative, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the package-domain detail, the rebrand timeline, and the docs commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

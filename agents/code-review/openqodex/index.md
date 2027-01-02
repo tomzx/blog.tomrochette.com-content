@@ -16,9 +16,8 @@ OpenQodex is Qodex.ai's Apache-2.0 pre-push code review CLI: it runs scanners ov
 ## What it is
 
 **The design answer to "the agent that wrote the code should not review it": the reviewer is a fresh process with no memory of the authoring session.**
-One command, `openqodex review`, works out your change (unpushed commits plus uncommitted edits), runs the 22 built-in scanners that fit the changed files (semgrep, gitleaks, osv-scanner, ruff, and more, each version-pinned), then starts its own Claude Code or Codex process on a frozen copy of the change, with read-only tools and none of your settings, hooks, or instruction files.
-Scripted checks enforce completeness: every scanner finding must be raised or dropped with a reason, and every changed line must have been in front of the reviewer, or the run prints "Review incomplete" and exits nonzero.
-It is open source under Apache-2.0 from Qodex.ai, a San Francisco company whose main product is an AI QA-testing platform; OpenQodex is its open-source funnel for the hosted Qodex PR-review product, with a published pledge that nothing open becomes paid later.
+OpenQodex runs about twenty built-in scanners over the lines you changed, then starts a separate Claude Code or Codex process on a frozen copy of the change with read-only tools, under a scripted completeness contract that fails the run unless every scanner finding was dispositioned and every changed line reached the reviewer.
+It is a free Apache-2.0 CLI from Qodex.ai, a San Francisco company whose main product is an AI QA-testing platform, with OpenQodex as the open-source funnel for its hosted Qodex PR-review product.
 
 ## Status
 
@@ -116,6 +115,7 @@ My disagreeable take: the completeness contract is the actual invention here, be
 - 2026-12-30 - Volatile re-verification: the push and main's latest commit moved to December 30 (the #679 merge correcting the public openqodex release); openqodex@0.32.0 still the latest release at 41 GitHub releases and 40 npm versions; npm reads 17,845 over the trailing month to December 28, up from 16,349, the read the matrix now carries.
 - 2027-01-01 - Volatile re-verification: main's latest commit and pushed_at moved to December 31 (the #691 ci-risk-scope merge); openqodex@0.32.0 still the latest release at 41 GitHub releases and 40 npm versions; the product page re-checked per the standing pledge rule, the anonymous-usage-data disclosure still displayed and the nothing-open-becomes-paid pledge not on the page, recorded in Cautions.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the scanner-name enumeration (the count kept in plain words) and the command detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -15,10 +15,9 @@ CAMEL is the open-source Python multi-agent framework behind the 2023 role-playi
 
 ## What it is
 
-CAMEL (Communicative Agents for "Mind" Exploration of Large Language Model Society) began as the March 2023 paper that popularized role-playing agent societies, and grew into the camel-ai community with its own framework, docs, and model zoo.
-The framework is Apache-2.0, Python-first, and installable as `camel-ai` from PyPI, with Workforce-style agent societies, tool use, and simulated environments among its abstractions.
-The same organization maintains OWL, the task-automation framework that GitHub's own blog named in its 2025 top-ten open-source AI projects list.
-This is the fourth member of the 2023 conversational and role-play family this section carries, beside AutoGen, MetaGPT, and CrewAI, and the one with the strongest research lineage.
+CAMEL is an open-source Python multi-agent framework built around role-playing agent societies, with abstractions for agent workforces, tool use, and simulated environments.
+It is the framework behind the 2023 research paper that popularized role-playing agent societies, maintained by the camel-ai research community, which also maintains the OWL task-automation framework.
+Free and open source under Apache-2.0.
 
 ## Status
 
@@ -75,6 +74,7 @@ Not for engineers who need a session orchestrator around external coding CLIs; e
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-21 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository, docs site, arXiv paper, PyPI); the docs site still carries the framework documentation; no release movement since v0.2.90 (2026-12-21).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install phrasing, the origin-history narrative, and the corpus-positioning commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

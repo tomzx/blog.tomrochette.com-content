@@ -16,9 +16,9 @@ Hamel Husain is the evals practitioner and writer, now on Applied Evals at OpenA
 
 ## What it is
 
-A personal blog plus a substack, a newsletter, and a paid course, written by Hamel Husain, a machine learning engineer who worked at Airbnb and GitHub, whose early LLM research OpenAI used for code understanding, and who now works on Applied Evals at OpenAI per his site (read 2026-12-10).
-He consulted independently through Parlance Labs before that, the vehicle behind the Maven course he still co-teaches.
-The [A Field Guide to Rapidly Improving AI Products](https://hamel.dev/blog/posts/field-guide/) post, which distills process from 30+ production implementations, is the canonical entry point.
+A personal blog plus a substack, a newsletter, and a paid course by Hamel Husain, a machine learning engineer who worked at Airbnb and GitHub and now works on Applied Evals at OpenAI.
+His writing teaches engineers a data-first method for deciding whether an AI product works, drawn from production practice and from the independent consulting he did through Parlance Labs, the vehicle behind the Maven course he still co-teaches.
+Free to read on the blog and substack, with the course paid.
 
 ## Status
 
@@ -86,6 +86,7 @@ Not for someone looking for survey-level breadth or for a tool recommendation; i
 - 2026-12-18 - Rotation re-verification, every cited URL re-fetched and live (the O'Reilly page keeps its 403 bot wall): "Lies, Damned Lies, and AI Benchmarks" (2026-12-17, co-written with Antaripa Saha) ends the seven-week posting quiet and leads the blog, added to Status and References (URL fetched this run); the O'Reilly book moved from forthcoming to out per Shreya Shankar's homepage (read this run); the Maven page holds Cohort 8 (January 30 to March 27, 2027) at an unchanged $4,500.
 - 2026-12-27 - Rotation re-verification, every cited URL re-fetched and live (the O'Reilly page keeps its 403 bot wall): the blog still leads with "Lies, Damned Lies, and AI Benchmarks" (2026-12-17), and the Maven page holds Cohort 8 (January 30 to March 27, 2027) at an unchanged $4,500.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the fetch trail and the canonical-entry-point pointer; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

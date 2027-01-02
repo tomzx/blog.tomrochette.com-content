@@ -16,9 +16,8 @@ Jevals is OpenLayer's MIT-licensed Python library of agent evals and guardrails 
 ## What it is
 
 **The judge stops being a chat model: each check is a typed question (yes/no, choice, rubric) answered with a calibrated probability in one forward pass.**
-Thirty-seven built-in evals cover agent behavior (tool choice, groundedness, scope, loop detection, goal completion), security (indirect injection, PHI and PII, secrets, jailbreaks), and the Ragas-style quality metrics.
-Gates map eval answers to allow, escalate, or block policies written in Python or YAML, so the same definition scores traces offline and enforces inside the agent loop.
-Backends are pluggable: Jev through TypeSafe or Vercel's gateway, Kev or Laya locally on a Mac, Eikos on one GPU, or any chat LLM emulating the format; there is an MCP server so coding agents can author, validate, and run evals.
+Thirty-seven built-in evals cover agent behavior, security, and response-quality metrics, and gates map those answers to allow, escalate, or block policies so the same definition scores traces offline and enforces inside the agent loop.
+Backends are pluggable, from hosted decision-model gateways to fully local models on a laptop, and an MCP server lets coding agents author, validate, and run evals.
 It comes from OpenLayer (the openlayer-ai organization), is alpha, MIT, Python 3.10+, and pip-installable.
 
 ## Status
@@ -89,6 +88,7 @@ Not for judgments that need multi-step reasoning or a written critique (keep an 
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live except the Red Hat article, which answered 403 to the batch fetcher and served its full text through the web fetcher (conclusion unchanged), PyPI re-confirmed at 0.1.4 (published 2026-09-20), the default branch re-confirmed unchanged (latest commit 2026-12-14, PR 18), and the JevBench board re-read at v1.8.136 (2026-12-28, no new keys, no method change, the e2 pool continuing), where the FAQ's tie statement widened from three to eight systems with Jev 1.16.0 still in the 3.5-point Capability margin.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and live except the Red Hat article, which answered 403 to the batch fetcher and the text fetcher and served its full text through curl with a search-engine user agent (conclusion unchanged), PyPI re-confirmed at 0.1.4 (published 2026-09-20), the default branch re-confirmed unchanged (latest commit 2026-12-14, PR 18, the Show HN thread re-confirmed at 47 points with 6 comments), and the JevBench board re-read at v1.8.199 (2027-01-01, no new keys, no method change, the e2 pool continuing): 680 measured systems, 651 Composite-ranked, and the FAQ's tie statement widened from eight to sixteen systems sharing rank 1, Jev 1.16.0 still among them.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section's prose as a brief human summary per the owner ruling, dropping the eval-category and backend enumerations; the bolded thesis line, the facts, and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,11 +16,9 @@ Phoenix is Arize AI's open-source AI observability and evaluation platform: Open
 
 ## What it is
 
-A Python platform (`pip install arize-phoenix`, web UI on localhost:6006) built on OpenTelemetry with instrumentation from the companion OpenInference project: dozens of auto-instrumentors for OpenAI, Anthropic, LangChain, LlamaIndex, CrewAI, the Vercel AI SDK, and MCP.
-Traces flow over OTLP, evals attach to spans (LLM judges, code evaluators, human annotations, with documented interop for Ragas and deepeval), datasets and experiments version prompts, and span replay re-runs a captured step.
-A remote MCP server lets coding agents query the traces, and the PXI agent works inside the UI.
-Docker, Helm, and one-click deploys cover laptop through Kubernetes; TypeScript client packages ship alongside.
-Core platform under Elastic License 2.0 with the client and OTel packages Apache-2.0; made by Arize AI ($70M Series C, February 2025).
+An OpenTelemetry-based observability and evaluation platform for LLM applications: tracing, LLM and code evals, datasets, experiments, and a prompt playground in one web UI.
+It is a Python service you self-host from a laptop up to Kubernetes (or run on the Arize AX cloud), with auto-instrumentation from the companion OpenInference project.
+The core platform is free under Elastic License 2.0, with its client and OpenTelemetry packages under Apache-2.0, made by Arize AI.
 
 ## Status
 
@@ -119,6 +117,7 @@ Not for anyone resampling hosted observability on top of it, or strictly open-so
 - 2026-12-29 - Refreshed the activity line: pushed moved to 2026-12-29 with the default branch's 12-28 and 12-29 batch (the evals docs link fix, PR 19056, the docs gap audit, PR 19250, project evaluator annotations linked to their evaluator trace, PR 18806, the kustomize and helm manifests at phoenix 23.3.0, PR 19134, and the arize-phoenix-otel 0.17.5 release, PR 19239); arize-phoenix 23.3.0 still the newest platform release.
 - 2026-12-30 - Refreshed the activity line: pushed moved to 2026-12-30 with the General-settings instance view, the evals 5.2.0 dependency update (PR 19272), and the experiment metric bars (PR 18937), recorded the arize-phoenix 23.4.0 (2026-12-28) and 23.5.0 (2026-12-29) platform releases, and recorded the arize-phoenix-evals 5.2.0 release (2026-12-29, score_names on evaluators).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star figures, the PyPI download figure, and the release-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the instrumentor enumeration, and the funding detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

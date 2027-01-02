@@ -16,9 +16,9 @@ Avante.nvim is an Apache-2.0 Neovim plugin that reproduces the Cursor AI IDE exp
 
 ## What it is
 
-A Lua plugin with Rust helpers requiring Neovim 0.12+, distributed through the Neovim plugin ecosystem and tracked by community plugin directories.
-It provides AI-driven code suggestions, an agent mode that plans and edits across files, a tool-use surface, and diff-based application of changes, with provider configuration for commercial APIs and local backends.
-Development is active with CI on both Lua and Rust, a Discord community, and rapid iteration the README itself flags.
+Avante.nvim is a free, Apache-2.0 Neovim plugin that brings the Cursor-style agentic experience into the editor: AI suggestions, an agent mode that plans and edits across files, and diff-based application of changes.
+It runs on commercial API providers you configure or local backends, all under your own keys, and is distributed through the Neovim plugin ecosystem.
+Written by yetone and now maintained under the avante-corp GitHub organization.
 
 ## Status
 
@@ -89,6 +89,7 @@ Not for team governance needs, scheduled or cloud execution, or anyone unwilling
 - 2026-12-27 - Refreshed the push date to 2026-12-26 (GitHub API), with v0.5.0 (October 31) still the newest tagged release.
 - 2026-12-30 - Rotation re-verification, re-fetching every cited reference (all live): the default branch re-checked pushed 2026-12-26 and v0.5.0 (published October 31) still the newest tagged release, against the GitHub API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue evidence, and the last tagged release per the owner's Status ruling, removing the star and fork figures and the release-train and adoption prose, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the development-status and directory-listing commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

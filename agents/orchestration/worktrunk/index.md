@@ -16,10 +16,9 @@ Worktrunk (`wt`) is a Rust CLI that makes git worktrees as easy as branches so y
 
 ## What it is
 
-A single native binary around five verbs: `wt switch` (create a branch, worktree, and launch an agent in one command, `-x claude -c feature-a -- 'prompt'`), `wt list` (a status table with staged files, ahead/behind, CI status, and LLM summaries), `wt merge` (squash, rebase, fast-forward, and clean up in one pipeline), `wt remove`, and `wt config`.
-Ten hook types (pre/post across switch, start, commit, merge, remove) are defined in a project `.config/wt.toml` or your user config, with pre-hooks blocking on failure and post-hooks running in background; a first-run approval prompt guards project hooks.
-Extras include `pr:123` checkout, an interactive picker with diff previews, cache sharing between worktrees for `node_modules`-style directories, and LLM-generated commit messages.
-Dual MIT or Apache-2.0 license, Homebrew, cargo, winget, and Arch (pacman) distribution, by Maximilian Roos as the dominant maintainer.
+A Rust CLI by Maximilian Roos that makes git worktrees as easy as branches so you can run many coding agents in parallel: a handful of verbs create, inspect, merge, and remove worktrees, and project-level hooks automate the setup and teardown around each one.
+It ships as a single native binary across Linux, macOS, and Windows and can generate commit messages with an LLM.
+Dual licensed under MIT or Apache-2.0.
 
 ## Status
 
@@ -86,6 +85,7 @@ Not for GUI-first workflows, and not for anyone who needs a project to promise s
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api: pushed 2026-12-30, repo-level, not archived); v0.85.1 (2026-12-13) still the latest release with the default branch at 2026-12-30, and the README re-read still carrying the worktree-and-hooks model.
 - 2026-12-31 - Recorded the release line moving to v0.86.0 (2026-12-30) past v0.85.1 (GitHub API and releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command and flag enumerations, the file names, and the hook taxonomy; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

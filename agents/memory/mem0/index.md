@@ -16,11 +16,10 @@ Mem0 is a hosted and self-hostable memory layer for AI agents: it extracts facts
 
 ## What it is
 
-The open-source SDK (`pip install mem0ai`, Apache 2.0) gives you the extraction and retrieval loop against your own stores.
-The managed platform adds graph memory, a consolidation feature called Dream, analytics, and compliance posture (SOC 2, HIPAA, BYOK).
-There is also a self-hosted server, a CLI, an MCP integration, and installable agent skills for Claude Code, Codex, Cursor, and others.
-**The April 2026 algorithm rewrote the extraction loop around entity linking and temporal retrieval, which is a notable convergence toward graph-first rivals.**
+The open-source SDK (Apache 2.0) gives you the extraction and retrieval loop against your own stores, and the managed platform adds graph memory, consolidation, analytics, and compliance posture (SOC 2, HIPAA, BYOK).
+It ships as a hosted platform, a self-hosted server, a CLI, an MCP integration, and installable agent skills for Claude Code, Codex, Cursor, and other coding agents.
 The company (YC S24) was founded by Taranjeet Singh and Deshraj Yadav, previously of Embedchain and Tesla Autopilot's AI platform.
+It is free to start, with usage-based billing past the free tier and enterprise plans custom.
 
 ## Status
 
@@ -102,6 +101,7 @@ I would not choose any memory vendor on benchmark leaderboards, this field's num
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (the site, the pricing page re-read with the rendered Free and Custom plans standing exactly as the 2026-12-29 record, the pricing FAQ's BYOK figures unchanged, the TechCrunch piece, the DolphinBench repository and site, the HN items); no release after v2.2.1 and ts-v3.3.1 and no default-branch commit after the recorded December 16 pair (the pushed_at movement to 2026-12-30 sits outside the default branch).
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command and the algorithm-arrival history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

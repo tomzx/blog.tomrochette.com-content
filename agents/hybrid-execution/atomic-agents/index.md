@@ -16,10 +16,9 @@ Atomic Agents is the MIT Python framework that assembles agents, tools, and cont
 
 ## What it is
 
-A pip-installable Python framework by Kenny Vaneetvelde and Eigenwise, MIT licensed, with Sphinx documentation, a cookbook, and an Atomic Assembler CLI that downloads community tools (6,283 stars as of 2026-10-15, pushed 2026-10-20).
-Components are single-purpose and composable: an `AtomicAgent` is generic over its input and output schemas, chat history and context providers are injected, and providers arrive through Instructor's integrations (OpenAI, Anthropic, Groq, Gemini, Ollama for local models).
-All control flow is plain Python, deliberately: no graphs, no runtime DSL, the framework's stated bet being that familiar software-engineering practice beats orchestration frameworks for most pipelines.
-Example projects ship for RAG chatbots, web search, deep research, orchestration agents, and MCP, and a Reddit community (r/AtomicAgents) has grown around the framework.
+An MIT-licensed Python framework by Kenny Vaneetvelde and Eigenwise that assembles agents, tools, and context providers as small schema-validated components built on Instructor and Pydantic.
+Components are single-purpose and composable, providers arrive through Instructor's integrations (15-plus providers including local Ollama), and all control flow is plain Python with no graphs or runtime DSL.
+It is a library you run inside your own Python project, with no service, metering, or paid tier.
 
 ## Status
 
@@ -88,6 +87,7 @@ Not for anyone who can stay on one provider's native strict mode, and not for gu
 - 2026-12-27 - Volatile re-verification after the pushed-date move to 2026-12-26 (no release past v2.17.0, PyPI re-read at 2.17.0): two commits join the unreleased set past the v2.17.0 release commit #547, untitled nested MCP objects named after their field (#558) and the Windows assembler's temporary clone deleted on failure (#553), six unreleased past the release commit at this read; fetched and re-cited.
 - 2026-12-31 - Volatile re-verification after the pushed-date move to 2026-12-31 (no release past v2.17.0): ten same-day commits (docs-trained plugin skills checked on every pull request #601, the Python 3.12 to 3.14 test matrix with refreshed locks #599, every example running with its README command #598, component schemas on the class #595, and dict input acceptance #594 among them); pushed date moved to 2026-12-31.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pip install hint, the star and push figures, and the provider and example enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,12 +16,9 @@ SettleBridge (a2a-settlement/settlebridge-ai) is a trust and policy gateway that
 
 ## What it is
 
-The gateway is a Python and FastAPI service with a React dashboard, a hot-reloading policy engine, a Redis-backed reputation cache, health monitoring of the upstream exchange and mediator, threshold-based alert rules, and a structured audit log.
-It deploys via Docker Compose, a Helm chart, or an AWS CloudFormation script, and the product page advertises 16 management API endpoints.
-An optional bounty marketplace (`MARKETPLACE_ENABLED=true`) adds escrow-backed contracts, a claim and submission flow, and an AI-assisted bounty drafting assistant.
-Since 2026-11-07 the marketplace also covers private and internal GitHub repositories: a private bounty is visible and claimable only to signed-in users whose GitHub account has read access on the repository, matched by GitHub user id, and security-severity code-scanning alerts open security-tier bounties there.
-It is built on the open A2A-SE (A2A Settlement Extension) standard, which the same organization publishes under MIT, and the gateway sits on top of the upstream exchange, mediator, and auth projects rather than replacing them.
-The vendor is Truthsetter LLC.
+A trust and policy gateway that sits between an agent and the A2A Settlement Exchange, enforcing reputation thresholds, spending caps, and provenance requirements before an agent-to-agent settlement proceeds, with a Merkle-linked audit trail recording each decision.
+It deploys as a self-hosted Python service with a web dashboard, via Docker Compose, Helm, or CloudFormation, with an optional escrow-backed bounty marketplace beside the gateway.
+It is built on the open A2A-SE settlement standard, which the same organization publishes under MIT; the vendor is Truthsetter LLC.
 
 ## Status
 
@@ -92,6 +89,7 @@ The Exchange charges 0.25% of each settled transaction as an ATE treasury fee.
 - 2026-12-25 - Full rotation re-verification: every cited URL re-fetched and live (the site and the pricing page serving with Community free forever, Enterprise $2,500 per month, and the 0.25 percent treasury fee unchanged, the gateway and standard repositories, the A2A-SE docs, and the AMO README), the HN search still returning zero threads, and all recorded facts unchanged (1 star, 0 forks, 1 open issue, 325 commits, pushed 2026-11-21); the license metadata still unresolved (README badge MIT, LICENSE path 404, GitHub none), and the AMO license-flag reading corrected again: the directory now carries two SettleBridge lines, the first without the flag and a later-section line still carrying it, so the reference names both, stars exempt.
 - 2027-01-01 - Full rotation re-verification: every cited URL re-fetched and live (the site and the pricing page serving with Community free forever under its Apache-2.0 framing, Enterprise $2,500 per month, and the 0.25 percent ATE treasury fee unchanged, the gateway and standard repositories and their APIs, the A2A-SE docs, and the AMO README whose two SettleBridge lines still split the license flag the same way), the HN search still returning zero threads, and all recorded facts unchanged (1 star, 0 forks, 1 open issue, 325 commits, pushed 2026-11-21); the license metadata still unresolved (README badge MIT, the LICENSE path still 404, GitHub none), stars exempt.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the component and endpoint enumerations, the configuration flag, and the marketplace feature history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

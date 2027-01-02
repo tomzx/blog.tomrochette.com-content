@@ -16,11 +16,10 @@ Agent Standup is a free, MIT-licensed VS Code extension, terminal command, and m
 
 ## What it is
 
-The lead agent gives orders, sub-agents join the call, work at their desks, share a screen of their live output, and report back, with voices and expressions, and every tile carries one status: working, waiting on another agent, or needs you, the last one marked "needs you?" when it is a guess from a pending file write rather than a question Claude Code reported.
-A Sessions tab lists every session active in the last 12 hours across projects, sectioned by state with what waits for you first, shows the question a stopped session is asking on its card, and offers a PR button when Claude Code noted a pull request for the session.
-A header context gauge shows how full the lead's context is (the window inferred at 200k or 1M, since transcripts do not state it), a ⚡ counter shows each agent's token use on the tile, in the list, and in the sharing agent's camera, and a loop badge marks an agent repeating the same call or failing repeatedly.
-It ships as the `@double_geste/agent-standup` npm package (Node 18+, `npx @double_geste/agent-standup@latest --open` starts with a built-in demo), a VS Code extension also published to Open VSX for Cursor, Windsurf, and VSCodium, and a macOS desktop app, with a second `agent-standup-band` plugin that shows above the Claude Code prompt which other session waits on a question or an approval.
-The maker signs the MIT copyright line as Arthur and publishes under the DoubleGeste name, with a multilingual site (French, Spanish, and three Chinese variants) and a YouTube channel whose first video replays the session that made the tool.
+Agent Standup turns the session files that Claude Code, Codex, Cursor Agent CLI, and other agents already write into a live, animated team call, where each agent works at a desk with a voice and an expression and carries one status: working, waiting on another agent, or needing you.
+A Sessions tab lists every session active in the last 12 hours across projects with what waits on you first, and a header gauge and per-agent counters show the lead's context fill, token use, and repeated-call loops.
+It ships as a VS Code extension, a terminal command, and a macOS desktop app, plus a second plugin, agent-standup-band, that shows above the Claude Code prompt which other session waits on a question or an approval.
+It is free and open source under MIT, with the maker signing the copyright line as Arthur and publishing under the DoubleGeste name.
 
 ## Status
 
@@ -86,6 +85,7 @@ Not for anyone who needs a searchable record, cost reports, or a write path into
 - 2026-12-28 - Recorded v1.56.0 (2026-12-28, published 05:30 UTC, npm latest 1.56.0: Cursor Agent CLI sessions joining the list, board, and call beside Claude Code, Codex, Mistral Vibe, and Antigravity, read from `~/.cursor` with their Task-call sub-agents as their own characters and the off switch in three spellings, beside the sudo and env command display and the ask fixes shipping the unreleased fixes the 12-26 and 12-27 passes recorded); the definition's harness list gained Cursor Agent CLI beside the matrix cell, open issues unchanged at 2 through the issues-only search beside 1 open pull request (the repos endpoint's 3 the sum), forks unchanged at 86, and the pushed date moved to 2026-12-28.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines answered 403 to the unauthenticated batch and were read through the authenticated API per the transient-403 ruling); repository state unchanged (no release after v1.56.0, npm latest 1.56.0, the default branch's newest commit the v1.56.0 landing on 2026-12-28, forks unchanged at 86, open issues unchanged at 2 through the issues-only search beside 1 open pull request, the repos endpoint's 3 the sum), and the Show HN thread unchanged at 48 points and 14 top-level replies.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the npx command, the npm package name, and the maker's site and channel detail; the facts and the references are unchanged.
 
 ## See also
 

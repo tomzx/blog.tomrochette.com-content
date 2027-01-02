@@ -16,10 +16,9 @@ GSD (Get Shit Done) is the MIT meta-prompting, context-engineering, and spec-dri
 
 ## What it is
 
-An npm-installed command-and-prompt framework (originally the `get-shit-done-cc` package, now `@opengsd/gsd-core`) that drives coding agents through a five-step phase loop per milestone: discuss, plan, execute, verify, ship.
-Its context-engineering thesis is that heavy research, planning, and execution run in fresh-context subagents while the main session stays lean, with structured artifacts such as STATE.md and CONTEXT.md surviving session boundaries.
-The original targeted Claude Code; the successor's installer covers Claude Code, OpenCode, Antigravity CLI, Kimi CLI, Kilo, Codex, Copilot, Cursor, and Windsurf, with 65-plus slash commands documented.
-Open GSD has grown an ecosystem around the loop: gsd-pi (a standalone harness), gsd-browser (CDP-based verification evidence), gsd-graph, and gsd-loop, with desktop and cloud surfaces listed as coming soon.
+A community-run continuation of the MIT Get Shit Done workflow system, originally created by Lex Christopherson for Claude Code and now stewarded by Open GSD: an npm-installed framework that drives a coding agent through a five-step phase loop per milestone (discuss, plan, execute, verify, ship), running heavy research, planning, and execution in fresh-context subagents so the main session stays lean.
+The successor's installer covers Claude Code, OpenCode, Codex, Copilot, Cursor, Windsurf, and other runtimes.
+Free and open source under MIT.
 
 ## Status
 
@@ -103,6 +102,7 @@ The disagreeable claim I will defend: 64,303 stars is the strongest evidence the
 - 2026-12-31 - Volatile refresh: pushed_at 2026-12-31 with the default `next` branch carrying the 12-31 commits (the secret-read guard's cost scaling with the command it guards (#8083), a failed or missing gsd_run call stopping the step (#8079), one name and option table per guarded program (#8046), temporary folders used only when private (#8009), and capability consent covering gate commands and task content resolvers (#8022)), v1.26.0 still the newest release, and the npm figures re-read (123,621 successor unchanged, 81,457 legacy, window 2026-11-30 to 2026-12-29).
 - 2027-01-01 - Volatile refresh: pushed_at 2027-01-01 with the default `next` branch carrying the 01-01 commits (the refusal of names and settings shell commands cannot carry (#8084), each written sub_repos name and each workspace source required to be a repository of its own (#8165), the --default parser refusing a missing or -- led value before splicing argv (#8163), the dispatch step passing the lane descriptor to effortFor (#8164), code review keeping your flags with its fix loop continuing in a new shell (#8141), and the CI timeout budget history update (#8166)), v1.26.0 still the newest release, and the npm figures re-read (125,002 successor, 74,990 legacy, window 2026-12-02 to 2026-12-31).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the package-rename history, the file and command enumerations, and the ecosystem list; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

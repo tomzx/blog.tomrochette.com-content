@@ -17,11 +17,9 @@ PDD Kit is a solo-maintained, MIT-licensed trio of agent skills (map, ideate, ve
 
 ## What it is
 
-An npm package (`pdd-toolkit`, first published 2026-10-13, at v0.40.0) that installs three skills into Claude Code, Codex, Cursor, Gemini CLI, and GitHub Copilot: `/pdd-map` reads an existing repository without running it and writes the model once you approve, `/pdd-ideate` records the next change in the model before any code exists, and `/pdd-verify` checks the implementation against the model and reports every gap, fixing only the ones you choose.
-The model is a folder of typed resources: one Product, Entities (Actors when they act), Interfaces with Experiences and Screens, optional Domains, Capabilities proven by Scenarios, Journeys, Business Rules (the only place that says who may act), and Variations, plus a `coverage.md` that declares which of the repository's code the model accounts for and names what stayed unmapped.
-A strict lint (`npx pdd-toolkit lint`) enforces the structure (unknown frontmatter keys are errors), a local `view` command opens the model as a browser report, and Blueprints are reviewed product models for common products you can pull instead of a blank page.
-It is deliberately not a workflow: implementation stays with your agent, with plan mode, an SDD tool, or freestyle, and the docs' own line is "keep the spec-driven framework you use, or use none at all".
-Made by Itai Gendler, who dogfoods it: the repository's own `product-model/` describes pdd-kit.
+A solo-maintained, MIT-licensed trio of agent skills plus a CLI that keeps a standing, present-tense model of the product as typed Markdown in your repository and checks the code against it on every change.
+It installs into Claude Code, Codex, Cursor, Gemini CLI, and GitHub Copilot, and it deliberately carries no workflow of its own: implementation stays with whatever process your agent already runs.
+Made by Itai Gendler, who dogfoods it in his own repository.
 
 ## Status
 
@@ -91,6 +89,7 @@ Not for anyone who needs an enforced gate or third-party validation before adopt
 - 2026-12-28 - Volatile refresh: pushed_at 2026-12-27 from side-branch pushes, the default branch still at the v0.40.0 release commit, and the npm figure re-read (749 last month, window 2026-11-28 to 2026-12-27), no new release.
 - 2026-12-30 - Volatile refresh: pushed_at 2026-12-30 from side-branch pushes, the default branch still at the v0.40.0 release commit, and the npm figure re-read (813 last month, window 2026-11-30 to 2026-12-29), no new release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the package and version history, the skill walkthrough, and the resource-type enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,13 +16,9 @@ Birgitta Böckeler is the AI-assisted-delivery specialist who spent two decades 
 
 ## What it is
 
-A memo series, a set of long-form articles, and a constant talk circuit, backed by more than 20 years as a developer, architect, and technical leader.
-In October 2026 she left Thoughtworks for Unblocked, a startup whose context engine wires a codebase's code, chat, and decision history into AI tools, and she opened her tenure there with a first-person write-up of her own AI-enabled onboarding.
-The memo series has run on martinfowler.com since the first memo, "The toolchain" (2023-07-26), and holds 33 memos as of 2026-10-22, most authored by her and the rest by Thoughtworks colleagues under the same franchise.
-Her 2026 solo pieces are the substantive layer: "Context Engineering for Coding Agents" (2026-02-05), "Harness engineering for coding agent users" (2026-04-02), "Maintainability sensors for coding agents" (2026-05-27), the local-models pair (2026-07-07 and 2026-07-08), and "TDD inside the agent loop - theater or actual value?" (2026-08-10).
-She iterates a "State of Play: AI Coding" talk at QCon London, AI DevCon London, and other stages, and reached practitioners through a June 2025 guest post on The Pragmatic Engineer and interviews including Software Engineering Radio 730 (July 2026).
-In November 2026 she spoke at AI DevCon New York ("Context != Context") and discussed context on the AI Native Dev podcast ("Ten MCP Servers, Still Too Little Context").
-Her own site, birgitta.info, indexes all of it by topic.
+A memo series on martinfowler.com ("Exploring Generative AI", running since July 2023), long-form articles, and a constant talk circuit, by Birgitta Böckeler, a developer, architect, and technical leader of more than 20 years.
+She was a Distinguished Engineer at Thoughtworks and joined the context-engineering startup Unblocked in October 2026.
+Her pieces evaluate which craft practices still matter when agents write the code, and her own site, birgitta.info, indexes all of it by topic.
 
 ## Status
 
@@ -79,6 +75,7 @@ Not for release tracking, model news, or anyone who needs large-sample benchmark
 - 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live, no claim moved: birgitta.info still lists the two November 2026 entries above the October 2026 Unblocked onboarding post, and the series index still holds 33 memos with "Are Harnesses Worth the Cost?" (2026-10-13) newest and the TDD evaluation (2026-08-10) her newest solo piece.
 - 2027-01-01 - Rotation re-verification, every cited URL re-fetched and live, no claim moved: birgitta.info still lists the two November 2026 entries as her newest items (no December entries), and the series index still leads with "Are Harnesses Worth the Cost?" (2026-10-13), so the 33-memo count holds and the TDD evaluation (2026-08-10) remains her newest solo piece.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the newest-items evidence per the owner Status ruling, removing the TDD-result and community-reception commentary and the memo-count line, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the piece-title and date enumerations, the memo count, and the talk-and-podcast trail; the facts are unchanged.
 
 ## See also
 

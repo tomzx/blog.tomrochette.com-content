@@ -16,12 +16,9 @@ Memex is an MIT-licensed Rust CLI and TUI that indexes the session transcripts y
 
 ## What it is
 
-A Rust CLI (brew, AUR, Nix, or cargo-binstall) that auto-discovers supported sources and indexes them locally, with a TUI browser, a local web UI, native macOS and Qt apps, and an MCP server so agents can search transcripts as a tool.
-Its engine support table covers nineteen harnesses, including Claude Code, Codex, Cursor, OpenCode, Pi, GitHub Copilot CLI, Grok, Hermes, Kimi Code, and KiloCode CLI, each graded separately for history, token usage, resume, saved memories, and experimental import into another tool.
-Indexing redacts secrets at index time and on egress (v0.32.0): built-in credential formats (provider keys and tokens, AWS keys, private key blocks, JWTs, bearer headers, connection-string passwords) have only their values replaced with a `[redacted:<kind>]` marker, and source transcripts are never rewritten.
-Sessions can be assigned to projects and tagged, and the assignments carry everywhere sessions are grouped or filtered (CLI, MCP, TUI, web UI), and a Rex module turns the TUI into a Rex-native session desk for browsing and resuming.
-Search is BM25 by default with optional embeddings for semantic and hybrid queries, local by default, with an opt-in OpenAI-compatible remote path (v0.26.0) whose docs warn that remote embeddings send transcript text and memory documents to that API; saved Claude and Codex memories are searchable alongside transcripts, and federated search queries history on other machines over SSH.
-Made by an independent developer, MIT-licensed, with no cloud service in the default path.
+A Rust CLI with a TUI browser, a local web UI, native macOS and Qt desktop apps, and an MCP server that lets agents search the index as a tool.
+It auto-discovers and indexes the local transcripts of nineteen supported harnesses, redacting built-in credential formats at index time, and keeps search local by default, with an opt-in remote-embedding path its docs warn sends transcript text to that API.
+Made by an independent developer, free under MIT, with no cloud service in the default path.
 
 ## Status
 
@@ -103,6 +100,7 @@ My disagreeable claim: resume-in-place is the feature every archive tool in this
 - 2026-12-30 - Volatile re-verification: no release after v0.43.5 with the unreleased wave extending through 2026-12-30 (the TUI restoring the terminal with panic diagnostics, terminal codes kept out of transcript previews and session labels, Windows key releases no longer triggering actions twice, #363 through #365, and accent-folded search mapped back to the original text, #357); the support table unchanged at nineteen engines; open issues 1 to 2 through the issues-only search with open pull requests 3 to 2 (the repos endpoint's 4 agreeing), forks unchanged at 47, the pushed date moved to 2026-12-30.
 - 2027-01-01 - The Compared-to agentsview figure moved from 75 supported-agent rows to the current 79 listed session sources (owed by the 2026-12-30 recount sweep).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install methods, the engine-name enumeration, the feature enumerations, and the version markers; the installation, projects, and Rex-module references grounding only that removed content went with them.
 
 ## See also
 
@@ -118,8 +116,5 @@ My disagreeable claim: resume-in-place is the feature every archive tool in this
 - https://raw.githubusercontent.com/nicosuave/memex/main/README.md - features, engine matrix, install, MCP server, herdr plugin, and the remote-embeddings warning that transcript text and memory documents are sent to the configured API (re-fetched 2026-12-09)
 - https://github.com/nicosuave/memex/releases - the release feed behind the last-release fact, newest v0.43.5 (2026-12-25)
 - https://github.com/nicosuave/memex/commit/fea94b8756b9cd96cd13b26d4f42cf4640c8e736 - the secret-redaction commit behind the v0.32.0 redaction facts (index-time and egress redaction, source transcripts never rewritten) (fetched 2026-11-07)
-- https://raw.githubusercontent.com/nicosuave/memex/main/docs/projects.md - project assignments, tags, and where they apply (fetched 2026-11-07)
-- https://raw.githubusercontent.com/nicosuave/memex/main/docs/rex.md - the Rex module and its install path (fetched 2026-11-07)
-- https://raw.githubusercontent.com/nicosuave/memex/main/docs/installation.md - brew, AUR, Nix, and cargo install paths (re-fetched 2026-12-09)
 - https://hn.algolia.com/api/v1/items/49754771 - the 2-point Show HN of 2026-09-18, cited as the thin-footprint signal (re-fetched 2026-12-09)
 - https://api.github.com/repos/nicosuave/memex/releases/tags/v0.36.0 - the v0.36.0 release notes (browser-history sync, `memex why`, ranking), fetched 2026-12-01

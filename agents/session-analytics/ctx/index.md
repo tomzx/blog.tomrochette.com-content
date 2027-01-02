@@ -14,11 +14,10 @@ audience_notes: >
 
 ## What it is
 
-An Apache-2.0 CLI (ctxrs/ctx, installable with one curl while its installer site was up, offline as of 2026-12-28, see Cautions) that indexes past coding-agent sessions on your machine and searches messages and tool calls across agents and sessions, jumping from a result to the exact event or the full transcript.
+An Apache-2.0 command-line tool (ctxrs/ctx on GitHub) that indexes past coding-agent sessions on your machine and searches messages and tool calls across agents and sessions, jumping from a result to the exact event or the full transcript.
 It models the relationships between parent sessions, subagents, and forks, so an agent can recover a whole chain of work, and it positions itself explicitly against agent memory: no compaction step, just the real record.
-The blame capability, "git blame, but for agent sessions", maps a line, file, commit, or PR back to the session that produced the code with citations to the transcript and tool calls, and it states plainly that it cannot prove attribution for sessions not on your machine.
-Through the v2.0 release of 2026-09-24, search, blame, a new local code graph, and a tool-output compaction command ship in one executable, where blame had previously been the paid pro add-on.
-Search is BM25 by default with an opt-in semantic mode that embeds locally (the built-in model needs no API key), present in the CLI since the 1.2.x line of late August 2026, and the v2.2.0 release of 2026-09-30 added opt-in history backup plus beta sharing through a self-hosted server with collection permissions and revocable access.
+Its blame capability maps a line, file, commit, or PR back to the session that produced the code, with citations to the transcript and tool calls.
+Search runs keyword-first by default, with an opt-in semantic mode that embeds locally and needs no API key.
 
 ## Status
 
@@ -105,6 +104,7 @@ Not for anyone needing audited cost reporting (agentsview's job) or provenance g
 - 2026-12-28 - Preflight fix: the ctx.rs domain lost its DNS record after serving every cited page through the 2026-12-27 re-verification, so the site citations re-pointed to the in-repo docs (README, docs/provider-support.md, docs/blame.md), the provider table re-counted at 44 named provider rows behind its header (41 on the site page 2026-12-09), the Price history baseline re-cited to the archived pro page, and a caution added for the README's install commands still targeting the dead domain.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and live except the star-history light chart answering 403 to the scripted fetcher (transient rate limiting, the embed unchanged for readers, per the 2026-12-22 precedent) and the api.github.com lines read through the authenticated API per the transient-403 ruling; no release after v2.7.1 (read from the per_page=100 releases feed) and no default-branch commit after 2026-12-13, the pushed date unchanged at 2026-12-26 landing off the default branch; the provider table re-counted at 44 named provider rows behind its header, unchanged, and the home page's 50x claim (917 against 45,734 tokens) re-verified still shown; forks 87 to 88, open issues 6 to 8 through the issues-only search beside open pull requests 4 to 6 (the repos endpoint moving 10 to 14, the split recorded with both endpoints named per the count ruling).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install clause, the release-by-release feature history, and the pro-add-on narrative; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -14,9 +14,9 @@ OpenCode Go is a subscription from the OpenCode (Anomaly) team that bundles acce
 
 ## What it is
 
-Go sells model access, not an editor or a harness.
-You subscribe, copy an API key, and point any agent at OpenAI-compatible, Anthropic-compatible, or Responses endpoints under `opencode.ai/inference/go/...` (the docs' current bases, since the Console rename moved paths off `zen/`, with the older `zen/go/v1` URLs still accepted by third-party integrations).
-The product page's model table reads 34 entries as of 2026-12-29 (Kimi K3, Kimi K3.1 Pro, and Kimi K3.2 Flash with a Kimi K3.1 Pro Fast variant, GLM-5.3 and GLM-5.3-Flash with a GLM-5.3 Fast variant, Claude Haiku 5.5, Gemini 4 Argon, Grok 4.7, GLM-5.4, Step 5, the GPT 6 and 5.6 Luna pair, Qwen4 Max, Qwen3.8 Max/Flash and Qwen3.7 Plus, DeepSeek V4 Pro and V4.1 Flash 1214 with a Fast variant, MiniMax M4, M3 and M3.1 Flash, the MiMo-V2.6 Pro and Flash pair, Muse Ember 1.1 paid, LongCat-2.5, Hy4 and Hy4 flash paid, with Beam Contributor, Iceman Contributor Free, and SubQ Savant 1.5 (New, Limited regions) joined beside SubQ Savant 1.4 Free the free models), where the docs' privacy table carries 30 rows with the three Fast rows and GLM-5.2 absent, and only one member per workspace holds a personal subscription.
+Go sells model access, not an editor or a harness: you subscribe, copy an API key, and point any coding agent at OpenAI-compatible, Anthropic-compatible, or Responses endpoints.
+The catalog holds about 30 curated coding models, open lines plus a few small closed ones, benchmarked for agentic coding before inclusion, with dollar-denominated monthly, weekly, and 5-hour usage windows per model.
+It comes from the OpenCode (Anomaly) team as a hosted subscription, and only one member per workspace holds a personal subscription.
 
 ## Status
 
@@ -105,6 +105,7 @@ My disagreeable claim: at roughly 50% usage Go is about break-even with direct A
 - 2026-12-23 - Rotation re-verification with catalog churn: Kimi K3.2 Flash joined under a page banner ($15/$60) and a Fast family joined (GLM-5.3 Fast, Kimi K3.1 Pro Fast, DeepSeek V4.1 Flash 1214 Fast at $20/$80), the standing V4.1 Flash row renamed 1017 to 1214 at $100/$200, Muse Spark 1.2 and 1.3 Contributor left, Muse Ember 1.1 turned paid at $60/$240 and joined the product table, and Step 5's higher-limits banner left with Step 5 back at $15/$60, the product table reading 33 entries against the docs privacy table's 30 (the Fast rows absent from the docs table); the docs added decision and embedding models at list price with plan-matching monthly limits (Jev 1.16 at 50% off through December 31, 2026); plan prices and the 20%/50%/100% windows re-verified unchanged; every cited URL re-fetched live (the Reddit threads 403 again); price history row appended.
 - 2026-12-29 - Rotation re-verification with a catalog addition: SubQ Savant 1.5 joined beside SubQ Savant 1.4 under New and Limited regions tags, taking the product table to 34 entries (from 33), with the Kimi K3.2 Flash banner still up; the docs privacy table's condensed fetch served navigation only, so the docs side stands at its 30-row reading; plan prices ($10/$40/$20 per member starting from one member) and the 20%/50%/100% windows re-verified unchanged; every cited URL re-fetched (the Reddit threads 403 again); price history row appended.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the endpoint-path history and the model-table enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

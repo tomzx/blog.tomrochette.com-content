@@ -16,11 +16,9 @@ SIDJUA (GoetzKohlberg/sidjua) is an AGPL-3.0 governance-first orchestration plat
 
 ## What it is
 
-Every action passes Forbidden, Approval, Budget, Classification, and Policy checks before the agent's LLM call happens, and the README states that governance-critical operations have no log-and-review-later mode.
-The organization is defined in one `divisions.yaml`: agents live in divisions and tiers (tier 1 full autonomy, tier 2 approval for sensitive operations, tier 3 fully supervised), each with per-task and per-month budgets, and `sidjua apply` provisions agents, RBAC, routing, audit tables, and rules in ten steps.
-The runtime is a Node.js and SQLite service with a web management console on port 47821, always-on daemons with a four-eyes mutual watchdog, governed cron schedules, an append-only audit trail with SHA-256 integrity checks, bubblewrap sandboxing on Linux, and eight messaging channels.
-Providers include Anthropic, OpenAI, Google, Groq, Cloudflare Workers AI, Ollama, and any OpenAI-compatible endpoint, and it can import OpenClaw configuration.
-It is dual-licensed AGPL-3.0 plus a commercial license, with an enterprise tier for organizations running 100 or more agents.
+A governance-first agent platform: agents live in divisions and tiers with budgets, and every action passes Forbidden, Approval, Budget, Classification, and Policy checks before the agent's model call happens.
+It runs self-hosted as a Node.js and SQLite service with a web console, governed schedules, sandboxing on Linux, an integrity-checked audit trail, and model-agnostic provider support from cloud APIs to local endpoints.
+Dual-licensed AGPL-3.0 plus a commercial license (free to self-host, commercial terms for hosting providers and large fleets), built by solo maintainer GoetzKohlberg.
 
 ## Status
 
@@ -84,6 +82,7 @@ No dollar prices are published, so there is nothing to track yet.
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the freeze banner still naming the missed July reopen on the site and the docs, the repository and its API read through the authenticated API, the maintainer still holding one public repository), all recorded facts unchanged (26 stars, 2 forks, 4 open issues, last push 2026-04-21, v1.1.1 still the final release), and Status's silence dating moved to past eight months, stars exempt.
 - 2027-01-01 - Full rotation re-verification: every cited URL re-fetched and live (the freeze banner still naming the missed July reopen on the site and the docs page serving the same surface, the repository and its API read through the authenticated API, the LICENSE file re-read for the preflight still the dual AGPL-3.0 plus commercial terms, v1.1.1 still the final release of four, and the maintainer still holding one public repository), all recorded facts unchanged (26 stars, 2 forks, 4 open issues, last push 2026-04-21), stars exempt.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the configuration-file and provider enumerations, the provisioning command, and the runtime feature list; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,10 +16,9 @@ AiScientist is AweAI's artifact-mediated research lab for long-horizon ML engine
 
 ## What it is
 
-A Python system (github.com/AweAI-Team/AiScientist, MIT, initial public release 2026-04-13) described in the April 2026 paper "Toward Autonomous Long-Horizon Engineering for ML Research" (arXiv 2604.13018) by Guoxin Chen, Jie Chen, Lei Chen, and coauthors including Renmin University's Wayne Xin Zhao and Ji-Rong Wen.
-The `paper` workflow takes a paper's markdown or bundle plus a GPU and time budget and drives the full reproduction loop: reading, planning, implementing, experimenting, debugging, and final self-check.
-The `mle` workflow takes an ML task and runs repeated implementation-and-experiment cycles that improve the target metric, with the README's example trajectory showing 78 experiment cycles in a 24-hour autonomous run.
-Benchmark integrations sit in the repository under MLE-bench and frontier-evals (PaperBench).
+A Python system you run on your own GPU and API keys, with two tracks: a paper track that reproduces a published paper end to end from its source bundle under GPU and time budgets, and an MLE track that runs repeated implementation-and-experiment cycles pushing a target metric.
+Its hierarchical agent team coordinates through files in the workspace rather than chat messages.
+Free and open source under MIT by AweAI, described in an April 2026 paper with coauthors at Renmin University.
 
 ## Status
 
@@ -74,6 +73,7 @@ Not for production use: the repository has been dormant since July 2026 and the 
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live, the repository still dormant with no commit since 2026-07-21; no drift.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the release date, the author enumeration, the README-trajectory claim, and the benchmark-directory enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

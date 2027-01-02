@@ -16,9 +16,9 @@ NanoGPT (nano-gpt.com) is an independent model-access gateway combining pay-per-
 ## What it is
 
 The service runs a hosted web chat and an OpenAI-compatible API at provider list prices with no markup, taking deposits from $0.10 in crypto or $1 by card.
-The Pro subscription includes open-weight text and image models, currently framed as 60 million input tokens per week plus a 5% discount on eligible paid text models.
+The Pro subscription includes 60 million input tokens per week of open-weight text and image model use plus a 5% discount on eligible paid text models.
 Coverage spans text, image, video, 3D, audio, and embedding models under one balance.
-An independent operator runs it, and the pages I fetched name no corporate parent.
+An independent operator runs it with no named corporate parent.
 
 ## Status
 
@@ -76,6 +76,7 @@ I will claim something arguable: at $12 with open weights included, this beats a
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched live (all 200), the pricing page reading the $12/month subscription with the 60M-input-tokens-per-week allowance and the PAYG minimums unchanged, the blog's newest post still December 5, 2026 (the Monero top-up guide), and the three service-named HN stories and the Karpathy name collision unchanged; no price change, so no price history row.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched live (all 200), the pricing page reading the $12/month subscription with the 60M-input-tokens-per-week allowance and the PAYG minimums unchanged, the blog index again rendering navigation only in this fetch with the newest post standing at its December 5, 2026 read, and the three service-named HN stories and the Karpathy name collision unchanged; no price change, so no price history row.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the fetch trail and the docs framing; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

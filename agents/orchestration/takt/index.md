@@ -16,14 +16,9 @@ TAKT (TAKT Agent Koordination Topology) is an MIT-licensed npm CLI that runs cod
 
 ## What it is
 
-You describe a task in the terminal interface, save it as a task, and `takt run` executes it in a worktree of its own.
-A workflow is a list of steps, each carrying a persona, a policy, knowledge, an instruction, an edit permission, and an output contract, plus rules that route to the next step, to COMPLETE, or to ABORT.
-Conditions are matched on tags the agent emits, with an AI judge and all/any aggregation over parallel sub-steps as alternatives, and `loop_monitors` let an AI judge decide whether a review-and-fix cycle is still making progress.
-Quality gates are either directives injected into the step or commands run in the worktree after it, and command gates need a config flag turned on first.
-The README's headline list names nine providers (Claude Code, Claude SDK, Codex SDK, OpenCode SDK, Pi SDK, DeepSeek Harness SDK, Cursor, GitHub Copilot CLI, Kiro), and its requirements section adds a terminal-driven Claude Code mode and the Devin CLI.
-It needs Node.js 22.22 or later and Git 2.38 or later, installs its SDKs separately with `takt install`, and is MIT code by Masanobu Naruse (nrslib), supported through CodeRabbit's open source program, with the project stating it is built with TAKT itself.
-Eight builtin workflows (default, maintenance, simple, pure, review, review-fix, and the two takt-default variants) are copied out with `takt eject` for customization, and a community package, j5ik2o/takt-sdd, adds spec-driven stages.
-Beyond the terminal, the README's documentation table lists a GitHub Actions pipeline mode, and the package's bin list carries ACP and MCP entry points beside the CLI.
+An npm CLI by Masanobu Naruse (nrslib) that runs coding agents as a workflow you define in YAML: steps for planning, implementation, review, and fixing route a task forward under explicit rules, with human checkpoints, and every task executes in an isolated git worktree.
+It drives nine agent providers, including Claude Code, Codex, OpenCode, and Cursor, from the terminal, with a GitHub Actions mode and MCP and ACP entry points beyond it.
+Free and open source under MIT, supported through CodeRabbit's open source program.
 
 ## Status
 
@@ -78,6 +73,7 @@ Not for anyone who wants a supported release line, a second maintainer, or a gra
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the tag train advanced to v0.83.0 (tag commit 2026-12-27) past v0.82.0 with no GitHub release cut, npm's trailing month re-read at 46,202 (to 2026-12-28), and the README re-read still carrying the nine-provider list.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command names, the workflow-schema walkthrough, the provider and workflow enumerations, and the README commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

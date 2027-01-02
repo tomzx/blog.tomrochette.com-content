@@ -16,10 +16,9 @@ Belief Context Graph (BCG) is BIGAI NLCO's MIT Python memory layer that turns ag
 
 ## What it is
 
-BCG sits between an agent and its model: recent turns stay raw in context, older turns stream into graph construction, and the resulting belief snapshot is injected into the system prompt.
-Construction runs through one of two backends: `unified` routes node and relation generation through one OpenAI-compatible model you configure, while `hybrid` builds graphs locally with a small vLLM model, local embeddings, and a local classifier, effectively free to run once set up.
-Surfaces are a Python SDK, an optional HTTP streaming service, JSON and JSONL artifacts on disk for replay and audit, a bundled reference terminal agent, and a `bcg codex` wrapper that adds belief memory to Codex without touching its configuration, with the graph model billed through your own OpenRouter key.
-The docs state the project boundaries plainly: no production graph-database adapter, no distributed session coordinator, no hosted control plane.
+BCG turns agent trajectories into a graph of belief and decision nodes with computed confidence, evidence links, and typed contradiction edges, then injects the resulting belief snapshot into the agent's system prompt.
+It runs locally through a Python SDK, an optional HTTP streaming service, and a Codex wrapper, with graph construction through your own OpenAI-compatible model or free on local models.
+Free and open source under MIT from BIGAI NLCO.
 
 ## Status
 
@@ -84,6 +83,7 @@ Not for production teams needing releases, support, or independently validated b
 - 2026-12-29 - Volatile re-verification: the pushed_at movement to 2026-12-29 resolved again to side-branch pushes with the default branch still quiet since 2026-10-15 (zero commits since the 2026-12-26 check) and no tagged release; no facts changed.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the repository, raw README, LICENSE, and the chart endpoints), no facts changed (no tagged release, the default branch quiet, the pushed_at movement to 2026-12-29 already recorded); the push date re-check refreshed to 2026-12-29.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pipeline walkthrough, the backend configuration detail, the artifact enumeration, and the docs-boundaries commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

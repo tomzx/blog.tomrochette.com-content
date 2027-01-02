@@ -16,12 +16,9 @@ ARIS (Auto-Research-In-Sleep) is wanshuiyin's MIT-licensed set of markdown-defin
 
 ## What it is
 
-A methodology shipped as 87 markdown skills (83 in the standalone CLI bundle) with no framework and no lock-in, created 2026-03-10.
-The technical report (arXiv 2605.03042, May 2026, by Ruofeng Yang, Yongcan Li, and Shuai Li) describes three layers: an execution layer with more than 65 reusable markdown skills, MCP model integrations, and a persistent research wiki; a review layer where a reviewer from a different model family critiques intermediate artifacts and requests revisions; and deployment experience from long unattended runs.
-The skills cover the research arc end to end: idea discovery, experiment queues (including SSH multi-seed job queues), paper writing, citation audits, integrity forensics, and Overleaf sync.
-Adapters exist for Claude Code, Codex CLI, Cursor, Trae, Antigravity, GitHub Copilot CLI, OpenClaw, and DeepSeek Harness.
-The family widened on November 8 with SuperARIS, a sibling MIT project that puts ARIS workflows in the hands of a persistent agent team (a coordinating main agent, Codex on experiments, Gemini on ideas and writing, or an all-Codex team), with its own repository and bilingual demo previews.
-Beyond the skills, the project ships a standalone Rust CLI (ARIS-Code, v0.4.28 on 2026-09-28, mid a 24-release train) and Claude Code, Codex CLI, and DeepSeek Harness plugins.
+A methodology shipped as markdown-defined skills, with no framework and no lock-in, that turns Claude Code, Codex CLI, or another coding agent into an autonomous ML research loop: an executor drives the work and a reviewer from a different model family critiques every artifact at gated passes.
+It ports across about eight harness adapters and also ships a standalone CLI and plugins; a sibling project, SuperARIS, runs the same workflows as a persistent agent team.
+Free and open source under MIT by wanshuiyin, described in a May 2026 technical report.
 
 ## Status
 
@@ -89,6 +86,7 @@ Not for anyone who needs a machine verifier behind results, a small inspectable 
 - 2026-12-30 - Volatile re-verification: recorded the December 30 docs batch (pull requests #619 to #621: the pixel-art hero and pipeline SVGs restored and stretched to full column width, reviewer labels refreshed to Codex in the hero SVGs, the agent guide synced to the ARIS 2.0 workflow, audit, profile, and Research Wiki contracts, and the workflows section reordered before community), and the push date moved to December 30, with v0.4.28 still the latest tag.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the creation date, the author enumeration, the skill-domain list, the arrival-date narrative, and the version and release-train details; the facts and the references that still ground claims are unchanged.
 
 ## See also
 
@@ -102,7 +100,6 @@ Not for anyone who needs a machine verifier behind results, a small inspectable 
 - https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep - repository and README: skill set, harness adapters, executor-reviewer split, release train, HF #1 Paper of the Day badge (fetched 200, 2026-12-11)
 - https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep - stars, created and pushed dates, MIT license, and topics (fetched 200, 2026-12-11)
 - https://raw.githubusercontent.com/wanshuiyin/Auto-claude-code-research-in-sleep/main/README.md - the README source: skills, adapter list, ARIS-Code v0.4.28 details, the codex-cli 0.154 bridge note, the October what's-new entries, and the SuperARIS family section (fetched 200, 2026-12-11)
-- https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/contents/skills - the skills directory listing grounding the 87-skill count (fetched 200, 2026-12-11)
 - https://arxiv.org/abs/2605.03042 - the technical report: cross-model adversarial collaboration, the plausible-unsupported-success failure mode, and the three-layer architecture (fetched 200, 2026-12-11)
 - https://api.github.com/repos/wanshuiyin/Auto-claude-code-research-in-sleep/releases?per_page=5 - the release train through v0.4.28 (2026-09-28), still the latest (fetched 200, 2026-12-11)
 - https://api.github.com/repos/wanshuiyin/SuperARIS - the sibling project: created 2026-11-08, MIT, 77 stars as of 2026-11-11 (fetched 200, 2026-12-11)

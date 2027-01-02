@@ -17,10 +17,9 @@ Ante is a self-contained coding harness from Antigma Labs that ships as one ~15M
 
 ## What it is
 
-A terminal agent in the Claude Code/Codex form factor, written in Rust and built by Antigma Labs, a startup that also publishes its own Terminal-Bench 2.1 evaluation results.
-The architecture is client-daemon: a TUI client, a headless CLI, an `ante serve` JSONL server for editor plugins, and an ACP crate (ante-acp) all drive the same daemon.
-It reads AGENTS.md conventions, supports skills, sub-agents, MCP, and persistent memory, and takes any of 12+ providers by API key or subscription with no account or telemetry gate.
-Source is published under Apache-2.0 (crates: exec, llm, protocol-shape, ante-sdk), while the core harness itself stays in a private repository during the alpha and the prebuilt release binaries ship under separate Binary Preview Terms.
+Ante is a terminal coding agent in the Claude Code/Codex form factor, shipped as one self-contained Rust binary by Antigma Labs that embeds its own local inference engine.
+It drives cloud models through your API keys or subscriptions, or GGUF models fully offline, with no account or telemetry gate.
+Its source is published under Apache-2.0, while the core harness stays private during the alpha and the prebuilt binaries ship under separate Binary Preview Terms.
 
 ## Status
 
@@ -114,6 +113,7 @@ I expect the harness market to consolidate on footprint and cost per agent, and 
 - 2026-12-28 - Refreshed the pushed date to 2026-12-28 (GitHub API), with v0.5.0 (published December 25) still the newest release, against the GitHub API.
 - 2027-01-01 - Recorded the v0.5.1 release (published December 31): `ante mcp call <server> <tool>` running an MCP server's tool from a shell or a script, a download about 14 percent smaller, clearer retry messages, and Claude Sonnet 5.6 and Opus 5.6 replacing 5.5 with Kimi K3.2 Flash new on Antix, sweeping the Status head from v0.5.0, with the default branch pushed 2026-12-31, against the GitHub releases API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the push date, and the last release per the owner's Status ruling, removing the star, fork, and eval-figure prose and the release-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the architecture walkthrough and the tool and crate enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

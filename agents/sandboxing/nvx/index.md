@@ -16,10 +16,9 @@ NVX is Microsoft's MIT-licensed microVM sandbox for agentic workloads, built on 
 
 ## What it is
 
-An ultra-light microVM whose repository ships version pins, patches, guest sources, build tooling, and benchmarks: `scripts/nvx.py download && scripts/nvx.py run` boots an Alpine guest (Ubuntu or Azure Linux selectable) and opens a root shell, on KVM, Microsoft's MSHV, or the Windows Hypervisor Platform.
-The design documentation, restructured on 2026-10-14 into an architecture guide, covers the machine and device ABI, clock and time, snapshot and restore with sharing, the guest runtime and workload model, trust boundaries, and a Copilot-driven adversarial-testing program.
-A benchmark coordinator runs a 21-metric microVM workload suite plus lifecycle metrics, gates p50 results in CI across one, two, four, and eight vCPUs, and versions its history by ABI so regressions compare against the right baseline.
-This is a research artifact with a release train of daily `v0.1.0-dev` prereleases and no stable release.
+An ultra-light microVM sandbox that boots Linux guests on KVM, Microsoft's MSHV, or the Windows Hypervisor Platform, with snapshot and restore of live machines included.
+It is a research artifact, not a product: a Python-driven harness with no stable release and no agent-facing integrations yet.
+Free and open source under MIT, made by Microsoft's MSR Systems Research Group and Azure Research, with the guest derived from the Nanvix research system.
 
 ## Status
 
@@ -94,6 +93,7 @@ Not for running agents today, which is what Brig, OpenShell, or the hosted APIs 
 - 2026-12-23 - Volatile refresh: the train ran on through 2026-12-23 (virtio-blk's inline file I/O pinned on the queue's thread and mapped in the OpenVMM roadmap, the persist regression test covering a partially persisted history, serde 1.0.230 third-party notices, and refreshed baselines) with the newest dev prerelease cut 2026-12-23 01:11 UTC, still no stable release, and the repository pushed 2026-12-23.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and alive (the repository data and releases, the design and non-goals documents, the benchmarks record, the HN item, and the star-history charts); the train holds since the 2026-12-23 read (the newest dev prerelease still the 01:11 UTC cut, the day's performance-baselines commit behind it), still no stable release, and the repository pushed 2026-12-23, the research-preview reading unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command syntax, the file enumeration, the docs commentary, and the benchmark walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

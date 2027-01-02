@@ -17,11 +17,10 @@ ClawTeam is HKUDS's MIT-licensed Python CLI where one leader agent spawns sub-ag
 
 ## What it is
 
-A `pip install`-able Typer CLI from the HKU Data Intelligence lab (HKUDS, the group behind LightRAG, RAG-Anything, and AI-Researcher), with the repository created 2026-03-17 and a Chinese-language roadmap describing the intended evolution.
-The design inverts who writes the orchestration: the human gives one prompt to a leader agent, and the leader runs `clawteam spawn` to create workers, `clawteam task` to assign and track work, and `clawteam inbox send` to report and coordinate, commands auto-injected into every worker's prompt.
-Each spawned worker gets its own git worktree, branch, tmux window, and identity, so parallel agents collide only through the task ledger rather than the filesystem.
-State lives in `~/.clawteam/` with pure file I/O and no database, a ZeroMQ P2P transport sits beside the file default, and `clawteam board serve` opens a web view of the running swarm.
-TOML templates ship prebuilt teams, and the tool drives any CLI agent, with Claude Code, Codex, OpenClaw, nanobot, and Cursor named in the README.
+ClawTeam is a Python CLI where one leader agent spawns worker agents, each into its own git worktree and tmux window, and coordinates them through command mailboxes and a task board.
+The human gives one prompt to the leader, which creates the workers, assigns and tracks their work, and collects their reports.
+It keeps state in plain files with no database, ships prebuilt team templates, and offers a web view of the running swarm.
+Free and open source under MIT, made by HKUDS, the HKU Data Intelligence lab behind LightRAG.
 
 ## Status
 
@@ -78,6 +77,7 @@ Not for production use, and not for anyone needing a maintained tool, because no
 - 2026-12-25 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-05-09, not archived); the dormant record stands unchanged, v0.2.0 still the latest release.
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository and releases through the authenticated client, README, org search, PyPI, the autoresearch results repo, the HN search); dormancy stands (pushed 2026-05-09, not archived).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install phrasing, the command enumeration, the state-directory path, the agent-name list, and the repository-history line; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,10 +16,9 @@ Yao (now marketed as Yao Agents) is a self-hosted, cross-device agent workspace 
 
 ## What it is
 
-A product family on one engine: Yao Agents (the workspace, where a conversation turns into a board task and workspaces accumulate into a document knowledge base), Tai Link (the device connector), and Yao Engine (a Go single-binary runtime).
-Surfaces are desktop, Android (beta), browser, and an Open API with SSE and WebSocket, all self-hosted, and agents run on the machines you register rather than on a vendor cloud.
-The agent-era integrations are recent and first-party: DeepSeek Harness (announced 2026-08-18) and Jev, TypeSafe AI's typed-decision model, through Tao (2026-09-24).
-The license is a modified Apache-2.0 that GitHub reports as NOASSERTION.
+A self-hosted agent workspace from Infinite Wisdom Software where agents work across your own desktops, phones, and servers and surface their output on a task board, built as a product family on one Go single-binary engine (Yao Agents, the Tai Link device connector, and the Yao Engine runtime).
+It reaches you on desktop, Android (beta), and browser, with an Open API, agents run on the machines you register rather than a vendor cloud, and DeepSeek Harness integrates first-party.
+Licensed under a modified Apache-2.0 with commercial-license conditions at larger organizations.
 
 ## Status
 
@@ -76,6 +75,7 @@ Not for anyone reading the 8k stars as agent-era adoption, and not for pure open
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the repo, license, and releases APIs behind the shared unauthenticated limit re-read through gh api); pushed 2026-12-06 with v1.0.0 still the latest stable, no factual drift.
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v1.0.0 (2026-10-13) still the latest release, pushed 2026-12-06 unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the announcement dates and the license-reporting detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

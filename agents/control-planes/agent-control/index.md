@@ -16,12 +16,9 @@ Agent Control (agentcontrol/agent-control) is Galileo Technologies' Apache-2.0 c
 
 ## What it is
 
-A Docker Compose deployment of a policy server, a PostgreSQL store, and a web UI; developers install a Python (3.12+) or TypeScript SDK and mark functions with `@control()`, and each decorated call ships its inputs and outputs to the server (or a local cache when configured) for evaluation.
-A deny raises a `ControlViolationError` before the unsafe action proceeds.
-Built-in evaluators cover regex, list, JSON, and SQL checks, and the architecture is deliberately pluggable: one policy can mix Galileo's Luna, NVIDIA NeMo guardrails, AWS Bedrock checks, Cisco AI Defense guardrails, and custom evaluators.
-Framework support covers LangChain, CrewAI, Google ADK, and AWS Strands, with an OpenClaw plugin in the same organization.
-The launch blog (March 11, 2026) frames the product against Forrester's agent control plane market evaluation, with launch partners including Cisco, CrewAI, AWS Strands, Glean, Rubrik, and ServiceNow.
-The vendor changed hands mid-train: Cisco announced its intent to acquire Galileo on April 9, 2026 and completed it on May 22, 2026, folding Galileo's commercial platform into Splunk Agent Observability, and one of the launch partners ended up the owner; the open-source control plane kept shipping under the agentcontrol organization after the acquisition, and the project site still names Galileo Technologies, Inc.
+A control plane that turns Python and TypeScript functions into governed decision points, evaluating each call against centrally managed policy on a server and returning deny, steer, warn, log, or allow before the action runs.
+It self-hosts as a Docker Compose deployment with a policy server and a web UI, and its pluggable evaluators let one policy mix guardrails from several vendors.
+Free and open source under Apache-2.0, built by Galileo Technologies and carried into Cisco and Splunk by Cisco's 2026 acquisition.
 
 ## Status
 
@@ -86,6 +83,7 @@ Not for local-first or latency-critical enforcement, and not for anyone who need
 - 2026-12-23 - Volatile refresh: the default branch's newest commit moved to the 2026-12-22 evaluator fix securing Cisco AI Defense credentials and endpoints (AC-4, #318); the counters refreshed by type (21 open issues, 32 open pull requests as of 2026-12-23).
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched, all live or answering their documented walls (the launch post through its redirect, the Cisco acquisition and Splunk acquisition pages, and The New Stack coverage 403 to scripted fetches as recorded); the train holding at v8.17.2 with agent-control-sdk verified at 8.17.2 on PyPI and npm at 3.6.0, the default branch's newest commit still the 2026-12-22 evaluator fix (AC-4, #318), the README's insecure-defaults warning re-read unchanged, the project site serving, and the launch thread still 2 points with zero comments; the counters refreshed by type and holding (21 open issues and 32 open pull requests as of 2026-12-27); no drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star, fork, and contributor figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the setup steps, the evaluator, framework, and launch-partner enumerations, and the acquisition narrative; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

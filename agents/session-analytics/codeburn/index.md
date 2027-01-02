@@ -16,12 +16,9 @@ CodeBurn is a free, MIT-licensed local desktop app and CLI that reads the sessio
 
 ## What it is
 
-`npx codeburn` (or `npm install -g`, brew; Node 22.13+) opens a terminal dashboard, and a desktop app (0.9.28, signed and notarized on macOS, on the Microsoft Store for Windows, deb/rpm/AppImage on Linux) adds a menu bar or tray popover, a Capacity Dock of per-provider plan rings, a `codeburn web` view, and, since v0.9.26, a VS Code extension (status-bar spend plus the dashboard in an editor tab, working in Cursor, Windsurf, Antigravity, and VSCodium), all reading the same local files.
-The spend cuts run four ways: by project, by git branch, by model, and by task, where task (coding, debugging, planning) is worked out from the session itself, and each session drills down to its turns.
-`codeburn optimize` lists what costs tokens without earning it (re-read files, idle MCP servers, an oversized CLAUDE.md), applies fixes with backup and undo, and later reports what each fix actually saved.
-Plan tracking (`codeburn plan set claude-max`, `codeburn quota`) reads live limit state from signed-in tools, and `codeburn guard install` adds Claude Code hooks that warn at $5 and stop a session at $15, both configurable.
-A local MCP server (`codeburn mcp`) lets an agent answer spend questions inside the conversation, with project names pseudonymized until asked for.
-Made by AgentSeal (the repository moved from the AgentSeal org to getagentseal, and the old URL redirects), whose README heading and All-tools list count 40 supported integrations including Claude Code, Codex, Cursor, Gemini, Amp, and Command Code (the section's sponsor blurbs still saying 42 and a separate cline-cli provider page bringing the section to 41 pages; Amp and Command Code added in v0.9.26).
+A desktop app for macOS, Windows, and Linux with a terminal CLI beside it, plus a VS Code extension and a web view, all reading the same local session files that coding agents already wrote.
+It covers about forty coding tools, and its spend breakdowns, optimization suggestions, and spend guards all run against that local data.
+Free and open source under MIT, made by AgentSeal (the repository moved from the AgentSeal org to getagentseal, and the old URL redirects).
 
 ## Status
 
@@ -99,6 +96,7 @@ Not for anyone who wants plain unclassified numbers (ccusage is the simpler inst
 - 2026-12-31 - Volatile re-verification: no release after the v0.10.1 set (read from the per_page=100 releases feed) and npm latest unchanged at 0.10.1, with the unreleased wave growing through 2026-12-31 (command results over 32 KiB counted in the guard #2208, the right command named when a variable takes its output or it runs in a subshell #2205, the cost of finished Warp exchanges kept while another runs #2207, and the 2027 public holidays added to the DeepSeek peak hours #2204); trailing-month downloads refreshed (42,368 unchanged, window 2026-11-30 to 2026-12-30); forks 965 to 967, open issues 47 to 48 through the issues-only search with open pull requests 31 to 28 (the repos endpoint's 76 agreeing), the pushed date moved to 2026-12-31.
 - 2027-01-01 - Volatile re-verification: no release after the v0.10.1 set (read from the per_page=100 releases feed) and npm latest unchanged at 0.10.1, with no default-branch commit after the 12-31 fixes the prior bullet carried (the guard counting command results over 32 KiB, the right command named when a variable takes its output or runs in a subshell, finished Warp exchanges' costs kept while another runs, and the 2027 DeepSeek peak-hour holidays); trailing-month downloads refreshed (42,368 to 41,857, window 2026-12-02 to 2026-12-31); forks 967 to 968, open issues unchanged at 48 through the issues-only search with open pull requests 28 to 35 (the repos endpoint rising 76 to 83, both endpoints named per the count ruling), the pushed date moved to 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the version markers, the feature enumerations, and the integration-count history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -14,13 +14,10 @@ agent-shell is Álvaro Ramírez's GPL-3.0 Emacs package that runs Claude Code, G
 
 ## What it is
 
-agent-shell brings the agents to Emacs with its buffers and bindings and no terminal emulation, and talks to each one over ACP through the author's acp.el package, on top of shell-maker and comint.
-It works with 30 agents as of 2027-01-01, among them Claude Code, Codex, Gemini CLI, GitHub Copilot, Grok Build, OpenCode, Cursor, Cline, DeepSeek Harness, Kimi Code CLI, Qwen Code, Qoder CLI, Codebuddy, and Command Code, plus any other agent that speaks ACP.
-Some agents carry ACP built in (Gemini CLI) and others need an adapter package (claude-code-acp for Claude Code, codex-acp for Codex), and the README's FAQ states that agents without ACP are out of scope.
-Sessions live in a comint shell or in a viewport for paging through earlier interactions, with thought, tool call, and activity sections that fold, a prompt history, and a traffic viewer for the ACP exchange.
-MCP servers can be declared once in `agent-shell-mcp-servers` so the configuration is not repeated for every agent.
-An experimental mode runs agents in devcontainers or Docker containers.
-It installs from MELPA with acp.el and shell-maker as dependencies, and the package header reads version 1.1.21 with Emacs 29.1 as the minimum.
+agent-shell runs coding-agent CLIs such as Claude Code, Codex, and Gemini CLI inside native Emacs buffers over the Agent Client Protocol, with Emacs's own buffers and bindings and no terminal emulation.
+It works with 30 agent CLIs, plus any other agent that speaks ACP, and some agents carry ACP built in while others need a small adapter package.
+An experimental mode runs the agents in devcontainers or Docker containers.
+Free and open source under GPL-3.0, made by Álvaro Ramírez and distributed through MELPA.
 
 ## Status
 
@@ -84,6 +81,7 @@ Not for anyone who wants a GUI, a mobile or cloud surface of its own, or a tagge
 - 2026-12-30 - Volatile re-verification on the pushed signal: the package header re-read at version 1.1.12 above the recorded 1.1.8, the README roster re-enumerated at the same 27 start commands, the repository pushed December 29, 2026 (GPL-3.0, not archived), still no tagged release. The December 17 and December 19 bullets returned to date order.
 - 2027-01-01 - Volatile re-verification on the pushed signal: the package header re-read at version 1.1.21 above the recorded 1.1.12, the README roster re-enumerated at 30 start commands (three above the recorded 27, Qoder CLI, Codebuddy, and Command Code the new starts), the repository pushed December 31, 2026 (GPL-3.0, not archived), still no tagged release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install line, the agent-name enumeration, the version trail, and the fetch date; the facts are unchanged and the acp.el reference grounding only the dropped dependency detail went with it.
 
 ## See also
 
@@ -101,5 +99,4 @@ Not for anyone who wants a GUI, a mobile or cloud surface of its own, or a tagge
 - https://api.github.com/repos/xenodium/agent-shell - creation and push dates, the GPL-3.0 license field, 13 open issues and pull requests, and no releases (GitHub API, as of 2027-01-01)
 - https://xenodium.com/introducing-agent-shell - the launch post of September 25, 2025, which introduces acp.el and describes ACP as developed between Zed and Google people
 - https://melpa.org/#/agent-shell - the MELPA listing the README links as the install source
-- https://github.com/xenodium/acp.el - the ACP implementation agent-shell depends on
 - https://agentclientprotocol.com - the protocol's site

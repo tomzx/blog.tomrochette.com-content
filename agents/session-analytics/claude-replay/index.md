@@ -16,10 +16,9 @@ claude-replay is the MIT CLI that converts coding-agent session transcripts from
 
 ## What it is
 
-A zero-dependency Node CLI (npm install -g claude-replay) by es617, MIT licensed, not affiliated with Anthropic (844 stars; product code quiet since 2026-09-18, as of 2026-10-31).
-It auto-detects and reads Claude Code, Cursor, Codex CLI, Gemini CLI, OpenCode, Kimi Code, and Hermes Agent transcripts from their on-disk locations, including OpenCode's export path and Hermes's SQLite store read live.
-The output is a single HTML file with an interactive player (playback speed, keyboard shortcuts, diff views, chapters), collapsible tool-call and thinking blocks, six themes with full CSS override, and automatic redaction of API keys and tokens.
-A built-in web editor lets you exclude turns, add bookmarks, and edit prompts before export, `--serve --watch` follows a session as it runs, and a Docker mode mounts sessions read-only for sandboxed conversion; a browser version converts uploaded files entirely client-side.
+A zero-dependency Node CLI by es617, not affiliated with Anthropic.
+It reads the on-disk transcripts of seven coding-agent harnesses and compiles each session into one self-contained interactive HTML file, with automatic redaction of API keys and tokens and a browser version that converts uploaded files entirely client-side.
+Free and open source under MIT.
 
 ## Status
 
@@ -79,6 +78,7 @@ Not for cost auditing, search, or analytics, and not for teams needing many acti
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched and live (the chart URLs answered 403 in the batch, one 200 on solo retry, the known transient); the release line unchanged at v0.11.0 and npm latest still 0.11.0, the default branch still quiet since the 2026-10-31 actions bump with nothing pushed since 2026-12-11, and trailing-month downloads refreshed (9,703 to 9,504, window 2026-11-27 to 2026-12-26, easing off the rebound peak but above every earlier window); repository counts unchanged (forks 69); the awesome-claude-code listing still calls the output fantastic.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live (the repository page and API record, the es617.dev converter page, the npm range endpoint, and the awesome-claude-code endorsement listing still naming the output fantastic); the release line unchanged at v0.11.0 and npm latest still 0.11.0, the default branch still quiet since the 2026-10-31 actions bump with nothing pushed since 2026-12-11, and trailing-month downloads refreshed (9,504 to 10,276, window 2026-11-30 to 2026-12-29, a new peak after the 12-26 easing); forks unchanged at 69.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the harness enumeration, the star and activity trail, and the feature enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

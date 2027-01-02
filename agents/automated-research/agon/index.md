@@ -16,11 +16,9 @@ Agon is an MIT-licensed Claude Code plugin that runs producer-critic agent loops
 
 ## What it is
 
-Agon is a research orchestrator distributed as a Claude Code plugin, written in Python and released under MIT by AutoResearch-Factory, a group led by Haizhao Yang at the University of Maryland with collaborators at the Chinese University of Hong Kong and Stanford.
-A run advances a project through factories: idea, proposal, experiment, and paper.
-Each factory is an adversarial producer-critic loop, where one agent creates an artifact and an independent critic on a fresh context (where possible on a different model) tries to break it before the artifact advances.
-Handoffs go through files on disk, so a run is recoverable and auditable.
-It runs from a separate data workspace (commonly `agon-artifacts`) through the commands `/idea-tick`, `/proposal-tick`, `/experiment-tick`, and `/deep-lit-tick`, and expects `--dangerously-skip-permissions` because the loops are meant to run unattended for hours; the author recommends a dedicated machine, container, or user account.
+A research orchestrator distributed as a Claude Code plugin, written in Python, that advances a one-line research topic through idea, proposal, experiment, and paper stages with no human-written experimental code, meant to run unattended for hours.
+Each stage is an adversarial producer-critic loop, where one agent creates an artifact and an independent critic tries to break it before it advances, with handoffs through files on disk so runs stay recoverable and auditable.
+Free and open source under MIT by AutoResearch-Factory, a group led by Haizhao Yang at the University of Maryland with collaborators at the Chinese University of Hong Kong and Stanford.
 
 ## Status
 
@@ -81,6 +79,7 @@ Not for anyone who needs a supported product, formal guarantees, or verified ben
 - 2026-12-28 - Rotation re-verification: all eight references re-fetched and live (the repository API reference re-read through the authenticated API), no push since October 6 and the HN footprint still at zero, and the three AutoResearch-Factory siblings re-read (AutoSR still the most recently pushed, December 1), with the paper's v2 framing and the prompt-surface records unchanged.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command and flag enumerations and the setup guidance; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

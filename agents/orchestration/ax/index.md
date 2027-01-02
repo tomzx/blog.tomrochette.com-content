@@ -16,9 +16,9 @@ AX is Google's open-source, Kubernetes-based orchestrator (Go, Apache-2.0) that 
 
 ## What it is
 
-A cluster control plane with four YAML primitives: **Task** (a sandboxed agent run with CPU and memory limits), **Workspace** (pre-wired git repos, MCP servers, and skill packages), **Gateway** (an outbound network allowlist), and **Model** (provider config and secrets in one manifest).
-Everything is `ax.io/v1alpha1` manifests applied with `ax apply`, watched with `ax watch`, and inspected with `ax ssh`, and idle tasks checkpoint and resume in about a second.
-It runs on top of Agent Substrate (also Apache-2.0), a compute runtime built for dense, stateful actor lifecycles, and it explicitly targets billions of tasks per cluster.
+AX is a cluster control plane that runs agent workloads as sandboxed, declaratively configured tasks at Kubernetes scale, with checkpointing so idle tasks resume in about a second.
+You configure everything as YAML manifests and operate it through a kubectl-style command-line interface.
+It is free and open source under Apache-2.0, made by Google, and builds on Google's Agent Substrate runtime.
 
 ## Status
 
@@ -81,6 +81,7 @@ Not for developers who want a desktop app supervising a handful of sessions; pic
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-22 (repo-level, GitHub API).
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through gh api behind the shared unauthenticated limit); the push refreshed to 2026-12-28 with main's head commit the same day and v0.4.0 (2026-12-07) still the latest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the YAML-primitive enumeration and the CLI command flags; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

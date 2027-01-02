@@ -16,10 +16,9 @@ Arbor is the Apache-2.0 autonomous research framework from RUC NLPIR and collabo
 
 ## What it is
 
-A Python package (`pip install arbor-agent`, v0.1.4) described in the June 2026 paper "Toward Generalist Autonomous Research via Hypothesis-Tree Refinement" (arXiv 2606.11926, Jiajie Jin, Guanting Dong, and a long author list spanning Microsoft Research and Renmin University).
-Give it a repository, an evaluator, and dev plus held-out data splits: the coordinator proposes hypotheses, executors implement and run them in fresh worktrees, evaluation results return, the tree updates, and distilled lessons propagate to later branches.
-The merge gate is the design point: a verified improvement merges only when it clears `merge_threshold`, a configurable margin on the held-out test split, so `main` is never touched until you merge a gain that survived data the search never saw.
-The README's worked example: a six-cycle run moved a dev speedup from 1.01x to 7.77x with the held-out gate enforcing every merge.
+A Python package that turns a repository plus an evaluator into an autonomous research loop: a coordinator grows a persistent hypothesis tree while short-lived executors test branches in isolated git worktrees, and a change joins the trunk only if it clears a configurable margin on held-out data the loop never optimized against.
+You run it locally with your own model API keys and compute.
+Free and open source under Apache-2.0 from RUC NLPIR and collaborator labs, described in a June 2026 paper with authors spanning Microsoft Research and Renmin University.
 
 ## Status
 
@@ -75,6 +74,7 @@ Not for anyone needing a maintained release train or independent benchmark evide
 - 2026-12-28 - Rotation re-verification: five of six references re-fetched and live (PyPI still 0.1.4), the release train still paused at v0.1.4 with the November 3 batch still the default-branch tip, and the VentureBeat coverage still rate-limited (429 to both the fetch helper and a browser-user-agent curl, the wall re-confirmed 2026-12-28).
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the version number, the author enumeration, the pipeline walkthrough, and the README worked example; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

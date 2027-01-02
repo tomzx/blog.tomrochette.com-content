@@ -16,10 +16,9 @@ Magnitude is a free open-source inference engine for agents that compiles and tu
 
 ## What it is
 
-An Apache-2.0 inference engine written in Rust by magnitudedev, a two-person YC S25 team (Anders and Tom) whose previous project was an open-source browser agent that reached 4k+ stars and 100k+ downloads.
-It installs as a desktop app on macOS, Windows, and Linux, serves open models from a curated catalog of 15 (as of 2026-10-06) over an OpenAI-compatible API, and tunes its kernels on your device in about one minute per downloaded model.
-The kernels are hand-written with tunable parameters and then fitted to your chip: Metal on Apple silicon, CUDA on NVIDIA, Vulkan on AMD and Strix Halo, or plain CPU, and the KV cache is quantized to 8-bit keys and 4-bit values to cut long-context memory.
-One-click connectors target Pi, OpenCode, Hermes, OpenClaw, Codex, Claude Code, Oh My Pi, and Cline, and a `@magnitudedev/cli` package (0.2.17 as of 2026-11-12) installs the app, connects Claude Code to the loaded local model without a Claude login, and runs any GGUF of a supported model family, including off-catalog quantizations, finetunes, and merges (since 0.2.11).
+An Apache-2.0 inference engine written in Rust by magnitudedev, a two-person YC S25 team.
+It ships as a desktop app on macOS, Windows, and Linux, serves open models from a small curated catalog over an OpenAI-compatible API, and tunes its hand-written kernels to your chip (Metal, CUDA, Vulkan, or plain CPU) in about one minute per downloaded model.
+The KV cache is quantized to cut long-context memory, one-click connectors target the popular coding agents, and a CLI package runs any GGUF of a supported model family, including off-catalog quantizations, finetunes, and merges.
 
 ## Status
 
@@ -104,6 +103,7 @@ My disagreeable claim: on current evidence the 2x marketing is narrower than the
 - 2026-12-29 - Release refresh: CLI 0.3.57 (2026-12-28 evening, the Pure Elastic EQ1-EQ8 native `token_embd` support the default branch had added, with fused RHT256 and per-row scales, strictly-nested Dual-Bank EQ5-EQ8 with backward-compatible legacy EQ6/EQ8 GGUF reading, and a Metal threadgroup fix) and 0.3.58 (2026-12-29, a CUDA prefill stall fix when streamed experts convert while the driver's launch queue is full) published, so 0.3.58 is the latest stable release (as of 2026-12-29); stars stand at their 2026-10-24 verification.
 - 2026-12-30 - Release and push refresh: CLI 0.3.59 published 2026-12-29 18:38 UTC (muse-glimmer-1.5-30b updated in the release catalog to ship the Magnitude Elastic EQ2-EQ4 distilled quants from the Muse-Glimmer-1.5-30B-Magnitude repo in place of the GGUF repo), and the day's pushes layered the overnight structural fixes (sharded admission pressure relief with 503 classification, MTP prefill chunking, GPU host aperture reclaim, and ACN backends published atomically among them), so 0.3.59 is the latest stable release (as of 2026-12-30); stars stand at their 2026-10-24 verification.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the harness enumeration, the version and adoption details, and the fetch dates; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

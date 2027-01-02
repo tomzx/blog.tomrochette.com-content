@@ -17,14 +17,10 @@ Cloudroom is David Ondrej's Apache-2.0 desktop app and Rust service that run cod
 
 ## What it is
 
-The repository holds three parts: a desktop app built on bb (the surfaces member), the Rust core that runs agents in the cloud and saves their history, and the skills every Cloudroom agent ships with.
-Each cloud thread gets its own sandbox with a copy of your repository and its own Git branch, and the app talks to that sandbox's core directly.
-The README says 7 harnesses run this way over 4 native protocols; the harness adapters document Codex and Pi over their own protocols, Claude Code over stream JSON, and a shared ACP adapter for several others.
-The docs list twelve harnesses that run in cloud threads (Claude Code, Codex, Pi Agent, OpenCode, fx, Hermes, Devin, Droid, OpenClaw, Antigravity, Kimi Code, and Agent Zero), with Cursor and Grok local only, so the README count lags the docs.
-Teleport moves a parent thread between Local and Cloud with its conversation, queued messages, and work, for five harnesses (Claude Code, Codex, Pi Agent, OpenCode, and Antigravity); ignored files, running processes, terminal sessions, and browser sessions stay behind.
-The app ships for Apple Silicon Macs (macOS 13 and later), Linux x64, and Windows 11, and updates itself.
-You can host the core yourself on Ubuntu 24.04 with one install script, or let cloudroom.dev host the same core for you.
-Model calls go from the harness straight to your own provider, so Cloudroom does not bill for tokens.
+Cloudroom is a desktop app plus Rust core that run coding-agent harnesses in one cloud sandbox per thread on the subscriptions you already pay for, each sandbox a copy of your repository on its own git branch.
+Teleport moves a live session between your Mac and the cloud with its conversation and queued work intact.
+The app ships for Mac (Apple Silicon), Linux, and Windows, and you can self-host the core or let cloudroom.dev host it.
+Free and open source under Apache-2.0, made by David Ondrej.
 
 ## Status
 
@@ -117,6 +113,7 @@ Not for teams that need approval prompts on cloud agents, several users on one s
 - 2026-12-29 - Volatile refresh: recorded the gui and core trains moving to gui-v226 and core-v0.1.183 (both 2026-12-28).
 - 2026-12-31 - Recorded the gui head at gui-v229 and the core line at core-v0.1.186 (both 2026-12-30) (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the harness counts and name lists, the docs-disagreement commentary, the OS and install-version details, and the token-markup line that Pricing carries; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

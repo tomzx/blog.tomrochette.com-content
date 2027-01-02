@@ -16,10 +16,9 @@ Karpathy Autoresearch is Andrej Karpathy's three-file open-source loop in which 
 
 ## What it is
 
-A GitHub repository whose working surface is deliberately three files: `prepare.py` (fixed data preparation and evaluation, not modifiable), `train.py` (the single file the agent edits, holding the GPT model, the Muon plus AdamW optimizers, and the training loop), and `program.md` (the instructions the human edits, which Karpathy calls the research-org code).
-A run works like this: the agent agrees a run tag, branches `autoresearch/<tag>`, reads the repository, then experiments autonomously, each experiment training for a fixed five minutes on one GPU, with every result appended to a `results.tsv` ledger and kept or reverted on the numbers.
-The training target is a simplified single-GPU implementation of Karpathy's nanochat (58,552 stars as of 2026-10-11).
-Karpathy announced it in March 2026 with a deliberately mythologizing framing: the repo is "the story of how it all began" for a future where agent swarms run research.
+Andrej Karpathy's open-source research loop on GitHub: an AI coding agent edits a training script inside a deliberately three-file repository, runs five-minute experiments on a single GPU, and keeps or discards each one on the measured validation loss, with every result appended to a running ledger.
+The training target is a simplified single-GPU implementation of Karpathy's nanochat, and the agent-facing instructions live in a Markdown file the human edits.
+Free on GitHub, declared MIT in its README though the repository ships no LICENSE file.
 
 ## Status
 
@@ -76,6 +75,7 @@ Not for anyone who needs a maintained tool, a license that permits reuse, or res
 - 2026-12-25 - Rotation re-verification: status unchanged (last push still 2026-03-26, no releases, no LICENSE file with the README's MIT declaration intact and the nanochat base quiet since September 7); every cited URL re-fetched, all live.
 - 2027-01-01 - Rotation re-verification: status unchanged (last push still 2026-03-26, no releases, no LICENSE file with the README's MIT declaration intact and the nanochat base still quiet since September 7); every cited URL re-fetched, all live.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the file-by-file enumeration, the run walkthrough, the star figure, and the March 2026 announcement framing; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -14,13 +14,9 @@ Recursive Language Models (RLMs) are an inference paradigm in which a language m
 
 ## What it is
 
-A call to `rlm.completion(prompt, model)` replaces a plain completion call: the prompt becomes a variable in a REPL environment the model queries with Python code, and sub-model calls are functions that code invokes, so the model itself decides how to decompose and what to read.
-
-It is MIT-licensed Python (`pip install rlms`) from Alex Zhang and Omar Khattab at MIT CSAIL, with Tim Kraska on the paper, running any API-based or local model as the root and sub-calls.
-
-The REPL is pluggable: LocalREPL and IPythonREPL run in the host process, DockerREPL and ModalREPL sandbox it, and the repository ships a training environment on Prime Intellect's prime-rl so teams can post-train RLM behavior (release v0.1.4, 2026-12-06, added experimental speculative-PTC support).
-
-The idea was proposed in an October 2025 blog post and expanded into a NeurIPS 2026 paper (arXiv 2512.24601).
+A Python library that lets a language model answer from a prompt far longer than its context window: the prompt becomes a variable in a REPL the model queries with code, and the model recursively calls itself over the snippets it chooses to read.
+It runs any API-based or local model as the root and sub-calls, with the REPL pluggable between in-process and sandboxed backends.
+Free and open source under MIT, from Alex Zhang and Omar Khattab at MIT CSAIL.
 
 ## Status
 
@@ -69,6 +65,7 @@ Not for latency-sensitive production paths, and not for teams that need third-pa
 - 2026-12-29 - Created.
 - 2026-12-30 - Added this Changes section, missing at creation, and re-verified every cited URL in the rotation (all intact; the repository still pushed 2026-12-06 with v0.1.4 the newest release and PyPI at 0.1.4).
 - 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner Status ruling, removing the star figure and the paper-results and reception prose, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the REPL backend enumeration, and the release and proposal history; the facts are unchanged and the blog-post reference grounding only the removed proposal sentence went with it.
 
 ## See also
 
@@ -81,7 +78,6 @@ Not for latency-sensitive production paths, and not for teams that need third-pa
 
 - https://github.com/alexzhang13/rlm - repository, README mechanism, REPL backends, install surface, and MIT license (fetched 2026-12-29)
 - https://arxiv.org/abs/2512.24601 - the NeurIPS 2026 paper: the two-orders-of-magnitude finding (fetched 2026-12-29)
-- https://alexzhang13.github.io/blog/2025/rlm/ - the October 2025 proposal post and its early results framing (fetched 2026-12-29)
 - https://alexzhang13.github.io/rlm/ - the work-in-progress documentation: REPL environments and client usage (fetched 2026-12-29)
 - https://api.github.com/repos/alexzhang13/rlm/releases/tags/v0.1.4 - the newest release object: speculative PTC support, 2026-12-06 (fetched 2026-12-29)
 - https://api.github.com/repos/alexzhang13/rlm - pushed date as of 2026-12-29 (fetched 2026-12-29)

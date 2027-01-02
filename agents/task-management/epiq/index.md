@@ -16,10 +16,10 @@ Epiq is an MIT-licensed, Git-native issue tracker that keeps the board as an app
 
 ## What it is
 
-A self-hosted, local-first tracker running as a terminal UI (built with Ink) and a browser GUI over one event-sourced engine: every change is an append-only event in a per-user log file, and the board is materialized deterministically by replay, with ULIDs plus last-known-edge references ordering concurrent events across machines.
-State lives in a managed Git worktree outside your checkout (`~/.epiq-global/worktrees/<id>`), project metadata in `.epiq/project.json`, so `:sync` over a git remote is the whole collaboration model, with no accounts, SaaS, or external services.
-Agents get three doors: an MCP server (`epiq-mcp`, thirty-odd tools) for deterministic access, an installable `SKILL.md` that teaches the recommended workflow, and per-agent identities, so each agent authors its own events, assigns itself, and shows up in the contributor list.
-Commits prefixed with a ticket's ref land in the ticket's inline code diff, where reviewers comment on lines, and the jolaflow identity maintains it under MIT.
+A self-hosted, local-first issue tracker that stores the board as an append-only event log synced through Git and replays it on demand, so unattended agent work becomes auditable history.
+It runs as a terminal UI and a browser GUI, keeps its state in a managed git worktree outside your checkout, and collaborates purely by syncing over a git remote, with no accounts or hosted service.
+Agents reach it through an MCP server, an installable skill file, and per-agent identities, so each agent authors its own events and shows up in the contributor list.
+The jolaflow identity maintains it, free and open source under MIT.
 
 ## Status
 
@@ -88,6 +88,7 @@ My disagreeable claim: the append-only event log is a better memory format for a
 - 2026-12-28 - Rotation re-verification with every cited URL re-fetched live (repository, API, README, the site, releases, the launch thread still at 91 points, npm, the chart with its dark variant answering the documented 403 transient inside the batch while its light variant and the fallback answered 200): nothing material changed, with v1.19.4 still the newest release and main one commit past it (the epiq.sh pitch sync), and counts refreshed (1 open issue and pull request, 1 issue by the search API, 10,199 npm downloads over the trailing month to 2026-12-28).
 - 2026-12-31 - Rotation re-verification with every cited URL re-fetched live (repository, API, README, the site, the launch thread, releases, npm): nothing material changed, with v1.19.4 still the newest release, pushed still 2026-12-21, main one commit past it, and counts refreshed (2 open issues and pull requests, 1 issue and 1 pull request by the search API, 9,105 npm downloads over the trailing month to 2026-12-31).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures, the release-train narratives, and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the path and tool enumerations and the event-ordering walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

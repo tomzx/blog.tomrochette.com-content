@@ -17,10 +17,8 @@ OpenAI Structured Outputs is an API capability that guarantees model responses a
 
 ## What it is
 
-**Two API surfaces expose the same constraint mechanism.**
-You can pass `text.format` with `type: json_schema` and `strict: true` on the Responses API (or `response_format` on Chat Completions) to structure the model's reply, or you can set `strict: true` on function and tool definitions to guarantee tool-call arguments match their schemas.
-The SDKs wrap both with typed parse helpers (Pydantic for Python, Zod for TypeScript, Sorbet `T::Struct` for the Ruby SDK), so `client.responses.parse()` returns a typed, parsed object directly.
-The feature shipped in August 2024 with gpt-4o-2024-08-06 and later models; the older JSON mode (`json_object`) only guarantees valid JSON, not schema adherence, and the docs recommend Structured Outputs over it wherever possible.
+OpenAI Structured Outputs is a first-party API capability from OpenAI that guarantees model responses and tool-call arguments match a JSON Schema you supply, enforced while the model generates rather than by retrying.
+It is available on the Responses and Chat Completions APIs, and the vendor's official SDKs return typed, parsed objects directly.
 
 ## Status
 
@@ -87,6 +85,7 @@ Not for schemas that genuinely need numeric ranges, pervasive optional keys, or 
 - 2026-12-26 - Rotation re-verification: all six references re-fetched and live, and the guide's lead example moved from gpt-6-astra to gpt-6.3-astra (the first lead change since 2026-09-12), while the pricing page split its columns into short and long context with the gpt-6-luna short figures unchanged at $0.10/$0.50 standard, $0.20/$1.00 fast, and $0.05/$0.25 batch (long context now $0.20/$0.75 standard, recorded in Price history); the cookbook, DevDay report, and Willison post holding.
 - 2027-01-01 - Rotation re-verification: all six references re-fetched and live, the guide still leading with gpt-6.3-astra, the pricing page re-read with gpt-6-luna unchanged across all three tiers (standard $0.10/$0.50 short and $0.20/$0.75 long, fast $0.20/$1.00 and $0.40/$1.50, batch $0.05/$0.25 and $0.10/$0.375, read from the rendered tier tables), and the cookbook, DevDay report, and Willison post holding; no claims changed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the parameter and SDK enumerations and the release history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

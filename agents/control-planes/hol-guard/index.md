@@ -16,11 +16,9 @@ HOL Guard (hashgraph-online/hol-guard) is an Apache-2.0 local-first runtime secu
 
 ## What it is
 
-A local runtime installed per harness with one script (`curl -fsSL https://hol.org/guard/install.sh | bash -s -- --harness <name> --mode install --verify`) or from PyPI, with no account required for local use.
-The coverage contract asserts seventeen harnesses on its alpha channel (Codex, Claude Code, OpenCode, GitHub Copilot CLI, Cursor, Cline, Antigravity CLI, Hermes, OpenClaw, Antigravity, Kimi Code, Grok Build, Pi, Oh My Pi, ZCode, Muse, and Paseo), each with its event surfaces, approval path, fail behavior, and named limitations, while its stable-channel entry records no reviewed assertions.
-Beyond command and secret guarding it inspects the supply chain around the agent: bundled skills, plugins, hooks, agent settings, and MCP server configuration, with a separate `plugin-scanner` CI action for publishers.
-Guard Cloud is the commercial layer on top: synced and searchable module settings, org-wide policy that local devices cannot weaken, team dashboards, and receipt sync across machines, while enforcement stays local and works offline.
-The vendor is HOL, a consortium (its site lists 34 ecosystem partners and 65 public repositories) that positions the guard as part of an agentic-AI standards effort rather than a single-company product.
+A local-first runtime security gate that evaluates a coding agent's shell commands, file reads, MCP tool calls, prompts, and package or skill installs before they run, returning allow, observe, ask, or block and recording local security receipts.
+It installs per harness across about seventeen coding-agent CLIs, and a paid Guard Cloud layer adds org-wide policy, dashboards, and receipt sync while enforcement stays local and works offline.
+The core is free and open source under Apache-2.0; the maker is HOL, a consortium rather than a single company.
 
 ## Status
 
@@ -111,6 +109,7 @@ Not for org-scale governance (that is a control plane, not a workstation guard),
 - 2026-12-29 - Volatile refresh: the default branch moved to the 2026-12-29 commits (the sandbox feature running everyday commands in the sandbox by default on Linux and Windows, beside guard fixes stopping needless prompts about Git reads that start with command and about a PATH setting that changes nothing); the counters refreshed by type (39 open issues, 75 open pull requests as of 2026-12-29).
 - 2027-01-01 - Volatile refresh: the default branch moved to the 2027-01-01 commits (the clusters features asking linked agents in order and about reviewed replies, the Spectra for A2UI opt-in command protection extension, and the sandbox cleanup); the counters refreshed by type (34 open issues, 67 open pull requests as of 2027-01-01); the expired coverage contract's renewal state carries, the 2027-01-01 re-fetch Cloudflare-blocked sixteen days past expiry.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star, fork, and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the harness enumeration, and the supply-chain tool list; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

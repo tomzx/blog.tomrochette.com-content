@@ -14,9 +14,9 @@ Chutes is a model-access platform built on Bittensor (subnet 64) that sells per-
 
 ## What it is
 
-Chutes serves open-weight models (Qwen, DeepSeek, Kimi, GLM, Gemma, plus Ergo and Inkling-2-Mini rows by the 2026-12-04 read, with Mistral-Nemo gone from the table) from hosted instances and charges by the million tokens, with no subscription required.
+Chutes serves many open-weight model families behind one OpenAI-compatible API from hosted instances, charging by the million tokens with no subscription required.
 Featured models run on confidential TEE compute, and billing accepts USD or TAO from a Bittensor wallet.
-A CLI can also deploy a private chute on self-serve GPU capacity billed per second, with a one-time deployment fee scaled to the GPU choice.
+You can also deploy private chutes on self-serve GPU capacity billed by the second, with a one-time deployment fee scaled to the GPU choice.
 
 ## Status
 
@@ -89,6 +89,7 @@ Claim to disagree with: after the 5x cap, Plus and Pro make little sense for cod
 - 2026-12-23 - Rotation re-verification: the pricing page's rate tables still render client-side with no rates in the condensed fetch, every figure standing at its 2026-12-11 read per the figures-absent ruling, and the page's PAYG framing held with no plan cards in the fetch; the three news posts, the deploy docs, and the InfoWorld review all re-fetched at 200 with no claim re-read needed; nothing moved, so no price history row.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched at 200 with the pricing page's rate tables still client-side and no rates in the condensed fetch, every figure standing at its 2026-12-11 read per the figures-absent ruling (the PAYG framing held, no plan cards in the fetch, the private GPU rate standing at its last dated read); nothing moved, so no price history row.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the model-row enumeration and its fetch-date trail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

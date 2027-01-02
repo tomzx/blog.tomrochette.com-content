@@ -18,11 +18,10 @@ puppyone is a free, Apache-2.0 desktop editor that opens any folder on your mach
 
 ## What it is
 
-An Electron desktop app for macOS and Windows (or an npm-installed CLI) that renders documents, spreadsheets, slides, PDFs, images, audio and video, 3D models, and code in place, so an agent works in the same folder you open.
-Agents connect four ways: a built-in puppyone Agent (trial credit, then pay as you go, or your own API key or local model), a bundled WorkBuddy agent, your installed coding CLIs (Claude Code, Codex, OpenCode, Cursor, Pi), and through the optional puppyone Cloud, consumer agents such as ChatGPT, Claude, and Manus or any MCP client.
-Every write lands in Git automatically: text gets line diffs, Word documents get a tracked-changes redline, binaries get a change summary, and any file or the whole folder rolls back to an earlier version.
-The same vendor runs a cloud service of the same name that its docs call a Context File System: SaaS connectors (Notion, GitHub, Gmail, Google Drive, Airtable) mounted into one file tree, per-agent access points scoped by path, audit logs, and distribution over MCP, REST, CLI, or local sync; the desktop app's cloud panel is Early Access.
-The maker is puppyone Tech Pte Ltd, and desktop telemetry is two documented pseudonymous events you can switch off.
+An Electron desktop app for macOS and Windows, also installable as a CLI, that renders documents, media, 3D models, and code in place, so an agent works in the same folder you open.
+Every write lands in Git automatically, with line diffs for text and tracked-changes redlines for Word documents, and any file or the whole folder rolls back to an earlier version.
+Agents connect through a built-in agent, your installed coding CLIs, or the optional puppyone Cloud, a Context File System that mounts SaaS connectors into one file tree.
+It is free under Apache-2.0 from puppyone Tech Pte Ltd.
 
 ## Status
 
@@ -98,6 +97,7 @@ Not for anyone needing a session grid, scheduled work, or a product with an inde
 - 2026-12-29 - Volatile re-verification on the pushed and released signals, recorded v0.7.2 (December 29, promoted from internal v0.7.2-internal.104, its body naming the build commit alone) above v0.7.1 as the desktop train's head.
 - 2027-01-01 - Volatile re-verification on the pushed signal: the repository pushed January 1, 2027 (Apache-2.0, not archived), the desktop train unchanged at v0.7.2 (December 29).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the agent and connector name enumerations, the connection walkthrough, and the telemetry detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

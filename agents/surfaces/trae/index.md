@@ -16,9 +16,8 @@ Trae is ByteDance's AI IDE, a closed-source VS Code fork with SOLO agent mode an
 
 ## What it is
 
-**A VS Code fork with an agent stack**: SOLO mode runs autonomous multi-step work, TraeWork runs concurrent cloud tasks (2 on the free tier up to 20 on Ultra), and autocomplete is unlimited on every paid tier.
-An associated open-source project, trae-agent (MIT, about 12k stars), provides ByteDance's general-purpose agent framework separately from the IDE itself.
-Enterprise sales run through BytePlus, ByteDance's enterprise arm.
+A closed-source VS Code fork by ByteDance: SOLO mode runs autonomous multi-step work, and TraeWork runs concurrent cloud tasks.
+ByteDance also publishes trae-agent, a separate MIT-licensed general-purpose agent framework, and enterprise sales run through its BytePlus arm.
 
 ## Status
 
@@ -91,6 +90,7 @@ Not for proprietary or regulated codebases, full stop.
 - 2026-12-22 - Rotation re-verification, cited URLs re-fetched live: the pricing page re-read with the monthly ladder unchanged (Free Auto-mode-only with limited usage and limited autocomplete, Pro $20 with 10 concurrent cloud tasks, Pro+ $60 with 15, Ultra $200 with 20 and model early access), and the dormant trae-agent record standing with no commit since February 5, 2026.
 - 2026-12-29 - Rotation re-verification, cited URLs re-fetched live: the pricing page re-read with the monthly ladder unchanged (Free Auto mode only with limited usage and limited autocomplete, Pro $20 with $20 usage and 10 concurrent cloud tasks, Pro+ $60 with 15, Ultra $200 with 20 and model early access) and the Compare Plans table present with the 5,000-completions and 2-cloud-task free-tier figures back in it, and the dormant trae-agent record standing with no commit since February 5, 2026 and no tagged release ever published.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star figure and the re-verification trails, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the tier metering detail and the star count; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,10 +16,9 @@ MetaClaw is an MIT-licensed meta-learning layer that sits in front of OpenClaw-f
 
 ## What it is
 
-A CLI (`metaclaw setup`, then `metaclaw start`) from an academic lab (aiming-lab) with a technical report that ranked first on Hugging Face Daily Papers in March 2026.
-It wraps multiple assistant harnesses (OpenClaw, IronClaw, PicoClaw, ZeroClaw, CoPaw, NanoClaw, NemoClaw) and runs in three modes: skills-only, reinforcement-learning-only, or auto (skills plus scheduled RL).
-The RL path trains against Tinker or MinT backends over APIs, so no GPU cluster is required, and slow updates only run during sleep hours, idle time, or calendar meetings, with support/query separation to keep stale rewards out.
-The memory side persists cross-session context per user and project (facts, preferences, history retrieved into prompts), ingests turns incrementally instead of at session end, and ships as a one-click OpenClaw extension.
+A MIT-licensed CLI from the academic aiming-lab that sits in front of OpenClaw-family assistant agents and improves their skills and cross-session memory from everyday conversations.
+It wraps seven OpenClaw-family harnesses (OpenClaw, IronClaw, PicoClaw, ZeroClaw, CoPaw, NanoClaw, NemoClaw), runs skills-only, reinforcement-learning-only, or both combined, and trains over the Tinker or MinT APIs with no GPU cluster, scheduling slow updates into sleep hours.
+Memory persists per user and project, ingested turn by turn, and installs as a one-click OpenClaw extension.
 
 ## Status
 
@@ -83,6 +82,7 @@ Not for production assistants (the project is dormant and unaudited), or anyone 
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (repository API, arXiv report, Hugging Face papers page, releases API, README), no facts changed; the dormancy record holds (no push since 2026-06-07, v0.4.1 still the newest tagged release); the stray blank line inside Changes collapsed.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the Hugging Face ranking reception line, and the training-pipeline detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

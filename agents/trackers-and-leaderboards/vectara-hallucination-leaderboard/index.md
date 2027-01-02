@@ -16,10 +16,9 @@ The Vectara Hallucination Leaderboard ranks LLMs by how often they hallucinate w
 
 ## What it is
 
-A GitHub repository carrying the ranked table, a Hugging Face Space rendering it interactively, and the judge question stated in the open: the README names HHEM-2.3, Vectara's commercial hallucination-evaluation model, as the model computing the rankings, and offers HHEM-2.1-Open, an Apache-2.0 open variant, for download on Hugging Face and Kaggle.
-Each refresh runs a fixed set of short-document summarization tasks per model and reports hallucination rate, factual consistency rate, answer rate, and average summary length; the README table is stamped "Last updated on November 30, 2026" (as of 2026-12-03; earlier stamps read October 16, October 22, and November 24), and the Space's files were last modified 2026-10-06.
-HHEM judges whether a summary is supported by its source, and it targets the case the model card calls "factual but hallucinated": an answer that is true in the world but contradicts the retrieved context.
-The work began at Vectara under Simon Hughes, who died in November 2023; the repository and model card both carry a memorial line, and Vectara has kept the leaderboard and the model updated since.
+A GitHub repository and Hugging Face Space ranking LLMs by how often their summaries of short documents hallucinate, with each refresh reporting hallucination rate and related rates per model.
+The judge is HHEM, Vectara's hallucination-detection model: the published rankings are computed by the commercial HHEM-2.3, while the earlier open variant, HHEM-2.1-Open, is downloadable under Apache-2.0.
+It is published by Vectara, a RAG vendor, which has maintained the board since its founding author Simon Hughes died in 2023.
 
 ## Status
 **Active.**
@@ -79,6 +78,7 @@ My disagreeable claim: the Answer Rate column is the most interesting number on 
 - 2026-12-26 - Rotation re-verification with every cited URL re-fetched live: everything unchanged (the README stamp November 30, the leader antgroup/finix_s1_32b at 1.8 percent, the Space at 205 likes with files modified 2026-10-06 and runtime RUNNING, the repository pushed 2026-12-01 with the PR #199 merge still the default branch's newest commit, Apache-2.0, both HN threads at 65 and 107 points, and the footprint search at exactly four stories), and the judge model's rolling downloads refreshed (77,071 as of 2026-12-26, down from 96,272, no release between, gated still false).
 - 2026-12-29 - Volatile re-verification after the repository's 2026-12-28 pushed_at movement: the default branch's newest commit remains the PR #199 merge of 2026-12-01 (a side-branch push, checked per the standing pushed_at ruling), the README stamp holds at November 30, 2026 with the leader unchanged (antgroup/finix_s1_32b at 1.8 percent), and the judge model's rolling downloads refreshed (76,983 as of 2026-12-29, down from 77,071, no release between, gated still false).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the refresh-stamp and fetch trail and the task-mechanics detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

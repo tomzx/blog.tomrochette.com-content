@@ -16,10 +16,9 @@ AI-Researcher is HKU Data Intelligence Lab's fully autonomous research system th
 
 ## What it is
 
-A Python system (github.com/HKUDS/AI-Researcher, MIT since 2026-12-18, open-sourced May 11, 2025) by Jiabin Tang, Lianghao Xia, Zhonghang Li, and advisor Chao Huang of HKU, with the paper (arXiv 2505.18705) accepted as a Spotlight paper at NeurIPS 2025.
-Input arrives at two levels: a detailed idea description the system develops as specified, or a brief research direction it expands itself.
-The paper describes orchestration of the complete pipeline from literature review and hypothesis generation to algorithm implementation and publication-ready manuscript preparation, evaluated on Scientist-Bench, a benchmark of state-of-the-art papers across AI domains with guided-innovation and open-ended tracks.
-The GitHub description points to novix.science/chat as the production-ready version.
+A Python system that takes a research idea through literature review, hypothesis generation, algorithm implementation, and publication-ready manuscript writing, accepting either a detailed idea it develops as specified or a brief direction it expands itself.
+It ships with Scientist-Bench, its makers' benchmark for scoring research systems, and a hosted production version lives at novix.science.
+Free and open source under MIT, made by HKU Data Intelligence Lab.
 
 ## Status
 
@@ -84,6 +83,7 @@ Not yet for anyone needing a proven maintained system: the reopening has days, n
 - 2027-01-01 - Volatile re-verification: recorded #125's research-harness workflow orchestration (December 31) and #126 to #128 (January 1: durable workflow checkpoints with request replay, the Codex CLI harness hardening, and external-harness LaTeX paper generation with compilation self-repair), and the push date moved to January 1, all unreleased past v0.3.0.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the open-sourcing and license-arrival dates, the author enumeration, and the pipeline walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,10 +16,9 @@ Navan Chauhan is a founding member of StrongDM's three-person AI team and a blog
 
 ## What it is
 
-A personal blog (web.navan.dev, fifteen posts in 2026, seven of them agent-era, newest "What's in a ring?" 2026-11-29, a non-agent home-telephony piece, after "Just lob it up to LeBron" 2026-11-23 and the computer-use experiment "Making Claude Play with my CoC" 2026-11-14), a GitHub fleet of 75 public repos, and a founding seat on StrongDM's AI team.
-The team (Justin McCarthy, Jay Taylor, and Chauhan, formed July 2025) published "Software Factories and the Agentic Moment" on 2026-02-06, the essay that anchors the field's dark-factory vocabulary: specs and scenarios drive agents, code is neither written nor reviewed by humans, and satisfaction is measured probabilistically against a Digital Twin Universe of behavioral clones of Okta, Jira, Slack, and Google's docs suite.
-His own factory essay, "How to Build Your Own Software Factory" (2026-05-06), is the practical companion: define what you manufacture, build the seed, make the no-op case mandatory, validate outside the agent's claims, and treat failure as data for the pipeline.
-Around that core he writes agentic-loop economics ("The Unreasonable Effectiveness of Agentic Loops", 2026-03-17), reverse-engineers harness internals ("Peeking Into Claude Code", 2026-02-24, the Bun binary, prompt assembly, and tool schemas), and maps the next interface ("On Computer Use", 2026-08-19, a chief-of-staff agent driving cloud boxes instead of a coding-agent UI).
+A personal blog (web.navan.dev), a GitHub account of dozens of public repos, and a founding seat on StrongDM's three-person AI team.
+His writing documents the team's no-human-review software factory: agents driven by specs and scenarios, code neither written nor reviewed by humans, and validation kept outside the agent's own claims, plus essays on agentic loops, harness internals, and computer use.
+All of it free to read.
 
 ## Status
 
@@ -72,6 +71,7 @@ Not for readers who want daily output, a cloneable reference implementation, or 
 - 2026-12-19 - Rotation re-verification, every cited URL re-fetched and live: no new post since "What's in a ring?" (2026-11-29, the 2026 count still fifteen with seven agent-era), his newest thread answer still 2026-10-16 with the breakout thread unchanged, and GitHub reads 146 followers with the public-repo count up from 73 to 75.
 - 2026-12-28 - Rotation re-verification, every cited URL re-fetched and live: no new post since "What's in a ring?" (2026-11-29, the 2026 count still fifteen with seven agent-era), his newest thread answer still 2026-10-16 with the breakout thread unchanged, and GitHub reads 148 followers with the public-repo count up from 75 to 78.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the post-title and date enumerations and the essay walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

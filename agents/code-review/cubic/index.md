@@ -16,10 +16,9 @@ cubic is a closed-source AI code review platform (a GitHub app with a pre-push C
 ## What it is
 
 **The pitch is review with whole-codebase context plus a human-friendly review surface, now with a frontier-model vendor behind it.**
-Reviews run in an isolated container against the whole codebase and the team's rules, not just the diff, and the sandbox is torn down afterward with the code deleted per the YC launch post.
-It learns rules from the team's past review comments, takes plain-English rules, auto-approves low-risk pull requests behind a 1-to-5 merge-confidence score, and hands findings to coding agents (Claude Code, Codex, Cursor) to fix.
-Surfaces: PR comments through a GitHub app, a CLI that runs the same review before you push, a web and desktop review UI ("Linear for PRs": changes in reading order, architecture diagrams, a review inbox, two-way GitHub sync), nightly agent scans that open tickets and one-click fixes, and an MCP server beside Jira, Linear, Asana, and Confluence integrations.
-It is proprietary SaaS from cubic (YC Spring 2025, London, six people at the acquisition, founder and CEO Paul Sanglé-Ferrière), whose public GitHub presence is the mrge-io org's MCP wrapper, a Kiro plugin, and benchmark mirror repos.
+Reviews run against the whole codebase and the team's rules in an isolated container that is torn down with the code deleted afterward, learning conventions from past review comments and plain-English rules, auto-approving low-risk pull requests, and handing findings to coding agents to fix.
+It reaches you through PR comments from a GitHub app, a pre-push CLI, and a web and desktop review interface, with nightly whole-codebase scans.
+It is proprietary SaaS from cubic (YC Spring 2025, London, founder Paul Sanglé-Ferrière), which Cohere acquired in November 2026.
 
 ## Status
 
@@ -78,6 +77,7 @@ My disagreeable take: cubic is the first reviewer in this category acquired for 
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched live; prices unchanged (Team $40, Pro $99, Max $200 per developer per month billed monthly, the 40,000, 80,000, and 160,000 line allowances standing), the homepage's #1-benchmark, auto-approve, merge-confidence, and every-night-at-02:00 claims still displayed, and the HN acquisition search still returning only the same two unrelated stories; the YC directory now lists cubic's status as Acquired rather than Active, corroborating the November 13 acquisition on the record itself.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched live; prices unchanged (Team $40, Pro $99, Max $200 per developer per month billed monthly, the 40,000, 80,000, and 160,000 line allowances standing), the homepage's #1-benchmark, auto-approve, merge-confidence, and every-night-at-02:00 claims still displayed, and the HN acquisition search still returning only the same two unrelated stories; no factual drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the documentation citations, the agent-name enumerations, and the GitHub-presence inventory; the mrge-io reference grounding only that removed line went with it, and the other facts and references are unchanged.
 
 ## See also
 
@@ -97,7 +97,6 @@ My disagreeable take: cubic is the first reviewer in this category acquired for 
 - https://betakit.com/cohere-buys-ai-code-review-startup-cubic-as-acquisition-spree-continues/ - the third-party deal record: terms undisclosed, London-based per YC, fourth 2026 acquisition
 - https://secnews.co.uk/2026/11/cohere-acquires-cubic-london-ai-code-review/ - the critical detail source: YC Spring 2025, team of six, the free starter tier and yearly-rate reading, SOC 2 and no-storage claims
 - https://www.ycombinator.com/companies/cubic - YC Spring 2025, London, team size 6, founder Paul Sanglé-Ferrière, status now Acquired
-- https://api.github.com/orgs/mrge-io - the org behind cubic.dev, holding the cubic MCP wrapper, the Kiro plugin, and benchmark mirror repos
 - https://api.github.com/repositories/350360184/pulls/20771 - the cal.com launch-demo pull request behind the YC post's see-it-in-action link, closed, created 2025-04-18
 - https://codereview.withmartian.com - the Martian benchmark site, a client-rendered shell to fetchers, so the board is grounded in the two vendors' March 2026 posts
 - https://hn.algolia.com/api/v1/search?query=cubic%20cohere&tags=story - the acquisition search grounding the Cautions no-community-footprint line: zero cubic or Cohere threads

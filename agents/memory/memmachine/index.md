@@ -16,10 +16,10 @@ MemMachine is an Apache-2.0 memory layer for AI agents, incubated by MemVerge, t
 
 ## What it is
 
-A server (Docker or pip, memmachine-client and memmachine-server on PyPI at 0.4.0) exposing add and search through a Python SDK, a TypeScript SDK, a REST API, and a native MCP server (stdio and HTTP) for Claude Desktop, Cursor, and other MCP clients.
+A server (Docker or pip) exposing add and search through Python and TypeScript SDKs, a REST API, and a native MCP server for Claude Desktop, Cursor, and other MCP clients.
 Episodic memory lands in a graph database (Neo4j) as conversational context, profile memory lands in SQL as long-term user facts, and a short-term working set covers the live session.
-Prebuilt integrations cover LangChain, LangGraph, CrewAI, LlamaIndex, AWS Strands, n8n, Dify, and FastGPT, plus an NVIDIA NeMo Agent Toolkit integration announced in April 2026.
-The project was incubated inside MemVerge and is now described as community-driven, with MemVerge engineering still assigned and an enterprise version announced.
+Prebuilt integrations cover eight frameworks from LangChain and LangGraph to CrewAI and n8n, plus the NVIDIA NeMo Agent Toolkit.
+The project was incubated inside MemVerge, self-hosts free under Apache-2.0, and also offers a free cloud account with an enterprise version announced.
 
 ## Status
 
@@ -96,6 +96,7 @@ My disagreeable claim: publishing zero numbers in a benchmark-obsessed category 
 - 2026-12-31 - Volatile re-verification: no release after v0.4.0; the pending batch extended from 53 to 56 commits past the tag (December 30-to-31: the duplicate-UUID upsert refusal #2160, the dead integrations and OpenClaw plugin removed #2165, and the design-doc corrections); the push date refreshed to 2026-12-31.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the package-version detail, the integration enumeration, and the arrival dates; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

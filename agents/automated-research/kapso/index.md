@@ -16,12 +16,9 @@ Kapso is Leeroo's MIT-licensed framework of long-running agents that run optimiz
 
 ## What it is
 
-A Python package (`pip install leeroo-kapso`, Python 3.10+, created 2025-12-07) by Leeroo, a YC X25 company.
-It runs its inference through coding-agent CLIs with no direct-API fallback: Claude Code for ideation and implementation, Codex for research and judging, with an optional OpenAI key only for embeddings.
-Four documented pillars, renamed in the v0.8.0 redesign: `.build()` runs a brief-driven campaign of candidates implemented on their own branches, measured, and kept or refined, `.learn()` mines a finished campaign into evidence-priced lesson cards, the `experience` subcommands and `.load_experience()` serve a build exactly what it loads (your bank, the hosted Leeroopedia gate, a shared team bank, or a corpus ingested from a repository, a researched question, or since v0.9.0 a paper), and `.deploy()` turns a solution into running software on local, Docker, Modal, BentoCloud, or LangGraph Platform targets.
-Four harnesses ship bundled (predictive modelling and competitive programming from the redesign, plus agent-engineering and data-engineering, which v0.9.3 moved in from examples where only a repository clone reached them), the examples carry a trading harness, and a Kapso plugin installs the setup, objective, harness, and review skills into Claude Code or Codex in one line.
-The technical report (arXiv 2601.21526, January 2026, by Alireza Nadafian, Alireza Mohammadshahi, and Majid Yazdani) describes a git-native experimentation engine where every attempt is a branch, a knowledge system over repositories and papers, and a cognitive memory layer distilling lessons from run logs, diffs, and evaluator feedback.
-Leeroopedia, the project's hosted ML knowledge wiki, connects as an MCP server during campaigns.
+An MIT-licensed Python framework by Leeroo, a YC X25 company, that runs optimization campaigns over AI and data systems: you state an objective and an evaluator, and it grows a tree of coding-agent experiments, keeping what measures well and deploying the winners as running software.
+It drives coding agents such as Claude Code and Codex rather than calling model APIs directly, and distills each campaign's lessons into an evidence-priced knowledge bank the next campaign loads.
+The company's hosted Leeroopedia machine-learning knowledge wiki can plug into campaigns alongside it.
 
 ## Status
 
@@ -90,6 +87,7 @@ Not for anyone needing independently audited headline numbers or a large user co
 - 2026-12-30 - Volatile re-verification: recorded the December 27-30 batches (the gate server starting without the ingestion stack #264, the deploy timeout and manifest-line fixes, the `kapso learn dev ab` A/B bank check #267 with the check optional, and the deploy deadline-group fix #265), none of it released past v0.9.9, and the push date moved to December 30, with the README's RelBench claim now naming KumoRFM-v2, RT-J, and ID-GNN beside its first-on-all-three marking still under review.
 - 2027-01-01 - Volatile re-verification: recorded the v1.0.0 release (published December 31, PyPI serving 1.0.0 at the re-read), the project's first 1.0 after the pre-1.0 era, its notes collecting the work since v0.9.9 (the optional learn-dev-ab A/B bank check, Codex across ideation, and the recognised usage limit), and the push date moved to January 1.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the pillar and harness enumerations, the version history, and the pipeline walkthrough; the v0.9.0 and v0.9.3 release-note references that grounded only that removed content went with it.
 
 ## See also
 
@@ -101,8 +99,6 @@ Not for anyone needing independently audited headline numbers or a large user co
 ## References
 
 - https://github.com/Leeroo-AI/kapso - repository, MIT license, benchmark claims, and the v1.0.0 release published 2026-12-31 with the last push 2027-01-01 (404 from 2026-12-01 to 2026-12-15 while the repository was private, answering again as of 2026-12-23, marker withdrawn) <!-- preflight-allow: https://github.com/Leeroo-AI/kapso -->
-- https://api.github.com/repos/Leeroo-AI/kapso/releases/latest - the v0.9.0 notes behind the since-v0.9.0 experience paper ingestion (fetched 200, 2026-11-07) (404 from 2026-12-01 to 2026-12-15 while the repository was private, answering again as of 2026-12-23, marker withdrawn) <!-- preflight-allow: https://api.github.com/repos/Leeroo-AI/kapso/releases/latest -->
-- https://api.github.com/repos/Leeroo-AI/kapso/releases/tags/v0.9.3 - the v0.9.3 notes behind the agent-engineering and data-engineering harnesses' move into the package (fetched 200, 2026-11-14) (404 from 2026-12-01 to 2026-12-15 while the repository was private, answering again as of 2026-12-23, marker withdrawn) <!-- preflight-allow: https://api.github.com/repos/Leeroo-AI/kapso/releases/tags/v0.9.3 -->
 - https://raw.githubusercontent.com/Leeroo-AI/kapso/main/README.md - the pillar table, CLI requirements, harness and plugin lines, deploy targets, and the benchmark claims, with the PyPI name-collision warning present at the 2026-11-07 fetch and gone at the 2026-11-24 re-fetch (fetched 200, 2026-11-07 and 2026-11-24) (404 from 2026-12-01 to 2026-12-15 while the repository was private, answering again as of 2026-12-23, marker withdrawn) <!-- preflight-allow: https://raw.githubusercontent.com/Leeroo-AI/kapso/main/README.md -->
 - https://arxiv.org/abs/2601.21526 - the technical report: git-native experimentation engine, knowledge system, and cognitive memory layer (fetched 200, 2026-10-11)
 - https://pypi.org/pypi/leeroo-kapso/json - package metadata: MIT license, Python 3.10+ requirement, latest read 0.9.9 on 2026-12-23 (fetched 200, 2026-12-23)

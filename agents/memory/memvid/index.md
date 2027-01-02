@@ -17,10 +17,9 @@ Memvid is a portable single-file memory engine: a Rust core packs documents, emb
 
 ## What it is
 
-An Apache-2.0 repository under Memvid, Inc., with a Rust crate (`memvid-core` 2.0), an npm SDK and CLI, and a PyPI SDK.
-The v2 model is "Smart Frames": append-only immutable frames carrying content, timestamps, and checksums, grouped for compression and parallel reads inside a single `.mv2` file whose layout is a 4KB header, an embedded write-ahead log, compressed data segments, a Tantivy BM25 index, an optional HNSW vector index, a time index, and a table of contents.
-Capsules (`.mv2`) add shareable units with rules and expiry, and an optional password-encrypted variant exists.
-The marketing site now sells an enterprise "knowledge layer" engagement around the same file format, with demo-call pricing and no published numbers.
+An Apache-2.0 memory engine from Memvid, Inc. that packs documents, embeddings, and indexes into one portable `.mv2` file, read by agents through SDKs and a CLI with no server or database behind it.
+The file holds append-only immutable frames, so it doubles as a timeline of past memory states, and shareable capsules add rules, expiry, and optional password protection.
+The company sells an enterprise engagement around the same format through demo calls, with no published pricing.
 
 ## Status
 
@@ -84,6 +83,7 @@ Not for teams needing a maintained dependency today, multi-user memory, or any c
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live, no facts changed (the repository still pushed 2026-07-14 with v2.0.140 still the newest tagged release, npm and PyPI both re-read frozen at 2.0.160, the archived dispute page intact, and www.memvid.com still serving 402 to both fetch kinds with the citation standing).
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the package enumeration and the file-layout walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

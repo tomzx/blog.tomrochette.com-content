@@ -17,14 +17,8 @@ Qodo is an AI code review and governance platform (formerly CodiumAI) whose MIT-
 ## What it is
 
 **Two products share one name, and the gap between them is the whole story.**
-The open-source half is PR-Agent (now under the PR-Agent GitHub organization), a community-maintained reviewer that runs /describe, /review, /improve, and /ask as PR comments or CLI calls against GitHub, GitLab, Bitbucket, Azure DevOps, and Gitea, self-hosted with any model LiteLLM can reach.
-The commercial half is Qodo (the former Qodo Merge), a hosted review platform with a context engine, rules mined from PR history, cross-repo review, and dashboards.
-On September 9, 2026 it launched the Agentic Toolbox, a CLI-installed pack of skills (codebase wisdom, pre-PR local review, rules retrieval, review-issue resolution) that puts that commercial engine inside Claude Code, Codex, and Kiro sessions.
-On September 15, 2026 it launched the Software Map in beta, an automatically derived map of repos, service contracts, and blast radius that layers review findings over the architecture and feeds its review agents.
-On October 1, 2026 it shipped Qodo 3.0, repositioning the platform as quality control for the agentic software factory: PR Triage (research preview) groups cross-repo work packages with blast radius and review order, review runs as a swarm of specialized agents, PR Insights exposes what the system learned from the team's review decisions, and enterprise surfaces add Gerrit, on-prem, air-gapped, and NVIDIA Nemotron models.
-On November 18, 2026 it launched Auto Approval Workflows (beta): a reviewed pull request that meets the team's criteria on finding severity, blast radius, and rule compliance is approved as qodo-bot, which counts as one approval while required reviewers and code owners still apply, or is labeled Qodo approved, guards keep listed repositories, paths, and authors with a person, and the approval is withdrawn when a new commit no longer qualifies.
-The same launch added Agent Session Review (research preview), a `/qodo-agent-session-review` skill that packages every pull request a coding agent created in one session, across repositories, into a work package of plan deviations, a reading order, and evidence-tied risks.
-The repo description draws the line in one sentence: "This project is not the Qodo free tier."
+The open-source half is PR-Agent, a community-maintained MIT reviewer that runs as PR comments or CLI calls against GitHub, GitLab, Bitbucket, Azure DevOps, and Gitea, self-hosted with any model.
+The commercial half is Qodo, a proprietary hosted review platform with a context engine, rules mined from PR history, cross-repo review, and dashboards.
 
 ## Status
 
@@ -127,6 +121,7 @@ I also think the PR-Agent donation is less a gift than a repositioning: the repo
 - 2026-12-29 - Volatile re-verification: pushed_at moved to December 28 on side branches with main's latest commit staying December 23; v0.51.0 still the latest release.
 - 2027-01-01 - Volatile re-verification: pushed_at and main's latest commit both moved to December 30 (docs dependency bumps, #5395 and #5269); v0.51.0 still the latest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the launch-by-launch feature history and the repo-description quotation; the four launch-post references grounding only that removed history went with them, and the other facts and references are unchanged.
 
 ## See also
 
@@ -143,10 +138,6 @@ I also think the PR-Agent donation is less a gift than a repositioning: the repo
 - https://docs.pr-agent.ai/commands/ - the full OSS command surface, including the /help_docs disabling
 - https://www.qodo.ai/ - positioning, context engine, rules system, the self-reported benchmark claim, and the credit FAQ (now matching the pricing page's packs)
 - https://www.qodo.ai/pricing/ - Pro Team credit pricing ($0.015 per credit, the $30, $60, and $240 packs, overage at the same rate under a monthly spending cap), no permanent free tier, credits expiring monthly
-- https://www.qodo.ai/blog/introducing-qodos-agentic-toolbox/ - the Agentic Toolbox launch post, September 9, 2026, skills and plugin surface
-- https://www.qodo.ai/blog/introducing-qodos-software-map/ - the Software Map beta launch post, September 15, 2026, blast radius and contracts as review-agent context
-- https://www.qodo.ai/blog/what-every-software-factory-needs-that-no-model-will-provide/ - the Qodo 3.0 announcement essay, October 1, 2026: PR Triage research preview, swarm review, PR Insights, Gerrit and on-prem surfaces
-- https://www.qodo.ai/blog/introducing-auto-approval-workflows-and-agent-session-review/ - the November 18, 2026 launch post: Auto Approval Workflows (beta) with its criteria, qodo-bot approvals, guards, and approval withdrawal, and Agent Session Review (research preview)
 - https://www.qodo.ai/solutions/open-source/ - free commercial review for qualified OSS projects
 - https://kudelskisecurity.com/research/qodo-dynaconf-aws-admin-key-leaked-twice - critical source: PR comment to RCE and AWS admin key on Qodo Merge Pro, fixed October 2025
 - https://hn.algolia.com/api/v1/search?query=pr-agent&tags=story - PR-Agent's thin HN footprint and the 2024 $19/month pricing quote grounding the Price history row

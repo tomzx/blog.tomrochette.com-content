@@ -16,10 +16,9 @@ Agent Laboratory is Samuel Schmidgall and collaborators' MIT-licensed framework 
 
 ## What it is
 
-A Python framework (github.com/SamuelSchmidgall/AgentLaboratory, MIT) from a January 2025 paper (arXiv 2501.04227) by Schmidgall, Yusheng Su, and eight coauthors across AMD and academic partners.
-Three phases run by specialized agents: literature review over arXiv, experimentation through the mle-solver, and report writing through the paper-solver.
-The mle-solver iterates code with two commands, REPLACE and EDIT, keeping a pool of top programs scored by a scoring function, with up to three repair attempts before a compile error retires a candidate.
-AgentRxiv (arXiv 2503.18102, March 2025) extends it with a preprint server where autonomous labs upload, search, and build on each other's papers.
+A Python framework you run yourself that takes a human-supplied research idea through literature review, experimentation, and report writing with specialized agents, designed so the human pilots and the agents assist.
+Its companion AgentRxiv adds a preprint server where autonomous labs upload and build on each other's papers.
+Free and open source under MIT, from Samuel Schmidgall and collaborators at AMD and academic partners.
 
 ## Status
 
@@ -75,6 +74,7 @@ Not for anyone choosing a maintained tool today: the repository has been dormant
 - 2027-01-01 - Rotation re-verification: all cited references re-fetched and live, status unchanged (last push still 2025-08-20, not archived, re-read through the batched repository-state pass, the two zero-comment Hacker News submissions still the whole footprint); a liveness pass, with the recorded figures standing.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the author enumeration, the solver-mechanics walkthrough, and the arXiv-number enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,10 +16,9 @@ Helmor is an Apache-2.0, local-first desktop workbench that orchestrates coding 
 
 ## What it is
 
-A desktop app (Tauri plus React, buildable from source with Bun) from dohooo that runs Claude Code, Codex, Cursor, OpenCode, and Kimi Code, each in its own git worktree and branch under `~/helmor/workspaces/`.
-Every workspace holds the conversation, diffs, a Monaco editor, and terminals side by side, with one-click actions to create a PR or MR, merge, fix CI, resolve conflicts, and stack PRs against GitHub or GitLab.
-Agent CLIs are bundled so there is nothing extra to install, and it adds a `helmor` CLI and an MCP server over stdio so a terminal or another agent can drive it, plus skills, a quick-launch panel (Shift+Option+Space), a Terminal Mode that runs prompts in the agent's native TUI, and an experimental mobile companion over a Cloudflare tunnel.
-macOS (Apple Silicon and Intel) and Windows x64 are the supported desktop platforms.
+Helmor is a free Apache-2.0 desktop workbench from dohooo that runs coding agents like Claude Code, Codex, and Cursor, each in its own git worktree.
+It carries every workspace through review, testing, and one-click PR and merge actions against GitHub or GitLab, and a companion CLI and MCP server let a terminal or another agent drive it.
+It runs on macOS (Apple Silicon and Intel) and Windows x64.
 
 ## Status
 
@@ -81,6 +80,7 @@ Not for Linux users, and not for anyone who needs fleet-scale orchestration or a
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the hysenlabs page again served Cloudflare 522, the state its 2026-12-13 marker records, with v0.46.0 (2026-07-24) still the latest release and the repository quiet since 2026-08-22.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the hysenlabs page again served Cloudflare 522, the state its 2026-12-13 marker records, with v0.46.0 (2026-07-24) still the latest release and the repository quiet since 2026-08-22.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the build and stack details, the feature enumerations, and the workspace-path mentions; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

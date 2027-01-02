@@ -16,11 +16,9 @@ Lanes is a freemium, native macOS workspace that runs many CLI coding agents as 
 
 ## What it is
 
-A native macOS app (Apple Silicon and Intel, macOS Ventura or later) from Lanes, installed with `brew install --cask lanes-sh/lanes/lanes`.
-Each issue is a board card that moves through Planning, Implementation, Review, and Done, and each card holds live PTY-backed terminal sessions (Claude Code and Codex detected and resumed natively, any other CLI as a plain shell), a generated worktree and branch, and an inline diff.
-Around the agent surface it ships a git client, a Monaco editor, a read-only SQLite browser, dependency links with cycle detection, quick commands, voice dictation, and a local MCP server so an agent can read the board and start sessions.
-The second half is Lanes Link, a self-hostable MCP endpoint (Apache-2.0, one endpoint you own) that holds accounts, memory, tasks, skills, identity, and a vault behind deny-by-default access profiles and a hash-chained audit log, plus Lanes Forms and per-second Lanes Compute GPUs.
-The app runs agents locally, never proxies model calls, and points sessions at whatever provider you configure, including local Ollama or LM Studio.
+Lanes is a freemium native macOS app (Apple Silicon and Intel, macOS Ventura or later) that runs many CLI coding agents as parallel terminal sessions, each tied to an issue board card and its own git worktree with an inline diff for review.
+It pairs the desktop app with Lanes Link, a free Apache-2.0, self-hostable access endpoint that governs what your agents may reach, plus Forms and per-second GPU compute.
+Agents run locally on whatever provider you configure, with model calls never proxied.
 
 ## Status
 
@@ -91,6 +89,7 @@ Not for Windows or Linux shops, and not for anyone who needs a verifiably open l
 - 2026-12-22 - Volatile refresh: recorded v0.50.4 (2026-12-21).
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v0.50.4 (2026-12-21) still the latest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command and the feature enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

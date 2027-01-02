@@ -16,11 +16,9 @@ The Code Atelier Governance SDK (code-atelier-governance) is an MIT-licensed Pyt
 
 ## What it is
 
-`pip install code-atelier-governance` exposes a `GovernanceSDK` with eight modules: Audit, Scope, Cost, Gates, Loop Detection, Presence, Contracts, and Compliance.
-Scope is a per-agent allowlist with hidden tools removed from the LLM context and default deny; Cost enforces token and USD caps per session and per agent-day with built-in pricing for more than twenty models and a combined budget query; Gates issues single-use HMAC-bound approval tokens for high-risk actions.
-The audit trail is an append-only HMAC chain with optional Ed25519 per-row signatures, on-demand chain verification, and EU AI Act Article 12 evidence reports.
-Integrations are one-line wrappers for OpenAI, Anthropic, and LangChain, plus a sync wrapper for Flask and Django, and everything depends only on a Postgres connection string, with an optional read-only console.
-The vendor is Code Atelier, and the source lives at imleopereira/agentic-governance.
+A Python SDK that wraps LLM clients and tool calls in pre-execution enforcement gates covering scope, cost budgets, human approvals, loop detection, and presence, writing an append-only HMAC-chained audit trail to the Postgres your application already runs.
+It integrates with OpenAI, Anthropic, and LangChain clients through one-line wrappers.
+Free and open source under MIT, made by Code Atelier, with the source at imleopereira/agentic-governance.
 
 ## Status
 
@@ -84,6 +82,7 @@ A hosted platform exists through an opt-in bridge that dual-writes audit events 
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the governance page with its Article 12 framing intact, the quickstart page serving at 0.7.3, the repository, the PyPI API, and the production-branch changelog still holding its unreleased halt-path notes); the repository and PyPI unchanged again (0 stars, 0 forks, 0 open issues and pull requests, v0.7.3 with 11 releases, dormant since 2026-07-23, the HN search still returning nothing); no drift.
 - 2027-01-01 - Full rotation re-verification: every cited URL re-fetched and live (the governance and quickstart pages with the Article 12 framing intact at 0.7.3, the repository, the PyPI API at 0.7.3, and the production-branch changelog still holding its unreleased halt-path notes); the repository and PyPI unchanged again (0 stars, 0 forks, 0 open issues and pull requests, v0.7.3 with 11 releases, dormant since 2026-07-23); no drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the community-footprint commentary, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command and the module and integration enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

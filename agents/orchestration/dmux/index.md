@@ -17,11 +17,9 @@ dmux is an MIT-licensed terminal multiplexer for coding agents: a tmux-based TUI
 
 ## What it is
 
-Install with `npm install -g dmux`, run `dmux` in a repo, press `n`, type a prompt, and pick one or more agents.
-**Each pane is a full working copy: dmux creates the worktree, names the branch with an AI-generated label, launches the chosen CLIs, and later merges or opens a GitHub PR from a pane menu.**
-It supports Claude Code, Codex, OpenCode, Cline, Gemini, Qwen, Amp, pi, Cursor, Copilot, and Crush CLIs, plus plain terminal panes that restore their last directory and even resume interrupted agent conversations.
-Requirements are Node 18+, tmux 3.0+, and git 2.20+.
-Extras include lifecycle hooks (worktree create, pre-merge, post-merge), macOS notifications, a file browser, pane hiding, and multi-project sessions.
+A terminal multiplexer for coding agents built by the standardagents project led by Justin Schroeder (FormKit) and Boyd: each task pane gets its own git worktree and branch, and dmux later merges the work or opens a GitHub pull request.
+It drives eleven coding-agent CLIs (Claude Code, Codex, OpenCode, and more) beside plain terminal panes that resume interrupted agent conversations, all running locally inside tmux.
+Free and open source under MIT.
 
 ## Status
 
@@ -81,6 +79,7 @@ My disagreeable claim: multi-agent fan-out is mostly a gimmick, and dmux's genui
 - 2026-12-25 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-08-16, not archived); the quiet record stands unchanged, v5.11.1 still the latest release.
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (repository, site, the npm dated-window query re-read at 1006 for the month ending 2026-11-13 against the 861 recorded); the repository quiet since 2026-08-16 with v5.11.1 still the latest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install and usage steps, the agent-CLI enumeration, the version requirements, and the feature list; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

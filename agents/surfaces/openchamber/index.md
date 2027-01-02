@@ -16,10 +16,10 @@ OpenChamber is a free, MIT-licensed agentic development environment built around
 
 ## What it is
 
-**A session cockpit, not an editor**: parallel sessions each get their own worktree and branch, with chat, files, and terminals in one window.
-Session Goals let an agent keep working toward a finish line with the app closed; Multi-run and Fusion send one task across several models in parallel (v1.21.1 lifted the five-model cap) and keep or fuse the best results; scheduled work runs prompts on cron; and sessions start from GitHub issues or PRs and merge without leaving the app.
-Remote access works through a password-gated browser UI, Cloudflare tunnels, or an end-to-end-encrypted Private Relay pairing with no open ports.
+**A session cockpit, not an editor**: parallel sessions each get their own worktree and branch, with chat, files, and terminals in one window, on desktop, browser, and mobile plus a VS Code extension.
+Remote access works through a password-gated browser UI or an end-to-end-encrypted relay.
 It runs on the OpenCode SDK today and is an independent project, not affiliated with the OpenCode team.
+It is free and open source under MIT, funded by donations.
 
 ## Status
 
@@ -111,6 +111,7 @@ Not for anyone who wants a polished IDE experience or harness choice beyond Open
 - 2026-12-27 - Volatile re-verification on the released signal, recorded v2.12.1 (December 26, published after the 26th's pass: the file menu revealing a file in the file manager with rename and delete) above v2.12.0 as the head; the repository pushed December 27.
 - 2027-01-01 - Rotation re-verification with every cited URL re-fetched live: the release train unchanged at v2.12.1 (December 26), the site and docs re-read standing with the Support badge still linking Patreon, the launch thread still 190 points, and the repository pushed January 1, 2027 (MIT, not archived).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the feature walkthrough and the version-cap history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

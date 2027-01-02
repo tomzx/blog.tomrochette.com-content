@@ -16,10 +16,9 @@ fx is Vercel Labs' coding agent harness and CLI written in Zig, built to be embe
 
 ## What it is
 
-A single Zig binary (7.54 MiB per the [site](https://fx.sh/), as of 2027-01-01) that does no unnecessary I/O before accepting input (the v0.0.8 release notes measure CLI startup at about 0.5 ms), with a CLI form factor pitched closer to a Unix shell than an IDE-in-the-terminal TUI.
-It is open source (Apache-2.0), model-agnostic, and compiles to WebAssembly, which is how the site runs the whole agent in a browser demo.
-Feature surface: native [AGENTS.md](https://fx.sh/docs/configure-fx/project-instructions) loading (global, workspace, and per-directory), [MCP](https://fx.sh/docs/capabilities/mcp), Claude-format skills directories (.claude/skills/ and peers), [subagents](https://fx.sh/docs/capabilities/subagents) as persistent child sessions with durable message queues, web search, vision, and an [`fx acp`](https://fx.sh/docs/using-fx/acp) server so ACP-speaking editors can host it.
-Permissions default to `auto`, which runs routine work without asking and sends other actions to a model that checks them for prompt injection, with `ask` and `full-access` modes ([permissions](https://fx.sh/docs/configure-fx/permissions)).
+A coding agent harness and CLI written in Zig by Vercel Labs, shipped as a small single binary meant to be embedded in larger systems rather than to be your full development environment.
+It is open source under Apache-2.0, model-agnostic, and compiles to WebAssembly, so the same agent runs in the terminal, inside other programs, and in the browser.
+It reads AGENTS.md and Claude-format skill directories natively, speaks MCP, runs subagents, and ships an ACP server so editors that speak the protocol can host it.
 
 ## Status
 
@@ -99,6 +98,8 @@ Not for anyone who needs a stable release line today, or provider-key BYOK beyon
 - 2027-01-01 - Rotation re-verification, re-fetching every cited reference (all live): v0.0.21 (published December 18) still the newest release with pushes landing through January 1, 2027, and the site's binary-size claim moved from 7.62 to 7.54 MiB (What it is updated), against the GitHub API and the site.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version-note measurement, the fetch-dated size figure, the doc-linked feature enumeration, and the permission-mode flags; the permission-mode reference grounding only that removed content went with it.
+
 ## See also
 
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - where fx lands in the harness layer's independent tail
@@ -111,7 +112,6 @@ Not for anyone who needs a stable release line today, or provider-key BYOK beyon
 - https://github.com/vercel-labs/fx - repository, Apache-2.0, releases
 - https://fx.sh/ - product claims, 7.54 MiB binary size, Wasm demo, as of 2027-01-01
 - https://fx.sh/docs/getting-started/authentication - the four-credential provider model (AI Gateway, Google, Codex, Grok) and local token storage
-- https://fx.sh/docs/configure-fx/permissions - the default `auto` permission mode with `ask` and `full-access`, fetched 2026-12-03
 - https://fx.sh/docs/configure-fx/project-instructions - native AGENTS.md loading
 - https://fx.sh/docs/capabilities/subagents - the persistent-child subagent system
 - https://fx.sh/docs/using-fx/acp - the ACP server mode for editor hosting

@@ -17,10 +17,9 @@ Outlines is an Apache-2.0 Python library that guarantees LLM outputs follow a ty
 
 ## What it is
 
-**You specify the output type, not a prompt discipline.**
-A call like `model(prompt, output_type)` accepts a Python `Literal`, `int`, a Pydantic model, a regex, or an EBNF grammar, and Outlines compiles it into a logit mask that makes invalid tokens unsampleable.
-It connects to transformers, llama.cpp, MLX-LM, vLLM (online and offline), SGLang, TGI, and Ollama, plus the OpenAI, Anthropic, and Gemini APIs, and its API reference now lists pluggable generation backends: outlines-core, llguidance, and xgrammar.
-It began at Normal Computing (Brandon Willard and Remi Louf) and is maintained by .txt (dottxt), which sells the Dottxt API and commercially licensed libraries on top of the same research.
+Outlines is a free, Apache-2.0 Python library that constrains what a language model can generate: you declare a type, regex, or grammar, and it masks logits during decoding so output that violates it cannot be sampled.
+It plugs into the major local and self-hosted serving stacks as well as the big hosted model APIs.
+It began at Normal Computing and is maintained by .txt (dottxt), which sells a hosted API and commercially licensed libraries on top of the same research.
 
 ## Status
 
@@ -82,6 +81,7 @@ Not for teams that only ever call OpenAI or Anthropic and never serve their own 
 - 2026-12-23 - Rotation re-verification: all seven references re-fetched and live, repository unchanged (pushed 2026-12-01, so the main-branch head stays the 2026-11-25 Tool-call Index link, #2106, and 1.3.3 still the latest release), the docs' backends API reference re-confirmed naming outlines_core, llguidance, and xgrammar, the vLLM docs re-confirmed (xgrammar and guidance the named backends, the guided_ removal note intact, Outlines still named only for Rust-style regex compatibility), and the XGrammar repository active (pushed 2026-12-17, v0.2.9 the latest release); nothing else changed.
 - 2026-12-29 - Rotation re-verification: all seven references re-fetched and live, repository unchanged (pushed 2026-12-01, the main-branch head still the 2026-11-25 Tool-call Index link, #2106, and 1.3.3 still the latest release), the docs' backends API reference re-confirmed naming outlines_core, llguidance, and xgrammar, the vLLM docs re-confirmed (xgrammar and guidance the named backends, the guided_-field to structured_outputs migration mapping intact), and the XGrammar repository unchanged (pushed 2026-12-17, v0.2.9 the latest release); nothing else changed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the integration and backend enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

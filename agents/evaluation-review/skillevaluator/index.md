@@ -16,14 +16,8 @@ SkillEvaluator is NVIDIA's Apache-2.0 multi-tier framework that evaluates AI age
 
 ## What it is
 
-A Python 3.12 to 3.14 CLI (`pip install skillevaluator`, or `uv tool install`) from NVIDIA, running a three-tier pipeline over a skill folder, a plugin, or another capability package.
-Tier 1 validation needs no model key: a quality score out of 100 with a passing threshold of 70 by default, schema, version, PII, license, Unicode, and script linting, plus Harness Check, which predicts from versioned profiles whether Claude Code, Codex, Copilot CLI, Hermes, OpenClaw, and OpenCode will load, degrade, or drop the skill.
-Security and code-integrity checks in Tier 1 run through SkillSpector, Gitleaks, Bandit, optional Semgrep, and opt-in pip-audit, and the README counts 500-plus static rules and detection patterns across 11 CI checks.
-Tier 2 deduplication uses embeddings and chat to find guidance that repeats inside a skill or overlaps a catalog.
-Tier 3, the live evaluation, takes a reviewed dataset, runs a supported agent (Claude Code, Codex, or OpenCode, with Hermes experimental) in a Harbor sandbox once with and once without the skill, grades both arms, and reports Skill Lift.
-`skillevaluator validate` runs the tiers together: Tier 1 always gates the exit code, Tier 2 gates unless `--no-block-on-dedup` is set, and Tier 3 gates only with `--block-on-agent-eval`.
-`skillevaluator ci init` wires a GitHub repository through a setup pull request, GitLab takes a copied CI template, and `npx skills add NVIDIA/SkillEvaluator` installs the agent skill.
-It is part of NVIDIA's Verified Skills pipeline and the NVIDIA/skills catalog, and its README declares the support level Experimental: community-supported, best effort, no SLA.
+NVIDIA's Apache-2.0 command-line framework for evaluating AI agent skills and plugins: it runs a tiered pipeline that starts with free static checks for quality, safety, and whether each harness will load the skill, and climbs to a live trial that runs a coding agent with and without the skill to measure its effect.
+It ships CI templates that gate every skill change on the static tiers, and it is part of NVIDIA's skills catalog with a declared Experimental support level.
 
 ## Status
 
@@ -91,6 +85,7 @@ My disagreeable claim: Harness Check will matter to more teams than Skill Lift, 
 - 2026-12-29 - Refreshed the activity line: pushed moved to 2026-12-29 with the default branch's 12-28 and 12-29 batch (the Tier 3 decimal-score insights fix, PR 1140, the Tier 3 exact-fit cost-cap attempts, PR 1079, the Tier 2 UTF-8 BOM script compare, PR 1189, the Tier 3 timeout-multiplier setup scaling, PR 1143, the Harbor runtime preflight validation, PR 1120, and the Tier 1 skill-name convention rule into the quality config, PR 1038); v1.5.0 still the newest release and PyPI at 1.5.0.
 - 2027-01-01 - Refreshed the activity line: pushed moved to 2027-01-01 with the Tier 3 evidence-digest verification of retained comparisons (PR 1261), the sys.path preservation fix (PR 1233), and the unscored-dimensions fix (PR 1275); v1.5.0 still the newest release and PyPI still 1.5.0.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the release-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the check and tool enumerations, and the CLI-flag walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

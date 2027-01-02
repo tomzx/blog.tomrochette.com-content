@@ -16,10 +16,8 @@ LongHorizon-Harness is MIT-licensed research code from Alibaba's DreamX team (th
 
 ## What it is
 
-A Python package (`uv tool install lh-harness`) that wraps existing agent CLIs through a lightweight AgentAdapter, preserving each backend's native loop while the harness controls context, permissions, budgets, and reporting.
-The three roles can each use a different model or backend by configuration alone, with per-round budgets (1,800 seconds for the executor, 300 for manager and auditor) and a 25-round cap per task.
-Execution spans desktop GUI (click, type, scroll) and terminal (code, commands, dependencies) in one continuous task, with a React/FastAPI web dashboard (`lh-harness web`) and per-run audit trails under runs/.
-The accompanying paper (arXiv 2608.01964, submitted 2026-08-03 and revised 2026-11-27) formalizes the loop as independently audited state transitions and reached #1 on the Hugging Face Daily Papers weekly ranking for 2026-W32.
+MIT-licensed Python research code from Alibaba's DreamX team (the Amap ML organization) that turns existing agent CLIs into long-running computer-use systems through a Manage-Execute-Audit loop: a manager plans bounded subtasks, a fresh-context executor performs them, and a read-only auditor certifies what changed.
+Each role can run on a different model or backend by configuration, and execution spans desktop GUI and terminal work in one continuous task, with a web dashboard and per-run audit trails.
 
 ## Status
 
@@ -81,6 +79,8 @@ Not for production daily driving while the cadence question stays open after the
 - 2026-12-25 - Rotation re-verification, re-fetching every cited reference (all live, the api.github.com references re-read through the authenticated API): the commit train still ending at the December 1 README commit with nothing after it, v0.1.8 still the newest release, the organization's public repositories re-read at 58, the project site and the arXiv v2 abstract pages re-read live, and the rolling-month PyPI read at 242, against the GitHub API, pypistats, and the cited pages.
 - 2026-12-29 - Rotation re-verification, re-fetching every cited reference (all live, the api.github.com references re-read through the authenticated API): the commit train still ending at the December 1 README commit with nothing after it, v0.1.8 still the newest release, the organization's public repositories re-read at 59, the project site and the arXiv v2 abstract pages re-read live, and the rolling-month PyPI read at 232, against the GitHub API, pypistats, and the cited pages.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the budget and round-cap detail, the command and file names, and the paper-dates and ranking history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

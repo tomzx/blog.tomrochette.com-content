@@ -16,11 +16,9 @@ Agentic Algorithm Engineering (AAE) is the MIT skill from Christian Schulz's Alg
 
 ## What it is
 
-You agree with the agent on the benchmark, the metric, the correctness assertions, and the budget, and it then runs the algorithm engineering cycle (design, analysis, implementation, experiment) on its own.
-Each iteration states a hypothesis of the form "changing X will improve the metric by roughly Z, because ...", predicts the direction and size of the effect before measuring, implements it, runs the experiment, and keeps or discards the change on the result; AAE.md, the full program definition, asks that hypotheses be specific, falsifiable, grounded, and minimal.
-Every session leaves two artifacts: one numbered patch per accepted change, and a PDF report with one page per tested hypothesis (hypothesis, prediction, measurements, verdict, code change), with its lessons going into a knowledge base.
-It installs as a Claude Code plugin (`/plugin install aae --marketplace CHSZLab/AgenticAlgorithmEngineering`), and since v1.13 a plugin directory edition ships for Codex and other agents.
-The repository is CHSZLab/AgenticAlgorithmEngineering, created 2026-03-21, MIT, with a Zenodo concept DOI, and the paper behind it (arXiv 2609.07204, submitted 2026-09-07, by Bader, Chhabra, Großmann, Henzinger, Noe, and Schulz) applies AAE to the shared-memory exact minimum-cut solver VieCut and is to appear in the 13th DIMACS Implementation Challenge workshop (OASIcs, 2027).
+An agent skill that runs the algorithm engineering cycle on your code: you agree with the agent on the benchmark, metric, correctness assertions, and budget, and it then iterates design, implementation, and experiments on its own, keeping or discarding each change on a falsifiable hypothesis checked against the original output.
+It ships as a Claude Code plugin and as a plugin-directory edition for Codex and other agents, and every session leaves one numbered patch per accepted change plus a PDF report of the hypotheses tested.
+Free and open source under MIT, made by the Algorithm Engineering Group of Christian Schulz at Heidelberg University, with a paper applying it to the VieCut minimum-cut solver.
 
 ## Status
 
@@ -84,6 +82,7 @@ A session costs your own coding-agent usage, with no paid tier, so pricing does 
 - 2027-01-01 - Volatile re-verification: the 2027-01-01 pushed_at read as branch traffic again (the events feed's newest push the December 31 size-zero events on the kb/056 side branch, no main push since the December 28 release window), and the open count restated at 1 (zero issues and one pull request by the search API, against zero and zero on December 29).
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the file-name enumerations, the version history, and the creation dates; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

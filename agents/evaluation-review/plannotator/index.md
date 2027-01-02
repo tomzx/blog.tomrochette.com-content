@@ -16,11 +16,9 @@ Plannotator is a free, open-source, local browser-based review surface that inte
 
 ## What it is
 
-A TypeScript installer that wires into ten harnesses, Claude Code, Codex, Copilot CLI, Gemini CLI, OpenCode, Kiro CLI, Droid, Amp, DeepSeek Harness, and Pi, using hooks where they exist (Claude Code's ExitPlanMode hook opens any proposed plan in the browser), plugins, and slash commands elsewhere.
-Three surfaces: plan review with inline comments and deletion marks, code review of uncommitted changes or any GitHub and GitLab PR URL with side-by-side diffs and staging, and annotation of markdown, folders, URLs, and rendered HTML artifacts.
-Approve lets the agent proceed; deny sends annotations back as the agent's next instruction, no copy-paste, and plan revisions are diffed against each other.
-Local-first with no telemetry, an optional TUI, a VS Code extension, and supply-chain hygiene (SLSA provenance, SBOMs, Grype gating).
-Dual Apache-2.0 or MIT, written almost entirely by one developer (1,166 of 1,447 commits as of 2026-10-10) with 151 total commit contributors as of 2026-10-10 and only 11 with five or more, with the hosted team product, called Workspaces in the README and Plannotator Spaces on its site, on a public waitlist with prices published 2026-11-23.
+A local, browser-based review surface for coding agents: when an agent proposes a plan or a diff, you annotate it visually, and your approval or annotations return to the live agent session as its next instruction.
+One installer wires it into ten coding-agent harnesses, and it also reviews GitHub and GitLab pull requests and annotates documents and rendered artifacts, with an optional terminal UI and a VS Code extension.
+It is local-first with no telemetry, dual-licensed under Apache-2.0 or MIT, and written mostly by one developer, with a hosted team tier (Spaces) from the same project still on a waitlist.
 
 ## Status
 
@@ -139,6 +137,7 @@ Not for minimal-install purists, and not yet for teams whose review process requ
 - 2026-12-30 - Refreshed the activity line: pushed moved to 2026-12-30 with the phone copy-link, Smart groups, and Linear card fixes (PRs 6711 through 6713), and recorded the v0.29.61 and v0.29.62 releases (both 2026-12-29) and v0.29.63 (2026-12-30) as the newest release; the Spaces pricing page was not re-read this run, so the 2026-11-24 prices stand.
 - 2027-01-01 - Refreshed the activity line: pushed moved to 2027-01-01 with the default branch's 2026-12-31 merges (the wide list's agent logos moved to each card's right, PR 6772, and the coordinator-chat owner fix, PR 6769); v0.29.64 still the newest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star figures and the release-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the harness-name enumeration, the commit counts, and the pricing-date detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

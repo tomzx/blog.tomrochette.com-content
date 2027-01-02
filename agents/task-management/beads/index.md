@@ -16,11 +16,10 @@ beads is Steve Yegge's distributed graph issue tracker for AI agents (`bd`): a D
 
 ## What it is
 
-A Go CLI (brew or npm install) that replaces markdown plans with structured state: `bd ready` lists unblocked work, `bd update --claim` atomically takes a task, `bd close` finishes it and releases dependents.
-Storage is [Dolt](https://github.com/dolthub/dolt), a version-controlled SQL database, embedded by default or against a server for multiple concurrent writers, with cross-machine sync through `bd dolt push` and `bd dolt pull` over a git remote.
-Hash-based IDs (`bd-a1b2`) prevent merge collisions between agents, closed tasks get summarized by a memory-decay compaction step to save context, and `bd remember` stores project memory that `bd prime` re-injects.
-`bd init` writes an AGENTS.md section and installs hooks for Claude Code, Codex, Factory Droid, Cursor, and others.
-It lives in the gastownhall organization (renamed from steveyegge, the old name still redirects), MIT-licensed, with docs at [beads.gascity.com](https://beads.gascity.com/).
+A command-line task tracker for AI agents that replaces markdown plans with structured state: tasks with dependencies, atomic claims that let several agents share one queue, and persistent project memory for long-running work.
+Its store is Dolt, a version-controlled SQL database embedded in your repo by default or run against a server for multiple concurrent writers, with cross-machine sync over a git remote.
+It wires into the major coding agents and lives in the gastownhall GitHub organization.
+Free and open source under MIT.
 
 ## Status
 
@@ -113,6 +112,7 @@ The disagreeable claim I will defend: every markdown task file is a beads databa
 - 2026-12-31 - Recorded v1.5.1 (2026-12-30, published after the same day's pass read v1.5.0 newest: the patch fixing the race that could lock bd out of a proxied-server workspace when bd processes with different HOME directories open it at the same time, the stores affected those 1.4.1 or newer created or that `bd dolt secure-root` secured) and re-derived main's unreleased count past the v1.5.1 tag at 20 commits dated 2026-12-27 to 12-31 (the merge base still 2026-12-27, the compare grounding the count, the managed-root two-HOMEs rebind fix and the 1.5 upgrade docs among the new joins); refreshed counts (2,028 forks, 1,982 open issues and pull requests, 1,133 issues and 849 pull requests by the search API, pushed 2026-12-31 on main with main's newest commit 2026-12-31, 85,354 npm downloads over the trailing month to 2026-12-31); v1.5.1 now the newest stable release.
 - 2027-01-01 - Re-derived main's unreleased count past the v1.5.1 tag at 21 commits dated 2026-12-27 to 2027-01-01 (the 12-31 tail joined by the site moving to the Gas City design system); refreshed counts (2,035 forks, 1,984 open issues and pull requests, 1,133 issues and 851 pull requests by the search API, pushed 2027-01-01 on main with main's newest commit 2027-01-01, 87,591 npm downloads over the trailing month to 2026-12-31); v1.5.1 still the newest stable release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures, the release-train narratives, and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the command and ID enumerations, and the rename and docs mentions, and removed the docs-site reference grounding only that removed mention; the facts and the remaining references are unchanged.
 
 ## See also
 
@@ -126,6 +126,5 @@ The disagreeable claim I will defend: every markdown task file is a beads databa
 - https://github.com/gastownhall/beads - README: commands, Dolt modes, setup, git-free usage
 - https://api.github.com/repos/gastownhall/beads - push dates and MIT license as of 2026-12-30
 - https://api.github.com/repos/gastownhall/beads/releases - v1.5.1 (2026-12-30) the newest stable release (re-fetched 2026-12-31)
-- https://beads.gascity.com/ - official documentation site
 - https://github.com/Dicklesworthstone/beads_rust - the community Rust port freezing classic beads, and the Gas Town evolution note
 - https://news.ycombinator.com/item?id=46487580 - the 84-point replacement thread, the critical source

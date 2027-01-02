@@ -17,9 +17,9 @@ BrainAPI is Lumen Platforms' Business Source License 1.1 memory layer that turns
 
 ## What it is
 
-A knowledge-graph memory API from Lumen Platforms, Inc. (the source-available repo is Lumen-Labs/brainapi2), documented as BrainAPI V2 on its own docs site with a console UI and a self-host path.
-The workflow is event-centric: data goes in through a four-stage pipeline, comes out as nodes, relationships, and observations, and queries return the graph path beside the answer, with per-node fields like session ids and topics tunable through max_facts and max_passages parameters.
-It is listed in the TeleAI Awesome-Agent-Memory directory under Closed-Source products, and the LICENSE file is Business Source License 1.1: Licensor Lumen Platforms, Inc., the Licensed Work (c) 2026, Additional Use Grant None, Change Date 2030-08-13, Change License Apache-2.0, so production use is restricted until the change date unless a commercial arrangement is made by contact.
+A knowledge-graph memory API from Lumen Platforms, Inc. (the source-available repository is Lumen-Labs/brainapi2) that turns unstructured agent and application data into an event-centric graph and answers queries with the graph path they were derived from.
+It is used through its documented API with a console UI, and it can be self-hosted.
+Licensed under Business Source License 1.1, production use is restricted until the 2030 change date, when it converts to Apache-2.0.
 
 ## Status
 
@@ -69,6 +69,7 @@ Not for anyone who needs an open license in production before 2030, published be
 - 2026-12-28 - Volatile re-verification: no release after v2.23.10; the pending batch extended from 30 to 84 commits past the tag (December 27-to-28: the Milvus vector and large-brain merge fixes #289, the hub-bridge vector-id and import-undo fixes #288, description-based relationship embeddings #287, and the backup write fence pausing writes during a brain copy #291); the push date re-check refreshed to 2026-12-28.
 - 2026-12-30 - Volatile re-verification: recorded v2.23.11 (December 29, published after the December 28 pass read the train at v2.23.10, the lead moved), shipping the recorded 84-commit batch: concurrent retrieval isolated from multi-brain ingestion with dedicated pools and backpressure and `/ready` readiness probes (#269, #302), stronger `/retrieve/context` lexical matching, brain backup, export, and import with off-site copies and multi-part archive uploads, scoped credential protection, and evidence and context retrieval improvements; 17 commits sit past the tag (the dashboard brain merge #313 and the 2.23.14 image-audit dependency updates #314 at their head); the push date re-check refreshed to 2026-12-30.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pipeline walkthrough, the parameter enumeration, the directory-listing line, and the license boilerplate; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

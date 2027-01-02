@@ -14,10 +14,9 @@ PeerSpec is a free open-source desktop app for collaborative spec-driven develop
 
 ## What it is
 
-A cross-platform desktop reader and review surface, built in Rust with Tauri under a React and TypeScript interface, with an Android companion that pairs to a PC over local Wi-Fi.
-It opens `.specs/`, `specs/`, and OpenSpec's `openspec/changes/` and `openspec/specs/` folders by default, and it keeps discussions, drafts, and history in local storage rather than in your repository.
-In a trusted project, agents can edit spec files directly and proposals land as in-place edits with undo; an untrusted project allows reading and comments with agents disabled.
-It is built by a solo developer (the stefan-foo GitHub account) and dogfooded: the app's own specifications live in the repository's `.specs/` folder.
+A cross-platform desktop reader and review surface built in Rust with Tauri, with an Android companion that pairs to a PC over local Wi-Fi and a plugin SDK for custom viewers and checks.
+It reads the spec folders your project already keeps, keeps discussions, drafts, and history in local storage rather than in your repository, and lets each person drive their own coding agent against the same files.
+Licensed under Apache-2.0 with the Commons Clause no-sale condition, built and dogfooded by a solo developer (the stefan-foo GitHub account).
 
 ## Status
 
@@ -66,6 +65,7 @@ Not for solo work inside one editor, for anyone who needs a signed installer, or
 - 2026-12-29 - Created.
 - 2027-01-01 - Rotation re-verification of every cited source (all alive: the repository, the LICENSE's Commons Clause terms unchanged, the README's project-access defaults and untrusted-project rule, the feature guides' index, the v0.0.2 release atom, the product and download pages still listing desktop 0.0.2, macOS 0.0.1, and Android 0.1.1, and the light-theme chart URL live on solo retry after the batched check's 403); the repository stays at its 2026-12-29 push with no new release, and still no Hacker News story.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the folder-name enumeration and the trusted-project behavior detail, and added the license; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

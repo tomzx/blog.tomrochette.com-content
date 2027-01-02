@@ -16,10 +16,9 @@ Margin Lab runs daily benchmarks of Claude Code and Codex inside their shipped C
 
 ## What it is
 
-A small independent shop (marginlab.ai, self-described as having no affiliation with frontier model providers) with two products: the Margin Evals runtime, an AGPL-3.0 Go orchestrator for reproducible agent evals that records accuracy, tokens, duration, and execution traces, and public degradation trackers built on it; the repository's README has carried a "Sponsored by E2B for Startups" badge since 2026-11-26, a program MarginLab says asks members to show it.
-The two original trackers run the current CLI release (Claude Code, Codex) against the frontier model of the moment (Opus 5.5/high and GPT-6.1 Sol/high as of 2026-11-29) on a curated, contamination-resistant subset of SWE-Bench Pro, N=50 instances per day, with 95% confidence intervals, weekly and monthly aggregates, and email alerts when a drop passes its per-window significance threshold; the Antigravity trial tracker added on 2026-11-26 runs six of the same 50 tasks a night in rotation, because the Google AI Pro sign-in it runs on covers about 47 tasks a week at the measured cost.
-The framing comes from Anthropic's September 2025 degradation postmortem, which the methodology cites as the reason the trackers exist.
-The site also hosts benchmark explorers for SWE-Bench Pro and Terminal-Bench 2.0, plus historical performance pages for every earlier model generation.
+A small independent shop (MarginLab) that runs public degradation trackers benchmarking Claude Code and Codex inside their shipped CLIs, publishing daily pass rates with statistical degradation detection and email alerts, alongside Margin Evals, its open-source agent-eval runtime.
+It runs as a free hosted site (marginlab.ai) with benchmark explorers and historical performance pages, and the runtime is open source under AGPL-3.0.
+MarginLab states it has no affiliation with frontier model providers.
 
 ## Status
 **Active.**
@@ -79,6 +78,7 @@ My disagreeable claim: the pause-and-resume cycle is the best thing about it, be
 - 2026-12-25 - Rotation re-verification with every cited URL re-fetched, plus the repository's 2026-12-24 push: PR #67 sets the GPT-6.2 Sol/high baseline and moves the daily Claude Code tracker to Opus 5.6 at high effort from the December 25 run (per its commit message), with the pages at this fetch still carrying the pre-switch states in the server HTML (Claude Code testing against its Opus 5.5/high baseline with verdict markers, Codex collecting its GPT-6.2 Sol/high baseline with detection paused, the Antigravity trial collecting its Gemini 4 Neon/high baseline), the homepage stamped December 24, 2026 with its tracker cards server-rendered again (Claude Code 78 percent baseline and 79 percent over both windows, Codex and the Antigravity trial collecting their baselines at 57 and 72 percent over both windows), v0.5.6 still the newest release, and the HN launch thread still 760 points.
 - 2026-12-30 - Rotation re-verification with every cited URL re-fetched, plus the PR #67 switch rendered: the Claude Code tracker moved to Opus 5.6 at high effort and is collecting a new baseline from runs beginning December 25, 2026 with detection paused (its Opus 5.5/high verdict markers gone), Codex still collecting its GPT-6.2 Sol/high baseline from runs beginning December 4 and the Antigravity trial still collecting its Gemini 4 Neon/high baseline, so no stack currently publishes verdicts; the homepage stamped December 29, 2026, the repository unmoved (no main-branch commit after the 2026-12-24 PR #67 move), v0.5.6 still the newest release, and the HN launch thread still 760 points.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pipeline walkthrough, the sponsor-badge and framing commentary, and the fetch-dated readings; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

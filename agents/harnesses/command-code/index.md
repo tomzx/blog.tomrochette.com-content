@@ -16,11 +16,9 @@ Command Code is a closed-source terminal (plus desktop) coding agent from Comman
 
 ## What it is
 
-An npm-distributed CLI (`command-code`) plus a desktop app for macOS, Linux, and Windows, running interactive, headless (`-p`, `--yolo`), and background-sandbox sessions.
-The signature mechanism is taste-1: interaction signals distill into project-level skills and personal memory, stored as human-readable markdown under `.commandcode/taste/`, and shareable across a team with `npx taste push` and `pull`.
-The surface is complete for a young tool: `/skills`, `/commands`, `/mcp` servers, custom `/agents`, persistent `/memory`, plugins, session sharing, and ACP support so Zed-class editors can host it (`cmd acp`, shipped in v1.74.0).
-Model access is the actual pitch: a vendor roster spanning Anthropic, OpenAI, Google, xAI, DeepSeek, Qwen, Kimi, GLM, and MiniMax, sold through credit bundles with per-model allowances and deal multipliers, with free stealth-preview models on every plan.
-The company raised a $5 million seed led by Tom Preston-Werner, with Amjad Masad and Luca Maestri among the angels, per the Tech Stackups comparison, which is now that raise's only live source (the company's own home page no longer names it as of 2026-12-19), and previously ran Langbase, which Tech Stackups reports processed about 1.2 billion agent runs per month.
+Command Code is a closed-source coding agent from CommandCodeAI (the company formerly operating as Langbase), distributed as a CLI plus a desktop app for macOS, Linux, and Windows.
+Its differentiator is taste-1, a personalization model that learns your coding conventions from every accept, reject, and edit, distilling them into readable, shareable project skills.
+Model access is the pitch: a broad roster of commercial and open-weight model vendors sold through credit bundles with per-model allowances, plus free preview models on every plan.
 
 ## Status
 
@@ -98,6 +96,7 @@ Not for open-client mandates, and not for anyone who needs independent evaluatio
 - 2026-12-25 - Rotation re-verification, re-fetching every cited reference (all live): recorded the npm train reaching 1.100.3 (published December 24) after 1.100.2 (December 23), refreshed the monthly download window to 265,293 (November 25 to December 24, range query), re-read every pricing figure and credit grant unchanged, re-read the 1.79.2 Haiku and Glyph entries in the raw payload with the 468 counter still absent from it, and re-read the home page still carrying neither the seed line nor the adoption claims, against the registry, the downloads API, the pricing and changelog pages, and the raw payload.
 - 2026-12-28 - Rotation re-verification, re-fetching every cited reference (all live): the npm latest still 1.100.3 (December 24) with the rolling 30-day downloads window re-read at 243,042, the changelog counter still absent from the payload with the 1.79.2 entries present, the pricing figures unchanged on re-read, the repository still issues-only and unpushed since November 27, and the critical source re-read with the Preston-Werner seed figures intact, against the npm registry, the downloads API, and the fetched pages.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command, flag, and vendor enumerations, the shipped-in version note, the fetch trail, and the funding detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

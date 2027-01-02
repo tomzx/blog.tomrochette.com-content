@@ -16,11 +16,9 @@ OneCLI is an open-source YC S26 agent harness for teams that gives every employe
 
 ## What it is
 
-Apache-2.0, TypeScript core with Rust gateway heritage, self-hostable with a `git clone` plus pnpm quickstart or usable as hosted cloud.
-It launched in March 2026 as a Rust credential vault for autonomous agents (Hermes, OpenClaw, NanoClaw), then pivoted to v2: one agent per employee, an isolated VM per agent, and one workspace-wide policy.
-The gateway injects scoped credentials per request after authorization, so a stolen agent holds nothing worth stealing.
+An Apache-2.0, TypeScript team harness, self-hostable from source or usable as hosted cloud, made by OneCLI, a YC S26 company.
+Every employee gets an isolated VM-per-agent sandbox under one workspace-wide policy, and tool calls pass through a credential-injecting gateway so no agent ever holds a real secret.
 Team primitives include identity-provider provisioning, deterministic human-in-the-loop approvals in chat, Slack access, and audit logs.
-The Launch HN title calls it an "OSS sandboxed agent harness for teams", and that framing is the product: the sandbox and gateway are the mechanism, the team is the customer.
 
 ## Status
 
@@ -112,6 +110,7 @@ I think the prompt-based permission systems across every other harness in this s
 - 2026-12-29 - Rotation re-verification, re-fetching every cited reference (all live; the three HN threads re-read at 88, 161, and 110 points): v3.5.1 (published December 23) still the newest release with the repository pushed 2026-12-24 (GitHub API), and the pricing ladder re-read unchanged on the live page (Free $0 with 5,000 credits, Developer $20 with 50,000, Pro $90 with 250,000), against the GitHub API and the fetched pages.
 - 2027-01-01 - Recorded the v3.6.0 release (published December 31: chat apps over MCP with approvals that do not hang and live requests, several accounts of one app connected, Bitwarden access tokens, and clearer approvals) and the v3.6.1 release (published December 31: the pinned undici fetch isolated from concurrent requests, gateway activity counting TLS bytes, and relayed writes flushed with stuck pipes closed), sweeping the Status head from v3.5.1, with the repository pushed 2026-12-31 (GitHub API), against the GitHub releases API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install steps, the launch-and-pivot history, and the Launch HN commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

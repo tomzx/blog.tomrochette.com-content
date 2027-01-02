@@ -17,10 +17,9 @@ agentmemory is an Apache-2.0 persistent memory server for AI coding agents: hook
 
 ## What it is
 
-A Node CLI (`npx -y @agentmemory/agentmemory@latest`) from Rohit Ghumare (rohitg00), built on a pinned iii engine (v0.25.1 since v0.9.33, with an upgrade guide) with a file-backed state store by default and an optional plain-Redis backend.
-Keyless mode runs BM25 recall only; local embeddings (all-MiniLM-L6-v2, downloaded once) add semantic search without an API key, and any OpenAI-compatible endpoint enables LLM-written observation compression behind an explicit opt-in flag.
-The surface is wide: 54 MCP tools, 12 Claude Code hooks, native plugins for Claude Code, Codex CLI, Cursor, OpenClaw, Hermes, pi, Oh My Pi, and DeepSeek Harness (a bundled native capture plugin on main, `connect dsh --with-hooks`), MCP or REST wiring for roughly 20 more agents (Copilot CLI, Gemini CLI, Antigravity, Devin, Zed, Cline, Droid, and others), 18 installable skills, and Python, Rust, and Node programmatic access.
-The design doc extends Karpathy's LLM-wiki pattern with confidence scores, lifecycle states, and a knowledge graph, and a companion gist carrying 1.6k stars is the project's founding artifact.
+A free Apache-2.0 persistent memory server for AI coding agents, maintained by Rohit Ghumare (rohitg00): it captures session activity, optionally compresses it into observations, and serves recall back over MCP, REST, and native plugins.
+It runs locally as a Node service with a file-backed store by default (an optional Redis backend), and recall works with no API keys at all.
+Native plugins cover the major coding agents and MCP or REST wiring reaches roughly twenty more, so one server shares memory across every harness on the machine.
 
 ## Status
 
@@ -104,6 +103,7 @@ Not for single-harness users (claude-mem is simpler and battle-tested), privacy-
 - 2026-12-31 - Volatile re-verification: no release after v0.9.40; the pending batch extended from 477 to 511 commits past the tag (December 30-to-31: the SWF hardening wave, expired-sketch rejection #2196, non-positive-limit rejection in signal-threads, facet-query, and frontier #2193, and the lease-cleanup action-status check #2195), the v0.9.41 release-prep commit #2138 still without its release object; the push date refreshed to 2026-12-31.
 - 2027-01-01 - Volatile re-verification: recorded v0.9.41 (December 31, published after the December 31 pass read the pending batch at 511 commits past v0.9.40, the lead moved): project-scoped graph isolation through `AGENTMEMORY_GRAPH_SCOPE=project`, capture deny paths through `AGENTMEMORY_CAPTURE_DENY_PATHS`, and missed-Codex-turn recovery; 3 commits sit past the new tag (December 31, the v0.9.42 skills-directory prep at its head); the push date refreshed to 2026-12-31.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the tool and plugin enumerations, the engine-pin version history, and the design-doc and gist commentary; the npm reference grounding only the removed install command went with it.
 
 ## See also
 
@@ -119,5 +119,4 @@ Not for single-harness users (claude-mem is simpler and battle-tested), privacy-
 - https://raw.githubusercontent.com/rohitg00/agentmemory/main/README.md - architecture, the pinned iii engine, adapters, 54 tools, keyless mode, benchmark tables, the self-critical scorecard note, and the compression-spend measurement
 - https://api.github.com/repos/rohitg00/agentmemory/license - the Apache-2.0 license file, verified through the GitHub API
 - https://api.github.com/repos/rohitg00/agentmemory/releases - the release history, latest v0.9.41 published 2026-12-31
-- https://registry.npmjs.org/@agentmemory/agentmemory - npm at 0.9.30, in sync with the GitHub release
 - https://agentmemoryleaderboard.ai/ - the independent academic-consortium leaderboard whose published first-cycle commercial leaders do not include this system <!-- preflight-allow: https://agentmemoryleaderboard.ai/ -->

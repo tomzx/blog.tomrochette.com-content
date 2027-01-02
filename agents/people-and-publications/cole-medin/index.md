@@ -16,10 +16,9 @@ Cole Medin is the AI-agent educator behind YouTube's largest build-your-own-agen
 
 ## What it is
 
-A YouTube channel (youtube.com/@colemedin, about 235,000 subscribers and 356 videos as of 2026-12-16) plus a pair of open-source repositories, run by a developer who teaches AI-agent building through code-along builds.
-The breakout is [Archon](https://github.com/coleam00/Archon), introduced on 2025-03-03 as "an AI agent that builds AI agents" and iterated in public ever since, its README now billing the project as "a factory builder" that runs YAML workflows with AI agents, scripts, and human decisions (the "first open-source harness builder for AI coding" billing it carried in October 2026 has been dropped); the [orchestration category's note](../../orchestration/archon/index.md) records its product reality as a YAML workflow runner over Claude Code, Codex SDK, and local-model harnesses.
-The companion [ottomator-agents](https://github.com/coleam00/ottomator-agents) repository collects his reference agent implementations.
-His stated upload schedule is at least weekly, Wednesdays on the channel description, and the rendered about page shows 356 videos as of 2026-12-16.
+A YouTube channel plus a pair of open-source repositories, run by developer Cole Medin, who teaches AI-agent building through code-along builds.
+The flagship is [Archon](https://github.com/coleam00/Archon), an MIT-licensed open-source workflow engine that runs YAML workflows with AI agents, scripts, and human decisions, and the companion [ottomator-agents](https://github.com/coleam00/ottomator-agents) repository collects his reference agent implementations.
+He uploads at least weekly, on Wednesdays per the channel description.
 
 ## Status
 
@@ -74,6 +73,7 @@ Not for anyone evaluating harnesses or model choices, where his register is tuto
 - 2026-12-16 - Rotation re-verification: the channel about page reads 235K subscribers and 356 videos as of 2026-12-16 (was 234K and 351 as of 2026-12-09, fetched with hl=en per the 2026-12-05 ruling); Archon keeps the factory-builder framing and the 363-of-524 claim with the repository pushed 2026-12-15, ottomator-agents remains the 2025-11-09 snapshot, the weekly-Wednesday schedule claim holds, and every cited URL re-fetched live.
 - 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live: the channel about page served only a JavaScript shell this run, so its counts keep their 2026-12-16 as-of read; Archon keeps the factory-builder framing and the 363-of-524 claim with the repository pushed 2026-12-23, ottomator-agents remains the 2025-11-09 snapshot, and no claim moved.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the repository-push evidence per the owner Status ruling, removing the star and pull-request figures and the breakout commentary, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the subscriber and video counts, the Archon naming-history narrative, and the cross-note commentary; the facts are unchanged.
 
 ## See also
 

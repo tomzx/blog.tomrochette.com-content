@@ -16,9 +16,8 @@ Claude plans are Anthropic's consumer subscriptions, Free, Pro, Max, and Ultra, 
 
 ## What it is
 
-Four consumer tiers from Anthropic (PBC): Free at $0 with no Claude Code, Pro at $20 per month ($17 per month billed annually at $200 up front), Max at $100, and Ultra at $200, which replaced the old Max 20x in the 2026-11-04 ladder restructure.
-Pro carries Claude Code, Claude Science, Design, Slides, Docs, and Projects; Max adds priority access at high-traffic times, Fable included up to half the weekly limit, and $100 per month in Claude Platform API credits in a row the page labels New; Ultra adds a no-5-hour-limit clock for verified accounts, 10x Pro weekly usage, and $200 per month in API credits.
-Team seats run $25 per month ($20 annual) for Standard and $100 ($125 monthly, $100 annual) for Premium with 5x Standard usage, for teams of 2 to 150; Enterprise is $20 per seat per month plus usage at API rates, billed annually with a 20-seat minimum (read 2026-12-04, where this note had carried custom).
+Anthropic (PBC) sells four consumer tiers, Free, Pro, Max, and Ultra, plus Team and Enterprise seats, with Claude Code included from Pro upward.
+Each plan buys a multiplier on an unpublished quota drawn from one pool shared with regular chat, and usage credits extend any plan at API rates.
 
 ## Status
 
@@ -92,6 +91,7 @@ My disagreeable claim: most Max subscribers are paying for a productivity feelin
 - 2026-12-25 - Rotation re-verification: every cited source re-fetched live with the Free/Pro/Max/Ultra ladder, the multiplier rows, the credits rows, the Fable rows, the Team seats, the Enterprise card, and the third-party guides all unchanged, while the docs model-price table's current-generation rows now read Opus 5.6 ($4/$20) and Sonnet 5.6 ($2/$10) with the 5.5 rows retained at unchanged prices; price history row appended.
 - 2026-12-31 - Rotation re-verification: every cited source re-fetched live with every figure this run's fetches read unchanged (the ladder $0/$20/$100/$200 with the $17 annual figure, the Team seats at $25, $125 monthly, and $100 annual, the Fable comparison rows on claude.com/pricing, and the docs API table's Opus 5.6 $4/$20, Sonnet 5.6 $2/$10, Fable 5.2 $8/$40, Fable 5.1 $10/$50, Mythos 5.2 $8/$40 rows), the ccforeveryone log still updated August 5, 2026; nothing moved, so no price history row.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the tier-by-tier price and feature listings, the ladder-restructure history, and the fetch trail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

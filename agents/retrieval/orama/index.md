@@ -15,10 +15,9 @@ Orama is an Apache-2.0 search engine and RAG pipeline library that runs in-proce
 
 ## What it is
 
-**A dependency, not a deployment: you install `@orama/orama` and the index lives inside your process.**
-You declare a schema (ten data types, including `vector[<size>]`), insert documents, and search with BM25 full-text, vector, or hybrid mode; typo tolerance, stemming and tokenization in 30 languages, facets, filters, geosearch, and merchandising rules ship in the box.
-Since v3.0.0 it also sells the RAG loop itself: Answer Engine chat sessions over your index, with plugins for embeddings, a secure client-side proxy for OpenAI keys, persistence, and analytics.
-It is made by OramaSearch Inc., written in TypeScript, and runs in Node, browsers, Deno, and edge runtimes; official guides cover Chinese and Japanese tokenization.
+An embeddable search engine you add as a dependency: the index lives inside your application's process, with full-text, vector, and hybrid search, plus an Answer Engine that runs chat sessions over your index.
+It is written in TypeScript and runs in Node, browsers, Deno, and edge runtimes.
+Free and open source under Apache-2.0, made by OramaSearch Inc.
 
 ## Status
 
@@ -79,6 +78,7 @@ Not for code-aware retrieval (grep-first loops or a code index serve better) or 
 - 2026-12-27 - Rotation re-verification re-fetched every cited URL live (the npm trailing-month range at 8,636,369 to 2026-12-27 with the fetch day still reading zero, up about 1 percent against the 2026-12-20 reading, the stale `orama` package at 710 downloads a week against 449, the docs root live through its redirect to the orama-js docs, the README still stating ten data types with geosearch present and its chat feature now headed GenAI Chat Sessions linking the answer-engine docs path, the Apache-2.0 license text, and the HN footprint with the 1-point 2023 dedicated story and the 381-point OpenKnowledge mention unchanged; the two orama chart URLs answered 403 to the sweep with every other URL at 200, the recorded transient pattern), with the release stall (v3.1.18 still the releases list's lead), the quiet main branch (head still the 2026-07-03 CJK fix), and the 2026-10-18 push date unchanged; the open-issue count refreshed from 44 to 46.
 - 2026-12-31 - Rotation re-verification re-fetched every cited URL live (the npm trailing-month range at 9,071,947 to 2026-12-30 with the window's final day still reading zero, a fresh high in this note's tracking, up about 5 percent against 8,636,369 to 2026-12-27; the stale `orama` package at 705 downloads a week against 710; the docs root still serving its 308 redirect to /docs/orama-js/; the README still stating ten data types with geosearch, its chat feature headed GenAI Chat Sessions linking the answer-engine docs path; the Apache-2.0 license text; and the HN footprint near-empty with the top hits the 5-point Nuxt-Orama integration, the 2-point 2023 Geosearch demo, and the unrelated Oramata app), with the release stall (v3.1.18 still the releases list's lead), the quiet main branch (head still the 2026-07-03 CJK fix), and the 2026-10-18 push date unchanged; the open-issue count re-read at 46, unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the feature and version enumerations, and the docs commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

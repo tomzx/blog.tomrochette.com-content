@@ -16,12 +16,10 @@ Cate is an MIT-licensed open-source desktop workspace (Electron) that lays edito
 
 ## What it is
 
-**A canvas-shaped cockpit, not an editor with AI bolted on**: panels (Monaco editors, terminals, browsers, PDF and image viewers, nested canvases) float, dock, or detach into their own windows, and the layout persists per project.
-Agent chats run through an embedded T3 Code integration (Codex, Claude Code, Cursor, Grok, OpenCode, and Antigravity in one chat panel), while plain terminals gain agent-awareness from the CLIs' own hook events: turn start, turn end, and permission prompts become running, waiting, or finished states with notifications.
-One click spins up a git worktree on its own branch, off a local branch, a remote branch, or an open PR, drawn as a colored territory on the canvas, and sessions survive restarts, reattaching each agent with its resume command.
-The `cate` CLI closes the loop by letting an agent drive the app back: open a browser panel, read another terminal, manage panels.
-SSH and WSL targets run terminals, git, and search remotely while the canvas, editors, and browser stay local, and since stable 2.1 (November 2026) shared workspace runtimes keep sessions alive across restarts while an iPhone companion pairs to them for chats, terminals, editors, browsers, and reviews, with terminal-based agents (supported CLIs including Pi) started alongside the T3 Code chats.
-It is built by the 0-AI-UG organization, with the v1.0 launch shared on Hacker News under the BlueBerry2001 handle.
+**A canvas-shaped cockpit, not an editor with AI bolted on**: editors, terminals, browsers, and viewers float, dock, or detach into their own windows on one infinite canvas, with the layout persisting per project.
+Agent chats run six agent CLIs in one chat panel, while plain terminals become agent-aware from the CLIs' own hook events, showing running, waiting, or finished states and pinging you when an agent blocks on you.
+One click spins up a git worktree drawn as a colored territory on the canvas, sessions survive restarts in a shared runtime with an iPhone companion pairing to them, and a `cate` CLI lets an agent drive the app back; SSH or WSL targets run terminals, git, and search remotely while the canvas stays local.
+A free and open-source Electron desktop app under MIT, built by the 0-AI-UG organization.
 
 ## Status
 
@@ -97,6 +95,7 @@ Not for keyboard-first minimalists, and not for anyone whose window manager alre
 - 2026-12-31 - Volatile re-verification on the pushed signal, recorded pre-release v2.2.0-beta.14 (December 29, an agent needing attention only once nothing it started still runs, with Cate Mobile at 0.1.8 build 36, written through PR titles) as the new head above v2.2.0-beta.13; the repository pushed December 30.
 - 2027-01-01 - Volatile re-verification on the pushed and released signals, recorded pre-release v2.2.0-beta.15 (December 31, Claude Code followed by its engine's events so nothing an agent says is lost and the agent CLIs answered directly from the phone, with Cate Mobile at 0.1.9 build 37, written through PR titles) as the new head above v2.2.0-beta.14; the repository pushed January 1, 2027 (MIT, not archived).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the panel and agent-name enumerations and the release-dated history; the facts and the references are unchanged.
 
 ## See also
 

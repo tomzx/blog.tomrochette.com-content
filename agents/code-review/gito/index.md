@@ -16,11 +16,8 @@ Gito is an MIT-licensed, open-source AI code reviewer (a Python CLI installed as
 ## What it is
 
 **The pitch is the removal of the middleman: a stateless, client-side reviewer where code travels only from your runner to the provider you chose.**
-One command (`gito review`) reviews the current branch against the repository default branch, ignoring unstaged files, and a copy-paste workflow file runs the same review on every pull request and posts the summary comment.
-Surfaces are GitHub (supported), GitLab (beta), Bitbucket (planned), and the CLI, with Jira and Linear integrations and mention triggers configurable per repository.
-Providers are deliberately wide: OpenAI-compatible APIs, Anthropic, Google, local servers (Ollama, vLLM, llama.cpp, SGLang, LM Studio), embedded PyTorch or Transformers inference, and coding-agent CLIs such as Claude Code and Gemini CLI as the review runtime.
-Behavior is customized per repository in a `.gito/config.toml` (review prompts, output templates, post-processing Python snippets, bot behavior), layered over bundled defaults.
-It is Python (3.11+) from Nayjest, a solo maintainer, MIT licensed, and built on the author's ai-microcore library for vendor-agnostic model access.
+Gito reviews GitHub pull requests and local branch diffs with any model provider you configure, from cloud APIs to local model servers and coding-agent CLIs, posting findings as pull-request comments through a GitHub Action or printing them locally.
+It runs on GitHub today with GitLab in beta, as a free MIT-licensed Python CLI from the solo maintainer Nayjest, with behavior customized per repository.
 
 ## Status
 
@@ -82,6 +79,7 @@ My disagreeable take: a stateless reviewer with no server and no telemetry is th
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched live and the claims re-read (the README's platform and provider tables, the setup guide, PyPI at 40 releases with v4.5.0 latest and Python 3.11+ under MIT, the Show HN thread still 2 points with zero comments, the demo pull request still closed and merged, the homepage live); the state stands (pushed_at December 22 with main's latest commit still the #340 merge, v4.5.0 still the latest release, open issues and pull requests still 62); the fork count moved from 46 to 45; no factual drift.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the GitHub API URLs through the authenticated client) and the claims re-read standing (the README's platform and provider tables, the setup guide, PyPI at 40 releases with v4.5.0 latest and Python 3.11+ under MIT, the Show HN thread still 2 points with zero comments, the demo pull request still closed and merged, the homepage live); the state stands (pushed_at December 22 with main's latest commit still the #340 merge, v4.5.0 still the latest release, forks steady at 45) with open issues and pull requests re-read at 63; no factual drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the setup steps and the provider, config-file, and library enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

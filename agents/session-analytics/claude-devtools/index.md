@@ -16,11 +16,9 @@ claude-devtools is an MIT-licensed desktop app that reads the Claude Code sessio
 
 ## What it is
 
-A desktop application (macOS, Linux, and Windows; Homebrew, direct download, or Docker on localhost:3456) that parses the session transcripts under ~/.claude in place, with zero configuration and no API keys.
-Its headline feature is context reconstruction: per-turn token attribution across seven categories (CLAUDE.md at global, project, and directory levels, skills, @-mentioned files, tool input and output, thinking, team overhead, and user text) with compaction visualization.
-Every tool call expands to a specialized viewer (syntax-highlighted Reads, inline Edit diffs, Bash output), subagent activity renders as full execution trees with tokens, duration, and cost, and sessions export to Markdown, JSON, or plain text.
-A command palette gives cross-session search with multi-pane side-by-side sessions, SSH support inspects sessions on remote machines, and notification triggers watch for .env access, tool errors, or high token use.
-Made by matt1398, MIT-licensed, with docs at claude-dev.tools.
+A desktop application for macOS, Linux, and Windows that parses the Claude Code transcripts under ~/.claude in place, with zero configuration and no API keys.
+It reconstructs full tool payloads, per-turn token attribution across context categories, and subagent trees, and a Docker deployment can inspect sessions on remote machines.
+Free and open source under MIT, made by GitHub user matt1398.
 
 ## Status
 
@@ -81,6 +79,7 @@ Not for multi-harness coverage, live observation, or anyone who needs a maintain
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched and live (the two chart URLs answered 403 in the batch and 200 on solo retry, the known transient); the release line still at v0.6.0 (2026-12-19) read from the per_page=100 releases feed, the pushed date unchanged; forks 317 to 318, open issues 54 to 34 through the issues-only search with the repos endpoint reading 55, the difference 21 open pull requests per the count ruling.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live (the docs site still presenting itself free and open source under MIT); no release after v0.6.0 (2026-12-19, read from the per_page=100 releases feed) and no default-branch commit after it, the pushed date unchanged at 2026-12-19; forks 318 to 321, open issues unchanged at 34 through the issues-only search with the repos endpoint reading 57 (23 open pull requests, the difference named per the count ruling); the Compared-to agentsview figure moved from 75 to the current 79 listed session sources.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install methods, the feature and viewer enumerations, and the docs-site mention; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

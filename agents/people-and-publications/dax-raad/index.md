@@ -16,11 +16,8 @@ Dax Raad (GitHub and X handle thdxr) is the builder behind SST and the open-sour
 
 ## What it is
 
-A serial infrastructure builder's trail: SST (about 26.4k stars as of 2026-10-15), OpenAuth, OpenNext, and OpenCode, the MIT coding agent he launched with a Show HN in May 2025 and which now shows about 214k stars under Anomaly as of 2026-10-15.
-The section's OpenCode note documents the tool's measured token leanness and its 2026 CVE and Anthropic-OAuth history.
-His GitHub bio read "building SST and @withbumi" at the note's last full check and reads "building opencode" as of 2026-12-16.
-The earlier bio pointed at Bumi, a healthcare software product that is still live at withbumi.com.
-There is no blog to subscribe to: his personal site thdxr.com has been dormant since October 2021 and its bio is stale.
+The public record of Dax Raad, the infrastructure builder behind SST and OpenCode, the MIT-licensed coding agent now hosted under Anomaly.
+He publishes in repositories, Hacker News threads, and X posts rather than in any publication he owns, and his personal site, thdxr.com, has been dormant since October 2021.
 
 ## Status
 
@@ -77,6 +74,7 @@ Not for readers who need a citable feed or essays, and not as a source on Exo La
 - 2026-12-16 - Rotation re-verification, every cited URL re-fetched and live: the profile reads 6,129 followers (still about 6k) as of 2026-12-16, the bio still reads "building opencode", the exoharness/exo contributor list (17 contributors) still excludes him, and no other claim moved.
 - 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live: the profile reads 6,278 followers (still about 6k) as of 2026-12-25, the bio still reads "building opencode", the exoharness/exo contributor list (18 named contributors) still excludes him, and no other claim moved.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the last-activity evidence per the owner Status ruling, removing the follower figure and the thread-and-interview narrative, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the star figures, the cross-note commentary, the bio-change trail, and the project enumeration; the facts are unchanged.
 
 ## See also
 

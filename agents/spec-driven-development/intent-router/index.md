@@ -16,10 +16,9 @@ Intent-Router is a single MIT skill that compiles a vague request into a typed I
 
 ## What it is
 
-An installable skill (`npx skills add angel291592/dsh-myintent`, the repository's slug since the 2026-12-27 rename from Intent-Router) that runs as parse, resolve, typecheck, emit: it looks up what it can (deps, routes, git history, docs, ticket systems), asks the one question no file holds, calls out contradictions and disproved premises, and refuses to emit while anything material stays open.
-The emitted IntentSpec is machine-readable YAML whose state records whether it is still waiting on a question, settled, or carried out, and a later session reads it before probing anything, so an answered question is never asked twice.
+A single installable skill, free under MIT from a solo maintainer, that compiles a vague request into a typed IntentSpec contract kept as YAML in the repository: it probes what the repo can answer, asks the one question no file holds, and refuses to emit while anything material stays open.
+A later session reads the settled contract before probing anything, so an answered question is never asked twice.
 When the work is handed off, the skill checks the result against the spec constraint by constraint and records the outcome in the artifact.
-The README positions it against plan modes (which prefer looking up over verifying premises), spec-kit (which asks you to buy its whole workflow), Kiro's specs (three files and an IDE), and Jev and Laya (typed decisions one layer down, the input layer this skill feeds).
 
 ## Status
 
@@ -84,6 +83,7 @@ Not for teams needing enforced process (that is Superpowers), and not for anyone
 - 2026-12-28 - Rotation re-verification of every cited source (all alive) with the repository's rename from angel291592/Intent-Router to angel291592/dsh-myintent confirmed by GitHub's redirect and the chart and reference links re-pointed; recorded the dsh-myintent@3.2.0 and @3.3.0 releases (both 2026-12-27: DeepSeek Harness 0.4.0-rc.1 support with a one-time star-request thank-you card on first load, and built-in automatic updates checking every 6 hours with background installs), the release train's newest entry moving to @3.3.0 (eighteen published entries), and refreshed the status date (pushed_at 2026-12-27).
 - 2026-12-31 - Recorded the dsh-myintent@3.4.0 release (2026-12-30 16:32, the opt-in correction-alerts cut: a Try correction alerts setting with a Try change and failure alerts switch, off by default, that when enabled watches for a changed request or a reported tool failure and may show one short reminder), the release train's newest entry moving from @3.3.0 (nineteen published entries), and refreshed the status date (pushed_at 2026-12-30).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the rename and pipeline history, and the README-positioning commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

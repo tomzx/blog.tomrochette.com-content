@@ -17,12 +17,9 @@ Augment Code is an AI coding platform whose core is the Context Engine, a real-t
 
 ## What it is
 
-**The retrieval layer is the product; everything else is a container for it.**
-The Context Engine indexes code, dependencies, docs, and commit history, and retrieves "the slice the task touches" before the model spends tokens exploring, with permission-aware access.
-Auggie CLI is the terminal agent; its v2 (2026) is a fork of the open-source Pi harness with the Context Engine plugged in as an extension that registers a single `codebase-retrieval` tool.
-Cosmos (launched June 3, 2026) runs fleets of "Expert" agents on triggers (PR opened, alert fired, cron), with the Prism model router, sandboxed VMs, a self-hosted daemon option, and YAML-as-code review of the whole factory.
-Intent, the newest surface, is a MacOS app for large-scale agent coordination: every task runs in its own isolated workspace, a Coordinator agent writes a living spec per task so all agents in the workspace build from the same plan, and the CLI agents underneath are swappable; since October 2026 the app is distributed as open source from its own intent-hq GitHub organization (an Apache-2.0 monorepo carrying the daemon, the front end, and the iOS client, with a stable release channel and a mobile companion app), and its product page now lives at intentapp.dev, its own domain (augmentcode.com/product/intent redirects there, checked 2026-11-08).
-Everything is closed-source SaaS with SOC 2 Type II, ISO 42001, zero data retention options, and a no-training-on-your-code commitment; enterprise logos include Adobe, MongoDB, and Webflow.
+A coding platform built around a real-time semantic index of your codebase: the Context Engine indexes code, dependencies, docs, and commit history, and retrieves the slice a task touches before the model spends tokens exploring.
+Its surfaces are the Auggie CLI terminal agent, the Cosmos agent-orchestration platform, and the Intent MacOS app for large-scale agent coordination, with Intent alone distributed as open source under Apache-2.0.
+The core product is closed-source SaaS with SOC 2 Type II, ISO 42001, zero-data-retention options, and a no-training-on-your-code commitment; the company sold to Harness in October 2026, which continues Cosmos, Auggie CLI, and the Context Engine.
 
 ## Status
 
@@ -93,6 +90,7 @@ My disagreeable claim: if the Context Engine numbers are even half right, harnes
 - 2026-12-27 - Full rotation re-verification: every cited URL re-fetched and intact (the Context Engine page, both benchmark write-ups, the pricing page re-read with the Standard $20 and Business $100 flat plans, the flat 40 percent fee on LLM usage, and no free tier standing, the docs, the Intent site, the blog index fetched client-rendered this run so the newest-post claim holds as recorded 2026-12-22, the acquisition post, and the October 2025 pricing-backlash thread); both redirects re-confirmed (the Cosmos launch post to the /product/cosmos page, /product/intent to intentapp.dev), and the intent-hq/intent repository active (pushed 2026-12-27, submodule bumps); no claim changed.
 - 2026-12-31 - Full rotation re-verification: every cited URL re-fetched and intact (the Context Engine page, both benchmark write-ups re-read with the 33-percent, Harbor-methodology, $1.27 vs $2.70, and 53-percent claims standing, the pricing page re-read directly with the Standard $20 and Business $100 flat plans, the 40 percent service fee, and no free tier standing, the docs, the Intent site, the blog index fetched client-rendered this run so the newest-post claim holds as recorded 2026-12-22, the acquisition post, and the October 2025 pricing-backlash thread); both redirects re-confirmed (the Cosmos launch post to the /product/cosmos page, /product/intent to intentapp.dev), and the intent-hq/intent repository active (pushed 2026-12-31); no claim changed.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the activity dates per the owner Status ruling, removing the blog-cadence narrative, the pricing-revolt recap, the fetch trails, and the funding-history note, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the surface launch histories, the harness-fork and tool-surface details, the enterprise-logos line, and the fetch trails; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

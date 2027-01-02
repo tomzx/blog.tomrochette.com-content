@@ -16,11 +16,8 @@ qmd is a local-first CLI search engine by Tobias Lütke that indexes your markdo
 
 ## What it is
 
-A TypeScript CLI (`@tobilu/qmd`, Node 22+ or Bun) with three modes: `search` for BM25 keyword, `vsearch` for semantic vectors, and `query` for the full hybrid stack.
-The stack is real retrieval engineering running entirely on-device: SQLite FTS5, sqlite-vec with a 300M embedding model, LLM query expansion with typed sub-queries, reciprocal rank fusion, and a 0.6B cross-encoder reranker, about 2 GB of GGUF models downloaded on first use.
-Markdown-aware chunking around 900 tokens with optional tree-sitter chunking for code; storage is one SQLite file in your cache directory.
-Agent surfaces include `--json` output, doc-id and line-range retrieval, an MCP server (stdio and HTTP), an SDK, and a Claude Code plugin.
-MIT, by Tobias Lütke (Shopify CEO), who authored about three quarters of the commits and confirmed the design intent on Hacker News.
+A free MIT-licensed TypeScript CLI by Tobias Lütke, Shopify's CEO, that indexes your markdown notes, docs, and knowledge bases and searches them with hybrid retrieval, BM25 keyword plus semantic vectors plus an LLM reranker, running entirely on-device and storing everything in one local SQLite file.
+Agent surfaces include JSON output, line-range retrieval, an MCP server, an SDK, and a Claude Code plugin, so it serves humans and agents alike.
 
 ## Status
 
@@ -88,6 +85,7 @@ Not for code-symbol search (use grep-class tools), constrained machines, or team
 - 2026-12-28 - Full rotation re-verification: every cited URL re-fetched and intact (the repository unchanged with no push since 2026-12-19, the README with its three search modes and the stdio-plus-HTTP MCP surface, the CHANGELOG with its Unreleased section still holding the #1133 store fix and the pooled-embedding item above the 2.9.0 section, the compare still reading main eleven commits above the v2.9.0 tag, and the author's HN thread); v2.9.0 still the latest release; refreshed the counts (2,049 forks and 343 open issues and pull requests), counts as of 2026-12-28.
 - 2027-01-01 - Full rotation re-verification: every cited URL re-fetched and intact (the repository unchanged with no push since 2026-12-19, the README with its three search modes and the stdio-plus-HTTP MCP surface, the CHANGELOG with its Unreleased section still holding the #1133 store fix and the pooled-embedding item above the 2.9.0 section, the compare still reading main eleven commits above the v2.9.0 tag, and the author's HN thread); v2.9.0 still the latest release; refreshed the counts (2,062 forks and 352 open issues and pull requests), counts as of 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command and flag names, the pipeline walkthrough, and the adoption commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

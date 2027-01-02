@@ -16,10 +16,9 @@ Emulo is Ohad Krispin's MIT-licensed session miner: a zero-dependency Python CLI
 
 ## What it is
 
-A stdlib-only `emulo.py` (pip install emulo, 0.6.7 on PyPI) that reads only the messages you typed, from each tool's own session logs, JSONL for Claude Code, Codex, Copilot CLI, and Antigravity, and the SQLite store for OpenCode, explicitly rejecting AGENTS.md, CLAUDE.md, memory files, and typed self-descriptions as sources, so the profile is mined behavior rather than restated intent.
-The mining flow runs inside your agent (`run emulo`): a read-only preflight plan first, your approval before any model call, then per-chunk worker passes that must ground every inferred rule in at least two distinct sessions, writing separate work, design, writing, and video layers.
-Install targets put the profile where each host looks: a project AGENTS.md (the one route verified end to end, in Codex), OpenCode's instructions, a Claude Code skill that must be typed (`/you`), and Cursor and Gemini rule files whose loading is not verified, plus an MCP server exposing one tool, `load_emulo_profile`.
-`emulo verify you.md` re-checks every quote in the profile against the mined corpus and exits nonzero on a quote it cannot find, because the failure that matters is a confident rule citing something you never said.
+Emulo reads only the messages you typed in your agents' own session logs and compiles them into a personal working profile where every rule carries dated verbatim quotes.
+It ignores memory files and typed self-descriptions, so the profile is mined behavior rather than restated intent, and the mining runs inside your agent with your approval.
+The profile installs where each host reads it (rule files, a Claude Code skill, or an MCP server), and it is free and open source under MIT from Ohad Krispin.
 
 ## Status
 
@@ -83,6 +82,7 @@ My disagreeable claim: the 0-for-9 August result is the most trustworthy artifac
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched live (the repository, the raw README, PyPI still at 0.6.7 with eight releases, the placebo and fable pages, the proof runbook, and the HN search still surfacing only the Emulos products), no facts changed (no release after v0.6.7, the repository quiet since 2026-10-12).
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched live (the repository quiet since 2026-10-12, PyPI re-verified at 0.6.7 with eight releases, the placebo and fable pages and the proof runbook intact, the HN search still surfacing only the Emulos products), no facts changed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the version and format enumerations, the pipeline walkthrough, and the command walkthroughs; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

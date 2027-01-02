@@ -14,10 +14,10 @@ CLI Agent Orchestrator (CAO) is AWS Labs' Apache-2.0 Python framework that runs 
 
 ## What it is
 
-A local `cao-server` hosts the control plane; a browser Web UI sits on localhost:9889 beside a shell CLI, an operations MCP server, and an HTTP API with PTY WebSocket streaming.
-Twelve provider CLIs are documented, Kiro CLI the default, plus Claude Code, Codex, Antigravity, Hermes, Kimi, MiniMax Code, GitHub Copilot CLI, OpenCode, Oh My Pi, Cursor CLI, and Grok Build, each kept as a full CLI process with its native authentication.
-The pattern is a supervisor profile: `cao install code_supervisor` gives one agent handoff, assign, and send-message tools over worker sessions, and the project adds scheduled flows, scoped skills, cross-session memory with opt-in self-learning, tool restrictions with allowlists, and an EKS example that runs a supervisor and worker fleet on Kubernetes.
-It needs Python 3.10+, tmux 3.3+, and at least one authenticated provider CLI, installs from PyPI with trusted publishing, and ships an interactive course on the docs site.
+CLI Agent Orchestrator (CAO) is a framework where a local control plane starts provider coding CLIs in isolated tmux sessions and gives a supervisor agent tools to delegate work to specialist workers in parallel or sequence.
+It runs a browser web UI on your machine alongside a CLI and an API, drives about a dozen provider coding CLIs (each kept as a full process with its own login), and adds scheduled flows, cross-session memory, and tool allowlists.
+An example deployment runs a supervisor and worker fleet on Kubernetes.
+Free and open source under Apache-2.0, made by AWS Labs.
 
 ## Status
 
@@ -71,6 +71,7 @@ Not for anyone needing independent validation first, and not for local-first min
 - 2026-12-25 - Volatile refresh: recorded v2.7.0 (2026-12-25) on both channels, GitHub and PyPI level, with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-29 - Volatile refresh: recorded the channels diverging again (GitHub v2.8.0 of 2026-12-28, PyPI still at 2.7.0).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the port detail, the provider-name enumeration, the install command, the version requirements, and the course mention; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,11 +16,9 @@ Operon is a GPL-3.0 Obsidian plugin that turns a vault's scattered checkboxes an
 
 ## What it is
 
-An Obsidian plugin (TypeScript, 1,647 commits on main as of 2026-12-16) with a companion CLI (`@stratejya/operon-cli`, also GPL-3.0) and a documentation site at [operon.cc](https://operon.cc) (the README's 133-guide line is gone as of 2026-12-20, the docs index now listing 155 doc entries).
-Tasks remain Markdown in two forms: inline checkbox lines carrying `{{key:: value}}` containers, and file tasks with frontmatter, unified by one index keyed on `operonId` so the same task moves through Table, Calendar, Kanban, filters, recurrence, reminders, and time tracking without duplication.
-Agent access runs through the Agent Runtime: `operon-cli` with typed requests or persistent JSONL sessions for scripts and agents, an in-process Developer API for other Obsidian plugins, and a Property Catalog that exposes the vault's own field names so an agent uses your conventions instead of guessing them.
-Every write goes through the Mutation Gateway's preview-to-apply: the runtime computes what a change would do, seals that plan, applies only that plan, and returns receipts with postflight verification; direct Markdown editing stays supported as the unversioned path.
-The hasanyilmaz identity maintains it in ten interface languages.
+Operon is an Obsidian plugin with a companion CLI that turns a vault's notes and checkboxes into one indexed task system: tasks stay Markdown, and a durable operonId lets the same task move through table, calendar, and kanban views without duplication.
+Agents write through its runtime (typed CLI requests, JSONL sessions, or an in-process API), and every write passes a sealed preview-and-apply gateway that returns receipts.
+Free and open source under GPL-3.0 (plugin and CLI), maintained by the hasanyilmaz identity.
 
 ## Status
 
@@ -91,6 +89,7 @@ My disagreeable claim: receipted, previewed writes are a bigger agent-safety adv
 - 2026-12-26 - Recorded 4.11.2 (2026-12-23: a task added from a Kanban cell without expanding the column or swimlane, and task editing kept open while the optional full index check runs) and 4.11.3 (2026-12-24: a verified scan reused to finish index recovery in the background even when matching notes arrive during the last check, with index diagnostics explaining missing index files, read timeouts, and note-index differences and one notification on the final check) with main sitting level with 4.11.3; refreshed counts (35 forks, 36 open issues and pull requests, 29 issues and 7 pull requests by the search API, pushed 2026-12-24, 613 npm downloads over the trailing month to 2026-12-25 for @stratejya/operon-cli); 4.11.3 now the newest release.
 - 2026-12-29 - Rotation re-verification with every cited URL re-fetched live (repository, API, README, the agent-runtime overview with operon.cc answering solo after a 403 inside the batch, the CLI repository, the releases list with 4.11.3 still newest and main level, the 4.4.0 notes, and the npm downloads window): nothing material changed with pushed still 2026-12-24; counts refreshed (39 open issues and pull requests, 32 issues and 7 pull requests by the search API, 598 npm downloads over the trailing month to 2026-12-28); 4.11.3 still the newest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the commit counts, the fetch dates, and the documentation commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

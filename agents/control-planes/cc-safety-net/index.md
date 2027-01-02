@@ -16,11 +16,9 @@ CC Safety Net (Coding CLI Safety Net) is an MIT pre-execution guard that parses 
 
 ## What it is
 
-A TypeScript CLI installed with `npx cc-safety-net install` into the hook surface of eighteen coding-agent CLIs, including Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot CLI, OpenCode, OpenClaw, Hermes Agent, Kimi Code, Pi, DeepSeek Harness, Amp Code, Antigravity CLI, Devin CLI, Factory Droid, Grok Build, VS Code, and Qwen Code, on Windows, macOS, and Linux.
-Blocked by default are destructive commands (`git reset --hard`, `git push --force`, `rm -rf` on dangerous targets, including inside `bash -c` or `python -c`) and secret access (SSH keys, `.env` files, `~/.aws`, coding-CLI credentials) from both the shell and the agent's file tools.
-Policy is tuned through a GUI (`npx cc-safety-net gui`) across Standard, Strict, and Paranoid presets, extended through official rulebooks (Terraform, AWS, gcloud, Azure) or your own JSON, and shared by committing the `.cc-safety-net/` directory so clones and cloud sessions inherit the same rules; a `checkCommand` library API embeds the engine in other tools.
-It states plainly that it is not a sandbox: it contains no processes, sets no filesystem permissions, and watches no network egress.
-MIT, single-repo open source, with full documentation at ccsafetynet.com.
+A pre-execution guard that parses each command or file access an AI coding agent is about to make and blocks destructive git and filesystem operations plus secret-file reads before the tool call runs.
+It installs as a hook into the surfaces of eighteen coding-agent CLIs on Windows, macOS, and Linux, with policy presets you tune through a GUI, and it states plainly that it is not a sandbox.
+Free and open source under MIT, a single-repo project by GitHub user kenryu42.
 
 ## Status
 
@@ -102,6 +100,7 @@ Not for org-scale governance, audited enforcement, or anything where a silently 
 - 2026-12-29 - The release train moved through v2.12.6 (2026-12-28, the unclosed-quote hang fix returning decisions in about 30 ms) and v2.12.7 (2026-12-28, DeepSeek Harness execution-host bash calls analyzed in the host's named directory instead of the empty local workspace, closing the false denials) with npm in step at 2.12.7; the npm line's stale 2.12.2 figure corrected to the registry read; the counters holding (7 open issues, no open pull requests).
 - 2027-01-01 - The release train moved to v2.13.0 (2026-12-31), closing the gate gap where a tool declared in `command_tools` could run a script through `script_path` without analysis (a governance-surface change: a script_path call with no command is now analyzed as `bash <script_path>` in the call's working directory) beside the Pi extension's read-only message declaration; the counters refreshed by type (8 open issues, 1 open pull request as of 2027-01-01) with npm in step at 2.13.0.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the host-CLI and rulebook enumerations, and the command and path lists; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

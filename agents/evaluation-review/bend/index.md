@@ -16,11 +16,9 @@ Bend is the bendlang organization's Apache-2.0 programming language, a Python-sy
 
 ## What it is
 
-A compiled language pitched at the post-AGI workflow: the site's own instructions tell you to paste a snippet into AGENTS.md telling your coding agent to run `bend guide` to learn the language, keep LAWS.bend, and run `bend PROOF.bend` before committing.
-Laws are rules the app must not break; when an edit could break one, the compiler demands a mathematical proof, and an edit without one does not run.
-The same compiler is pitched as a fast checker (the README benchmarks it against Isabelle, Agda, Lean, and Rocq on check speed, claiming under a second where others take minutes) and a fast runtime (against C on one core and CUDA on many, with the whole language running on the GPU).
-The launch thread names the lineage: commenters point to HigherOrderCO/Bend1 as the old repository and credit Victor Taelin, whose programming-language research the project builds on; Bend 2 is the rewrite under the bendlang organization.
-Install is a curl-piped script from bend-lang.com, and the license is Apache-2.0.
+Bend is a Python-syntax programming language from the bendlang organization, built on Victor Taelin's programming-language research, that compiles to fast native code and to the GPU and targets AI-written code.
+You declare the rules the app must not break in a project laws file, and the compiler refuses to run any edit that could break one unless the change carries a machine-checked mathematical proof.
+Free and open source under Apache-2.0.
 
 ## Status
 
@@ -72,6 +70,7 @@ Not for teams whose agents write in existing languages, and not yet for anyone w
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live, all claims re-confirmed unchanged (pushed still 2026-12-18, v2.0.41 still the newest release, the launch thread still 616 points, the site still shipping the AGENTS.md snippet and the curl-pipe install, and the README's Isabelle, Agda, Lean, and Rocq checker comparisons intact).
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live, all claims re-confirmed unchanged (pushed still 2026-12-18, v2.0.41 still the newest release, the launch thread still 616 points, and the site still shipping the AGENTS.md snippet and the curl-pipe install).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install instructions, the benchmark and launch-thread commentary, and the rewrite history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

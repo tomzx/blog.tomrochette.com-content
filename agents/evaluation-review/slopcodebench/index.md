@@ -16,12 +16,9 @@ SlopCodeBench (SCBench) is an MIT benchmark from a UW-Madison-led academic team 
 
 ## What it is
 
-An MIT Python 3.12+ CLI (`slop-code run`, `slop-code eval`, `slop-code metrics judge`) that runs an agent inside per-problem Docker workspaces, from the SprocketLab organization.
-Problems live in the sibling [scb-problems](https://github.com/gabeorlanski/scb-problems) repository (Apache-2.0, with a contributed-problem guide and acceptance criteria) and also publish as a Harbor dataset in the registry of the [Harbor](../harbor/index.md) runner, so the tasks run inside a second runner.
-That registration (gabeorlanski/slopcodebench, version 4.0.0 as of 2026-11-24) converts the 36 problems into 36 multi-step Harbor tasks, one step per checkpoint, each step carrying the verifier tests for that checkpoint, with task rewards reduced across steps by Harbor's multi-step mean strategy and a metric file aggregating pass-rate, verbosity, and erosion means.
-Evaluation is black-box: the agent sees only a CLI or API contract, with no function signatures, module boundaries, or test suite, and verifiers normalize output formatting so arbitrary choices do not fail a checkpoint.
-Two quality axes sit beside correctness: verbosity (a 45-criteria LLM-judge rubric plus handcrafted AST-Grep rules, looking for narration comments, unrequested features, and handrolled standard operations) and structural erosion (the share of functions over a cyclomatic complexity of 10, curated Ruff lint errors per line, and LOC and churn deltas between checkpoints).
-The provenance is academic: ten authors led by Gabriel Orlanski with Aws Albarghouthi and Frederic Sala, supported by DARPA, the NSF, and Snorkel AI's Open Benchmarks Grant; the paper is arXiv 2603.24755 (v1 March 2026, v2 May 2026, CC BY 4.0), and results publish to the scbench.ai leaderboard (site label v1.0: 36 problems, 196 checkpoints, 22 models, as of 2026-11-22).
+An MIT-licensed benchmark from a UW-Madison-led academic team: 36 problems of 196 checkpoints where a coding agent repeatedly extends its own solution as the specification changes.
+Besides per-checkpoint correctness it scores two quality axes, verbosity of the kept code and structural erosion as complexity grows, and results post to the scbench.ai leaderboard.
+It is a Python CLI from the SprocketLab organization whose problems also publish as a Harbor dataset, described in an arXiv paper.
 
 ## Status
 
@@ -78,6 +75,7 @@ My disagreeable claim: single-shot pass-rate leaderboards systematically oversta
 - 2026-12-25 - Refreshed the activity line: the default branch moved 2026-12-24 with the Vertex AI provider for the Claude Code agent (PR 50) and the skipped-test exclusion from collection-inventory counts (PR 54); v0.3 still the newest release.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed unchanged (pushed 2026-12-24, v0.3 still the newest release), the npm registry and the leaderboard site re-confirmed, and the problems sibling's quiet-since-October streak recorded as ended (seven outside pull requests merged 2026-12-26 and 12-30), rewriting the Cautions line that claimed the default branch quiet.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the adoption commentary, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command and repository enumeration, the Harbor-registration detail, and the metric definitions; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

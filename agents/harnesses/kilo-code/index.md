@@ -16,10 +16,9 @@ Kilo Code is an open-source (MIT) agentic coding assistant for VS Code, JetBrain
 
 ## What it is
 
-One MIT codebase delivered as VS Code and JetBrains extensions plus a CLI, carrying the Plan/Act discipline, approval gates, checkpoints, and rule-file conventions of its two ancestors.
-The docs stack superset features on top: custom subagents (built-in ones included), MCP servers, skills with remote paths, hooks, git worktrees per task, cloud agents and tasks, and a schedule builder that compiles to raw cron.
-Rules are portable: it reads AGENTS.md natively, supports `.kilocoderules`, and imports `.cursorrules` and `.windsurfrules`.
-Any-model BYOK works alongside Kilo's own metered credits, with local models via Ollama or LM Studio documented.
+One MIT codebase from Anaconda delivered as VS Code and JetBrains extensions plus a CLI, carrying the Plan/Act discipline and approval gates of its Cline and Roo Code ancestors.
+Its feature surface adds subagents, MCP servers, skills, hooks, per-task git worktrees, cloud agents and tasks, and scheduled runs on top of that base.
+It reads AGENTS.md natively and imports other tools' rules files, and any-model BYOK works alongside Kilo's own metered credits, with local models supported.
 
 ## Status
 
@@ -118,6 +117,8 @@ Not for teams needing a stable multi-year vendor story right now, because owners
 - 2026-12-29 - Recorded the jetbrains/v7.2.1 stable (published December 28, prerelease flag checked: hosted Kilo Cloud sessions in Agent Manager sharing the worktree editor chrome with local sessions, voice dictation input in the prompt, transcript find with match highlighting, and JetBrains honoring organization-managed permissions, including one-time approvals, policy-aware profile selection, and organization-bound credentials) and the jetbrains/v7.2.1-rc.28 candidate (published December 26: saved Cloud environment selection when creating a Cloud workspace in the JetBrains plugin, with an explicit None choice), sweeping the Status chain head to v7.11.3 (published December 23) on the VS Code and CLI stable train with jetbrains/v7.2.1 the newest stable on the feed, and the pushed date to 2026-12-29 (GitHub API), against the GitHub releases API.
 - 2027-01-01 - Refreshed the pushed date to 2027-01-01 (GitHub API), with jetbrains/v7.2.1 (published December 28) still the newest stable on the feed, against the GitHub API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the docs commentary and the rules-file enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

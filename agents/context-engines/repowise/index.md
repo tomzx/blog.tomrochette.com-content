@@ -18,11 +18,10 @@ Repowise is an AGPL-3.0 local code-intelligence tool that parses a repository's 
 
 ## What it is
 
-A Python CLI (`uv tool install repowise`) that builds the index in `.repowise/` with zero LLM calls, then serves it through `repowise serve` as a local dashboard plus an MCP server with ten tools (`get_overview`, `get_answer`, `get_context`, `get_symbol`, `search_codebase`, `get_risk`, `get_change_risk`, `get_why`, `get_dead_code`, `get_health`, plus `list_repos` for workspaces).
-The deterministic layers (graph, git, health, tests, dead code, docs) never call a model; model-written prose and decision mining are opt-in on your own key or offline through Ollama.
-Beyond the agent surface it writes `CLAUDE.md` and `AGENTS.md` from the real index, keeps them current, shrinks command output with `repowise distill`, seeds linked worktrees from the base checkout, and spans repositories into workspaces with cross-repo contract checks.
-Hosted repowise.dev runs the same engine as a service, and a commercial licence adds modification rights, in-VPC or air-gapped deployment, and SLA support, priced per seat, per indexed repository, or enterprise-wide.
-Made by the repowise-dev organization, AGPL-3.0 or commercial, Python, active on PyPI as `repowise`.
+A Python CLI that parses a repository's code, call graph, git history, tests, and docs into one local index with zero LLM calls, then serves it to coding agents over MCP and to humans through a dashboard.
+Model-written analysis is opt-in on your own key or offline; beyond the agent surface it keeps generated agent instruction files current, spans repositories into workspaces, and scores every file's health to rank what to fix first.
+It runs locally, with a hosted repowise.dev service running the same engine and a commercial licence adding air-gapped deployment and SLA support.
+AGPL-3.0 or commercial, made by the repowise-dev organization.
 
 ## Status
 
@@ -111,6 +110,7 @@ My disagreeable claim: a context engine that also tells you what to fix first is
 - 2026-12-31 - Recorded main's unreleased 2026-12-30 to 12-31 rounds above v0.66.0 (the health and update fix wave: a stored plan stating its files' users and gain #9019, file pages following added and dropped imports #9010, a loop following a re-exported call #9017, a function's history going with the function #9018, an update never splicing from a failed clone-index replacement #9027, the periodic re-score recounting recent commits #9025, spotlight pages following the repository after an update #9005, uninstall deleting the index despite a starting background job #9024, a docs update finishing an earlier incomplete one #9011, and a rejudge after an uncommitted edit is undone #9008, beside the CLI, workspace, and ingestion fixes #9004, #8910, #8907, #8906, #8885, #8587, #8984, #8987, and the terraform plan reason kept #8993), 59 commits above the tag at the compare re-check; no release since v0.66.0 (releases feed re-checked); PyPI unchanged at 0.66.0 across 96 releases with the trailing-month reading refreshed (55,327, was 49,883); forks and open issues refreshed (1,335 and 666), pushed refreshed to 2026-12-31.
 - 2027-01-01 - Corrected the 12-31 record as partial (the same-day compare read missed the 12-31 evening tail, per the correction convention) and recorded the 2026-12-31 evening and 2027-01-01 rounds above v0.66.0 (the 01-01 CLI fixes #9031, #9023, #8917, #9060, #8718, #8716, #9012, #8382, #8920, and #8921, the generation performance wave #9090, #9088, #9087, #9076, #9092, #9093, and #9077, and the 12-31 evening tail #9062, #9057, #9059, #9058, #9065, and #9054 with #9056), 121 commits above the tag at the compare re-check (was 59); no release since v0.66.0 (feed re-checked); PyPI unchanged at 0.66.0 across 96 releases with the trailing-month reading refreshed (54,950, was 55,327); forks and open issues refreshed (1,340 and 662), pushed refreshed to 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install and serve commands, the ten-tool enumeration, the file-name lists, and the CLI feature walk-through; the facts are unchanged and the docs-portal reference grounding only the removed command surface went with it.
 
 ## See also
 
@@ -127,5 +127,4 @@ My disagreeable claim: a context engine that also tells you what to fix first is
 - https://pypi.org/pypi/repowise/json - the distribution at 0.63.0 across 92 releases (re-fetched 2026-12-09)
 - https://api.github.com/repos/repowise-dev/repowise/compare/v0.66.0...main - the v0.66.0 tag with main's unreleased commits above it, no release since (fetched 2027-01-01)
 - https://hn.algolia.com/api/v1/search?query=repowise&tags=story&hitsPerPage=10 - the footprint check grounding the Cautions thin-footprint line: two Show HNs at 4 and 1 points (fetched 2026-10-13, query re-checked 2026-12-01)
-- https://docs.repowise.dev - the docs portal (fetched 200, 2026-10-13; re-fetched 2026-12-01)
 - https://repowise.dev - the hosted service site (fetched 200 after redirect, 2026-10-13; re-fetched 2026-12-01)

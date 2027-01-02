@@ -16,9 +16,8 @@ Tessl is Guy Podjarny's (Snyk founder) spec-centric AI-native development platfo
 
 ## What it is
 
-A hosted platform positioned around zero-maintenance, spec-centric development: you express intent as specs, the platform manages the loop around them, and since January 2026 [Skills on Tessl](https://tessl.io/blog/skills-are-software-and-they-need-a-lifecycle-introducing-skills-on-tessl/) treats agent skills as software with a lifecycle and a package manager.
-Its positioning has widened since the spec-centric launch: the site now leads with a control plane for agent context, selling a registry, review loops, and "software factories" built from skills.
-Its public-code surface is deliberately thin, and none of it is open source by license: the [tesslio/cli](https://github.com/tesslio/cli) helper (70 stars) exists mainly as an enablement tool, its LICENSE.md holds "Copyright 2025 Tessl. All rights reserved" and names the software proprietary and bound by Tessl's Terms of Service with unauthorized reproduction or distribution prohibited, and the substance lives on tessl.io.
+A hosted, web-first platform from Guy Podjarny (the Snyk founder) where specs drive AI-generated and human-written software, sold on subscriptions with a free tier and backed by a $125M Series A.
+Its public-code surface is deliberately thin and proprietary by license; the substance lives on tessl.io.
 
 ## Status
 
@@ -88,6 +87,7 @@ The disagreeable claim I will defend: Tessl will either prove specs are buyable 
 - 2026-12-27 - Rotation re-verification of every cited source (all alive): the pricing page re-read still showing Free at $0 with 1,000 monthly credits and Team at $100 per month with the same credit model, and the CLI still quiet with no push since 2026-03-05; no facts changed.
 - 2026-12-30 - Rotation re-verification of every cited source (all alive): the pricing page re-read still showing Free at $0 per month with 1,000 monthly credits and Team at $100 per month with the same credit model, and the CLI still quiet with no push since 2026-03-05; no facts changed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the positioning history and the license-file detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

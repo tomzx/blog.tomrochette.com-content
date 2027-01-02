@@ -17,10 +17,9 @@ Conductor is a macOS app for running parallel coding-agent sessions (Claude Code
 
 ## What it is
 
-A native Mac app from Conductor (founders Charlie Holtz and Jackson de Campos), launched in July 2025.
-Each task gets a workspace: a worktree with its own branch, terminal, chat, diff viewer, and review path, plus Linear and GitHub issue intake, checkpoints, plan approval, and code review features.
-Conductor Cloud (July 2026) runs agents in cloud sandboxes so sessions survive your laptop closing: the pricing page's since-removed spec read Vercel sandboxes (8-core, 16GB, us-east-1), and the Cloud Computer docs now describe each cloud workspace as an isolated microVM with 4 vCPUs, 8 GB RAM, and 32 GB of ephemeral NVMe storage on Amazon Linux 2023 (docs, as of 2026-12-07).
-**The privacy boundary is explicit in their own docs: local sessions go straight from your machine to the model provider, while cloud session content is stored on Conductor's servers.**
+A native macOS app for running parallel coding-agent sessions (Claude Code, Codex, Cursor, OpenCode), each isolated in its own git worktree with a terminal, chat, diff review, checks, and a pull-request flow, plus a cloud tier that runs sessions in cloud sandboxes so they survive the laptop closing.
+It is built by Conductor (founders Charlie Holtz and Jackson de Campos), now owned by Meta, and the app is closed source.
+Local sessions go straight from your machine to the model provider, while cloud session content is stored on Conductor's servers.
 
 ## Status
 
@@ -96,6 +95,7 @@ My disagreeable claim stands, with a postscript: Conductor Cloud, not the local 
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the changelog answering the scripted fetch this run); recorded the train past 0.104.0 at 0.107.0 (2026-12-18, Introducing Conductors, a long-running chat that runs your other agents, starting workspaces and chats and reporting back only when it needs you) and 0.107.1 (2026-12-21, Claude Opus 5.6 and Sonnet 5.6 available, the bundled Claude Code updated to 2.1.354).
 - 2026-12-26 - Rotation re-verified: every cited URL re-fetched live; recorded the changelog's "New in 0.107.2" head block (session import on onboarding, paired-iPhone answers to Conductor decisions, visible error endings) above 0.107.1 (2026-12-21).
 - 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner Status ruling, removing the release-train narrative and the fetch trails, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the launch dates, the cloud-sandbox spec walkthrough, and the documentation commentary, and trimmed the cloud-computer reference that grounded only the removed specs; the facts and the remaining references are unchanged.
 
 ## See also
 
@@ -110,7 +110,6 @@ My disagreeable claim stands, with a postscript: Conductor Cloud, not the local 
 - https://conductor.build/ - product overview and supported agents
 - https://conductor.build/docs - workspace, workflow, and parallel-agent model
 - https://www.conductor.build/docs/reference/privacy - the local-versus-cloud data boundary: local messages go directly to the model provider, cloud session inputs and outputs are stored on Conductor's servers (as of 2026-12-07)
-- https://www.conductor.build/docs/cloud/cloud-computer - the Cloud Computer specifications: 4 vCPUs, 8 GB RAM, 32 GB of ephemeral NVMe storage, Amazon Linux 2023 per cloud workspace (as of 2026-12-07)
 - https://conductor.build/pricing/ - tiers, cloud sandbox specs, local vs cloud privacy terms (since the 2026-11-04 announcement the page no longer lists tiers; browser-rendered 2026-12-07 it serves the home page's content with no price, so the privacy terms are now grounded by the docs privacy page)
 - https://conductor.build/blog/series-a - $22M Series A and growth claims
 - https://conductor.build/changelog - the changelog grounding 0.107.1 (2026-12-21) as the newest dated release (as of 2026-12-26)

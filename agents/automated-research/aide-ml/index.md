@@ -16,10 +16,8 @@ AIDE ML is Weco AI's open-source reference build of the AIDE algorithm, an LLM a
 
 ## What it is
 
-A Python package (aideml on PyPI, v0.2.2, MIT) from the February 2025 paper "AIDE: AI-Driven Exploration in the Space of Code" (arXiv 2502.13138) by Zhengyao Jiang, Dominik Schmidt, Dhruv Srikanth, Dixing Xu, Ian Kaplan, Deniss Jacenko, and Yuxiang Wu.
-You point it at a dataset and state a goal and a metric; the agent runs trial-and-error as tree search in the space of solutions, strategically reusing and refining promising nodes.
-The README positions two layers since its November 21 cleanup removed the product pointer: the AIDE algorithm (the paper) and this repository (the lean research build); the Weco product (weco.ai) remains the company's commercial platform, but the README no longer routes to it.
-The repository description notes AIDE is referenced in OpenAI's MLE-bench.
+A Python package you point at a dataset with a goal and a metric: the agent runs trial-and-error as tree search in the space of solutions, strategically reusing and refining promising nodes until the metric stops improving.
+Free and open source under MIT from Weco AI, the open research build of the algorithm described in the February 2025 AIDE paper, with the company's commercial platform at weco.ai.
 
 ## Status
 
@@ -78,6 +76,7 @@ Not for production ML engineering: the open package moves slowly, and since Nove
 - 2026-12-28 - Rotation re-verification: all six references re-fetched and live, PyPI still at 0.2.2, no push since the November 21 README cleanup, and the launch thread still at one point and zero comments.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version number, the author enumeration, the README-change history, and the MLE-bench reception line; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

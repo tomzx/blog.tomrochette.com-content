@@ -16,10 +16,9 @@ Harbor is the Apache-2.0 agent-evaluation framework from the creators of Termina
 
 ## What it is
 
-A pip-installable CLI (`pip install harbor` or `uv tool install harbor`) with a dataset registry: `harbor run --dataset terminal-bench@2.0 --agent claude-code --model anthropic/claude-opus-5-5` launches the benchmark locally, and an `--env` flag moves the same run to cloud sandbox providers (Daytona, Modal, LangSmith, Blaxel, Novita Sandbox, Tensorlake, Runta, and Sail).
-It evaluates arbitrary agents (Claude Code, OpenHands, Codex CLI, and more through its agent registry), builds and shares custom benchmark datasets, generates rollouts for reinforcement-learning optimization, and scales to thousands of parallel environments.
-It is the official harness for Terminal-Bench 2.0, whose dataset repository now lives under the harbor-framework organization (the earlier laude-institute path redirects), and the Harbor Cookbook carries the end-to-end examples.
-Two members of this category now ride on it: SlopCodeBench publishes its 36 problems as the Harbor dataset gabeorlanski/slopcodebench (version 4.0.0 as of 2026-11-24, each checkpoint one step of a multi-step task, task rewards reduced across steps with Harbor's multi-step mean strategy), and NVIDIA's SkillEvaluator runs its live tier's sandboxed agent trials through Harbor.
+Harbor is an agent-evaluation framework from the creators of Terminal-Bench that runs any agent on containerized benchmark tasks and scores each trial with the task's own test script, keeping the dataset, the agent, and the model separate so trials compare on equal ground.
+It installs as a Python CLI, runs locally in Docker or across thousands of parallel cloud sandboxes, and is the official harness for Terminal-Bench 2.0.
+Free and open source under Apache-2.0, published by the harbor-framework organization, which sells no competing agent.
 
 ## Status
 
@@ -89,6 +88,7 @@ Not for judging your own application's outputs (that is deepeval or agent-qa ter
 - 2026-12-30 - Refreshed the activity line: pushed moved to 2026-12-30 with the default branch's 12-30 batch (the e2b file-mode and workdir fixes, PR 5062, 403 safety refusals classified as AgentSafetyRefusalError, PR 5068, the nested agent-log size cap, PR 5063, and configurable verifier test directories, PR 4389); v0.32.0 still the newest release.
 - 2027-01-01 - Refreshed the activity line: pushed moved to 2026-12-31 with the default branch's vibe fix installing CA certificates before fetching the uv installer (PR 5110); v0.32.0 still the newest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands and flags, the provider and agent enumerations, and the downstream-adoption detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

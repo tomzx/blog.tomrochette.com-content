@@ -16,11 +16,9 @@ Veto (PlawIO/veto) is an Apache-2.0 authorization layer that wraps an agent's to
 
 ## What it is
 
-`protect(tools)` in TypeScript or `pip install veto` in Python wraps a tool set; Veto loads `./veto/veto.config.yaml` and `./veto/rules/*.yaml` if present and otherwise applies observe-mode safe defaults so suspicious shell, file, database, and money patterns are logged rather than silently blocked.
-Rules support actions `block`, `allow`, `warn`, `log`, and `require_approval`, and the README publishes a runtime adapter matrix covering the Vercel AI SDK, OpenAI Agents, LangChain and LangGraph, MCP, Browser Use, OpenClaw, Claude SDK, Google ADK, Mastra, AutoGen, and CrewAI.
-Policy can be authored in plain English and compiled to reviewed YAML, but the LLM drafting step is explicitly outside the authority path; decisions are deterministic.
-Everything runs local-first, including a self-hostable evaluation server and an offline-verifiable `veto.receipt/1` chain, and BYOC deployments keep policy and decision rows in the customer plane.
-It is made by Plaw, Inc. (US), which lists Veto as an EU AI Pact signatory.
+An authorization layer you wrap around an agent's tools: deterministic rules return allow, deny, warn, or require-approval verdicts before the tool handler runs, with safe observe-mode defaults when no rules are defined.
+It ships as TypeScript and Python SDKs covering the major agent frameworks, runs local-first, and leaves an offline-verifiable receipt for every decision.
+Free and open source under Apache-2.0, made by Plaw, Inc., an EU AI Pact signatory.
 
 ## Status
 
@@ -95,6 +93,7 @@ Beside the plans, the site sells three fixed-price policy packs (MCP Attack + Gu
 - 2026-12-27 - Volatile refresh: sdk-py@0.19.1 (2026-12-26) is a packaging patch pointing the Python SDK's PyPI homepage at veto.so (#266) with its release chore the newest master commit (#267); no enforcement-surface change and the counters holding at zero open.
 - 2026-12-28 - The hosted version is discontinued: the eight-package wave (sdk-py@0.20.0, veto-sdk@2.17.0, veto-cli@1.18.1, and five more) announces closure on 2027-03-01 with existing keys honored until then, the homepage stops selling, and veto-sdk@2.17.0 fixes the built-in data-access and communication rule sets whose patterns hid nothing (emails, SSNs, and US phone numbers now redacted by default; soc2-lite masks key prefixes and whole private keys).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the rule-file paths, and the framework enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

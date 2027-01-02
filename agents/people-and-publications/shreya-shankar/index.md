@@ -17,9 +17,9 @@ Shreya Shankar is a UC Berkeley computer science researcher in the EPIC Data Lab
 ## What it is
 
 A personal site and blog, a stack of open-source research systems, and a growing set of benchmarks, all built on her PhD work on LLM-powered data processing.
-The flagship is DocETL (github.com/ucbepic/docetl), a system for complex document processing with semantic operators and agentic query rewrites, which her homepage reports at 4.1k+ GitHub stars with real use by public defenders and climate scientists as of 2026-10-02.
-With Hamel Husain she co-teaches and co-writes the evals material, including the free Maven mini-book Beyond Naive RAG, and the two published the O'Reilly book Evals for AI Engineers, which her homepage reports as out as of 2026-12-18.
-The newest instruments are Data Agent Bench (DAB), the first benchmark for data agents on realistic multi-database tasks, and Quail (announced 2026-09-24), her Full Stack Data Lab's query-aware inference engine for AI-SQL workloads, which the lab's blog reports at 1.84x the average speed of tuned vLLM baselines across its 29-query QUAIL-B benchmark and her homepage at over a billion tokens per minute on a single H100.
+The flagship system is DocETL, for complex document processing with semantic operators and agentic query rewrites.
+Alongside it she ships Data Agent Bench, the first benchmark for data agents on realistic multi-database tasks, and Quail, her Full Stack Data Lab's query-aware inference engine for AI-SQL workloads.
+With Hamel Husain she co-teaches and co-writes the evals material, including the free Maven mini-book Beyond Naive RAG and the O'Reilly book Evals for AI Engineers.
 
 ## Status
 
@@ -76,6 +76,7 @@ Not for someone hunting a daily news feed on coding-agent tools or quick prompt 
 - 2026-12-18 - Rotation re-verification, every cited URL re-fetched and live: the DAB repo reads 81 forks with a 2026-12-16 last push and the leaderboard's newest dated entry is unchanged at 2026-12-06; the O'Reilly book Evals for AI Engineers, co-written with Hamel Husain, moved from forthcoming to out per her homepage (read this run), added to What it is; the blog's newest post remains May 21, 2026, and the homepage's CMU 2027, DocETL 4.1k, and award claims hold.
 - 2026-12-27 - Rotation re-verification, every cited URL re-fetched and live: the DAB leaderboard advanced to 77 dated entries through 2026-12-24 (was 67 through 2026-12-06) and the repo reads 85 forks with a 2026-12-26 last push; the blog's newest post remains May 21, 2026, and the homepage's CMU 2027, DocETL 4.1k, award, and out-now book claims hold.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the star count, the adoption commentary, the arrival dates, and the benchmark-number claims; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

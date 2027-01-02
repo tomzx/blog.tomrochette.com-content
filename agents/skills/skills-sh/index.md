@@ -16,10 +16,9 @@ skills.sh is Vercel's directory and leaderboard for the open skills ecosystem: i
 
 ## What it is
 
-Launched 2026-01-20 by Vercel's labs team; the CLI is MIT-licensed with 34.5k stars as of 2026-10-13 and 4,250 forks as of 2027-01-01 (pushed 2026-12-29, 946 commits, v1.13.0 and v1.13.1 released and npm-published 2026-12-29, restoring the npm train after the unpublished v1.12.0 and v1.12.1 of 12-21, itself after v1.12.2 of 2026-12-22 and v1.11.0 of 2026-12-14), and its README headline reads four named agents plus "74 more" while the docs/agents.md agent table re-counted on 2027-01-01 at the same 29 rows naming 78 `--agent` targets, headline and table agreeing.
-The CLI resolves GitHub shorthand and URLs, GitLab, any git URL, local paths, and direct archive URLs (downloads capped at 10 MiB by default), then symlinks or copies skills into per-agent directories.
-The site adds the leaderboard, per-agent and per-topic pages, badges, and packs (one install command bundling public and private skills).
-**Ranking comes from anonymous CLI telemetry (opt-out via `DISABLE_TELEMETRY`), not from vetting or ratings.**
+Launched 2026-01-20 by Vercel's labs team, skills.sh is a directory and leaderboard for the open skills ecosystem: its MIT-licensed CLI installs any git repository's skills straight into per-agent directories across dozens of agent targets.
+The site adds the leaderboard, per-agent and per-topic pages, badges, and packs.
+Ranking comes from anonymous, opt-out CLI telemetry rather than vetting or ratings, and the directory and CLI are free.
 
 ## Status
 
@@ -96,6 +95,8 @@ My disagreeable claim: marketplaces are the least interesting part of this ecosy
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (skills.sh home, audits, and docs, the CLI repo and README with docs/agents.md re-counted at the same 29 rows naming 78 `--agent` targets and the headline agreeing at four named plus 74 more, azure-validate still Pass on its page, skillregistry.io still with no DNS answer, skilleton live, the launch post, the PromptArmor research, and Anthropic's engineering post), and the volatile state refreshed: the CLI's v1.13.0 and v1.13.1 released and npm-published 2026-12-29 (the npm train restored after the unpublished 1.12.0 and 1.12.1 of 12-21), pushed 2026-12-29 with 946 commits and 4,250 forks; the all-time header back in the static fetch at 1,881,686 with the top ten's order held (find-skills at 5.0M) and same-publisher runs collapsed into +N-more publisher chips, a new Secure Skills banner atop home and audits, the audits window's Criticals re-centered (hyperframes-cli re-escalated from Med at row 3, media-use re-escalated from High at row 5, triage holding at 16, find-skills and improve-codebase-architecture down to Med), triage's Gen High Risk cleared with every row reading Gen Safe, and the lark-named feishu fleet Pending in 22 window rows; extends the 2026-12-27 line.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the star, fork, and version-train figures and the source-type enumerations; the facts and the references that still ground claims are unchanged.
+
 ## See also
 
 - [Agent Skills open standard](../agent-skills-open-standard/index.md) - the format this registry distributes

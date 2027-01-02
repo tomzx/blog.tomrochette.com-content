@@ -16,11 +16,10 @@ Agent-Causality is an AGPL-3.0 Python SDK and CLI that records OpenCode and Lang
 
 ## What it is
 
-Two packages are required, and the README says so plainly: `agent-causality` on PyPI (the SDK, CLI, an ingest receiver for OpenCode events, and the Visual DAG Explorer web UI) and `@psionic-labs/opencode-agent-causality` on npm (an OpenCode plugin, telemetry capture only, forwarding the global event stream plus tool, permission, and message hooks).
-Events persist to one SQLite file per run, with secrets redacted before persistence; capture is fail-open and never interrupts the agent.
-LangGraph runs record through a callback handler that converts parent_run_id containment into explicit causal edges, dropping unknown parents rather than inventing them.
-The Explorer renders the causal graph and a per-agent timeline and ships analysis tabs (chain, provenance, interaction, evidence, metrics), no API key needed; an optional explain extra adds LLM-grounded analysis through OpenRouter, kept in its own labeled block.
-Made by Vasant Kumar Mogia (Psionics) under AGPL-3.0-only, with an in-repository research paper on declared dependency tracing and counterfactual sensitivity analysis; since 2026-11-26 the repository carries a LICENSING.md offering a commercial license by quote.
+Agent-Causality ships as a Python SDK and CLI on PyPI that records OpenCode and LangGraph agent runs as causal event graphs, plus a separate OpenCode plugin on npm that captures events through hooks.
+Events persist to one SQLite file per run with secrets redacted, and capture is fail-open, so it never interrupts the agent.
+A bundled web explorer renders the causal graph and a per-agent timeline, with an optional LLM-grounded analysis through OpenRouter kept in its own labeled block.
+It is made by Vasant Kumar Mogia (Psionics) under AGPL-3.0-only, with a commercial license available by quote.
 
 ## Status
 
@@ -84,6 +83,7 @@ Not for cost reporting, transcript search, live dashboards, or anyone who needs 
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live (56 checked across the rotation slice, the orcareplay stargazers line the only non-200 and preflight-allowed there); no release after v0.3.2 (read from the per_page=100 releases feed) and no default-branch commit after the 2026-12-15 paper-PDF site update, the pushed date unchanged; PyPI still 0.3.2 and the npm plugin still 0.1.9; downloads refreshed (PyPI week 45 to 51, npm month 395 to 421, window 2026-11-29 to 2026-12-28); forks and open issues unchanged at 2 and 2.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (53 across the rotation slice, the api.github.com lines answering 403 to the unauthenticated batch and read through the authenticated API); no release after v0.3.2 (read from the per_page=100 releases feed) and no default-branch commit after the 2026-12-15 paper-PDF site update, the pushed date unchanged; PyPI still 0.3.2 and the npm plugin still 0.1.9; downloads refreshed (PyPI week 51 to 31, npm month 421 to 433, window 2026-11-30 to 2026-12-30); forks and open issues unchanged at 2 and 2.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the package names, the file names, the callback-handler walkthrough, the analysis-tab enumeration, and the licensing date trail; the facts and the references are unchanged.
 
 ## See also
 

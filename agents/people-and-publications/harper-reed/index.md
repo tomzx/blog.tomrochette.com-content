@@ -16,10 +16,9 @@ Harper Reed is a Chicago technologist and entrepreneur (CTO of Obama's 2012 camp
 
 ## What it is
 
-A personal blog running about 24 years, roughly 1444 posts at about 1.03 posts per week on average, split into long-form posts, a short-notes stream (near daily until it paused after 2026-10-03, resuming with a single note on 2026-12-20), and a Now page.
-The signature piece (2025-02-16) lays out a three-file greenfield workflow: brainstorm a spec with a one-question-at-a-time prompt, have a reasoning model turn spec.md into a prompt_plan.md and todo.md, then execute prompt by prompt with Claude or Aider while tests gate each step, plus a repomix-based context loop for existing codebases.
-The follow-ups generalize it: "An LLM Codegen Hero's Journey" maps the nine-step adoption ladder from autocomplete to full agents, and "Basic Claude Code" ports the workflow to Claude Code with TDD as the anti-hallucination device ("The robots LOVE TDD").
-Everything ships with the actual prompts inline, and posts carry his "written 98% by a human" disclosure.
+A personal blog running about 24 years, written by Harper Reed, a Chicago technologist and entrepreneur (Obama 2012 campaign CTO, former Threadless CTO, now CEO of 2389.ai).
+It is known for his spec-first LLM codegen workflow, published with every prompt inline, plus follow-ups on climbing from autocomplete to full agents and on porting the workflow to Claude Code.
+Free to read, and posts carry his AI-authorship disclosure.
 
 ## Status
 
@@ -75,6 +74,7 @@ Not for readers wanting evaluation methodology, organization-level platform stra
 - 2026-12-20 - Rotation re-verification, every cited URL re-fetched and all live: the homepage still leads with the 2026-09-22 containment essay, and the notes stream has carried nothing since 2026-10-03, now eleven weeks (notes page fetched this run); the about-page figures hold (about 1444 posts, about 1.03 posts per week).
 - 2026-12-28 - Rotation re-verification, every cited URL re-fetched and all live: the notes stream resumed, a single "Happy holidays" note on 2026-12-20 ending the eight-week silence after 2026-10-03 (notes page and homepage fetched this run), while the homepage still leads with the 2026-09-22 containment essay and the about-page figures hold (about 1444 posts, about 1.03 posts per week).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the post titles, the blog statistics, and the workflow walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,11 +16,9 @@ Gauss is Math Inc.'s autoformalization agent for Lean, and its public face is a 
 
 ## What it is
 
-Math Inc. describes itself as dedicated to verified superintelligence via autoformalization, and Gauss is the agent.
-In September 2025, Gauss completed the strong Prime Number Theorem formalization that Terence Tao and Alex Kontorovich had challenged the community with in January 2024: after 18 months of human effort stalled, Gauss finished in three weeks, producing about 25,000 lines of Lean and 1,100 theorems, with humans providing the blueprint and reviewing key lemmas.
-In February 2026, Gauss helped complete the formal proof of sphere packing in dimensions 8 and 24, Maryna Viazovska's Fields Medal result and the only formalization of a this-century Fields-Medal theorem: five days to finish the remaining 8-dimensional lemmas (a six-month human estimate) and two weeks to autoformalize the 24-dimensional case from the paper alone, lifting the total from 70,000 to about 200,000 lines.
-The infrastructure partner is Morph Labs, whose Trinity environments ran thousands of concurrent agents, each with its own Lean runtime, consuming multiple terabytes of cluster RAM.
-DARPA's expMath program supports the work, and the company's Veritas Fellowships include Terence Tao (inaugural), Maryna Viazovska, and Kevin Buzzard.
+Gauss is Math Inc.'s autoformalization agent: with human-supplied blueprints and review, it formalizes mathematics into machine-checked Lean proofs at a scale human teams would need years for.
+It is an early-access beta product with published registration and no public tiers, supported by DARPA's expMath program, while its benchmark and comparator methodology are open source as FormalQualBench under Apache-2.0.
+Its Veritas Fellowships have included Terence Tao, Maryna Viazovska, and Kevin Buzzard.
 
 ## Status
 
@@ -81,6 +79,7 @@ Not for anyone expecting a hands-off research machine, since the scaffolding and
 - 2026-12-25 - Rotation re-verification: the math.inc opengauss and formalqualbench pages re-confirmed dead (each still answering 307 to its www form before the final 404), the math-inc org still holding no OpenGauss repository, the site root, blog index, and the Gauss and sphere-packing posts re-fetched with the autoverification positioning and post bodies unchanged, and the strongpnt repository still quiet at its 2025-09-11 push with no license file, the FormalQualBench repository and the Tkyle9439 mirror still up; every reference re-fetched, no drift.
 - 2027-01-01 - Rotation re-verification: the math.inc opengauss and formalqualbench pages re-confirmed dead, the math-inc org still holding no OpenGauss repository among its nine public repositories, the site root, blog index, and the Gauss and sphere-packing posts re-fetched with the seven-post autoverification state unchanged, and the strongpnt repository still quiet at its 2025-09-11 push with no license file, the FormalQualBench repository and the Tkyle9439 mirror still up; every reference re-fetched, no drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the milestone-by-milestone result history and the infrastructure detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

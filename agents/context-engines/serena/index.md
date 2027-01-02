@@ -17,10 +17,9 @@ Serena is an open-source MCP toolkit that gives coding agents IDE-grade semantic
 
 ## What it is
 
-A Python application (`uv tool install serena-agent`) that runs as an MCP server (stdio or HTTP), or since v2.0.0 as a REPL that reduces the tool set to a minimum, and exposes symbol-level tools: `find_symbol`, symbol overview, `find_referencing_symbols`, rename, and symbolic edits (replace body, insert before or after) that are token-cheap because they target definitions instead of line ranges.
-The default backend is language servers implementing the LSP, free and covering more than 40 languages; a paid Serena JetBrains plugin backend swaps in the IDE's deeper analysis (type hierarchy, move and inline refactorings, interactive debugging).
-It carries a per-project memory system (markdown memories the agent writes and reads across sessions), YAML configuration at global, project, and per-client levels, and it deliberately disables its basic file and shell tools inside harnesses like Claude Code that already ship them.
-Distributed as `serena-agent` on PyPI; the application is GPL-3.0-or-later and the SolidLSP component MIT, with a contributor license agreement required.
+A Python toolkit that gives coding agents IDE-grade semantic code abilities: symbol-level search and overview, reference finding, renaming, and targeted symbolic edits that touch definitions instead of line ranges.
+It runs locally as an MCP server or a REPL on language-server backends that are free and cover more than 40 languages; a paid JetBrains plugin backend swaps in the IDE's deeper analysis.
+The application is GPL-3.0-or-later with its language-server component MIT and a contributor license agreement required, built by Oraios Software in Munich.
 
 ## Status
 
@@ -91,6 +90,7 @@ My disagreeable claim: Serena's growth proves the embedding-index era of code co
 - 2026-12-28 - Full rotation re-verification: every cited URL re-fetched and intact (the README's claims hold, over 40 programming languages, the marketplace-installs warning, the self-run agent evaluation under its "What Our \"End Users\" Say" heading, the per-component license, the docs hub, the comment-level HN footprint at 85 comment hits, PyPI still at 2.1.0 across 17 releases with no release since v2.1.0, and the marketplace API); recorded main's unreleased 2026-12-27 batch (dashboard recovery after a failed configuration poll, #2398, and the removal of the automatic migration of legacy out-of-project project configuration files) and corrected the 2026-12-23 round as partial (the Pyrefly bump #2376 and the SDK-2 MCP client metadata read #2378 recorded); forks, JetBrains installs, and the trailing-month download figure refreshed (2,252, 20,954, and 129,638, pushed 2026-12-27).
 - 2027-01-01 - Full rotation re-verification: every cited URL re-fetched and intact (the README's claims hold, over 40 programming languages, the marketplace-installs warning, the self-run agent evaluation under its "What Our \"End Users\" Say" heading, the per-component license, the docs hub, the comment-level HN footprint, PyPI still at 2.1.0 across 17 releases with no release since v2.1.0, and the marketplace API); recorded main's unreleased 2026-12-28 batch (nested .gitignore patterns with a mid-slash matching too deep fixed, #2299, fixed_tools marker names with docstring and agent-context description improvements, #2380, and the initial_instructions description update); forks, JetBrains installs, and the trailing-month download figure refreshed (2,256, 20,986, and 128,351, pushed 2026-12-28).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the version marker, and the tool-name and configuration enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

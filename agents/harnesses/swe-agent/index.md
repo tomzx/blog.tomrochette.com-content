@@ -16,8 +16,8 @@ SWE-agent is the Princeton and Stanford research harness that introduced the age
 ## What it is
 
 An open-source (MIT) Python terminal harness from the SWE-bench team, published with a NeurIPS 2024 paper arguing that interface design, not just model quality, decides agent performance.
-The agent works inside a Docker-containerized copy of a repository through a yaml-governed set of tool bundles (an edit-lint flow, search, and a submit gate), and every run leaves a complete `.traj` trajectory file.
-It is built and maintained by researchers from Princeton University and Stanford University, sits beside their SWE-bench, SWE-ReX, and SWE-smith projects, and carries an EnIGMA mode for offensive-security capture-the-flag work pinned to the older v0.7 line.
+It runs the model inside a containerized copy of a repository through a constrained, yaml-governed shell tool set, and carries an EnIGMA mode for offensive-security capture-the-flag work.
+It is built and maintained by researchers from Princeton University and Stanford University, beside their SWE-bench, SWE-ReX, and SWE-smith projects.
 
 ## Status
 
@@ -75,6 +75,7 @@ Not for daily production coding, where the project itself points you to mini-swe
 - 2026-12-22 - Rotation re-verification, re-fetching every cited reference (all live in the category's 58-URL liveness sweep): the default branch still quiet since July 16, 2026 (commits API), the repository-level pushed date moved to 2026-12-21 on side branches, and v1.1.0 still the newest release, against the GitHub API and the docs.
 - 2026-12-27 - Rotation re-verification, re-fetching every cited reference (all live; the two api.github.com references answered the plain fetcher's 403 and were re-read through the authenticated API): the default branch still quiet since July 16, 2026 (commits API since query, zero commits), the repository-level pushed date still 2026-12-21 on side branches, and v1.1.0 still the newest release, against the GitHub API and the docs.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the tool-bundle pipeline walkthrough and the version-pinning detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

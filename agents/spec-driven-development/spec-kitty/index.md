@@ -16,10 +16,9 @@ Spec Kitty is Spec Kitty, Inc.'s MIT-licensed Python CLI for spec-driven develop
 
 ## What it is
 
-A Python 3.11+ CLI (PyPI `spec-kitty-cli`, MIT, by Spec Kitty, Inc.) whose pipeline runs spec, plan, tasks, next, review, accept, merge, with mission artifacts under `kitty-specs/` and work packages moving through lifecycle lanes (planned, in_progress, for_review, approved, done).
-Implementation happens in isolated git worktrees under `.worktrees/`, so parallel agents work without branch collisions, and review, accept, and merge are explicit gates with evidence attached.
-A governance layer keeps runtime decisions in the repo (`spec-kitty advise`, `ask`, and `do` map operator intent through a trail model), and every completed mission generates a retrospective by default.
-Slash commands or skills integrate Claude Code, Codex, Cursor, Gemini, Copilot, Windsurf, and OpenCode; the company sells the product as a three-part decision layer, Brain Kitty (per-person knowledge graphs of the standards, runbooks, rules, and decisions each person owns, which agent answers must cite), Team Kitty (the hosted early-access layer that merges the team's graphs and serves the applicable slice to agents over MCP), and Build Kitty (the free CLI itself), beside demo-booked rollout training, under a "decision layer for autonomous software delivery" headline.
+Spec Kitty, Inc.'s MIT-licensed Python CLI for spec-driven development: it keeps specs, plans, work packages, review state, and merge decisions in your repository, and runs every work package in an isolated git worktree so parallel agents never collide.
+Review, accept, and merge are explicit gates with evidence attached, and slash commands or skills integrate Claude Code, Codex, Cursor, Gemini, Copilot, Windsurf, and OpenCode.
+The CLI is free; the company sells a hosted team layer and per-person knowledge graphs around it.
 
 ## Status
 
@@ -100,6 +99,7 @@ The disagreeable claim I will defend: two members reaching delta specs from oppo
 - 2026-12-31 - Volatile refresh: pushed 2026-12-31 with main carrying the 12-31 work (the 4.0.0rc10 release merge (#8768), the Open Packs v0.8.0 and corrected-notes commit (#8782), the RC10 nightly test repairs (#8781), four small init, upgrade, and doctor defect fixes (#8788), the DocKitty 0.12.0 bump (#8783), and the implementer-withdrawal refusal (#8773)), the releases-list and tags re-reads confirming no rc10 tag or published release yet, so v4.0.0rc9 (2026-12-16) remains the newest published release.
 - 2027-01-01 - Volatile refresh: pushed_at 2027-01-01 with main carrying the 12-31 release day (4.0.0rc10 shipped #8768, the 4.0.0rc11 cycle opened and prepared #8793 and #8827, stable 4.0.0 prepared #8829 and published 2026-12-31 with its notes folding the kept-lane and kept-Mission-branch message fixes #8835, and the 4.0.1rc1 cycle opened #8836), and recorded the v4.0.0 release (2026-12-31: each Mission runs from a workflow definition chosen and kept in the repository, Mission status and history move out of the working branches, a Mission started on 3.2.7 cannot continue and refuses with MISSION_LEDGER_NOT_FOUND after the upgrade, and the release pairs with the Events services 13.0.0, Open Packs v0.8.1, and optional Charter 0.3.0, macOS needing Java 25 or later), the releases-list re-read confirming v4.0.0 the newest published release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command and lane enumerations and the product-structure enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

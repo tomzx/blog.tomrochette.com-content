@@ -16,10 +16,8 @@ MCP Probe Kit is a solo-maintained, MIT-licensed MCP server that runs a spec-dri
 
 ## What it is
 
-An npm package (`npx mcp-probe-kit@latest`, first published 2025-10-25, at v4.1.1 after 82 versions) that any MCP client can mount: Cursor, Claude Desktop, Cline, Continue, and others, speaking both the legacy MCP protocol and the 2026-07-28 revision, on Node.js 20 or newer.
-The tool surface splits into plan persistence and convergence (`plan_heartbeat`, `resume_plan`, `converge`), workflow orchestration (`start_feature`, `start_bugfix`, `start_onboard`, `start_ui`, `start_product`, `start_ralph`), and project and specification tools (`init_project`, `init_project_context`, `check_spec`, `estimate`), beside code, test, git, and structured-interview utilities, with a 39-tool compatibility surface behind an opt-in flag.
-Five native MCP Apps render the workflow: a Memory Center, Feature, Bug, and Product Workbenches, and the Convergence Gate itself.
-State is local: delegated plans persist progress through `plan_heartbeat` and resume across sessions with `resume_plan`, chat handoff archives losslessly under `docs/history-session/` without a vector database, and the optional memory layer needs a self-hosted Qdrant plus an embedding endpoint.
+A solo-maintained, MIT-licensed MCP server that runs a spec-driven delivery loop (requirements, spec, implementation, test, review) as about thirty model-visible tools, with a convergence gate that refuses to close a feature until its evidence chain is complete.
+Any MCP client can mount it, Cursor, Claude Desktop, Cline, and Continue among them, and state stays local, with delegated plans persisting and resuming across sessions.
 
 ## Status
 
@@ -75,6 +73,7 @@ Not for anyone who needs independent validation, a stable tool API, or a workflo
 - 2026-12-29 - Rotation re-verification of every cited source (all alive, the registry still pinning v4.1.1 latest across 82 versions, the README's tool surface intact, the project site answering 200, and the footprint check still zero hits): the npm figure moved to 2,046 downloads last month (the 2026-11-29 to 2026-12-28 window), everything else unchanged.
 - 2026-12-31 - Rotation re-verification of every cited source (all alive, the registry still pinning v4.1.1 latest across 82 versions, the README's tool surface intact, and the footprint check still zero hits): the npm figure moved to 2,115 downloads last month (the 2026-12-01 to 2026-12-30 window), and the project site's 403 wall returned on this re-fetch under plain and browser-UA reads, the citation standing at its 2026-12-09 full read.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the version history, and the tool-name enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,12 +16,10 @@ Microsandbox is a local-first, Apache-2.0 microVM runtime and library, built on 
 
 ## What it is
 
-A runtime binary plus an embeddable library: you pull standard OCI images from Docker Hub, GHCR, or any registry, then run, exec, and attach to them like containers, except each one is a hardware-isolated VM with its own kernel.
-The README claims average boot times under 100 milliseconds, a self-reported figure footnoted to guest boot on an M1 machine, and the state model goes beyond containers: pause and resume, snapshots, and forking a live sandbox.
-Credentials are advertised as "secret keys that never enter the VM", the project's own unverified claim of unexploitable secret handling.
-It embeds in application code (no long-running daemon required), runs sandboxes in detached mode for long-lived sessions, and ships a companion Agent Skills repository and MCP server so agents can create and manage their own sandboxes.
-The same SDK and CLI surface can also select a hosted backend, microsandbox cloud, which runs the sandboxes on the company's infrastructure with an API key.
-The project carries a Y Combinator badge and has moved organizations more than once since its 2024 launch, landing at superradcompany/microsandbox.
+A local-first microVM runtime that runs standard OCI images as hardware-isolated virtual machines with their own kernels, driven like containers from a CLI or embedded in application code, with pause, resume, snapshot, and fork semantics.
+It ships an Agent Skills package and an MCP server so a running agent can create and manage its own sandboxes, and its credentials are advertised as never entering the VM.
+The same SDK and CLI can also select microsandbox cloud, a hosted backend run on the company's infrastructure.
+Free and open source under Apache-2.0, from Y Combinator-backed superradcompany.
 
 ## Status
 
@@ -110,6 +108,7 @@ Not for anyone needing audited claims or a stable 1.0 API, and not for teams tha
 
 - 2027-01-01 - Volatile check: the repository-level push moved to 2027-01-01 with no default-branch commit past the 2026-12-30 batch (the Go SDK's owned filesystem handles and metadata mutation, the image client's oci-client 0.20.0 upgrade, and the 16 MiB filesystem stream buffer), so the push reads as branch activity, v0.8.7 still the newest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the README-attribution commentary, the registry enumeration, and the organization-move history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

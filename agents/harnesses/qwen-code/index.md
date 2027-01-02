@@ -18,10 +18,9 @@ Qwen Code is the Alibaba Qwen team's open-source (Apache-2.0) terminal coding ag
 ## What it is
 
 **A Gemini CLI descendant that outgrew the original.**
-The `qwen` TUI runs interactive sessions with `@file` references, and `qwen -p` runs headless for scripts and CI.
-Beyond the terminal: IDE plugins for VS Code, Zed, and JetBrains, a desktop app, a daemon mode (`qwen serve`) that shares one agent across clients over ACP, TypeScript/Python/Java SDKs, and IM bot channels (Telegram, DingTalk, WeChat, Feishu).
-Agent features include subagents, agent teams, auto-memory, auto-skills, hooks, sandboxing, git worktrees, computer use, and an agent arena for multi-model head-to-head runs.
-It speaks OpenAI, Anthropic, Gemini, and Qwen APIs plus local models via Ollama or vLLM, switchable at runtime.
+The `qwen` TUI runs interactive sessions, and it also runs headless for scripts and CI.
+Beyond the terminal it ships IDE plugins, a desktop app, a daemon mode that shares one agent across clients, SDKs, and chat-bot channels, with agent features covering subagents, agent teams, memory, skills, hooks, sandboxing, and computer use.
+It speaks OpenAI, Anthropic, Gemini, and Qwen APIs plus local models via Ollama or vLLM, switchable at runtime, and it is free and open source under Apache-2.0 from Alibaba's Qwen team.
 
 ## Status
 
@@ -121,6 +120,7 @@ Not for workflows where model behavior provenance or data residency is tightly g
 - 2026-12-30 - Recorded the v0.35.0 release (published December 30, with sdk-typescript-v0.1.65 bundling CLI 0.35.0 and desktop-v0.35.0 tagged the same day): Runtime resources searchable, sortable, and releasable in Local service status (#22923), Send now and Send all now interrupting the in-flight stream to deliver queued managed-agent messages mid-turn (#22951), Web Shell centered chat dividers for compaction, model switches, and Thinking Effort changes (#22912), a read-only bounded daemon log tail viewer in the Daemon Status Diagnostics view (#21206), and daemon-first Swarm orchestration with a live Web Shell panel behind the default-off `experimental.swarm` setting (#22615), sweeping the Status head from v0.34.0 and the pushed date to 2026-12-30 (GitHub API), against the GitHub releases API.
 - 2027-01-01 - Recorded the v0.35.1 release (published December 31, with sdk-typescript-v0.1.66 tagged the same day: SDK stream-JSON sessions defaulting to Ask Permissions on supporting CLIs, the local daemon scheduling encrypted backups to Alibaba Cloud OSS with independent retries, and Auto skipping prompts and classifier calls for routine local reads, searches, listings, image crops, scratch-directory edits, and recognized read-only shell commands) and the v0.36.0 release (published January 1, with sdk-typescript-v0.1.67 tagged the same day: managed sessions showing Waiting for workspace access with elapsed time on busy workspace mounts, Web Shell's Reload applying workspace settings to existing ACP sessions, and read-only shell commands requiring approval on unrecognized options or paths outside the workspace), sweeping the Status head from v0.35.0 and the pushed date to 2027-01-01 (GitHub API), with npm's dist-tags reading latest 0.36.0, against the GitHub releases API and the npm registry.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the CLI flags and the platform and channel-name enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,11 +16,10 @@ SkillOpt is a Microsoft Research text-space optimizer that trains a reusable nat
 
 ## What it is
 
-A Python package (`skillopt` on PyPI) where the target model runs scored rollout batches with the current skill, a separate optimizer model proposes bounded add, delete, and replace edits, an edit budget clips each step, and candidates are accepted only on strict validation improvement, with rejected edits feeding a negative-feedback buffer.
-The deployable artifact is one compact markdown file, median around 920 tokens, consumed by the unchanged target model with zero extra inference-time calls.
-The paper reports best or tied-best results across six benchmarks, seven models, and three harnesses, including runs through Codex CLI and Claude Code, with skills transferring across model scales and between harnesses.
-CLI tooling, a Gradio dashboard, multiple chat backends, and v0.2.0 integration shells for Claude Code, Codex, Copilot, Devin, and OpenClaw; a nightly SkillOpt-Sleep mode harvests and consolidates behind the same gate.
-MIT, from Microsoft Research Asia with university collaborators, Python 3.10+.
+A Python package where a frozen target model runs scored rollout batches with its current skill, a separate optimizer model proposes bounded edits, and an edit survives only when it strictly improves a held-out validation score.
+The deployable artifact is one compact markdown file the unchanged model consumes with no extra inference-time calls.
+It ships with CLI tooling, a dashboard, integration shells for the major coding-agent harnesses, and a nightly consolidation mode behind the same gate.
+MIT, from Microsoft Research Asia with university collaborators, distributed on PyPI.
 
 ## Status
 
@@ -103,6 +102,8 @@ Not for subjective domains without reliable scoring, or anyone expecting trained
 - 2027-01-01 - Volatile refresh on the pushed signal: the 2027-01-01 push is the repository's automated stargazer page update again (20,427 recorded), no content change past the 12-30 batches; open issues re-read at 43 by the search API with open_issues_count at 119 (41 and 109 on 2026-12-31) and forks at 1,943; v0.2.0 still the newest release (releases/latest re-read 2027-01-01 through the GitHub API).
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the benchmark-results line, the harness enumerations, and the version-labeled tooling list; the facts and the references that still ground claims are unchanged.
+
 ## See also
 
 - [Skills Feature Matrix](../skills-feature-matrix/index.md) - the category comparison this note joins

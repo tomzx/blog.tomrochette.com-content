@@ -16,11 +16,9 @@ OpenResearch is alphaXiv's MIT-licensed, local-first workspace that turns Claude
 
 ## What it is
 
-A desktop app (macOS, Windows beta, Linux AppImage) plus the `orx` CLI, built by alphaXiv, the company behind the arXiv discussion layer.
-Each research direction gets its own agent session in an isolated git worktree, and every run archives an immutable snapshot of its recorded commit, so experiments form a lineage tree instead of a scrollback buffer.
-The autonomous mode runs the full loop: propose an idea, change the code, launch an experiment, inspect the evidence, and decide what to try next, with multiple agents exploring directions in parallel.
-Runs execute locally, over SSH, or on Slurm, Kubernetes, Ray, Hugging Face Jobs, Modal, or Tinker, or on OpenResearch's own compute marketplace, which aggregates provider offers and bills at provider rates.
-The agent-facing surface is first-class: `orx install-skills` installs a skill into supported agents, and the repository ships SKILL.md, SYSTEM_PROMPT.md, AGENTS.md, and CLAUDE.md in-tree.
+alphaXiv's open research workspace that turns coding agents such as Claude Code, Codex, and OpenCode into autonomous researchers: each direction gets its own agent session in an isolated git worktree, and every run is archived into an immutable snapshot so experiments form an inspectable lineage tree instead of a chat log.
+It ships as a desktop app (macOS, Windows beta, and a Linux AppImage) plus a command-line interface, runs experiments locally or on remote clusters or rented compute through its built-in marketplace, and can propose and select its own next experiments in an autonomous mode.
+Free and open source under MIT, built by alphaXiv, the company behind the arXiv discussion layer.
 
 ## Status
 
@@ -105,6 +103,7 @@ Not for anyone who needs a supported product, a security-reviewed remote deploym
 - 2026-12-30 - Volatile re-verification: recorded the December 29 evening and December 30 batch (the subagent-chat responsiveness fix #1644, the swarm board and file viewer split #1630, the markdown preview and shell steps split #1629, SSH split out of the remote crate #1642, the Windows stdin hang fix #1604, and the run-crate boundaries and inline-Tailwind chores among them), the canary tag's ref re-read advanced to that head (66a48da), the open counts restated at 140 (51 issues and 89 pull requests by the search API, against 50 and 76 on December 29), and the push date moved to December 30.
 - 2027-01-01 - Volatile re-verification: recorded the December 31 and January 1 batch (the Grok Build 2.0 move with Cursor dropped #1650, OpenCode 401s stopped with agents split from models #1641, the 4,096-token cap lifted #1663, uv installed where experiments run #1665, and the reports skill replaced with one line #1666, beside the code-splitting chores), the canary tag's ref re-read advanced to the January 1 head (2e3b04f), and the open counts restated at 121 (50 issues and 71 pull requests by the search API, against 51 and 89 on December 30).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the platform-name list, the skill-file enumeration, and the install command; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

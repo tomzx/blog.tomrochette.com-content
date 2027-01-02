@@ -17,11 +17,9 @@ LongMemory is an Apache-2.0 local-first memory engine: a TypeScript library, CLI
 
 ## What it is
 
-A project by CaviraOSS, renamed from OpenMemory (the old openmemory-js and openmemory-py packages remain as forwarding bridges; the official distributions are `longmemory` on npm, at 2.1.6 as of 2026-12-26, and `longmemory-sdk` on PyPI at 1.0.0).
-The Hydrograph engine keeps immutable nodes, typed executable edges, worlds, entities, and traces, persisted to SQLite.
-Recall comes in four modes: strict (temporal, contradiction, confidence, and grounding gates), historical (point-in-time queries with a supplied valid time), associative (semantic, lexical, entity, and graph signals), and world-grounded (requires current external evidence).
-Governance is structural: tenant, organization, project, user, team, role, agent, task, and framework scopes, with MCP tool arguments unable to override server-bound identity.
-Surfaces include the npm library, a CLI, an HTTP API on port 7331, an MCP server with 13 governed tools, a Next.js dashboard, a VS Code extension, a session porter that imports Claude Code, Codex, OpenCode, Gemini CLI, Copilot, and Cline logs, an n8n community node, and one-click templates for Docker, Heroku, Railway, and Render.
+A project by CaviraOSS, self-hosted as a TypeScript library, CLI, HTTP server, and MCP server over a local SQLite store, with a dashboard, a VS Code extension, and a session porter that imports transcripts from the major coding CLIs.
+It keeps memories immutable and provenance-carrying with separate recorded and valid time, recalls them through four modes from strict gates to point-in-time queries, and governs access across tenant-to-task scopes.
+Free and open source under Apache-2.0 with no hosted tier.
 
 ## Status
 
@@ -91,6 +89,7 @@ Not for anyone needing a hosted tier, a proven-at-scale engine, or a Python SDK 
 - 2026-12-31 - Volatile re-verification: the registry train stays ahead of the release train (npm still at 2.1.6, no GitHub release object after V2.1.5); the default-branch train extended (December 30-to-31: recall matching singular and plural forms #276 and the CLI leaving subagent transcripts out of Claude Code imports #277, with the contributor README refreshed); the push date refreshed to 2026-12-31.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the rename and package-version history, the engine and recall-mode detail, and the surface enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

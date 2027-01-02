@@ -16,12 +16,9 @@ nono is a capability-based sandbox CLI and SDK family from nolabs-ai, the team b
 
 ## What it is
 
-A Rust core with an installable CLI (curl script, Homebrew, Nix flake) plus Go, TypeScript, and Python SDKs over FFI, so the same policies can gate an agent harness or an application's own LLM calls.
-The session sandbox uses kernel primitives, and the broker wraps each controlled tool in a command policy of its own: the tool does not inherit the session's broad grants, working-directory access, raw credential paths, or network access unless its profile says so.
-Profiles can chain policies (git may call ssh under a chained policy while direct ssh from the agent stays denied) and route credentials through an L7-filtering proxy that enforces which API methods and paths a token may touch.
-The project also advertises an immutable cryptographic audit chain and atomic rollback, and the registry namespace moved from `always-further` to `nolabs-ai` in the run-up to 1.0.
-Apache-2.0, built by the Sigstore team, with an OpenSSF Best Practices badge on the README.
-The README carried testimonials from staff and principal security engineers at Datadog and Okta when this note was created and no longer does as of 2026-12-05, so no named user is on a record I can cite.
+A sandbox CLI and SDK family with a Rust core and Go, TypeScript, and Python SDKs, so the same policies can gate an agent harness or an application's own LLM calls.
+It sandboxes the agent session with kernel primitives and wraps each delegated tool in its own command policy, chaining profiles and routing tool credentials through an L7-filtering proxy that enforces which API methods and paths a token may touch.
+Free and open source under Apache-2.0, built by the Sigstore team.
 
 ## Status
 
@@ -91,6 +88,7 @@ Not for anyone who needs VM-grade boundaries today or an externally audited 1.0.
 
 - 2027-01-01 - Volatile check: the advisory index re-read at seventeen advisories with nothing new since 2026-12-04, no default-branch commit past the 2026-12-21 batch, v0.84.0 still the newest release, and the repository-level push moved to 2026-12-31 (branch activity).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install methods, the registry-namespace history, and the README testimonials trail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

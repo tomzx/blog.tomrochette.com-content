@@ -16,9 +16,8 @@ Spec Kit is GitHub's open-source toolkit for spec-driven development: a CLI that
 
 ## What it is
 
-**An MIT-licensed Python CLI (`specify`) plus slash-command and skills templates that work across 38 documented agent integrations (the docs count as of 2026-10-31; the restructured docs now serve the integration list as a catalog instead of a counted page), from Copilot and Claude Code to OpenCode and Cursor.**
-The workflow runs in named steps: `/speckit-constitution` writes project principles once, then specify, plan, and tasks produce the artifacts, implement has the agent execute them, and converge checks the code back against the spec.
-Extensions, presets, and role-based bundles let an organization customize the process without forking it.
+GitHub's spec-driven development toolkit: an MIT-licensed Python CLI plus slash-command and skills templates that scaffold constitution, spec, plan, and tasks files, then drive any of 38 documented agent integrations through implementing them, from Copilot and Claude Code to OpenCode and Cursor.
+Extensions and presets let an organization customize the process without forking it.
 
 ## Status
 
@@ -100,6 +99,7 @@ Not for solo work where the ceremony exceeds the blast radius of a bad change.
 - 2026-12-27 - Rotation re-verification of every cited source (all alive: the launch thread, the 225-point critique and the 128-point ecosystem writeup through the Algolia items API, the release train still ending at v1.5.1, the docs and integrations catalog, and the PowerShell deprecation PR); pushed_at still reading 2026-12-24 from the side-branch push past main's 2026-12-22 commits, and no facts changed.
 - 2026-12-30 - Rotation re-verification of every cited source (all alive: the launch thread re-read at 15 points and 1 comment, the 225-point critique and the 128-point ecosystem writeup re-read through the Algolia items API, the releases list still ending at v1.5.1, 2026-12-15); pushed_at still reading 2026-12-24 from the side-branch push past main's 2026-12-22 commits, and no facts changed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the docs-count commentary and the command walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

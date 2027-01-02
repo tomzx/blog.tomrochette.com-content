@@ -17,10 +17,10 @@ Supermemory is a hosted memory-and-context engine for AI applications that extra
 
 ## What it is
 
-A memory API (TypeScript and Python SDKs, REST) whose engine extracts facts from conversations, tracks updates, resolves contradictions, and expires stale information, layered with user profiles served in about 50ms, hybrid RAG-plus-memory search, connectors (Google Drive, Gmail, Notion, OneDrive, GitHub), and multimodal extractors for PDFs, images, video, and code.
-Surfaces for agents include a hosted MCP server (the server code is open source) and installable plugins for Claude Code, Cursor, Codex, and OpenCode, plus coding-agent skills.
-**Supermemory local** ships the same engine as a single self-hosted binary (embeddings default to a local model, any LLM works via your own key, data lives in one `./.supermemory` directory, fully offline against Ollama).
-The company describes itself as a research lab; the repository began under founder Dhravya Shah's personal account and now lives in the supermemoryai organization.
+A hosted memory-and-context API from Supermemory (TypeScript and Python SDKs, REST) that extracts facts from conversations, maintains user profiles, resolves contradictions and expiry, and serves hybrid search, with connectors for Google Drive, Gmail, Notion, OneDrive, and GitHub.
+Agents reach it through an open-source hosted MCP server and installable plugins for Claude Code, Cursor, Codex, and OpenCode, plus coding-agent skills.
+Supermemory local ships the same engine as a single MIT-licensed self-hosted binary, with local embeddings by default, your own LLM key, and fully offline operation against Ollama.
+The company describes itself as a research lab and was started by founder Dhravya Shah.
 
 ## Status
 
@@ -113,6 +113,7 @@ My disagreeable claim: Supermemory's local binary is strategically more interest
 - 2027-01-01 - Volatile re-verification: no release after server-v0.0.9; the pending batch extended from 117 to 118 commits past the tag (January 1: the namespace metadata key limit documented #2071); the push date refreshed to 2027-01-01.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the latency claim, the directory-path mention, and the repository-history narrative; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

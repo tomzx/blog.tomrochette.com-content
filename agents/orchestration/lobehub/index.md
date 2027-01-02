@@ -16,11 +16,8 @@ LobeHub is the TypeScript platform (formerly LobeChat) that repositioned itself 
 
 ## What it is
 
-A Next.js TypeScript application you can self-host (Docker, desktop apps) or use on LobeHub Cloud, with a plugin and skills ecosystem the README counts at 10,000+ tools and MCP-compatible plugins.
-The agent-operations layer is new positioning on top of the chat product: assistants you "hire" get scheduled to run recurring work, and a reporting view shows what your agent team did while you were offline.
-It speaks to many providers out of the box, and its pricing page shows GLM, GPT, Claude, and Kimi models metered through a credits system.
-Deployment spans cloud, self-hosted servers with private models, and desktop canary builds.
-The vendor is LobeHub LLC, which grew the product from the LobeChat project created in May 2023.
+LobeHub is a multi-provider AI chat and agent platform from LobeHub LLC that you can self-host (Docker or desktop apps) or use on LobeHub Cloud, under the LobeHub Community License (Apache 2.0 plus commercial conditions).
+Assistants can be scheduled to run recurring work with a reporting view of what the agent team did offline, and a large plugin and skills ecosystem gives them tools, with model usage metered through credits.
 
 ## Status
 
@@ -103,6 +100,7 @@ My disagreeable claim: the hire-and-schedule framing will not hold, because the 
 - 2026-12-26 - Volatile refresh: recorded v2.3.12 (2026-12-26) as the stable head past v2.3.11 (2026-12-20) with the push refreshed to 2026-12-26 (GitHub API).
 - 2027-01-01 - Volatile refresh: v2.3.12 (2026-12-26) still the newest stable with the canary line riding to v2.3.13-canary.14 (2026-12-31), and the pricing re-read first-observed the Max tier ($200 monthly, $180 billed yearly) beside unchanged Free, Plus, and Pro readings.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the model enumeration, the positioning commentary, and the project-history narrative; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

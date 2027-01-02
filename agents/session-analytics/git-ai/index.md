@@ -16,12 +16,10 @@ git-ai is an Apache-2.0 Rust git extension that records which lines of code were
 
 ## What it is
 
-A single Rust CLI (installed by curl or PowerShell script on macOS, Linux, and Windows) built by Aidan Cunniffe and Sasha Varlamov, now maintained under the git-ai-project organization after moving from Cunniffe's personal account.
-Fourteen named agents (Claude Code, Codex, Cursor, GitHub Copilot, OpenCode, Pi, Windsurf, Droid, Amp, Gemini, Continue, Junie, Rovo Dev, and Firebender) follow the project's open attribution standard, plus a documented add-your-agent path, the CLI manages their pre and post tool-call hooks centrally, and install guides extend the setup to four background agents (Claude Web, Codex Cloud, Cursor Agent, and Devin) that run in the cloud.
-Each Edit, Write, or Bash call triggers a `git ai checkpoint` that marks the touched lines as AI-authored, and on commit the checkpoints consolidate into a note on refs/notes/ai that maps files and line ranges to agent, model, session, and a pointer to the full transcript.
-Git operations rewrite the notes to match: rebase, merge, squash, cherry-pick, stash, reset, and amend are all handled, eventually consistent within 5 to 100 milliseconds, while git mv, filter-branch, and git replace are named gaps.
-`git ai blame` replaces git blame with agent-aware output, `git ai stats` reports percent AI, accepted rates, and per-tool and per-model breakdowns for any commit range, and VS Code, Cursor, Windsurf, and Antigravity plugins plus a magit port color the gutter by authoring session.
-A vendor product, the Git AI Platform from Next Element, Inc., adds team rollout through MDM, a prompt store, and percent-AI analytics per PR, repo, and team.
+A single Rust command-line tool for macOS, Linux, and Windows, built by Aidan Cunniffe and Sasha Varlamov and maintained under the git-ai-project organization after moving from Cunniffe's personal account.
+Fourteen named coding agents plus four cloud agents follow its open attribution standard, and the tool records their edits as AI authorship stored inside the repository itself, surviving rebase, merge, squash, and the other history rewrites.
+A vendor product, the Git AI Platform from Next Element, Inc., adds team rollout, a prompt store, and percent-AI analytics.
+Free and open source under Apache-2.0.
 
 ## Status
 
@@ -85,6 +83,7 @@ Not for live observation, cost dashboards, or transcript search, and not for age
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines retried through the authenticated API per the transient-403 ruling); no release after v1.7.8 (read from the per_page=100 releases feed) and no default-branch commit after the 2026-12-15 wave, the pushed date unchanged at 2026-12-21; the README's agent grid re-counted at the same fourteen named agents; forks unchanged at 350; open issues 232 to 235 on the repos endpoint with the issues-only search reading 97 beside 138 open pull requests (the sum agreeing per the count ruling).
 - 2026-12-30 - Volatile re-verification: no release after v1.7.8 (read from the per_page=100 releases feed) and no default-branch commit after the 2026-12-15 wave, the 2026-12-28 push landing off the default branch; forks unchanged at 350, open issues unchanged at 97 through the issues-only search with open pull requests 138 to 136 (the repos endpoint's 235 where the sum reads 233), the pushed date moved to 2026-12-28.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install script, the agent-name enumerations, and the checkpoint and rewrite-mechanics walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

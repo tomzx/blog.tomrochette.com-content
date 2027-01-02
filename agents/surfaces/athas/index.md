@@ -16,17 +16,10 @@ Athas is an AGPL-3.0 code editor written in Rust and drawn on the GPU through GP
 
 ## What it is
 
-**A native editor with agents treated as workbench residents, not a panel**: sessions belong to projects, sit in the sidebar beside them, and keep their own tabs and tools.
-It is a desktop editor for macOS, Windows, and Linux from Athas Industries, the organization behind the athas.dev site, and every release up to 0.17.0 was a React and TypeScript interface inside a Tauri window.
-Version 0.19.0 (November 24, 2026) replaced that with one Rust codebase on GPUI, with no web view and no JavaScript runtime, one process holding projects, sessions, editor, terminal, and agents.
-The agent story has two halves.
-The built-in Athas Agent runs on included Pro credit, your own provider keys, an Ollama model, or a custom OpenAI-compatible endpoint.
-External agents you already pay for run beside it, with the home page listing Codex, Claude Code, Gemini CLI, GitHub Copilot, Antigravity, OpenCode, Qwen Code, and Kimi CLI, the ACP ones such as Claude Code joining as agent sessions that review the changes they make.
-Athas installs supported agents as managed tools from Integrations, reuses a binary you already installed globally, writes an ACP wrapper it can run, and shows a permission prompt before an agent edits a file or runs a command.
-The built-in agent loads project instructions from AGENTS.md, CLAUDE.md, .athas/rules, and .cursor/rules.
-Around the agents sit the editor parts: language servers and diagnostics, inline git blame and diffs, hunk staging, branches and worktrees, GitHub pull requests and issues, database and Docker tools, a debugger, a built-in browser, and remote projects over SSH and WSL.
-It installs from a shell script, a Homebrew cask, APT and DNF repositories, or release packages with SHA256 checksums.
-The AGPL-3.0 license comes with a Contributor License and Feedback Agreement that lets the project distribute under other terms, such as the Mac App Store or commercial editions.
+**A native editor with agents treated as workbench residents, not a panel**: agent sessions belong to projects, sit in the sidebar beside them, and keep their own tabs and tools.
+It is a desktop editor for macOS, Windows, and Linux from Athas Industries, written in Rust and drawn on the GPU through GPUI with no web view or JavaScript runtime.
+The built-in Athas Agent runs on included credit, your own provider keys, or a local model, and eight external agent CLIs you already pay for, among them Claude Code, Codex, and Gemini CLI, run beside it.
+Free for commercial use under AGPL-3.0, made by Athas Industries.
 
 ## Status
 
@@ -95,6 +88,7 @@ My disagreeable claim: a $20 tier sold on sync and $20 of marked-up credit is a 
 - 2026-12-30 - Rotation re-verification with every cited URL re-fetched live (all 200, one api.star-history.com chart URL answering 403 to the batched fetch while its light twin answered, so no dead source): the release train unchanged at v0.21.3 (December 14) the newest stable, the repository pushed December 28 (AGPL-3.0, not archived), and the pricing page re-read with the ladder restructured, recorded in Pricing and Price history: Plus (Solo) $10 joins between Free and Pro, Team Pro renames to Team, every paid tier reads Temporarily unavailable, and only Free is purchasable as of 2026-12-30; the docs, telemetry, agent-context, and enterprise pages and the HN thread all standing.
 - 2026-12-31 - Volatile re-verification on the released signal, the releases re-read catching the same-day publish after the repricing pass: recorded stable v0.22.0 (December 30, title-bar tabs, macOS Glass, bookmarks, GitHub and Source Control as full-page tabs, a unified History page, panels refreshing without buttons) as the new head above v0.21.3.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version history, the install paths, the file and feature enumerations, and the agent-install pipeline; the facts are unchanged and the four references grounding only that removed content went with them.
 
 ## See also
 
@@ -107,16 +101,12 @@ My disagreeable claim: a $20 tier sold on sync and $20 of marked-up credit is a 
 
 - https://github.com/athasdev/athas - repository and README: the Rust and GPUI pitch, the feature list (agents, Git, LSP, Vim, terminal, database viewers, collaboration, enterprise policy controls), install paths, and the AGPL-3.0 license with the Contributor License and Feedback Agreement
 - https://api.github.com/repos/athasdev/athas - creation date 2025-06-21, the AGPL-3.0 license field, and the open-issue count (GitHub API)
-- https://api.github.com/repos/athasdev/athas/releases/tags/v0.19.0 - the November 24, 2026 rewrite notes: Rust on GPUI, about 220 ms to first frame and roughly 120 MB on an M4 with a Rust workspace, agents in the workbench, read 2026-12-04
 - https://api.github.com/repos/athasdev/athas/releases?per_page=100 - the GitHub releases list grounding the release record (read 2026-12-04, re-read 2026-12-15)
 - https://athas.dev - the home page: the eight external agents, worktrees and multi-root workspaces, and the Ollama and own-keys composer choices
 - https://athas.dev/pricing - the Free, Pro, and Team Pro tiers, the credit terms (hosted models at list price plus 10%), and the yearly billing note, fetched 2026-12-04
 - https://athas.dev/blog/athas-on-gpui - the November 20, 2026 engineering post by Mehmet Özgül: the Tauri-versus-GPUI measurements and the unsigned Windows installer note at the beta, fetched 2026-12-04
-- https://athas.dev/docs - the documentation index: the AI-and-agents, Git-worktree, remote-connection (SSH and WSL), collaboration, and enterprise-control sections, fetched 2026-12-04
 - https://athas.dev/docs/ai-providers - the providers page: default and feature models, personal keys for OpenAI, Anthropic, OpenRouter, Gemini, and xAI stored locally, Ollama with on-device execution, and a custom OpenAI-compatible endpoint, rendered 2026-12-04
-- https://athas.dev/docs/external-agents - the external agents page: managed installation through the integrations catalog with an ACP adapter and wrapper, reuse of a globally installed binary, what agents can do, permission prompts, and when an agent will not start, rendered 2026-12-04
 - https://athas.dev/docs/telemetry - the telemetry page's sections: what Athas always sends, what it sends when enabled, what it does not send, crash reporting, and the telemetry log, with usage telemetry excluding file contents, prompt and chat text, terminal contents, and secrets, rendered 2026-12-04
-- https://athas.dev/docs/agent-context - the built-in agent's instruction sources: AGENTS.md, CLAUDE.md, .athas/rules, and .cursor/rules, with cross-project user rules under Settings, rendered 2026-12-04
 - https://athas.dev/enterprise - the Enterprise page sold by demo: signed updates, policy-driven integration management, and the SSO roadmap, fetched 2026-12-04
 - https://news.ycombinator.com/item?id=46021356 - the 17-point, 14-comment thread of 2025-11-23 with the present-tense and lighter-on-resources critiques, its counts read through the Firebase API on 2026-12-04
 - https://hn.algolia.com/api/v1/search?query=athas.dev&tags=story - the footprint search: six hits, one the product's own thread and the rest unrelated, fetched 2026-12-04

@@ -16,10 +16,8 @@ audience_notes: >
 
 ## What it is
 
-A MIT benchmark and Python CLI (`tau2 run`) from Sierra, the customer-service AI company, with tasks across airline, retail, and telecom domains plus a banking_knowledge retrieval domain and a new intake (τ-Entity) domain of over 200 tasks that scores exact entity capture on outbound calls.
-The reward is deterministic: pass or fail by the database's end state against the gold state, plus checks that required information was communicated; in some domains (telecom) the simulated user holds tools of their own, so the agent must guide them through actions instead of doing everything itself.
-Version 2.0.0 (2026-10-20) added τ-i18n: the same tasks in six languages (English, Spanish, Portuguese, Hindi, Chinese, Korean) with localized tasks, databases, and caller personas, full-duplex voice runs against realtime models, post-hoc judges that score naturalness and speech fidelity without changing the task reward, and frozen published benchmarks (text-v1 and voice-v2 at 900 calls each, voice-v1 English-only at 278) so runs stay comparable.
-A live leaderboard sits at taubench.com, and the design is the paper's (arXiv 2506.07982), extending the original 2024 τ-bench with the user-side tools.
+Sierra's MIT-licensed benchmark and Python CLI for tool-using customer-service agents: the agent serves an LLM-simulated user across airline, retail, telecom, and other domains, and passes or fails by whether the simulated business's database ends in the required state.
+It covers text and voice (including realtime voice runs) and six languages, with frozen published benchmark configs that keep runs comparable and a live leaderboard at taubench.com.
 
 ## Status
 
@@ -78,6 +76,7 @@ Not for coding-agent evaluation, and never without the simulator and prompt-vari
 - 2026-12-23 - Refreshed the activity line: pushed moved to 2026-12-22 on a side-branch push with the default branch unchanged since 12-18; v2.0.0 still the newest release.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live, nothing moved since the 2026-12-23 verification (the repository-level push still 2026-12-22 on a side-branch push, the default branch's latest commits still the 12-18 gpt-live-1.2 merges, PRs 921 and 911); v2.0.0 still the newest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the domain enumeration, the release-history narrative, and the CLI command detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

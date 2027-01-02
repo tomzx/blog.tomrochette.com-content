@@ -16,11 +16,9 @@ nodeterm is a source-available terminal manager that turns terminals and agent s
 
 ## What it is
 
-An Electron app for macOS (arm64, x64), Linux (x64), and Windows (x64, beta) where a right-click adds a terminal or an agent node, each running in its own persistent tmux session (the app ships its own tmux, so sessions resume with `claude --resume`).
-Node kinds cover terminals, agents (Claude Code, Codex, Antigravity, Gemini, GitHub Copilot, opencode, Grok, Cursor, or custom), sticky notes linked to agents as context, a Monaco editor, and diffs; groups bind to git worktrees for agent-per-branch layouts.
-Agent nodes carry live transcripts, subagent cards, a per-node context meter, and a "needs you" state that lights the MacBook notch and posts notifications.
-The same canvas runs three ways: the desktop app, a self-hosted browser app (Server Edition) with zero open ports, and an iOS companion that attaches to the same live sessions.
-By Enes Kirca as an indie project, repository created 2026-06-15, BUSL-1.1 licensed with each release converting to MIT four years after publication.
+An Electron canvas app for macOS, Linux, and Windows (beta) by indie developer Enes Kirca, where terminal and agent nodes each run in their own persistent tmux session, and agent nodes show live transcripts, context meters, and a needs-you state that posts notifications.
+The same canvas runs as the desktop app, as a self-hosted browser Server Edition, and through an iOS companion attached to the same live sessions.
+Licensed under BUSL-1.1, with each release converting to MIT four years after publication.
 
 ## Status
 
@@ -88,6 +86,7 @@ Not for teams needing PR-centric review surfaces, and not for anyone requiring a
 - 2026-12-29 - Volatile refresh: recorded v0.5.4 (2026-12-28) as the release head past v0.5.3.
 - 2026-12-31 - Recorded the release head moving to v0.5.5 (2026-12-30) past v0.5.4 (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command mention, the node-kind enumeration, and the repository dates; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

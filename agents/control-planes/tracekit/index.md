@@ -16,12 +16,9 @@ Tracekit (Cygnux-Labs/Tracekit) is an MIT signer and evidence log that decides e
 
 ## What it is
 
-Three pieces: an SDK or hook inside the agent (Python and TypeScript, with quickstarts for Claude Code, Codex CLI, Cursor, Gemini CLI, the OpenAI Agents SDK, LangChain, MCP, CrewAI, and about twenty-five integrations in all), a signer process placed out of the agent's reach, and the log.
-The signer answers allow, deny, or ask for each call, signs the call, the decision, and the result as Ed25519 over RFC 8785 canonical JSON, and chains each record to the hash of the one before it, so a changed byte fails verification at that record.
-Checkpoints are C2SP signed notes that independent witnesses cosign, and `tracekit export` produces one .tkb file per run that `tracekit verify` checks offline against pinned keys, answering VERIFIED, FAILED, or UNVERIFIABLE and naming the record that changed.
-The signer-placement table is the threat model in miniature: laptop dev mode runs where the agent's own user can reach the key and records that fact, while separate-user, container, and central-HTTPS modes record stronger isolation.
-v1.5.0 (2026-10-28) adds the first cross-agent surfaces, all experimental: an A2A gateway with C2C transfer records, PCM 0.1 proof-carrying messages between agents, and tracekit graph, a graded graph of what agents did across runs, plus coding-agent hooks for goose, Qwen Code, Antigravity CLI, and Factory Droid beside the Claude Code, Codex, Cursor, Gemini CLI, and OpenCode wiring.
-The project is ten weeks old at this read (repository created 2026-09-26) from Cygnux Labs, which offers a free two-week pilot, the docs live in the repository wiki, and the team posted its own arXiv paper (2609.35659, revised 2026-10-21) describing the design and the experiments.
+A gate and evidence plane for agent actions: an SDK or hook inside the agent (Python and TypeScript, with about twenty-five coding-agent integrations) sends every tool call to a signer process placed out of the agent's reach, which answers allow, deny, or ask before the call runs.
+The signer signs each call, decision, and result into a tamper-evident Merkle log with witness-cosigned checkpoints, and each run exports as a bundle that standalone verifiers check offline, so a tampered record fails verification and names the record that changed.
+Free and open source under MIT, built by Cygnux Labs, which offers a free pilot for teams.
 
 ## Status
 
@@ -88,6 +85,7 @@ Not for anyone who needs an independently reviewed gate today, and not for debug
 - 2026-12-27 - Full rotation re-verification: every cited URL re-fetched and live (the repository, releases, and PyPI APIs read through the authenticated API, the README's proof figures and placement table re-read, the witnesses wiki still experimental with its Rekor anchor off unless TRACEKIT_ENABLE_REKOR=1, the arXiv paper, and the HN search returning only the name-colliding JavaScript library and the same-named 2026 cost tool); v1.8.2 (2026-12-03) still the latest release with tracekit-ai verified in step at 1.8.2 on PyPI and the default branch's newest commit holding at 2026-12-11, the README proof figures re-read unchanged (1,191 of 1,191 harmful calls stopped with one false alarm in 1,066); the counters refreshed by type (86 open issues and 29 open pull requests as of 2026-12-27); no drift beyond the counters.
 - 2027-01-01 - Volatile refresh: the default branch moved to the PR-comment rule keeping an author's summary only when its first line is the proof's own lead (#1470); the counters refreshed by type (87 open issues and 22 open pull requests as of 2027-01-01).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the quickstart enumeration, the release history, the signer-placement walkthrough, and the project-age trail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

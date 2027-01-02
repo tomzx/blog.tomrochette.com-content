@@ -16,10 +16,10 @@ GEPA is an MIT-licensed reflective prompt optimizer from the Databricks research
 
 ## What it is
 
-A Python library and CLI built on the GEPA paper (arXiv 2507.19457, July 2025), which showed reflective prompt evolution beating grouped reinforcement learning on quality and cost for LLM tasks.
-You point it at seed prompts, an evaluator (any metric you can call), and a budget; it proposes mutations, runs candidates, keeps the Pareto frontier, and iterates.
-It optimizes "any text parameter", so the same loop covers system prompts, DSPy programs, agent instructions, and skill files, and the project documents coding-agent skills it learned automatically.
-Distribution is PyPI (`pip install gepa`, v0.1.4, release-tagged July 2026) with a documented site and worked examples.
+A Python library and command-line tool, built on the GEPA paper, that mechanically improves text artifacts against a metric you supply: point it at seed prompts and an evaluator with a budget, and it mutates candidates over repeated runs, keeping a Pareto frontier of the ones that win on different inputs.
+It optimizes any text parameter, from system prompts to agent skill files, and the project documents coding-agent skills it learned automatically.
+Distributed on PyPI with a documented site and worked examples.
+Free and open source under MIT, from the Databricks research lineage.
 
 ## Status
 
@@ -87,6 +87,8 @@ Not for anyone without an evaluator (GEPA amplifies whatever the metric measures
 - 2026-12-28 - Rotation re-verification with every cited URL re-fetched live and all claims held (the paper still v2 latest, the docs site live at gepa.dev with its vendor roster and skills post, PyPI still at 0.1.4, the 92-point launch thread and the 5-point Contra thread unchanged), plus volatile refresh on the pushed signal: main's first code move since 2026-11-09 is the 2026-12-28 batch (sampler and backtick-fence fixes, RAG validation-score and reflection-budget fixes, the examples' model IDs and provider credentials with opt-in provider checks, the gskill retired task model replaced, and the performance batch), open issues at 215 by open_issues_count with the search API holding at 82.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the version, and the optimization-loop walkthrough; the facts and the references that still ground claims are unchanged.
+
 ## See also
 
 - [Skills Feature Matrix](../skills-feature-matrix/index.md) - the category comparison this note joins

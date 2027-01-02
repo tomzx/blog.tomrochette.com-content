@@ -16,11 +16,9 @@ Local Deep Research (LDR) is an MIT-licensed, local-first research agent that ru
 
 ## What it is
 
-A Python web application with a REST API, an MCP server, and a Docker image, built by LearningCircuit and its community contributors, installable from PyPI or Docker Hub.
-The loop works in two modes: quick pipeline strategies for fast answers, and a LangGraph agent strategy where the LLM decides what to search, which engines to use (arXiv, PubMed, Semantic Scholar, Wikipedia, SearXNG, GitHub, the Wayback Machine, The Guardian, Wikinews), and when to synthesize.
-Premium engines (Tavily, Google via SerpAPI, Brave) plug in with your own API keys, and local documents or any LangChain retriever join the same search surface.
-Every session's sources can be downloaded into a SQLCipher-encrypted local library, where they are extracted, indexed, and searchable, so later runs combine your own corpus with the live web.
-Around the loop sit a journal-quality system scoring 212K-plus indexed sources with predatory-journal detection (OpenAlex and DOAJ data), scheduled research digests, and PDF or Markdown export.
+A self-hosted research agent that runs an agentic search loop across web, academic, and private-document sources and returns cited reports, with an encrypted local library built from past sessions so later runs combine your own corpus with the live web.
+It ships as a Python web application with a REST API and an MCP server, deployable through Docker, and premium search engines plug in with your own API keys.
+Built by LearningCircuit and its community contributors, free and open source under MIT.
 
 ## Status
 
@@ -105,6 +103,7 @@ Not for anyone who needs machine-verified output or turnkey support: the loop en
 - 2027-01-01 - Volatile re-verification: recorded the December 30 evening through January 1 batch (a capped hundred-commit fetch, newest 09:56 UTC January 1: partial detailed reports #12791, the Auto Research announcement in the README #12815, the embedding-settings wait #12811, findable detailed metrics #12769, retriever-named results #12789, collection file indexing #12733, and the citation, Auto Research, and LM Studio fixes among them), none of it released past v2.1.1, the PyPI re-read still serving 2.1.1, and the open count restated at 2,940 (1,985 issues and 955 pull requests by the search API, against 1,838 and 884 on December 30).
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the engine-name enumerations, the install channels, and the feature list around the loop; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

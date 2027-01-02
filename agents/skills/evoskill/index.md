@@ -16,11 +16,9 @@ EvoSkill is Sentient Labs' Apache-2.0 skill-discovery toolkit: it runs your codi
 
 ## What it is
 
-A Python 3.12+ CLI (installed by script or `pip install -e .`) that wraps Claude Code, Codex, OpenCode, OpenHands, Goose, or Harbor as the executor, with any model provider behind it (Anthropic, OpenAI, OpenRouter, Fireworks, and more).
-The loop runs three roles: an Executor attempts task batches with the current configuration, a Proposer reads the failed trajectories and proposes one targeted skill, and a Skill Builder writes it as a markdown folder under `.claude/skills/`.
-Selection is a Pareto frontier of the top configurations, each pinned as a git branch, so the evolutionary history is a git log you can check out, and a candidate survives only when it improves the held-out score.
-The v2 line shipped as v2.0.0 on 2026-10-26, tagged on the repo's `v2` branch while `main` stays v1: three Claude Code agents (a plain-language benchmark adaptor, a solver that attempts each task three times in its own container, and one stateful evolver session) installed by cloning the branch, requiring a macOS host and a Daytona account.
-Apache-2.0, from Sentient Labs (the sentient-agi org), built on the March 2026 paper (arXiv 2603.02766).
+A Python command-line toolkit that mines skills from your coding agent's failed runs: an executor replays a scored benchmark over your agent and model provider of choice, failed trajectories feed a proposer, and accepted candidates are written out as ordinary SKILL.md folders that survive only when they improve a held-out validation score.
+Promising configurations are pinned as git branches, so the search's history is a git log you can check out.
+Free and open source under Apache-2.0, from Sentient Labs, built on the team's 2026 paper.
 
 ## Status
 
@@ -84,6 +82,8 @@ Not for production skill maintenance (the loop is offline over a fixed dataset a
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live, all claims held an eleventh time (v2.0.0 still the newest release with the repo pushed 2026-10-26, main's last commit still 2026-07-06, the v2 branch head still 331ac10 of 2026-10-20, the release body re-read through the API with the macOS and Daytona requirements and the SpreadsheetBench and banking numbers, the v1 paper still the v2 revision of 2026-12-07, the v2 report still v2, the release page and the Sentient post serving 200, and the HN search re-run at 16 hits with only fuzzy non-matches); open_issues_count at 23 with 7 issues by the search API.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the three-role pipeline walkthrough, and the v2 release history; the facts and the references that still ground claims are unchanged.
+
 ## See also
 
 - [Skills Feature Matrix](../skills-feature-matrix/index.md) - the category comparison this note joins

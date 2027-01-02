@@ -16,10 +16,9 @@ OpenCodeReview (`ocr`) is Alibaba's Apache-2.0 Go CLI for AI code review that co
 
 ## What it is
 
-A Go binary (npm-distributed) that reads git diffs, workspace, branch range via merge-base, single commit, or whole directories with `ocr scan`, and emits structured, line-level comments with resumable sessions and JSON output.
-The deterministic side picks and filters files, bundles related files for isolated sub-agents, and matches template-engine rules; the agent side carries review-tuned prompts and a toolset distilled from production traces, with the README now framing the trade as balancing review quality, token usage, and review time (its earlier claim of about one ninth the tokens against a general agent on the same model is no longer displayed, dropped from the README by the 2026-12-18 read).
-Deployment is unusually broad: local CLI, GitHub Action, GitLab CI, Gerrit, plugins for Claude Code, Codex, Cursor, and OpenCode (Google Antigravity since v1.14.7 on December 2), an MCP server, a VS Code extension, and a delegation mode where your own coding agent reviews while `ocr` handles selection and rules.
-Apache-2.0, from Alibaba, open-sourced in May 2026 after two years of internal use at claimed tens of thousands of developers, with an OpenSSF Gold badge and a public benchmark (AACR-Bench: 200 real PRs, 10 languages).
+OpenCodeReview is an npm-distributed Go binary that reads git diffs and emits structured, line-precise review comments, combining deterministic file selection and rule matching with an LLM agent judge.
+It runs as a local CLI, in GitHub and GitLab CI, as plugins for the major coding agents, as an MCP server, and in a delegation mode where your own coding agent judges while the tool handles selection and rules.
+It is Apache-2.0, from Alibaba, runnable with your own model keys.
 
 ## Status
 
@@ -118,6 +117,7 @@ Not for teams needing independently validated precision numbers today, or turnke
 - 2026-12-30 - Volatile re-verification: recorded v1.15.6 (published December 30, the ledger at 176 releases): review summaries showing rename paths and mode changes (#2538), the rooted-path rejection (#2492) and empty-file skip (#2455) shipped from the unreleased pool, elapsed time kept for successful synchronous tool calls (#2531), and planning shared and streamlined across review and scan (#2395); npm reads 165 versions with 1.15.6 latest; main's latest commit and pushed_at moved to December 30 (the #2452 Gerrit CI fix not posting the LGTM summary on failed or partial reviews).
 - 2027-01-01 - Volatile re-verification: recorded v1.15.7 (published December 31, the ledger at 177 releases): the shared documentation provider catalog (#2540), the Gerrit CI LGTM-summary fix (#2452), hunkless diffs skipped (#2101), and the #2408 and #2555 perf merges shipped from the unreleased pool; npm reads 166 versions with 1.15.7 latest; main's latest commit and pushed_at both December 31 (the #2408 merge).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pipeline walkthrough, the README-claim history, and the version-dated deployment list; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

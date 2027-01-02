@@ -17,13 +17,10 @@ Snyk Agent Scan is Apache-2.0 security tooling from Snyk that discovers every ag
 
 ## What it is
 
-A Python 3.10+ CLI (`uvx snyk-agent-scan`, or a GPG-signed standalone binary with SBOM and checksums; no npm package) that auto-discovers agent configurations across Claude Code and Claude Desktop, Cursor, VS Code, GitHub Copilot, Gemini CLI, Windsurf, OpenCode, Codex, Amp, Kiro, Antigravity, Amazon Q, and OpenClaw, at system, user, project, and extension scopes.
-Analysis runs two ways: local checks, and Snyk's analysis API, to which skill contents, agent applications, tool names, and descriptions are shared under Snyk's Agent Scan terms.
-Version 0.6 (August 2026) moved from issue-code output to scored risk indicators against a 2026-07-10 analysis API, and the 0.5.x line is planned for deprecation.
-Version 0.7.0 (2026-11-18) shipped the remote-discovery rollout: discovery can run off, shadow (backend-discovered components recorded with shadow-parity metadata but not scanned), or on, a coding-agent-discovery client feeds Snyk's backend the inventory, `discover_local_only` covers sources the backend cannot read, and a lost remote discovery session restarts from init, alongside optional machine-serial propagation from the guard hooks through scan metadata.
-Snyk also ships it as the experimental `snyk agent-scan` command inside the main Snyk CLI (v1.1308.0), and an enterprise background mode (MDM-managed) reports results to the Snyk Evo platform.
-Version 0.7.3 (2026-12-08, on PyPI the same day) shipped the 31 commits staged since v0.7.2, among them a tool's read, write, or unknown capability printed in the scan output (PR #577), a skills upload at a pinned revision with skill-home matching (PR #584), credential redaction in debug logs (PR #562), a clear error when Snyk's web application firewall blocks a scan upload (PR #583), Windows guard hooks running without the PowerShell profile (PR #588), and the config and Guard fixes recorded below, with signed Windows MCP binary identification (PR #578) landing on main after the tag and still unreleased; version 0.7.4 (2026-12-10, on PyPI the same day) then released it; version 0.7.5 (2026-12-22, on PyPI the same day, an empty GitHub body again) shipped the 22 commits staged since v0.7.4: the scan exit-code batch (ASCAN-77, a specific exit code per failure with 40 to 49 when on-mode remote discovery fails outside --ci, and ASCAN-84, version and --version printing with package metadata bundled into the binary), SNYK_TOKEN scans using remote discovery (ASCAN-58), the python-multipart and starlette security bumps, the real Windows hostname reported in scans (PR #592), and guard hooks recognized when they read their values from a config file (PR #581).
-The repo's README now documents a daily usage limit for free-tier SNYK_TOKEN users (a docs commit on 2026-11-16), worth knowing before scripted scans on the Free plan.
+A Python CLI, also shipped as a GPG-signed standalone binary, that discovers every agent harness, MCP server, and skill installed on a machine, across about a dozen agent harnesses at system, user, project, and extension scopes, then scans them for prompt injection, malicious code, credential handling, and data-handling risks.
+Analysis runs locally or through Snyk's analysis API, to which skill contents and tool names are shared, reporting scored risk indicators per component.
+Snyk also ships it inside the main Snyk CLI and as an enterprise fleet mode reporting to Snyk's Evo platform.
+Free and open source under Apache-2.0, made by Snyk, the security vendor, and requiring a Snyk account to run.
 
 ## Status
 
@@ -107,6 +104,8 @@ My disagreeable claim: the audit direction is the more valuable half of this mar
 - 2026-12-29 - Volatile refresh on the pushed signal: the repository's 2026-12-28 push is PR #613's branch (discovery reporting round timings across retries) with main unchanged since the 2026-12-24 release-prep commit and v0.7.5 still the newest release (eleven commits past the tag); forks re-read at 327 with open_issues_count at 33 and the search API still reading no open issues.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the harness enumerations, and the release-by-release history; the facts and the references that still ground claims are unchanged.
+
 ## See also
 
 - [SkillSpector](../skillspector/index.md) - the per-artifact pre-install scanner this machine-wide auditor complements

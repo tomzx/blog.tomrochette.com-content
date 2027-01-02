@@ -16,12 +16,9 @@ NovaFabric is an Apache-2.0 Python CLI that records any command's AI-agent run a
 
 ## What it is
 
-`nova capture <command>` injects a loader that hooks the OpenAI, Anthropic, and MCP SDKs plus the httpx, requests, aiohttp, and urllib3 clients, recording each call with OpenTelemetry GenAI fields; non-Python clients (the README names Claude Code, Cursor, and Node or Go agents) ride the api-proxy and mcp-proxy, and an SDK decorator covers in-process capture.
-Capsules are written on success and on failure, carry a hash-chained redaction proof from an 18-rule secret scan (the README is explicit that this is secret-scanned, not guaranteed secret-free), and stay plain directories on your filesystem.
-Replay has five named modes: forensic (read-only), mocked (recorded replies served back for CI re-execution), semantic, exact, and experimental intervention; the README does not claim exact replay of remote LLM calls.
-`nova diff` aligns two runs call by call and fails a build on behavioral change with `--assert-no-regressions`; lineage queries export OpenLineage and W3C PROV; sealing is opt-in DSSE with a Merkle log and RFC 3161 timestamping; the exported Evidence Bundle verifies with sha256sum and an Ed25519 verifier and no NovaFabric runtime.
-Extras add a local dashboard, aggregation queries, an experimental multi-user server with OIDC and RBAC, compliance exports, and Sigstore; the toolkit runs from a laptop to Docker, Kubernetes, and SLURM, online or air-gapped.
-Made by Mohsen Seyedkazemi Ardebili, an independent consultant, under Apache-2.0, with an arXiv paper (2609.12582) on tamper-evident, replayable evidence for agent runs.
+A Python CLI that wraps a command's AI-agent run into a portable, secret-scanned Run Capsule kept as a plain directory on your filesystem, written on success and on failure alike.
+It replays, diffs, traces, and seals those runs, and scales from a laptop to Docker, Kubernetes, and SLURM, online or air-gapped.
+Made by Mohsen Seyedkazemi Ardebili, an independent consultant, free under Apache-2.0, with an arXiv paper on tamper-evident, replayable evidence for agent runs.
 
 ## Status
 
@@ -100,6 +97,7 @@ Not for live cost dashboards, transcript search, or anyone who needs a frozen ev
 - 2026-12-31 - Volatile re-verification: the v0.129.0 release commit landing on the default branch (#804, carrying the hold-locks, replay, capture, Ray, and console fixes with experimental system identifiers, #801) while the releases feed still answers v0.128.0 and PyPI still serves 0.128.0, the release pending its tag and registry push; trailing-month downloads refreshed (4,130 to 4,246, window to 2026-12-30); open issues unchanged at 0 through the issues-only search with open pull requests 8 to 9 (the repos endpoint's 9 agreeing), forks unchanged at 1, the pushed date moved to 2026-12-31.
 - 2027-01-01 - Recorded v0.129.0 (2026-12-31, published 17:20 UTC, its notes dated 2026-12-31: Unknown results no longer pass, gaps in capture are shown, and more text is masked, a correctness and security minor for v0.128.0 users whose behaviour changes carry upgrade notes with no database migration, shipping the release commit the 12-31 bullet carried pending its tag); PyPI moved to 0.129.0 with trailing-month downloads refreshed (4,246 to 4,467, window to 2027-01-01, the rise checked against the window boundary); the unreleased wave extending through 2027-01-01 (console, redaction, server, and test-gate fixes with experimental Langfuse alias work, console, capture, export, and runner fixes with documentation corrections, and ws and js-yaml updated past their advisories, #805); open issues unchanged at 0 through the issues-only search with open pull requests 9 to 8 (the repos endpoint's 8 agreeing), forks unchanged at 1, the pushed date moved to 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the capture-mechanism walkthrough, the replay-mode and command enumerations, and the tooling-name lists; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

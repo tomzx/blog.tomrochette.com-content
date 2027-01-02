@@ -16,10 +16,8 @@ Infinitary is a free, MIT-licensed desktop app for macOS, Linux, and Windows, wi
 
 ## What it is
 
-Infinitary is built by Infinitary Labs, Inc., which licenses its own code and documentation under MIT with a NOTICE file naming separately licensed components, by the creator of firstmate (kunchenguid/firstmate), whose users the docs carry a migration page for.
-The models run at your own providers: Claude (through your installed Claude Code), Codex (ChatGPT), Grok, Copilot, Kimi Code, OpenRouter, Amazon Bedrock, or a custom API, so the app carries no model markup and your work goes straight from your computer.
-You can add your other Macs, Linux machines, and Windows PCs once, and they connect over your own private network; the first mate works while that main computer is awake.
-Beyond the crew loop, the README names intelligent model routing across your providers, scheduled chores, research answers on cards, browser driving, custom panels, and per-project memory, and a registry branch shares panels and runbooks; installation is a signed download or the Homebrew cask `infinitary-labs/tap/infinitary`.
+A free MIT-licensed desktop app from Infinitary Labs, built by the creator of firstmate, in which a first mate agent plans each request and hands its tasks to a crew of crewmate agents, each task landing in its own working copy and coming back to you as a card with the evidence attached.
+It runs on macOS, Linux, and Windows with an iPhone and iPad companion, connects to your other machines over your own private network, and runs the models on the providers and subscriptions you already pay for, so there is no model markup.
 
 ## Status
 
@@ -67,6 +65,7 @@ Not for teams that need an independently tested tool, Windows-primary users need
 
 - 2026-12-31 - Created.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the provider and feature enumerations, and the documentation commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

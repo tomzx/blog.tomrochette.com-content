@@ -16,13 +16,9 @@ Context7 is Upstash's hosted service that pulls up-to-date, version-specific lib
 
 ## What it is
 
-A hosted documentation platform by Upstash, the Redis and QStash company, with the MCP server and CLI open source under MIT (63,119 stars as of 2026-10-16, pushed 2026-11-19).
-The pipeline crawls and version-parses library documentation, scores repository organizations for trust, and runs an LLM-based injection check over stored chunks before serving them.
-Two install modes: an MCP server your agent calls natively (the `@upstash/context7-mcp` npm package, v4.9.4 as of 2026-12-05, about 1,027,200 downloads in the week to 2026-10-09), or a `ctx7` CLI plus an agent skill that needs no MCP at all (0.9.0 on 2026-11-03 added `ctx7 search <query>`, a cross-library search that needs no library ID, with `--library`, `--library-version`, `--language`, and `--json` narrowing, and taught setup and remove to handle the OpenCode 2.x config layout; the 0.8.x train locked concurrent token refreshes so parallel commands stop revoking a shared session, removed the deprecated `skills` and `generate` commands while `ctx7 setup` still installs the skills, and preserved comments in the agent configs it rewrites).
-
-The SDK package (@upstash/context7-sdk, 0.7.1 since 2026-11-16, which also reads a JSON response through a mixed-case Content-Type header where 0.7.0 threw a TypeError) types a `rank` field on each search snippet so callers can interleave code and info results in the reranked order, and its `searchLibrary` call now returns an empty list instead of throwing when nothing matches, labeling the trust score "Source Reputation" like the MCP server.
-A prompt trigger ("use context7") or the agent's own tool call fetches the docs; only the lookup query and library name leave your machine, not your code.
-A second remote endpoint, the Admin MCP server (admin.mcp.context7.com, documented 2026-10-23), lets an agent manage the account itself: teamspace members, libraries, rules and policies, usage, Docs7 sites, and Ask sites, authenticated by OAuth or a management-access API key.
+A hosted documentation platform by Upstash, the Redis and QStash company, with the MCP server and CLI open source under MIT.
+Agents call it through an MCP server or a CLI-plus-agent-skill setup that needs no MCP, and a prompt trigger or the agent's own tool call fetches the docs; only the lookup query and the library name leave your machine, not your code.
+A second Admin MCP endpoint lets an agent manage the account itself (teamspaces, libraries, rules, usage), authenticated by OAuth or a management key.
 
 ## Status
 
@@ -111,6 +107,7 @@ Not for private-code context (that is what the repo-indexing members sell), and 
 - 2026-12-31 - Recorded main's unreleased 2026-12-29 to 12-30 commits above the 4.9.21 tag (`ctx7 setup --project` resolving link targets the way the system does #4407, grep-code accepting several paths at once #4406, and library titles and descriptions kept to one line in the SDK, Pi, and CLI search results #4424), three commits at the compare re-check; no release since 4.9.21 (releases feed re-checked); the trailing-month npm figure refreshed (6,191,265 summed 2026-11-30 to 2026-12-30, one zero day, beside the 5,952,631 read for the prior window).
 - 2027-01-01 - Caught the 2026-12-31 wave published hours after the same-day check (11:57 to 11:58 UTC): @upstash/context7-mcp@4.9.22 shipping the recorded multi-path grep-code (#4406) beside the tested MCP prompt made the default per its release body (#4411, the default instructions asking when unsure of a detail or a version is named, with the apps-servers-developer-tools-and-small-projects coverage statement), ctx7@0.13.10 shipping the symlink resolution (#4407) and one-line titles (#4424), and @upstash/context7-sdk@0.7.2, @upstash/context7-pi@0.2.1, and mcpb-v4.9.22 beside them; recorded main's unreleased commits above the new tag, three at the compare re-check (the MCP one-line library-text fix hiding raw exception text #4085 beside the vite and ws advisory bumps #4446 and #4447); the trailing-month npm figure refreshed (6,352,196 summed 2026-12-01 to 2026-12-31, no zero day, beside the 6,191,265 read for the prior window).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version trains, the pipeline walkthrough, the download and star figures, and the install details; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

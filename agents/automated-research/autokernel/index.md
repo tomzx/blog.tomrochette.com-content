@@ -17,10 +17,9 @@ AutoKernel is RightNow AI's MIT-licensed autoresearch loop for GPU kernels: poin
 
 ## What it is
 
-A Python framework (created 2026-03-11, MIT) by RightNow AI, a YC-backed company that calls itself "the kernel lab behind instant AI".
-The pipeline is five scripts: `profile.py` ranks a model's kernels by GPU time, `extract.py` generates starter Triton or CUDA C++ kernels for the bottlenecks, the coding agent (Claude, Codex, or any agent reading `program.md`) edits `kernel.py` one kernel at a time and runs `bench.py`, `orchestrate.py` schedules the next kernel by Amdahl's law, and `verify.py` replugs the winners and reports end-to-end speedup.
-Each experiment takes about 90 seconds, roughly 320 overnight, and every result lands in a plain `results.tsv` with throughput, latency, percent of peak, speedup, and a correctness verdict.
-Nine kernel types ship as starters (matmul, softmax, layernorm, rmsnorm, flash attention, fused MLP, cross entropy, rotary embedding, reduce), and a KernelBench bridge scores against Stanford's 250-plus-problem benchmark with the `fast_p` metric, while `export_hf.py` ships winners to the Hugging Face Kernels Hub.
+A Python framework from RightNow AI, a YC-backed company, that runs the keep-or-revert loop on GPU kernels: it profiles a PyTorch model, generates starter Triton or CUDA C++ kernels for the bottlenecks, and has a coding agent optimize them one at a time against a fixed correctness-first benchmark, keeping only the changes that measure faster.
+You run it locally on your own NVIDIA GPU with a coding-agent subscription, with starters for nine common kernel types and export of winners to the Hugging Face Kernels Hub.
+Free and open source under MIT.
 
 ## Status
 
@@ -81,6 +80,7 @@ Not for production performance work that needs speedups validated against CUTLAS
 - 2026-12-29 - Rotation re-verification: status unchanged (the archive flag still true, last push still 2026-12-22, no release); every cited URL re-fetched, all live.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the creation date, the script pipeline walkthrough, the file-name enumerations, and the starter-kernel list; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

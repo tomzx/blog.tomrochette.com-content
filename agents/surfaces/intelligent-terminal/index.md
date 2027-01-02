@@ -14,11 +14,8 @@ Intelligent Terminal is Microsoft's MIT-licensed experimental fork of Windows Te
 
 ## What it is
 
-The announcement of June 2, 2026 calls it an open-source experimental fork of Windows Terminal with native agent integration, and the tabs, profiles, themes, settings, and shortcuts of Windows Terminal carry over.
-It works with any Agent Client Protocol (ACP) agent CLI: on first launch it auto-detects Copilot, Claude, Codex, Gemini, OpenCode, and Antigravity agents on the machine, and when none is found it installs GitHub Copilot CLI through WinGet.
-The agent pane is a docked, context-aware panel with the shell output of every shell (PowerShell, Bash, WSL) as context; a suggested command is run, copied, or dismissed rather than executed, and complex tasks spin up background tabs.
-A sidebar manages tabs and recent agent sessions, a status bar can show remaining context and session cost, error detection lights up on fixable shell errors, and `/agent`, `/clear`, and `/config` work inside the pane.
-`/config` adds an OpenAI-compatible Chat Completions endpoint for GitHub Copilot or OpenCode, with the key stored in Windows Credential Manager, and a local Ollama model works with no key.
+Intelligent Terminal is a Windows terminal with a native agent pane that hosts any ACP-compatible coding agent beside your shell, using the shell output you already produced as context.
+It is Microsoft's experimental, MIT-licensed fork of Windows Terminal, and the tabs, profiles, themes, settings, and shortcuts of Windows Terminal carry over.
 It needs Windows 10 2004 (19041) or later and installs from the Microsoft Store, through WinGet, or from GitHub releases.
 
 ## Status
@@ -78,6 +75,7 @@ Not for anyone outside Windows, or anyone who needs a non-experimental release l
 - 2026-12-30 - Rotation re-verification with every cited URL re-fetched live (all 200): the README re-read with the ACP agent hosting, the Copilot CLI default, BYOM, and the Windows 10 2004 (19041) or later requirement standing, the release train unchanged at v0.3.3491 (December 17), and the repository pushed December 30, 2026 (MIT, not archived).
 - 2027-01-01 - Volatile re-verification on the pushed signal: the repository pushed January 1, 2027 (MIT, not archived), the release train unchanged at v0.3.3491 (December 17), and the open-issue count re-read at 130 by the repository endpoint.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the agent-detection and slash-command enumerations, the pane feature list, the Copilot CLI install step, and the June announcement history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

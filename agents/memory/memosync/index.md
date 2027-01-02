@@ -18,12 +18,9 @@ MemoSync is SLEEPYBQ's MIT-licensed local desktop workbench that puts a coding a
 
 ## What it is
 
-A local desktop app (Bun 1.3.5 or newer) with plugins for Claude Code, Codex, Pi, and OpenCode, from an independent developer, with no hosted tier and no account.
-Memory is a set of short items, each carrying a scope (personal, project, or session), a version, and a history, and the same item shows up at four points in a turn.
-Before a turn, MemoSync shows proposed changes in three groups (new candidates from the last exchange and what the agent actually did, transfers from other projects rewritten in general terms then adapted with all versions shown side by side, and fixes to stale, conflicting, or duplicated items), and nothing reaches the store until you accept, edit, rescope, or dismiss it.
-You then confirm the Working Memory list for the turn (each row says how the agent intends to use it), replies cite the items they apply (`M-07`-style) with a Stop action that resumes the agent from the sentence where you interrupted after saving your correction, and a post-turn audit rates every selected item violated, shaped, not applicable, or no visible effect, naming whether the audit found it or the agent reported it, with an enforce-this-next-run switch for violated items.
-The Memory Board holds the whole library as a graph or a board with per-scope columns, keeps a Markdown copy of memory files for other tools, and imports an existing `CLAUDE.md` as review candidates; an Automatic mode hands memory back to the agent for turns that do not need the supervision.
-Releases ship through a verified in-app updater (checksum-checked, installed only after you confirm, nothing automatic) since v0.47.0.
+A local desktop workbench from independent developer SLEEPYBQ, free under MIT, where every memory change a coding agent proposes waits for your approval before it reaches the store, and a post-turn audit reports whether the agent actually used the memories it cites.
+It plugs into Claude Code, Codex, Pi, OpenCode, and Antigravity through plugins, runs fully local with no hosted tier and no account, and keeps memory as Markdown files other tools can read.
+An Automatic mode hands memory back to the agent for turns that do not need the supervision.
 
 ## Status
 
@@ -79,6 +76,7 @@ Not for anyone who wants memory invisible (Automatic mode or the capture plugins
 - 2026-12-30 - Volatile re-verification: recorded v0.50.1 and v0.50.2 (both December 30, published after the December 28 pass read the train at v0.50.0, the lead moved): the Apple silicon Codex cut with Approve-for-me surviving a draft-recreating reload and the selected engine's launch settings used for the first memory check (v0.50.1), and Codex model discovery and refresh with the bundled executable found in ChatGPT.app or Codex.app and account models re-read on configuration changes (v0.50.2); zero commits past the tag; the push date refreshed to 2026-12-30.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the runtime requirement, the pipeline walkthroughs, and the updater version history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

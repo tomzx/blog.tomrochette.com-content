@@ -16,9 +16,8 @@ Winnow is EldanRing's Apache-2.0 family of Gemma 4 fine-tunes (E2B, E4B, and 12B
 
 ## What it is
 
-A Gemma 4 LoRA fine-tune with the adapter merged into the weights, published in three sizes (Winnow-E2B, Winnow-E4B, and Winnow-12B, the 12B created 2026-09-20 and last modified 2026-10-06), each with Q8_0, BF16, and NVFP4 GGUF targets plus an F16 vision projector for image input.
-The winnow-inference server (MIT, created 2026-09-21) loads one model for both `/v1/systemone` decisions and ordinary `/v1/chat/completions`, supports noul, choice, and score with a shared state prefill and cached prefixes, and documents an RTX 5070 Ti 16 GB deployment profile for the 12B Q8 target.
-The self-run panel (measured 2026-09-21, one RTX PRO 5000) scores Winnow-12B Q8 at 85.71 percent on JevBench's 231-item public subset against hosted Jev's 85.71, and 81.55 against Jev's 87.00 on Kev-v9 clean, with the training data private and not distributed.
+Winnow is EldanRing's Apache-2.0 family of Gemma 4 fine-tunes for local typed decisions, chat, and image input, published in three sizes as merged GGUF weights with checksums.
+It runs through a free, MIT-licensed inference server that scores decision options and serves ordinary chat from one loaded model, on your own GPU.
 
 ## Status
 
@@ -86,6 +85,7 @@ The disagreeable claim I will defend: Winnow matching Jev answer-for-answer on a
 - 2026-12-25 - Out-of-rotation board re-fetch at the coordinator handoff: the Decision Index's 2026-12-21 regeneration (407 configurations, generated 2026-12-21T21:31:30Z) crowd-shifted the unchanged 46.57 and 32.72 from 197th and 271st of 384 to 212th and 290th; fetched and re-cited.
 - 2026-12-30 - Rotation re-verification, every cited URL re-fetched and live: the model card and benchmark report unchanged (the 12B card still last modified 2026-10-13, the server still pushed 2026-10-06), the 12B checkpoint's rolling window re-read at 13,654 downloads and 91 likes (E4B 24,203, from 13,617 and 87 and 26,150 on 2026-12-20), the JevBench re-read moved to the v1.8.179 chain member (a same-draw addendum chain from v1.8.33, roster 380, 325 ranked, 15 not measured) holding the Q8 row at official #59 (72.21) with its licence field unchanged, the local-jev-bench README re-read holding Winnow in the top group (Kev's transfer-v4 edge still only on the two held-out policy-structure sources, 81 versus 77 percent, Winnow still beating Kev-9B on typed-decisions) and now named in the suite's best-Korean row (pplx-decider 83 percent KLUE-YNAT, Winnow-12B 79), Ollaya's winnow:12b row re-read unchanged (0.773, ECE 0.141, 57 ms), and the Decision Index's 2026-12-30 regeneration (441 configurations, generated 06:42 UTC) crowd-shifted the unchanged 46.57 and 32.72 to 241st and 321st; fetched and re-cited.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the target enumerations, the self-run score walkthrough, and the card dates; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

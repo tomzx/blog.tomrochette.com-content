@@ -16,10 +16,10 @@ Agent Plugins is an open, vendor-neutral standard, proposed by Vercel and publis
 
 ## What it is
 
-A plugin is a directory: `plugin.json` at the root, skills under `skills/` (conformant to the Agent Skills spec), MCP servers in `mcp.json` (stdio, Streamable HTTP, or legacy HTTP+SSE), and reverse-domain namespace folders where clients bolt on their own extras without touching the portable core.
-The manifest is closed: thirteen permitted top-level fields in the v1.1.0 the repository published on 2026-12-16 (ten in the v1.0.0 the spec site still serves), only `$schema` and `name` required, and any schema violation other than an unknown top-level field rejects the plugin.
-Distribution, installation, permissions, marketplaces, commands, hooks, and agents are all explicitly out of scope.
-Vercel initiated the proposal and refined it with AWS, Anysphere (Cursor), GitHub, Microsoft, and OpenAI, and the initial Technical Steering Committee draws its core maintainers from Amazon (named AWS in the launch post), Cursor, Microsoft, OpenAI, and Vercel.
+Agent Plugins is an open, vendor-neutral specification that packages Agent Skills and MCP server configurations into one portable directory under a single root manifest, so one artifact carries both across agent clients.
+A plugin's layout is closed and validated against the manifest, with clients adding their own extras in separate namespace folders that leave the portable core untouched, and distribution, permissions, and marketplaces are explicitly out of scope.
+The specification is free under a split license, CC BY 4.0 for the text and documentation and Apache 2.0 for schemas and software.
+Vercel initiated the standard and refined it with AWS, Cursor, GitHub, Microsoft, and OpenAI, whose engineers steward it through a technical steering committee.
 
 ## Status
 
@@ -89,6 +89,8 @@ My disagreeable claim: the interesting question is no longer whether skills and 
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live and all claims held (the spec site still serving v1.1.0 on its home and specification pages, the published spec/1.1.0.md with Status: Published and the thirteen permitted manifest fields, the LICENSE.md split, the launch post's vendor list, and the critical guide's collision and absent-Anthropic readings); the repo unchanged since the 2026-12-16 publish at 88 forks; the codeg release train moved to v0.62.0 (2026-12-30); no cells or figures moved.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the file-name enumeration, the manifest-field counts, and the version history; the facts and the references that still ground claims are unchanged.
+
 ## See also
 
 - [Agent Skills open standard](../agent-skills-open-standard/index.md) - the skill format every plugin packages

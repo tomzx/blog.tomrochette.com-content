@@ -16,11 +16,9 @@ Sandstorm is a self-hosted Rust platform that fits thousands of agent sandboxes 
 
 ## What it is
 
-One binary, `sandstormd`, serves as the master, the node agent, and the web console, with the master holding desired state in SQLite and placing sandboxes across nodes.
-Sandboxes run in one of two backends, gVisor containers or Firecracker microVMs, each sandbox in its own network namespace, and both backends can pool in one fleet.
-The lifecycle has four tiers: hot (running), frozen (paused, cold pages in zswap, about 0.1 s back to hot), snapshot (checkpointed to disk, about 0.2 s back), and detached (volume only, cold start).
-Nodes join by address and pairing code or dial out from behind NAT, a per-node gateway wakes a sandbox on incoming traffic, and nodes refuse new work under memory pressure so the host stays reachable.
-Apache-2.0, by DeepLethe (whose own site, deeplethe.com, is a Chinese-language company page), created 2026-05-11 under the name forkd and since renamed (the old path redirects; a forkd-action repository remains).
+A self-hosted Rust platform that packs thousands of agent sandboxes onto your machines with a tiered pause, snapshot, and restore lifecycle managed by one binary that also serves as the web console.
+Sandboxes run as gVisor containers or Firecracker microVMs, each in its own network namespace, with nodes joining across NAT and waking sandboxes on incoming traffic.
+Free and open source under Apache-2.0, made by DeepLethe.
 
 ## Status
 
@@ -77,6 +75,7 @@ Recommended for engineers running self-hosted agent-sandbox fleets on their own 
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and alive (repository, README with the measurement rounds and the self-run comparison chart, OPTIMIZATIONS.md, the releases page, the maker's site, the HN search still returning zero stories), dev's fix train extended by one commit on 2026-12-21 (exec descendants terminated when a command times out), still unreleased past v0.6.0, open issues and PRs moving from 14 to 13 by the repository API (5 issues only by the search API, unchanged), and the repository pushed 2026-12-21.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and alive (repository, README with the measurement rounds and the self-run comparison chart, OPTIMIZATIONS.md, the releases page, the maker's site, the HN search still returning zero stories), v0.6.0 still the newest release with no default-branch commit past the 2026-12-21 exec-descendants fix, open issues and PRs moving from 13 to 21 by the repository API (8 issues only by the search API) as of 2026-12-28, and the repository pushed 2026-12-21.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the lifecycle-tier walkthrough and the forkd rename history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

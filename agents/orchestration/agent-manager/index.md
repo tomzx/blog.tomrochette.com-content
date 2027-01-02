@@ -16,10 +16,9 @@ Agent Manager is a free, Apache-2.0 Go TUI over tmux that runs fourteen coding C
 
 ## What it is
 
-A single Go binary that attaches to a private tmux server named `agentmgr` and lays out sessions for Claude Code, OpenCode, Codex, Grok Build, Gemini CLI, Pi, Command Code, Hermes Agent, and Muse Code.
-Status detection is per-CLI: the TUI reads each pane the way a person would and reports the agent's state.
+A single free, Apache-2.0 Go binary that attaches to a private tmux server and lays out side-by-side sessions for fourteen coding CLIs, reading each pane the way a person would to report the agent's state.
 You can send a prompt without attaching, spawn an agent into a worktree, open full-file diffs, leave review comments that go back into the agent's conversation, and kill or revive a session on its own conversation.
-It is distributed as brew, an install script, an AUR package, mise, go install, and release binaries; Apache-2.0 since v0.19.0 (2026-08-04), MIT before, which is why older write-ups state the wrong license.
+It is distributed through the usual package managers plus release binaries, with no account required.
 
 ## Status
 
@@ -84,6 +83,7 @@ Not for teams that need cost tracking, per-task worktree defaults, or a GUI.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
 - 2026-12-28 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the push refreshed to 2026-12-28 (repo-level) with v0.51.0 (2026-12-22) still the latest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the CLI-name list, the distribution-channel list, and the license-history narrative; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

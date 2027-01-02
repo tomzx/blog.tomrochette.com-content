@@ -18,11 +18,9 @@ Heym is a self-hostable agent runtime and workflow platform that builds, runs, o
 
 ## What it is
 
-Heym (heymrun/heym, heym.run) ships two products over one runtime: Heym Core, the free source-available engine, canvas, and API surface in this repository, and Heym Work, the paid workspace where business teams drive the same workflows through chat, boards, approvals, and a knowledge drive.
-The runtime executes workflow graphs of Agent nodes, deterministic steps, and tool calls with branching, parallel execution, retries, and error paths, records every run as history, live state, and traces, and pauses at human review checkpoints that resume from saved state after a decision.
-Around the executor sit the operational layers most self-hosted rivals add late: per-trace model cost analytics, eval runs that compare prompts and models against expected outputs, alerting, guardrails, OIDC SSO, and OpenTelemetry export.
-Agent nodes consume MCP servers and agent skills (a SKILL.md file plus optional Python tools), and any workflow can itself be exposed as an MCP tool, an HTTP endpoint, or a Portal chat.
-The stack is a Vue 3 and Bun frontend over a Python 3.11 FastAPI backend with PostgreSQL 16 as the only core dependency: the database carries the queue and cross-instance coordination, so a cluster needs no broker, and models are brought by the operator, including local ones through Ollama or vLLM.
+Heym is a self-hostable agent runtime and workflow platform that runs agentic workflows as executable graphs, pausing at human review checkpoints and recording every run as traces with cost analytics and built-in evals.
+It ships in two products: Heym Core, the free source-available engine and canvas, and Heym Work, the paid workspace where business teams drive the same workflows through chat and approvals.
+It is made by heymrun (heym.run), runs on your own infrastructure, and is licensed under the Commons Clause, which forbids selling the software itself.
 
 ## Status
 
@@ -87,6 +85,7 @@ Not for anyone who needs an OSI license, a stability promise, or independent val
 - 2026-12-25 - Volatile refresh: recorded v0.0.195 (2026-12-25) as the train head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-26 - Volatile refresh: recorded v0.1.0 (2026-12-26) as the release head, the first cut past the v0.0.x pre-1.0 train (GitHub API).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pipeline walkthrough, the integration and stack enumerations, and the file-name mentions; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

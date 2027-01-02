@@ -16,11 +16,9 @@ Addy Osmani is the enterprise-hands-on voice on agentic engineering, a 14-year G
 
 ## What it is
 
-A personal blog, a Substack newsletter, books, and open-source repos by Addy Osmani, an engineering leader who spent over 14 years at Google, led developer experience across Chrome and then Gemini's developer experience, and served as a Director at Google Cloud AI running Cloud AI Developer Experience and Technical Evangelism before departing Google in 2026 after 14 years; his site now states he is a Member of Technical Staff at Anthropic working on Claude Code.
-His newest AI engineering essays land on the Substack (addyo.substack.com) and are mirrored to the personal blog, so the two surfaces together are the current record.
-His stated current focus is agentic engineering: coding agents, harnesses, evals and benchmarks, and code quality.
-His 2026 essays carry concrete theses, like "Agent Skills" (2026-05-03), which argues that the senior engineer's real job is the parts that do not show up in the diff, specs, tests, reviews, and refusing to ship what cannot be verified.
-He packages that argument into artifacts teams can adopt: his site now leads with a new O'Reilly book, "Agentic Engineering", on delegating work to agents without giving up control (designing harnesses, writing specs and skills, and building evals and review into the loop), alongside the "Beyond Vibe Coding" book and the production-grade agent-skills repository, now joined by a second repo, clarity, an agent skill for clearer writing.
+A personal blog, a Substack newsletter, books, and open-source repos by Addy Osmani, an engineering leader who spent over 14 years at Google, most recently as a Director at Google Cloud AI, and now works on Claude Code at Anthropic as a Member of Technical Staff.
+His newest essays land on the Substack and are mirrored to the personal blog.
+His focus is agentic engineering: coding agents, harnesses, evals, and the engineering discipline that keeps agent output maintainable.
 
 ## Status
 
@@ -82,6 +80,7 @@ Not for readers wanting frontier research depth or a terminal-level tool feed.
 - 2026-12-23 - Rotation re-verification, every cited URL re-fetched and live: his newest essay is "Testing for coding agents" (2026-12-20, on his Substack), which argues agents improve most when given automated validation to self-correct, with "Agentic Verification" (2026-10-14) now the piece before it; the agent-skills repository stays active (pushed 2026-12-22), the site still states Member of Technical Staff at Anthropic working on Claude Code, and the personal blog still leads with "Brownfield Agentic Engineering" (2026-09-14) (new essay URL, site, blog index, and repository fetched this run).
 - 2026-12-30 - Rotation re-verification, every cited URL re-fetched and live: his newest essay is "How to hand Claude Code bigger work" (2026-12-27, on his Substack), twelve tips for handing over whole problems while the agent verifies its own work, with "Testing for coding agents" (2026-12-20) now the piece before it; the agent-skills repository stays active (pushed 2026-12-30), the site still states Member of Technical Staff at Anthropic working on Claude Code, and the personal blog still leads with "Brownfield Agentic Engineering" (2026-09-14) (new essay URL, site, blog index, and repository fetched this run).
 - 2027-01-02 - Reduced the Status section to the activity verdict and the newest-essay evidence per the owner Status ruling, removing the Hacker News reach figures and the essay-by-essay train, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the essay titles and dates, the book and repository enumerations, and the career-history detail; the facts are unchanged.
 
 ## See also
 

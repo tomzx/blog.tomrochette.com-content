@@ -16,9 +16,9 @@ Continue was an Apache-2.0 open-source coding agent shipped as a VS Code extensi
 
 ## What it is
 
-**One config-driven agent across three surfaces**: the VS Code extension (4,661,488 marketplace installs as of 2026-12-05), a JetBrains plugin, and a CLI, all configured through YAML with rules, MCP servers, and any model provider you point it at.
-Local models were a first-class path, with official guides for [Ollama](https://docs.continue.dev/guides/ollama-guide) and for running fully offline.
-The final 2.x releases (2.0.0 and 2.1.0, both tagged 2026-06-19) removed anonymous telemetry and pulled out authentication entirely, leaving a self-hostable codebase with no account anywhere.
+**A config-driven coding agent that spanned three surfaces**: a VS Code extension, a JetBrains plugin, and a CLI, all configured through YAML with rules, MCP servers, and any model provider you point it at.
+Local models were a first-class path, from Ollama to fully offline runs.
+It was free and open source under Apache-2.0, made by Continuedev; Cursor acquired it in June 2026 and froze the repository read-only, leaving final releases that self-host with no account or telemetry anywhere.
 
 ## Status
 
@@ -87,6 +87,7 @@ For the workflow it pioneered, use Cline or an ACP-speaking host.
 - 2026-12-28 - Rotation re-verification with every cited URL re-fetched live: the acquisition notice stands with its title reading "Continue (acquired by Cursor)", the read-only README notice and the Apache-2.0 license field stand with pushed_at reading December 28, 2026 (metadata pushes continuing, not archived, the default branch's latest commit still 2026-07-21), the frozen docs and the Ollama guide stand, both threads re-read at 13 and 4 points, no release above the June 2026 tags, and the marketplace counter refreshed to 4,760,565 installs.
 - 2027-01-01 - Volatile re-verification on the pushed signal: the repository pushed January 1, 2027 (metadata pushes continuing, not archived), the release tags unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install-count figure with its as-of trail and the release-by-release history; the facts and the references are unchanged.
 
 ## See also
 

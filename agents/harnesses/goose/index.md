@@ -17,14 +17,9 @@ goose is an open-source (Apache-2.0) general-purpose AI agent written in Rust, s
 
 ## What it is
 
-**A desktop app, a CLI, and an API from one Rust codebase, for code and for everything else.**
-goose runs on macOS, Linux, and Windows as a native app, or as a CLI in terminal workflows, or embedded via its API.
-It talks to 15+ providers (Anthropic, OpenAI, Google, Ollama, OpenRouter, Azure, Bedrock, and more), and can reuse your existing Claude, ChatGPT, or Gemini subscriptions through ACP rather than requiring keys.
-70+ extensions connect through MCP, recipes package repeatable workflows, and a goose 2.0 beta reworks the architecture and clients.
-The desktop app carries a Scheduler page in its sidebar, and recipes run as scheduled jobs, with cron validated before an existing schedule changes.
-Project context comes from `.goosehints` and `AGENTS.md` files, which goose loads at every directory level by default.
-Hooks follow the Open Plugins hooks specification: shell scripts that run when lifecycle events fire, with a `PreToolUse` hook configurable to deny the tool call when it fails, and every hook belongs to a plugin directory, which can carry skills, hooks, or both.
-A VS Code extension, documented under Experimental and in active development, talks to goose over ACP.
+A general-purpose open-source AI agent (Apache-2.0) written in Rust and governed by the Agentic AI Foundation at the Linux Foundation, started inside Block, with a desktop app, a CLI, and an API from one codebase, for code and for everything else.
+It runs on macOS, Linux, and Windows, talks to more than fifteen model providers, and can reuse your existing Claude, ChatGPT, or Gemini subscriptions through ACP rather than requiring API keys.
+More than seventy extensions connect through MCP, and an experimental VS Code extension hosts it in the editor.
 
 ## Status
 
@@ -100,6 +95,8 @@ Not for teams that want a coding-specialized harness or a single vendor's suppor
 - 2027-01-01 - Refreshed the push date to 2026-12-31 (GitHub API), with v1.64.0 (published December 17) still the newest release on the feed, against the GitHub API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the feature walkthroughs, the file and provider enumerations, and the version history, and removed the docs references grounding only that removed content; the facts are unchanged.
+
 ## See also
 
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - goose in the independent tail of the harness layer
@@ -115,9 +112,4 @@ Not for teams that want a coding-specialized harness or a single vendor's suppor
 - https://aaif.io/news/linux-foundation-announces-formation-of-aaif - the December 9, 2025 formation announcement listing goose as a founding contribution
 - https://news.ycombinator.com/item?id=42879323 - the January 2025 launch thread (249 points, 68 comments)
 - https://news.ycombinator.com/item?id=48279117 - the "60% of Block" coverage, a weak-sourced claim worth marking (3 points and no comments, read through the Algolia API 2026-12-08)
-- https://goose-docs.ai/docs/guides/context-engineering/using-goosehints - `.goosehints` beside `AGENTS.md` as the default context files loaded at every directory level (fetched 2026-12-05)
-- https://goose-docs.ai/docs/guides/context-engineering/hooks - hooks following the Open Plugins hooks specification, living in plugin directories, with a failed `PreToolUse` hook able to deny the tool call (fetched 2026-12-05)
-- https://goose-docs.ai/docs/guides/context-engineering/plugins - a plugin provides skills, hooks, or both (fetched 2026-12-05)
 - https://goose-docs.ai/docs/experimental/vs-code-extension - the VS Code extension, marked experimental and in active development, speaking ACP (fetched 2026-12-05)
-- https://goose-docs.ai/docs/guides/desktop-navigation - the desktop sidebar's Scheduler page, between Recipes and Extensions (fetched 2026-12-11)
-- https://goose-docs.ai/docs/guides/recipes/recipe-reference - recipes running as scheduled jobs, with cron validated before existing schedules change (fetched 2026-12-11)

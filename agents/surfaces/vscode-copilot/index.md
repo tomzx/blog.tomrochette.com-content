@@ -16,10 +16,8 @@ VS Code plus GitHub Copilot is Microsoft's agent surface: an MIT-licensed editor
 
 ## What it is
 
-The editor is open source (MIT, about 194k GitHub stars, 193,692, as of 2026-10-16) with AI built in.
-The 2026 docs reorganize everything around agents: an Agents window for managing multiple sessions, a Chat view, browser tools, subagents, memory, hooks, skills, and MCP.
-**Sessions hand off across surfaces, and VS Code discovers sessions created by Copilot CLI, Claude Code, and Codex.**
-Cloud agents run on GitHub, where assigning an issue to Copilot produces a pull request from an ephemeral Actions environment.
+Microsoft's MIT-licensed open-source editor with GitHub Copilot built in and several agent harnesses hosted inside it.
+Copilot, Claude Code, and Codex run as swappable harnesses, sessions hand off across surfaces, and assigning a GitHub issue to Copilot produces a pull request from a cloud agent.
 
 ## Status
 
@@ -110,6 +108,7 @@ Not for teams that want the editor itself to come with strong opinions.
 - 2026-12-31 - Rotation re-verification, every cited URL re-fetched live: the stable train unchanged at 1.151.1 (December 19) with the update pages standing and the repository pushed daily.
 - 2027-01-01 - Volatile re-verification on the pushed signal: the stable train unchanged at 1.151.1 (December 19), the repository pushed daily.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star figure and the release-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the star count, the docs commentary, and the feature enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

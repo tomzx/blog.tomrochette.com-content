@@ -15,12 +15,10 @@ Like DeepSeek Harness, Kimi Code, Qwen Code, and ZCode, it pairs an open harness
 
 ## What it is
 
-Mirror is a terminal coding agent that reads code, edits files, and runs commands, installed with `uv tool install reflection-mirror` and started with `mirror`.
-The CLI is Python (3.12 or later) and drives a native Rust agent plus ripgrep that ship inside the release wheels, on macOS 14 or later for Apple Silicon and on Linux with glibc 2.28 or later; native Windows is not supported.
-It defaults to Reflection's API and `Beam-1.0-501B-A23B`, and can be pointed at OpenRouter, the OpenAI and Anthropic APIs, a ChatGPT plan sign-in, any OpenAI-compatible Chat Completions endpoint, or a local server.
+Reflection's terminal coding agent: it reads code, edits files, and runs commands, running on macOS (Apple Silicon) and Linux, with no native Windows support.
+It defaults to Reflection's API and its own open-weights Beam model, and can be pointed at other commercial providers, a ChatGPT plan, or a local server.
 One session holds several workspaces, each with its own directory, conversation, model, reasoning effort, and approval mode, and switching workspaces never pauses the agent you left.
-`/worktree <name>` creates a checkout under `~/.mirror/worktrees` on a `mirror/<name>` branch, `/sandbox` creates one whose file and shell tools run in a microVM, and `/folder` opens a directory you already have; Jujutsu repositories are supported alongside Git.
-The code is Apache-2.0 at `reflection-oss/mirror`, and much of the product surface is a bundled Python extension layer you can turn off, replace, or extend.
+The code is Apache-2.0, and much of the product surface is a bundled extension layer you can turn off, replace, or extend.
 
 ## Status
 
@@ -98,6 +96,8 @@ Not for teams that need a mature, independently benchmarked agent, native Window
 - 2026-12-26 - Rotation re-verification, re-fetching every cited reference (all live): the repository state re-read unchanged (last pushed 2026-12-03, mirror-agent-v0.1.8 still the only tag), PyPI still 0.1.4, the OpenRouter Beam listing re-read unchanged at $0.125/$0.40 with $0.015 cache reads, and the quickstart's platform floor (macOS 14 on Apple Silicon, glibc 2.28 or later on Linux) and You.com web-provider default re-read at their documented places; the OpenRouter reference annotation swept from its stale 2026-12-03 stamp, against the GitHub API, PyPI, and the OpenRouter model list.
 - 2026-12-30 - Rotation re-verification, re-fetching every cited reference (all live): the repository state re-read unchanged (last pushed 2026-12-03, mirror-agent-v0.1.8 still the only tag), PyPI still 0.1.4, and the OpenRouter Beam listing re-read unchanged at $0.125/$0.40 with the $0.015 cache read carried under the models list's `input_cache_read` key, against the GitHub API, PyPI, and the OpenRouter model list.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the implementation internals, the command names, and the provider enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

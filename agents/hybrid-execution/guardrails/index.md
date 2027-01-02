@@ -16,10 +16,10 @@ Guardrails is an Apache-2.0 Python framework from Guardrails AI that wraps LLM c
 
 ## What it is
 
-A `pip install guardrails-ai` framework, created 2023-01-29, whose two functions are risk guarding and structured generation: a `Guard` composes validators with per-validator `OnFailAction`s (exception, fix, reask, filter), and `Guard.for_pydantic(...)` turns a Pydantic class into a typed call served either by function calling or by a schema-in-prompt fallback.
-It reaches other providers through a LiteLLM integration that remains a core dependency of the package (OpenAI, Anthropic, Azure, Gemini, Bedrock, and custom wrappers for anything else), though the documentation that listed the provider count was retired in November 2026 and the README no longer names the integration, so the breadth claim now rests on the codebase rather than a published page; a Flask-based Guardrails Server exposes composed guards over REST and an OpenAI-compatible path for callers who want the checks outside their process.
-The validators are separate PyPI packages under the `guardrails-ai-*` name, installed directly since the July 2026 migration (the old `guardrails hub install` CLI and the hosted remote-inferencing service were retired with an August 25, 2026 cutoff).
-It is made by Guardrails AI, the San Francisco company founded by Shreya Rajpal and Zayd Simjee, which Harvey announced it was acquiring on 2026-09-09.
+An Apache-2.0 Python framework from Guardrails AI with two functions: risk guarding, where a Guard composes installable validators (65, spanning PII, jailbreak and prompt-injection detection, toxicity, provenance, SQL, and format checks) each with its own on-fail action, and structured generation that turns a Pydantic class into a typed call.
+It reaches other providers through a LiteLLM integration (OpenAI, Anthropic, Azure, Gemini, Bedrock, and custom wrappers for anything else), and a Flask-based Guardrails Server exposes composed guards over REST for callers who want the checks outside their process.
+The validators are separate PyPI packages.
+It is made by Guardrails AI, the San Francisco company founded by Shreya Rajpal and Zayd Simjee, which Harvey announced it was acquiring.
 
 ## Status
 
@@ -82,6 +82,7 @@ The disagreeable claim I will defend: the validator-hub kind is the most durable
 - 2026-12-28 - Rotation re-verification, every cited URL re-fetched and live (the retired docs URL still dead and kept): the repository unchanged (pushed 2026-12-22 on branch activity with the default branch's newest commit still the August hub-retirement merge), v0.11.0 (2026-08-14) still the latest release, the hub page live with its validator enumeration re-confirmed but no page-stated total greppable on this read, so the 65-validator figure stays dated to its 2026-10-13 read, sunset issue 1560 still open, the Snowglobe Connect SDK still at 1.3.1, and the core package's monthly PyPI figure re-read at 74,228 (down from 77,130, no release in between).
 - 2026-12-30 - Lifecycle record: GitHub now flags the repository archived (read 2026-12-30, pushed 2026-12-29 with the default branch's newest commit still the August hub-retirement merge and v0.11.0 (2026-08-14) still the latest release), and the whole guardrailsai.com domain is unresolvable (hub, www, and docs hosts all NXDOMAIN on the 2026-12-30 re-fetch), so the hub citation is retired (the 65-validator figure stays dated to its 2026-10-13 read) and the status moves from active-but-in-transition to archived with the maintenance question closed in the worst way; the core package's monthly PyPI figure re-read at 77,062 (up from 74,228, no release in between).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pip install command, the creation and cutoff dates, the retired-docs commentary, and the hub-migration history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

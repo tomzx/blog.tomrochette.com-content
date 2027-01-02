@@ -16,9 +16,8 @@ LLM Gateway is a hosted model gateway from LLMGateway, Inc. (GitHub org theopenc
 ## What it is
 
 A hosted gateway with a self-host option: pay per token at each provider's own rates with no token markup, a 5% platform fee when you buy credits, and BYOK routing with no platform fee at all.
-The repo ships under AGPLv3 with a commercial carve-out for the `ee/` directory (the LLMGateway Enterprise License, whose copyright line has named Polar Lights LLC since a 2026-12-05 commit replaced LLMGateway, Inc.), so self-hosting is free and the enterprise features are the licensed part.
-DevPass claims every $1 converts into $2 of model usage metered at provider rates, works from DevPass Code, Claude Code, OpenCode, Empryo, SoulForge, or any OpenAI-compatible tool, gates premium models (roughly $5+ per 1M input) behind a weekly fair-use share of credits, and ships a 140+-model catalog on every tier (140+ as of the 2026-12-17 read).
-The company reports SOC 2 Type II, a 30-day enterprise pilot with a 99.9% SLA, and site counters of 1T+ tokens and 80M+ requests routed, as of 2026-10-04.
+The repo ships under AGPLv3 with a commercial carve-out, so self-hosting is free and the enterprise features are the licensed part.
+Its DevPass plan is a flat-rate coding subscription that works from any OpenAI-compatible tool, gates premium models behind a weekly fair-use share of credits, and claims every $1 of plan price buys $2 of usage at provider rates.
 
 ## Status
 
@@ -114,6 +113,7 @@ My disagreeable claim: DevPass at 2x buys less leverage than OpenCode Go's 6x on
 - 2026-12-29 - Release refresh: v1.32.0 released 2026-12-28 morning, past the v1.31.0 the previous reads carried (lounge replies and paid results protected, video downloads kept readable, a period limit exposed in /v1/key, React audit hardening, and model-catalog additions), with the repo pushed 2026-12-29 (as of 2026-12-29); stars stand at their 2026-10-16 verification.
 - 2026-12-30 - Push refresh: the 12-29 evening and 12-30 pushes introduced Slack and Discord bots (channel connections, media in replies, usage and credit question routing, and scope enforcement), required SOC 2 and ISO 27001 proof on Airside with its landing-fee cap raised to 90% and the routed-traffic promise dropped, registered Picasso as a coding agent, and added a corvex partner page, with v1.32.0 (2026-12-28) still the latest release (as of 2026-12-30); stars stand at their 2026-10-16 verification.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the client-tool enumeration, the site counters, the copyright-line history, and the fetch trail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 
@@ -125,7 +125,7 @@ My disagreeable claim: DevPass at 2x buys less leverage than OpenCode Go's 6x on
 
 ## References
 
-- https://llmgateway.io/ - the home page: the 300+-models-from-40+-providers catalog claim, the 5% top-up fee, BYOK, SOC 2 Type II, the 1T+ tokens and 80M+ requests counters, and the self-host option with licensed enterprise features.
+- https://llmgateway.io/ - the home page: the 300+-models-from-40+-providers catalog claim, the 5% top-up fee, BYOK, SOC 2 Type II, and the self-host option with licensed enterprise features.
 - https://llmgateway.io/pricing - the pricing page: the free tier (1 rate-limited free model, standing at its 2026-11-29 read), the 5% platform fee, the 1.5% non-US card fee, the $10-to-$5,000 top-up bounds, the Enterprise-only retention price, and the plan comparison table (as of the 2026-12-27 read).
 - https://devpass.llmgateway.io/ - the DevPass product page: the $29/$79/$179 prices, the $1-to-$3 usage claim, the frontier fair-use share, the 14-day refund, and the supported agents.
 - https://devpass.llmgateway.io/pricing - the DevPass plan cards: the per-plan prices, the 2x usage framing, daily pacing, weekly fair-use, the Reset Pass prices, the refund threshold, the 140+ catalog claim, and the per-day price lines (as of the 2026-12-27 read).

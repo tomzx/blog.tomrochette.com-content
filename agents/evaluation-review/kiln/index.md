@@ -16,10 +16,9 @@ Kiln is a free desktop app plus an MIT Python library that runs the AI developme
 
 ## What it is
 
-A desktop app for macOS, Windows, and Linux with a one-click installer, plus the MIT-licensed `kiln-ai` Python library and REST server that run the same tasks in notebooks and production (PyPI at 1.3.0 as of 2026-12-05, one patch behind the v1.3.1 release of 2026-12-03).
-The docs describe judge types across LLM-as-judge, G-Eval, and deterministic code judges for rule-checkable properties, plus RAG Q&A evals and tool-use evals, and the Eval Builder compresses six manual eval-building steps into one interactive flow.
-It is local-first: datasets are open JSON on your disk, synced through a git repo you own, with your own API keys or fully offline through Ollama, and the README claims 190+ models tested across providers.
-The maker is Chesterfield Laboratories Inc, and the desktop app is source-available under the fair-code model while the library is MIT.
+Kiln is a desktop app for macOS, Windows, and Linux, plus an MIT-licensed Python library and REST server, where teams build and rate eval sets in a GUI and the same ratings drive judge metrics, prompt optimization, fine-tuning, and synthetic data.
+It is local-first: datasets live as plain JSON files in a git repo you own, with your own API keys or fully offline models.
+The maker is Chesterfield Laboratories Inc, with the desktop app source-available under the fair-code model and the library MIT.
 
 ## Status
 
@@ -98,6 +97,7 @@ Not for CI gating (deepeval's job), production observability (Langfuse's and Pho
 - 2026-12-28 - Refreshed the activity line: pushed moved to 2026-12-28 on a repository-level side-branch push with the default branch unchanged since its 12-23 and 12-24 commits (PR 2186's merge); v1.3.1 still the newest release and PyPI still 1.3.0.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and live (the repository re-confirmed at pushed 2027-01-01 on a repository-level side-branch push with the default branch unchanged since its 12-23 and 12-24 commits, PyPI still 1.3.0, the five-thread Hacker News search re-confirmed, and kiln.app/pricing re-read with the tiers unchanged and still no public prices), v1.3.1 still the newest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version note, the judge-type enumeration, and the docs and model-count claims; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

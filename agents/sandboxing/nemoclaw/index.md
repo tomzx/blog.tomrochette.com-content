@@ -16,11 +16,9 @@ NemoClaw is NVIDIA's Apache-2.0 reference stack that installs, hardens, and oper
 
 ## What it is
 
-A TypeScript CLI (`nemoclaw`, with per-agent aliases such as `nemohermes` and `nemo-deepagents`) that installs OpenShell, part of NVIDIA's Agent Toolkit, and applies a selected agent integration layer plus a versioned blueprint whose digest is verified before use.
-The docs position it precisely in a three-piece stack: OpenClaw is the assistant inside the container, OpenShell is the execution environment (sandbox lifecycle, filesystem, network, and process policy, inference routing), and NemoClaw is the host-side reference stack that orchestrates the other two.
-Beyond the OpenShell community sandbox it strips build toolchains and network probes from the runtime image, applies a read-only system-path layout, filters sensitive host environment variables out of the sandbox build, creates provider entries automatically, and offers Balanced, Restricted, or Open policy presets.
-Supported agents are OpenClaw (default), Hermes, and LangChain Deep Agents Code, with Pi as a release candidate; install is `curl -fsSL https://www.nvidia.com/nemoclaw.sh | bash` or a starter prompt a local coding agent executes with per-command approvals.
-Apache-2.0, from NVIDIA, which describes the project as alpha with best-effort maintainer review of issues and pull requests.
+NemoClaw is NVIDIA's command-line stack that installs and operates supported AI assistants inside OpenShell sandboxes, OpenClaw by default with Hermes and LangChain Deep Agents also supported.
+A digest-verified, versioned blueprint hardens each runtime image beyond the community sandbox, keeps provider keys at OpenShell's inference proxy, and ships policy presets so an assistant can be run without writing policy files.
+Free and open source under Apache-2.0, part of NVIDIA's Agent Toolkit, which describes the project as alpha.
 
 ## Status
 
@@ -103,6 +101,7 @@ The push on 2026-12-14 carried no default-branch commit past the 2026-12-12 gate
 
 - 2027-01-01 - Volatile refresh recording v0.1.3 (published 2026-12-31 11:17 UTC, staged from the commit whose images v0.1.3-rc.1 tested) hours after that day's pass named v0.1.2 the newest release, resolving the rc.1 tag's objectless state, with main's batch through 2027-01-01 (deployment reading the sandbox driver configuration from its plan attribute, the CLI keeping a closed-terminal apply interruption, docs preparing the v0.1.4 installation guide, the managed vLLM runtime image at v0.36.0), v0.1.3 the newest release, and the repository pushed 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command and alias enumeration, the docs positioning commentary, the hardening step list, and the install commands; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

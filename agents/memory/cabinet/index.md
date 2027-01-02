@@ -16,10 +16,9 @@ Cabinet is an MIT-licensed, self-hosted knowledge base where every artifact is a
 
 ## What it is
 
-A local web workspace (bootstrapped with `npx create-cabinet`, then `npm run dev:all` on http://localhost:4000) built in public by Hila Shmuel, a former Apple engineering manager.
-An onboarding wizard asks five questions and assembles a custom AI team; ready-made teams cover roles like SDR, marketing expert, and researcher doing scheduled work such as competitor watches and inbox triage.
-Everything lives as markdown files and plain folders on your disk, connected sources include Google Drive, Gmail, Slack, and Notion, and dashboards render live operating views over that knowledge.
-Desktop downloads exist for Mac and Windows (Linux coming soon), with hosted Cabinet Cloud tiers on a waitlist.
+A local web workspace where an onboarded team of AI agents works over a markdown knowledge base on your disk, with dashboards rendering live operating views of that knowledge.
+An onboarding wizard asks five questions and assembles a custom team; ready-made teams do scheduled work such as competitor watches and inbox triage.
+Built in public by Hila Shmuel, a former Apple engineering manager; free under MIT, with desktop downloads for Mac and Windows and waitlist-only Cabinet Cloud tiers.
 
 ## Status
 
@@ -97,6 +96,7 @@ Not for Linux-first teams, or anyone who needs an actively shipping dependency, 
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched live (the repository still quiet since 2026-08-25 with v0.6.0 the last release, create-cabinet still 0.5.0 on the registry, the npm site still serving its bot wall, the pricing page re-read), the recorded ladder unchanged (Pro $39, Max $69, and Ultra $119 on the yearly billing with Cabinet AI included and Cloud on waitlist), with the bring-your-own-AI ladder the page's "from $20 a month" title refers to named in Pricing (Pro $20, Max $50, Ultra $100); no headline facts changed.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched live (the repository still quiet since 2026-08-25 with v0.6.0 the last release and no push movement, the pricing page re-read with the from-$20 cloud title and the Cabinet AI included tiers unchanged), no facts changed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the bootstrap commands and the connected-sources list; the npm reference grounding only the removed bootstrap command went with it.
 
 ## See also
 
@@ -111,5 +111,4 @@ Not for Linux-first teams, or anyone who needs an actively shipping dependency, 
 - https://github.com/cabinetai/cabinet - repository, MIT license, release history, and the quiet-since-2026-08-25 push record
 - https://runcabinet.com/ - product positioning, the ready-made AI team roles, the scheduled-work surface, and the download platforms
 - https://runcabinet.com/pricing - the four plans, the waitlist status of the cloud tiers, and the bring-your-own-AI FAQ
-- https://www.npmjs.com/package/create-cabinet - the create-cabinet bootstrap package, version 0.5.0 verified through the npm registry API (the npm site itself 403s to curl) <!-- preflight-allow: https://www.npmjs.com/package/create-cabinet -->
 - https://news.ycombinator.com/item?id=47649336 - the founder's Show HN thread (2026-04-05, 16 points, 6 comments), the one piece of independent-community record found on re-verification

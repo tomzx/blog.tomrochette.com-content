@@ -17,10 +17,9 @@ Amp is the coding agent from Amp Frontier Corporation ([spun out of Sourcegraph 
 
 ## What it is
 
-The `amp` CLI runs the agent loop locally; threads can be handed to **orbs, remote machines that keep executing after you disconnect**, and picked up from any device.
-A per-thread model selector replaced the Dial's four modes on November 12, 2026: you pick the model and its effort per thread, can switch both mid-thread, and each row shows who bills you (your Claude or ChatGPT subscription, your key, or Amp credits), with Staff Pick (Claude Opus 5.5 as of the switch) starting new threads by default.
-The oracle remains the second-opinion model, the librarian the cross-repository GitHub search, with subagents, schedules the agent sets itself, and spaces as a coordinating layer where one agent spawns and organizes the rest, plus a plugin system that can gate tool calls.
-AGENTS.md is the guidance convention, and a linked ChatGPT subscription can supply GPT-5.6 usage.
+Amp is a closed-source coding agent from Amp Frontier Corporation (spun out of Sourcegraph in December 2025): you delegate coding work to it from a CLI, web app, desktop app, or phone, on usage-billed tiers or pay-as-you-go credits.
+Threads can be handed to orbs, remote machines that keep executing after you disconnect, and picked up again from any device.
+It also runs on your own API keys or linked ChatGPT and Claude subscriptions at no Amp markup, and you can pick the model and its effort per thread.
 
 ## Status
 
@@ -103,6 +102,7 @@ Not for open-source-only teams or anyone metering their own tokens.
 - 2026-12-26 - Rotation re-verification, re-fetching every cited reference (all live): recorded the December 3 train (Hot-Swappable Orbs at the orb-cleanup slug, with the seven-day-inactivity orb file-system deletion added to Cautions, and Web Use in Orbs), refreshed the Pricing prose to the page's Megawatt 20/50/100 and Gigawatt structure with the stale Dial-mode clause removed (no figure moved against the December 20 read), re-confirmed the manual's oracle and librarian sections still absent, and moved the newest-item as-of date, against ampcode.com.
 - 2026-12-30 - Rotation re-verification, re-fetching every cited reference (all live): the news index's newest items still the December 10 Amp at Honeycomb note, the pricing page re-read unchanged (Hobby free, Individual $20 with 45,000 orb minutes, Megawatt 20/50/100, Gigawatt, Teams at no extra charge, the linked-subscription rows intact), and the manual still carrying none of the oracle and librarian sections it dropped by the 2026-12-09 read, against ampcode.com.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the newest-news-item fact per the owner's Status ruling, removing the announcement-train narrative and the Sourcegraph spinout history, and trimmed the References to the announcements still grounding claims.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the mode-selector history and the feature enumeration; the Dial-retirement and Spaces references grounding only that removed content went with it.
 
 ## See also
 
@@ -117,10 +117,8 @@ Not for open-source-only teams or anyone metering their own tokens.
 - https://ampcode.com/pricing/ - Hobby, Megawatt, Gigawatt, teams, enterprise, linked subscriptions, as of 2026-12-30 (Megawatt 20/50/100 and Gigawatt $200 tiers and the education discount, re-read)
 - https://ampcode.com/news/orb-cleanup - the December 3, 2026 Hot-Swappable Orbs announcement: mid-flight orb switches and the seven-day-inactivity file-system deletion
 - https://ampcode.com/notes/amp-at-honeycomb - the December 10, 2026 Honeycomb guest note on moving from local agents to cloud Amp
-- https://ampcode.com/news/bye-bye-dial - the November 12, 2026 announcement retiring the Dial for a per-thread model selector with mid-thread switching and billing visibility
 - https://ampcode.com/news/boxes - the November 10, 2026 Boxes announcement with the b1.tiny through b1.large rates
 - https://ampcode.com/news/macos-satellites - the October 29, 2026 announcement attaching cloud Macs to orbs, with the mac.medium and mac.large rates
-- https://ampcode.com/news/spaces - the November 6, 2026 Spaces announcement: one coordinating agent spawning and organizing threads, with teammates and artifacts in the space
 - https://ampcode.com/news/self-hosted-orbs - the October 22, 2026 announcement opening orb self-hosting
 - https://ampcode.com/news/free-agent - the September 13, 2026 free-with-your-own-compute and expanded-BYOK announcement
 - https://ampcode.com/news/amp-frontier-corporation - the December 2, 2025 spinout announcement

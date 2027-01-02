@@ -16,12 +16,8 @@ slop-grader is a free, MIT-licensed TypeScript CLI that grades text files agains
 
 ## What it is
 
-An npm CLI (`@lukstei/slop-grader`, Node 18+) from lukstei, with rules written in plain Markdown under `# Line Rules` and `# Document Rules` sections or in JSON, validated offline with `--check`.
-Line rules ask one yes/no question per line (banned words, empty adverbs, swallowed errors, hardcoded secrets); document rules score qualitative rubrics (narrative arc, root-cause depth, commit intent) in a single request.
-Lines are batched to the model's token budget (up to 255 lines per call) with up to ten lines of surrounding context, and every batch response is verified for complete answer-to-question parity, halting on dropped questions rather than reporting unchecked lines as clean.
-Evaluations cache by line hash, so re-running an edited document bills only the changed lines.
-Providers are TypeSafe's Jev endpoint or OpenRouter (jev-1.13 by default), and the intended loop is two steps: grade, then paste the report into any AI agent to plan and apply the fixes.
-Five built-in rulesets ship (no-ai-slop, article-scores, tech-docs, and English and German grammar), plus a companion agent skill for authoring custom rulesets.
+A free, MIT-licensed command-line grader from GitHub user lukstei: you author rules in plain Markdown or JSON, and it asks a typed decision model one yes-or-no question per line per rule, producing a report an AI agent can turn into a fix plan.
+It runs locally through your own model-provider key, and it ships five built-in rulesets plus a companion agent skill for authoring custom ones.
 
 ## Status
 
@@ -87,6 +83,7 @@ Not as a validated quality gate yet: one month old, one maintainer, and no indep
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed unchanged (pushed 2026-10-29, npm still 0.5.0 with sixteen versions, the Show HN thread re-confirmed at 3 points and zero comments), and the trailing-month npm download figure refreshed with a fresh as-of date (486 through 2026-12-19 to 490 through 2026-12-26).
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and live (the star-history dark chart's batch 403 settled 200 image/svg+xml on a solo retry), the repository re-confirmed unchanged (pushed 2026-10-29, npm still 0.5.0 with sixteen versions, the Show HN thread re-confirmed at 3 points and zero comments), and the trailing-month npm download figure refreshed with a fresh as-of date (490 through 2026-12-26 to 471 through 2026-12-30).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install and flag details, the batching mechanics, and the ruleset-name enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

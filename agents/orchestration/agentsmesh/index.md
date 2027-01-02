@@ -16,8 +16,8 @@ AgentsMesh is a BSL-1.1, self-hosted platform that turns remote machines into ma
 
 ## What it is
 
-A Docker-deployed platform with a web console, built by a founder-led team and distributed through Docker Hub with a demo video and Discord support.
-The unit of compute is the AgentPod, a remote AI workstation you register; work is tracked as tickets, coordinated in channels, and automated through loops with an AgentFile layer and MCP tools connecting agents to the platform.
+A Docker-deployed platform with a web console, built by a founder-led team and distributed through Docker Hub.
+The unit of compute is the AgentPod, a remote AI workstation you register; work is tracked as tickets, coordinated in channels, and automated through loops, with MCP tools connecting agents to the platform.
 It drives Claude Code, Codex CLI, Gemini CLI, Aider, and OpenCode, plus custom agents over MCP, and covers git repository connection and team management in the same console.
 The license is Business Source License 1.1, source-available with a conversion date, not OSI open source.
 
@@ -82,6 +82,7 @@ Not for open-source-license purists, solo users (a worktree manager is lighter),
 - 2026-12-25 - Re-verified in rotation: every cited URL re-fetched (the repository and releases citations still 404 as recorded, re-confirmed through gh api, docs, Docker Hub, and the Show HN thread live); the removal record stands unchanged.
 - 2026-12-29 - Re-verified in rotation: every cited URL re-fetched (the repository and releases citations still 404 as recorded, re-confirmed through gh api, docs, Docker Hub, and the Show HN thread live); the removal record stands unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the demo-video and support commentary and the named internal layer; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

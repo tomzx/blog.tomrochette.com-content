@@ -16,10 +16,9 @@ Google Antigravity is Google's agentic development platform: the Antigravity 2.0
 
 ## What it is
 
-Five surfaces share one platform: **Antigravity 2.0, a command center for multiple local agents in parallel with Projects and scheduled messages; the Antigravity IDE; the Antigravity CLI; an SDK for prototyping custom agents in Python; and Antigravity Mobile, the Android and iOS app the product pages banner and the Individual plan's access list names as of the 2026-12-23 read.**
-Since June 18, 2026 it is also the only Google terminal agent for individuals, having absorbed Gemini CLI's former audience.
-Google's October 29, 2026 Jules turndown notice ties the same consolidation to Antigravity: Jules "will wind down on December 31, 2026" "as part of our work to unify our agentic coding efforts", and what Jules taught Google about asynchronous coding agents now informs products across Google, "including our agent-first platform, Google Antigravity" ([Jules Turndown](https://jules.google/docs/changelog/2026-10-29)).
-IDE extensions, custom agents, and remote control shipped in the August 2026 releases, on a cadence of roughly weekly blog-documented changes.
+Five surfaces share one platform: a desktop command center for running multiple local agents in parallel with Projects and scheduled messages, an IDE, a CLI, a Python SDK for prototyping custom agents, and a mobile app on Android and iOS.
+The surfaces run Google's models, free to use under weekly rate limits with paid Google AI plans above them, and for individuals the CLI is the only terminal coding agent Google provides.
+The clients are closed source and the platform is made by Google.
 
 ## Status
 
@@ -96,6 +95,7 @@ Not for proprietary-code environments that cannot absorb prompt-injection class 
 - 2026-12-23 - Rotation re-verification on the continuation worker, the vendor pages re-read live after the sweep recorded every cited URL answering: Antigravity Mobile joined the surface list (the home page's Android and iOS availability banner, a Mobile row in the product and docs navigation, and a Mobile line in the Individual plan's access list), and BYOK arrived, the plans page carrying a Bring your own Gemini API key section where the no-BYOK statement stood, the models docs documenting the key configuration, key storage, and limitations, and the pricing page pitching pay-as-you-go billing through Gemini or Google Cloud beside new individual and business API-key rows; the monthly-billed Team prices ($25 Standard, $125 Premium) joined the pricing page (Price history row); the model roster, the SDK's two local-model paths (now with NVIDIA TensorRT-RTX preview decode, on-device vision, KV prefix caching, and thought streaming added around them), the four Gemini 4 posts (Helium's December 18 details, Neon's 32%-lower-cost figure, Hydrogen's xhigh tier and Terminal-Bench 4.1 Orchestrator results, Argon's Pro and Ultra rollout), the June 18, 2026 transition cutoff, and the org tier rows all stand; prices otherwise unchanged.
 - 2026-12-31 - Rotation re-verification, every cited URL re-fetched live with no change: the product, pricing, models, and blog pages stand as recorded on 2026-12-23.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the Gemini CLI and Jules succession history, the shipped-in release narrative, and the fetch trail; the facts are unchanged and the Jules turndown reference grounding only that history went with it.
 
 ## See also
 
@@ -119,7 +119,6 @@ Not for proprietary-code environments that cannot absorb prompt-injection class 
 - https://news.ycombinator.com/item?id=46048996 - the exfiltration-via-prompt-injection finding (768 points, re-read 2026-12-04)
 - https://news.ycombinator.com/item?id=48222529 - the May 2026 bait-and-switch thread (771 points, re-read 2026-12-04)
 - https://news.ycombinator.com/item?id=49548452 - the September 2026 terms-of-service thread, 338 points, re-read 2026-12-04
-- https://jules.google/docs/changelog/2026-10-29 - Jules Turndown, Google's October 29, 2026 notice: Jules winds down on December 31, 2026 "as part of our work to unify our agentic coding efforts", read-only until the end of the year after November 11, 2026, its learnings informing products across Google including Google Antigravity, and the export prompt run from a CLI coding agent such as Antigravity CLI (fetched 2026-11-25, re-verified 2026-12-04)
 - https://api.github.com/repos/spacering-net/codeg/releases/tags/v0.50.2 - Codeg's December 1, 2026 release notes: the Antigravity CLI installable from agent settings, with Codeg downloading and verifying Google's official release for Windows, macOS, and Linux, read through the GitHub API 2026-12-04
 - https://api.github.com/repos/nimbalyst/nimbalyst/releases?per_page=40 - Nimbalyst's v0.84.6 pre-release notes (December 4): Gemini sessions on Google's Antigravity CLI coding agent, with tool approvals and the same conversation reopening after a restart, read through the GitHub API 2026-12-04
 - https://athas.dev - the Athas home page listing Antigravity among its external agents, fetched 2026-12-04

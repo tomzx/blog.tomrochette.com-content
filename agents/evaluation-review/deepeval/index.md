@@ -16,10 +16,9 @@ deepeval is an Apache-2.0, pytest-style unit-testing framework for LLM applicati
 
 ## What it is
 
-A Python SDK (3.9+) with a beta TypeScript SDK (47 of 49 metrics ported) where evals are pytest tests: `deepeval test run` exits non-zero on failure, so any CI blocks merges on regression.
-Metric families cover agentic evaluation (task completion, tool correctness, plan adherence), RAG (faithfulness, contextual precision and recall), multi-turn chat, MCP, multimodal, safety (bias, toxicity, PII), and deterministic non-LLM checks, plus synthetic dataset generation and prompt optimization (GEPA, MIPROv2).
-Any LLM can judge, including Ollama and vLLM local models, and tracing integrations cover OpenAI, Anthropic, LangChain, LlamaIndex, CrewAI, and Pydantic AI.
-Made by Confident AI, a seed-stage San Francisco company, Apache-2.0.
+deepeval is a Python SDK that turns LLM evaluations into pytest tests: eval failures exit non-zero, so CI blocks merges on regression, with roughly fifty LLM-as-judge metrics plus deterministic checks, synthetic dataset generation, and prompt optimization.
+Any LLM can judge, including locally hosted models, and a beta TypeScript SDK exists alongside.
+Made by Confident AI, a seed-stage San Francisco company, free and open source under Apache-2.0.
 
 ## Status
 
@@ -100,6 +99,7 @@ Not for teams that cannot tolerate LLM-judge variance, or that need score parity
 - 2026-12-27 - Refreshed the activity line: pushed moved to 2026-12-27 with the v2 dataset, prompt, and annotation SDK methods (PR 4137), Python 4.3.7 re-confirmed newest on PyPI, and the trailing-month download figure re-read at about 3.3 million as of 2026-12-27.
 - 2026-12-30 - Refreshed the activity line: pushed moved to 2026-12-29 with conversations simulated one turn at a time through next_turn (PR 4391), Python 4.3.7 re-confirmed newest on PyPI.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command, metric-family, and integration enumerations and the SDK port count; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,10 +16,9 @@ cass (coding agent session search) is a free Rust TUI and CLI that indexes the l
 
 ## What it is
 
-cass normalizes the stores of more than 30 agents (Codex, Claude Code, Gemini CLI, Cline, OpenCode, Amp, Cursor, ChatGPT, Aider, the Pi variants, GitHub Copilot in chat and CLI form, OpenClaw, and more) into one archive with a common schema, then indexes it for search-as-you-type.
-It runs as a TUI for people and, for agents, as a CLI in robot or JSON mode, where the README's recipe says never to run bare `cass` because it opens the TUI.
-Search has three modes, lexical, semantic, and hybrid, with hybrid the product default; semantic inference runs a pure-Rust MiniLM model from local weights once that model is installed, and an OpenAI-compatible external service is an explicit opt-in that sends selected archive text.
-It ships as a single binary through an install script, a Homebrew tap, or Scoop, and Jeffrey Emanuel holds the copyright under an MIT license with a rider.
+cass normalizes the local session stores of more than 30 coding agents, among them Codex, Claude Code, Gemini CLI, OpenCode, and Cursor, into one archive with a common schema and indexes it for search-as-you-type.
+It runs as a TUI for people and as a CLI in JSON mode for agents, with lexical, semantic, and hybrid search modes, and semantic inference that runs a MiniLM model locally from its own weights.
+It ships as a single binary, free under an MIT license with a rider, and Jeffrey Emanuel holds the copyright.
 
 ## Status
 
@@ -87,6 +86,7 @@ Not for anyone at OpenAI or Anthropic, or acting for them, whom the license ride
 - 2026-12-30 - Volatile re-verification: no release after v0.12.0 with the unreleased wave growing through 2026-12-30 (Alma, Apache Maka, Windsurf Cascade, and Bonsai sessions indexed as new connectors, #572, #570, and #549, landing after the beads the 12-29 bullet recorded); the README re-read at 4,565 lines with its provider list now naming 42 connectors including the four new ones; open issues 27 to 23 through the issues-only search with open pull requests 1 to 0 (the repos endpoint's 23 agreeing), forks unchanged at 163, the pushed date moved to 2026-12-30.
 - 2027-01-01 - The Compared-to agentsview figure moved from 75 to the current 79 listed session sources (owed by the 2026-12-30 recount sweep).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the agent enumeration, the README recipe, the embedding-setup detail, and the install paths; the facts are unchanged, and the Homebrew-tap reference that grounded only the removed install line went with it.
 
 ## See also
 
@@ -104,6 +104,5 @@ Not for anyone at OpenAI or Anthropic, or acting for them, whom the license ride
 - https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/contents/Cargo.toml - the crate name coding-agent-search
 - https://api.github.com/repos/Dicklesworthstone/coding_agent_session_search/commits - main's newest commit dated 2026-12-30
 - https://api.github.com/search/issues?q=repo:Dicklesworthstone/coding_agent_session_search+type:issue+state:open - 23 open issues as of 2026-12-30
-- https://api.github.com/repos/Dicklesworthstone/homebrew-tap - the Homebrew tap the README's install line uses, pushed 2026-12-05
 - https://crates.io/api/v1/crates/coding-agent-search - 0.7.0 as the newest crate version, last updated 2026-08-25
 - https://hn.algolia.com/api/v1/items/46130481 - the self-submitted Show HN of 2025-12-03, 3 points, and the one comment asking what changed

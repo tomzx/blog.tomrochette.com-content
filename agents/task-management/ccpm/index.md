@@ -14,11 +14,9 @@ CCPM is Automaze's MIT-licensed Agent Skill that turns a PRD into epics and GitH
 
 ## What it is
 
-A skill, not an application: a `SKILL.md` entry point plus reference files and fifteen bash scripts (the README's count; the `neon-branch.sh` Neon helper joined with the 2026-11-04 database guide) that any agentskills.io-compatible harness loads, documented for Claude Code, Codex, OpenCode, Factory, Amp, and Cursor.
-The pipeline runs in five phases: guided brainstorming writes a PRD under `.claude/prds/`, parsing turns it into a technical epic, decomposition writes numbered task files carrying `depends_on`, `parallel`, and `conflicts_with` frontmatter, sync creates an epic issue with sub-issues in your repository, and execution splits one issue into parallel work streams inside a dedicated worktree at `../epic-<name>/`.
-GitHub Issues carry the project state: progress posts as issue comments, and every agent commit is formatted `Issue #N: <change>`, so the audit trail runs PRD, epic, issue, code, commit.
-Deterministic operations (status, standup, next, blocked) run as bash scripts over the local files, costing no model tokens.
-It came out of Automaze, Ran Aroussi's CTO-as-a-service consultancy, as the open-source companion to their delivery practice; the original `/pm:*` slash-command version is preserved on the v1 branch.
+An Agent Skill rather than an application: a skill package any agentskills.io-compatible harness loads, documented for the major coding agents.
+It turns a product requirements document into epics and GitHub issues, then runs several agents in parallel across git worktrees, with GitHub Issues as the single source of truth and deterministic helper operations running as scripts that cost no model tokens.
+It came out of Automaze, Ran Aroussi's CTO-as-a-service consultancy, as the free open-source companion to their paid delivery practice, MIT-licensed.
 
 ## Status
 
@@ -92,6 +90,7 @@ My disagreeable claim: GitHub Issues is the most underrated agent task store in 
 - 2026-12-29 - Rotation re-verification with every cited URL re-fetched live (repository, README, the ccpm skill document, automaze.io with the consulting tiers re-read unchanged at CTO as a Service from $12,400/mo, Automaze Works from $980/mo, and the $4,780 AI Visibility one-off, the critical-coverage piece, the Show HN thread, the chart): nothing material changed with pushed still 2026-11-04 and no tagged release, and counts refreshed (4 open issues and pull requests).
 - 2027-01-01 - Rotation re-verification with every cited URL re-fetched live (repository, README with the fifteen-script count intact, SKILL.md, automaze.io with the consulting tiers re-read unchanged at CTO as a Service from $12,400/mo, Automaze Works from $980/mo, and the $4,780 AI Visibility one-off, the critical-coverage piece, the Show HN thread, the chart); nothing material changed with pushed still 2026-11-04 and no tagged release, and counts refreshed (834 forks, 4 open issues and pull requests, 3 issues and 1 pull request by the search API).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the script and file-name enumerations, the tool-name list, and the five-phase pipeline walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,9 +16,9 @@ Zed is the Rust-native editor from Zed Industries whose pitch is performance fir
 
 ## What it is
 
-A Rust editor with multiplayer collaboration built in, edit predictions, a large extension system, and weekly releases.
-The AI stack supports Zed-hosted models, BYOK across Anthropic, OpenAI, Google, Bedrock, Copilot, Deepseek, LM Studio, Mistral, Ollama, OpenRouter, and others, external agents like Claude Agent and Codex CLI as documented residents, and MCP context servers (the Tools and Prompts features per the MCP docs).
-**Turning AI off entirely is a documented setting, not a workaround.**
+A Rust editor from Zed Industries with multiplayer collaboration built in, edit predictions, a large extension system, and weekly releases.
+Its AI layer takes your own API keys or subscriptions across the major providers, hosts external agents such as Claude Agent and Codex CLI, and reaches context servers over MCP.
+**AI can be switched off entirely.**
 
 ## Status
 
@@ -100,6 +100,7 @@ Not for teams needing enterprise identity plumbing or a turnkey agentic platform
 - 2026-12-28 - Volatile re-verification on the pushed and released signals: the repository pushed December 27, 2026 (not archived), the weekly train shipped stable v1.34.0 (December 23, published after that day's pass, its release body reading v1.34.x stable) with v1.35.0-pre above it, no release tracked at note level per this note's convention.
 - 2026-12-30 - Correction on the released signal: the December 28 recording of stable v1.34.0 (December 23) and v1.35.0-pre is withdrawn, the releases/tags endpoint answering 404 for v1.34.0 and the releases list carrying neither tag, topping out at v1.34.0-pre (December 16) above stable v1.33.0 (December 16, the latest-release endpoint's answer), the weekly train unchanged at v1.33.0 with v1.34.0-pre above it, no release tracked at note level per this note's convention; the repository pushed December 29, 2026 (not archived).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star figure and the engineering commentary, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the provider enumeration and the docs commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

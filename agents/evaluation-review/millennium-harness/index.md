@@ -14,12 +14,8 @@ Millennium Harness is a model-free acceptance gate for Lean 4 and Dafny solution
 
 ## What it is
 
-It ships from the [Formal-Verification-RSI](https://github.com/sahibzada-allahyar/Formal-Verification-RSI) repository of Sahibzada Allahyar, an MIT-licensed Python package with one contributor and no release.
-The `lock` command freezes a task record into a frozen specification, and the `check` command runs a solution against it.
-On the Lean side a comparator rejects any change to the theorem statement, every axiom and `sorry` escape, and the `run_cmd_addDecl` kernel-replay trick.
-On the Dafny side it rejects `assume`, `{:axiom}`, bodiless lemmas with `ensures`, disallowed attributes, and captured specification helpers, then runs `dafny audit` and a compile check.
-It pins Lean v4.23.0-rc2 and Dafny 4.11, and a bench adapter runs OpenCode or Claude Code with the gate inside a sandbox.
-The same repository carries Millennium RSI, a loop in which an improver model rewrites a solver's harness (a strategy plus a lemma library) and keeps a change only when the gate certifies more held-out tasks proved.
+An MIT-licensed Python command-line gate from Sahibzada Allahyar's Formal-Verification-RSI repository: it freezes a task's specification and accepts a solution only when the formal proof kernel accepted the proof with no escape hatch, covering Lean 4 and Dafny.
+It runs locally in a coding harness's sandbox, and the same repository carries Millennium RSI, a self-improvement loop that keeps a change to an agent's harness only when the gate certifies more held-out tasks proved.
 
 ## Status
 
@@ -77,6 +73,7 @@ Not for general code review, natural-language outputs, or as evidence that gatin
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live, and everything re-confirmed unchanged (one contributor, no tag or release, 149 open issues, and the 2026-12-09 README edit still the main branch's newest commit).
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (the docs/audit-vericoded.md blob answered 429 to the batch fetcher and re-read through the authenticated API at HEAD, 12,684 bytes), and everything re-confirmed unchanged (no tag or release, 149 open issues, and the 2026-12-09 README edit still the main branch's newest commit).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the footprint commentary, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command walkthrough, the rejection lists, and the pinned toolchain versions; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

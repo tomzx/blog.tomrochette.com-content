@@ -14,17 +14,10 @@ Claudian is Yishen Tu's MIT-licensed Obsidian plugin that embeds Claude Code, Co
 
 ## What it is
 
-The vault becomes the agent's working directory, so file reads and writes, search, bash, and multi-step workflows all run on your notes.
-A sidebar chat with tabs hosts the sessions, either as a single pane or as a dual pane with a persistent session manager beside the chat.
-Inline Edit rewrites selected text or text from the cursor with a word-level diff preview.
-Projects group sessions that share one set of instructions and one memory file, and the agents in a project can find, read, and message each other.
-Cross-session messaging gives agents three tools (`claudian_list_destinations`, `claudian_send_message`, `claudian_read_session`) to hand off a task, consult a session that already has the context, or start a new session on any enabled provider.
-Slash commands and skills, @mentions of vault files and other sessions, a temporary Side Chat (`/side` or `/btw`), and a Zen Mode composer round out the chat surface.
-MCP servers connect through each coding agent's native CLI-managed MCP configuration.
-An experimental Plugin API lets other Obsidian plugins send prompts to sessions, stop them, and read their replies, and 2.3.51 moved those actions behind an Advanced toggle.
-Collaboration left the plugin for a standalone one, Claudian Collab.
-It needs at least one of the seven harnesses installed, a compatible subscription or API provider, Obsidian 1.13.0 or newer, and a desktop (macOS, Linux, or Windows), and it installs from Obsidian Community Plugins under the id `realclaudian`.
-Under the hood each agent has its own adaptor: the Claude Agent SDK for Claude Code, the Codex app-server over JSON-RPC, ACP for Antigravity CLI and Grok Build, HTTP for OpenCode, RPC for Pi, and DeepSeek Harness's native Remote adaptor.
+The vault becomes the agents' working directory, so file reads and writes, search, bash, and multi-step workflows all run on your notes.
+A sidebar chat hosts the sessions in single or dual pane, projects group sessions that share one set of instructions and one memory file, and cross-session messaging lets one agent hand a task to another or consult a session that already has the context.
+Inline Edit rewrites selected text with a word-level diff preview, and an experimental Plugin API lets other Obsidian plugins drive sessions.
+Free and open source under MIT, made by Yishen Tu, distributed through Obsidian Community Plugins as a desktop plugin for macOS, Linux, and Windows.
 
 ## Status
 
@@ -91,6 +84,7 @@ Not for anyone who needs a mobile surface, cloud agents, or independent coverage
 - 2026-12-30 - Volatile re-verification on the pushed and released signals, recorded 2.3.67 (December 29, the @ menu listing file names first, OpenCode session instructions loading on WSL2, keyboard focus preserved across sessions and layouts, the session sidebar hideable, WSL2's CI sped up with disk caching) above 2.3.66 as the latest; the repository pushed December 30, 2026 (MIT, not archived). The December 26 bullet returned to date order ahead of the December 27 bullet.
 - 2027-01-01 - Volatile re-verification on the pushed signal: the repository pushed January 1, 2027 (MIT, not archived), the release train unchanged at 2.3.67 (December 29).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the tool-command names, the version history, the install requirements, and the adaptor pipeline; the facts are unchanged and the 2.3.51 reference grounding only removed release history went with it.
 
 ## See also
 
@@ -105,7 +99,6 @@ Not for anyone who needs a mobile surface, cloud agents, or independent coverage
 - https://github.com/YishenTu/claudian - the README: the seven-harness roster, the feature list, requirements, privacy and data use, and the provider adaptors, fetched 2026-12-05
 - https://raw.githubusercontent.com/YishenTu/claudian/main/manifest.json - the manifest: the version, minimum app version 1.13.0, desktop only, author Yishen Tu
 - https://github.com/YishenTu/claudian/blob/main/LICENSE - the MIT license text
-- https://github.com/YishenTu/claudian/releases/tag/2.3.51 - the December 3 release notes (the Plugin API actions behind an Advanced toggle, the DeepSeek Harness model discovery fix)
 - https://github.com/YishenTu/claudian/releases - the release list (2.3.50 on December 2 with background tasks across providers)
 - https://github.com/YishenTu/claudian/blob/main/docs/projects.md - the Projects guide: shared instructions, the memory file, and the Project section of the system prompt
 - https://github.com/YishenTu/claudian/blob/main/docs/cross-session-messaging.md - the three cross-session tools and what an agent does with them

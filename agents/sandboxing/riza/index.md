@@ -15,9 +15,9 @@ Riza is a code-execution API that runs untrusted Python, JavaScript, TypeScript,
 
 ## What it is
 
-A proprietary Code Interpreter API from Riza (Kyle and Andrew per the Show HN, whose plugin-system work on sqlc led to it): each execution gets a fresh WASM sandbox whose modules are not shared across executions, with no filesystem or network access by default, explicitly passed environment variables and argv, /mnt/req as the writable scratch path, HTTP-only networking when enabled, and resource limits (128 MiB memory, a 30-second default execution).
-Custom runtimes add packages; a remote MCP server executes code from MCP clients; self-hosting ships as a license-keyed Docker image (rizaio/code-interpreter) rather than open source.
-SDKs for Python, TypeScript, and Go are Apache-2.0, generated with Stainless.
+A proprietary Code Interpreter API that runs untrusted code in a fresh WebAssembly isolate per execution, with no filesystem or network access by default, HTTP-only networking when enabled, and tight resource limits.
+Custom runtimes add packages, a remote MCP server executes code from MCP clients, and self-hosting ships as a license-keyed Docker image rather than open source.
+The SDKs for Python, TypeScript, and Go are Apache-2.0, and the product is Riza's (the sqlc authors' company).
 
 ## Status
 
@@ -65,6 +65,7 @@ Not for new hosted integrations: the shutdown banner says the hosted path is clo
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched and alive (the pricing page with every tier figure and rate unchanged, the docs root still carrying the 2025-10-01 shutdown banner, the changelog, the security, client-libraries, and self-hosting docs, both launch threads, the organization and Python SDK API reads); corrected the changelog's final entry to self-hosted v0.6.0 (2025-08-04), the note having carried the year as 2026.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched (the two GitHub API references answered 403 on this run's unauthenticated fetch path and were re-read through the authenticated API: the organization still lists SDK, example, and dependency-fork repositories with no runtime repo, and the Python SDK's latest push holds at 2025-08-27); the pricing page's tiers read unchanged (Hobby free at 100,000 requests, Pro $250/month at 1,000,000, Enterprise custom) and the docs root still carries the 2025-10-01 shutdown banner.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, tightening the isolation-limit enumeration and dropping the source asides; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

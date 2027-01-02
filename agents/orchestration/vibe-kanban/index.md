@@ -17,10 +17,9 @@ Vibe Kanban is an Apache-2.0 kanban board for managing parallel coding agents in
 
 ## What it is
 
-A Rust backend with a web UI that you start with `npx vibe-kanban`; the community's first post-shutdown stable release, 0.1.46, published 2026-11-15.
-The workflow is plan on a kanban board, dispatch a card to a workspace (a git worktree with its own branch, terminal, and dev server), then review diffs with inline comments, preview the app in a built-in browser, and open a PR.
-It supports 10+ agents including Claude Code, Codex, Gemini CLI, Copilot, Amp, Cursor, OpenCode, Droid, CCR, Qwen Code, and Aider.
-Self-hosting via Docker was documented for teams.
+A kanban board web app for parallel coding agents, built by Bloop AI and community-maintained since the company's shutdown: cards dispatch to isolated git-worktree workspaces, diffs review with inline comments, and finished work opens as a pull request.
+It drives more than ten agents, including Claude Code, Codex, Gemini CLI, and Cursor, and self-hosts via Docker.
+Free and open source under Apache-2.0.
 
 ## Status
 
@@ -91,6 +90,7 @@ My disagreeable claim: bloop's failure is evidence that this orchestration layer
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-05 with v0.1.48 (2026-12-05) still the latest release, no factual drift.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-05 with v0.1.48.1796459290 (2026-12-05) still the latest release and npm's latest still 0.1.48, no factual drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the release history, and the agent enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

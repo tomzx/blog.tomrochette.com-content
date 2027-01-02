@@ -16,11 +16,10 @@ Agent Sessions is a free, MIT-licensed macOS app that browses, searches, and res
 
 ## What it is
 
-Agent Sessions reads the local history of 16 active agent formats plus legacy Droid sessions: Codex (Desktop, CLI, and VS Code), Claude Code (Claude Desktop and the CLI), Cursor (the Agents Window and CLI), GitHub Copilot CLI, OpenCode, Antigravity (Desktop and CLI), Pi, Kimi Code, Grok CLI, Hermes, OpenClaw, Qwen Code, Devin CLI, fx, Cline, and DeepSeek Harness.
-You search by project, by a file path, or by a phrase you remember, follow child sessions, and resume supported CLI conversations; OpenClaw, Cline, DeepSeek Harness, and Droid are browse-only, and the README marks Qwen Code and fx as partly unverified.
-The Quota Meter shows account balances beside which active sessions are spending them, and v8.0 (2026-12-04) adds Antigravity Desktop and CLI, with separate Gemini and "Other" pools.
-Session Info (⇧⌘I) reads a session's own records for tokens, request count, token mix, model history, and a price at published API rates.
-It ships as a signed, notarized app for macOS 14 or later, updated through Sparkle, and Alexander Malakhov holds the MIT copyright.
+Agent Sessions reads the local history of sixteen coding-agent formats plus legacy Droid sessions, among them Codex, Claude Code, Cursor, OpenCode, and GitHub Copilot CLI, in one window.
+You search by project, by file path, or by a phrase you remember, follow child sessions, and resume the conversations whose source allows it, with some formats browse-only.
+A Quota Meter in the MacBook notch shows account balances beside the active sessions spending them, and a Session Info panel reads a session's records for tokens, request count, model history, and an estimated price at published API rates.
+It ships as a signed, notarized app for macOS 14 or later, free and open source under MIT, with Alexander Malakhov holding the copyright.
 
 ## Status
 
@@ -79,6 +78,7 @@ Not for anyone on Linux or Windows, or anyone who needs a robot or MCP interface
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live (56 across the rotation slice); repository state unchanged (pushed 2026-12-19, v8.0.2 still the newest release with no tag after it, main's newest commit still 2026-12-19); the README's Supported sources table re-counted at 16 active formats plus legacy Droid, no new row; open issues unchanged at 2 through the issues-only search with the repos endpoint reading 4 counting two open pull requests, forks unchanged at 78.
 - 2026-12-30 - Volatile re-verification: no release after v8.0.2 (read from the per_page=100 releases feed) with one default-branch commit landing 2026-12-30 (the pricing table publishing Claude 5.6 rates); the README's Supported sources table unchanged at 16 active formats plus legacy Droid; open issues unchanged at 2 through the issues-only search with open pull requests unchanged at 2 (the repos endpoint's 4 agreeing), forks unchanged at 78, the pushed date moved to 2026-12-30.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the sixteen-format enumeration, the README caveat, the v8.0 history, and the keyboard shortcut; the facts and the references are unchanged.
 
 ## See also
 

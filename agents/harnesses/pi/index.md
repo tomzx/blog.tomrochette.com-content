@@ -16,13 +16,10 @@ Pi is an MIT-licensed TypeScript agent toolkit from Earendil whose flagship is a
 
 ## What it is
 
-A CLI (`@earendil-works/pi-coding-agent`) plus reusable packages: `pi-ai` (unified API for 15+ providers with mid-session model switching), `pi-agent-core` (the agent loop), `pi-tui`, and `pi-telemetry`.
-Four surfaces come from one binary: interactive TUI, one-shot print mode, RPC over stdio, and a Node SDK.
-Sessions are tree-structured JSONL with in-place branching, compaction, and HTML export.
-Extensions, skills, prompt templates, and themes are TypeScript, shareable as npm or git packages, and the system prompt is under 1,000 tokens and replaceable.
-Install is npm or a standalone Bun binary; models come from your own API keys or existing subscriptions (Claude, ChatGPT, Copilot) or local llama.cpp servers.
-Made by Earendil Inc., created by Mario Zechner with Armin Ronacher as the second-largest contributor; formerly badlogic/pi-mono.
-Since Pi 1.0 the same repository also ships Pi Durable, an experimental durable-harness framework (`@earendil-works/pi-durable`) for long-running agents that survive process death, run many conversations at once, and accept steering from multiple clients, built on the same pi-ai packages with pluggable storage backends.
+A minimal, self-extensible terminal coding agent CLI plus reusable TypeScript packages (a unified provider API with mid-session model switching, the agent loop, the TUI, telemetry), where extensions, skills, and themes are TypeScript you can read and share.
+Four surfaces come from one binary: interactive TUI, one-shot print mode, RPC over stdio, and a Node SDK, with models from your own API keys, existing subscriptions (Claude, ChatGPT, Copilot), or local servers.
+The same repository also ships Pi Durable, an experimental durable-harness framework for long-running agents that survive process death.
+It is free and open source under MIT, made by Earendil Inc., created by Mario Zechner with Armin Ronacher as the second-largest contributor.
 
 ## Status
 
@@ -112,6 +109,7 @@ Not for teams wanting turnkey guardrails, MCP-centric stacks, or a stable API su
 - 2026-12-30 - Rotation re-verification, re-fetching every cited reference (all live): refreshed the pushed date to 2026-12-30 (GitHub API), with v1.12.0 (published December 25) still the newest release.
 - 2027-01-01 - Refreshed the pushed date to 2026-12-31 (GitHub API), with v1.12.0 (published December 25) still the newest release, against the GitHub API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the package-name enumeration, the install commands, the session-format walkthrough, and the fork-lineage aside; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

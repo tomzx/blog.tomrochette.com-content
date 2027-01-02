@@ -16,11 +16,9 @@ Sandcastle is an MIT-licensed TypeScript library and CLI that orchestrates codin
 
 ## What it is
 
-A library from Matt Pocock (Total TypeScript, ex-Vercel and Stately) published as `@ai-hero/sandcastle`, with a CLI that scaffolds a `.sandcastle/` config directory and a default Dockerfile.
-You call `run()` with an agent provider and a sandbox provider: built-in agents are Claude Code, Codex, Pi, Cursor, OpenCode, and Copilot, and built-in sandboxes are Docker and Podman (bind-mount), Vercel Firecracker microVMs, E2B, Modal, and Fly.io Sprites (isolated cloud), and native OS-process sandboxes (`bwrap()` on Linux and WSL2, `seatbelt()` on macOS, the documented default since v0.13.0), plus Daytona, `noSandbox()`, and custom providers built on `createBindMountSandboxProvider` or `createIsolatedSandboxProvider`.
-Sandcastle creates a host worktree under a configurable branch strategy, runs the agent inside the sandbox, and merges the resulting commits back.
-It captures each agent's native session transcript to the host and can resume a prior Claude Code, Codex, Pi, Copilot, Cursor, or OpenCode conversation inside a new sandbox (fork as well for Claude Code, Codex, Pi, and OpenCode), with resume rewrites so the provider's own resume command works.
-Hooks are declared per location (`host` and `sandbox`, for example `onWorktreeReady` and `onSandboxReady`), and templates plus GitHub-issues, beads, or custom issue trackers are scaffolded by `sandcastle init`.
+A TypeScript library and CLI from Matt Pocock (Total TypeScript, ex-Vercel and Stately) that orchestrates coding agents in isolated sandboxes: it runs each agent on a host worktree under a branch strategy you choose, captures its session, and merges the resulting commits back.
+It drives six built-in coding agents, including Claude Code, Codex, and OpenCode, on nine built-in sandbox providers across native, container, and cloud classes, and a conversation can resume or fork inside a new sandbox.
+Published on npm, free and open source under MIT.
 
 ## Status
 
@@ -86,6 +84,7 @@ Not for anyone who wants a board, diff review, or a maintained app.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-23 (repo-level, GitHub API).
 - 2026-12-28 - Volatile refresh: recorded v0.21.0 (2026-12-28) as the latest release with the push refreshed to 2026-12-28 (repo-level, GitHub API).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the API and file-name details, the provider enumerations, the version-dated history, and the hook and scaffolding specifics; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

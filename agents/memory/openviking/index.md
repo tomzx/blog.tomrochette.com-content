@@ -17,11 +17,10 @@ OpenViking is Volcengine (ByteDance)'s context database for AI agents, AGPL-3.0 
 
 ## What it is
 
-An open-source server under the volcengine GitHub organization, deployable self-hosted (Docker, a one-click Railway template), as a documented enterprise private deployment, or as the Managed SaaS the README's commercial-editions section describes (Volcano Engine hosts and operates it with Personal and Enterprise plans, and BytePlus hosts it in Asia Pacific from Johor, as of 2026-12-07), with an npm CLI (@openviking/cli), Python and Go SDKs, an MCP server for cross-session read and write, and a browser Studio demo.
-Context is organized in three layers per directory: an L0 abstract, an L1 overview, and the L2 source, so agents scan cheap summaries before loading full content.
-The three context types are resources (documents and code), memories (user preferences and experience), and agent skills, each addressable by `viking://` URI.
-Documented agent integrations, as the documentation index read on 2026-12-05, cover the shared-flow coding hosts Claude Code, Codex (also the TraeCode CLI), Cursor, TRAE, the CodeBuddy Code CLI (v0.5.3), Qoder CLI, GitHub Copilot, ZCode, Kimi Code, Antigravity (app and agy CLI, added 2026-11-16, shipped in v0.5.6), OpenCode, and DeepSeek Harness (Desktop support landed 2026-10-27), plus a second group of OpenClaw, Hermes, pi, LangChain and LangGraph, and community plugins; the GitHub Copilot host was added to the shared agent-hook flow on 2026-12-03 and is documented ahead of an engine release after v0.5.7.
-The research lineage is real: the VikingMem paper (accepted at VLDB 26) defines the memory-base paradigm behind it, and a second paper's TrieHI directory-semantic index is integrated into OpenViking itself.
+An open-source context database from ByteDance's Volcengine (the volcengine GitHub organization), storing an agent's knowledge, memory, and skills as one virtual filesystem addressable by `viking://` URIs, with directory-level summaries agents scan before loading full content.
+The server is AGPL-3.0 with Apache-2.0 client packages, deployable self-hosted (Docker or a one-click Railway template), as an enterprise private deployment, or as Volcano Engine's managed SaaS (Personal and Enterprise plans, with BytePlus hosting in Asia Pacific).
+Agents reach it through Python and Go SDKs, an npm CLI, and an MCP server, with documented integrations for the major coding hosts (Claude Code, Codex, Cursor, OpenCode, Kimi Code, and more) plus OpenClaw-family and LangChain plugins.
+Its research line is published: the VikingMem paper (accepted at VLDB 26) defines the memory-base paradigm behind it.
 
 ## Status
 
@@ -133,6 +132,7 @@ Not for proprietary SaaS embedding, and not for buyers who need published hosted
 - 2027-01-01 - Volatile re-verification: no release after v0.6.0; the pending batch extended from 104 to 119 commits past the tag (December 31 to January 1: the docs navbar and theme work with the AGPLv3 license link #10284 and the CI skipping UI tests on docs deploys #10287 at its head); the push date refreshed to 2027-01-01.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the per-host version history, the fetch dates, and the documentation commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

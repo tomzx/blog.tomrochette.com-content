@@ -16,10 +16,9 @@ Jean is an Apache-2.0 dev environment for AI agents from the coolLabs team behin
 
 ## What it is
 
-A Tauri v2, React 19, and Rust desktop app with an opinionated workflow: every task gets a git worktree, agents run in parallel, and git, terminals, reviews, and GitHub, Linear, and Sentry integrations live in one place (README, fetched 2026-10-12).
-The same project runs as a headless `jean-server` on any Linux box; the desktop app adds servers over SSH and their projects appear next to local ones, grouped by server, and every instance serves the full UI over HTTP/WebSocket with token auth.
-Nine AI backends are supported: Claude, Codex, Cursor, OpenCode, Pi, Command Code, Grok, Kimi Code, and Antigravity (beta), each task choosing its own backend, model, and thinking level.
-It comes from coolLabs Solutions Kft., the team behind the 62.9k-star self-hosting platform Coolify, published under Apache-2.0 with the site promising "free forever".
+Jean is a free Apache-2.0 desktop app, with a headless server mode for Linux boxes, from coolLabs Solutions Kft., the team behind the self-hosting platform Coolify.
+Every task gets its own git worktree with agents running in parallel, and projects on remote servers you add over SSH appear next to local ones in the same sidebar, with the work continuing when your laptop closes.
+It supports nine coding-agent backends, each task choosing its own backend, model, and thinking level.
 
 ## Status
 
@@ -87,6 +86,7 @@ Not for Windows or Linux desktop users who need a proven build today, or for any
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api`); the push refreshed to 2026-12-28 with v1.1.6 (2026-12-17) still the latest release, and the Algolia query still returns zero threads, the no-HN-footprint record standing.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the stack and backend enumerations, the fetch trail, and the command mention; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

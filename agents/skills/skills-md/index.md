@@ -16,9 +16,10 @@ skills.md is Hasna's hosted-execution skills marketplace: an agent finds a skill
 
 ## What it is
 
-The client is a CLI and SDK (`@hasna/skills` on npm, latest 1.3.2 with 228 published versions since 2026-02-14, its source repository answering 404 as of 2026-11-25) that signs in through a browser flow and registers a stdio MCP server with the agent, documented for claude, codex, cursor, opencode, and antigravity at the 1.0 relaunch (pi and windsurf dropped from the docs, any MCP host supported by manual registration; the homepage's connect list at the 2026-12-30 re-read names claude code, codex, antigravity, grok, and any MCP agent on Mac or Linux, cursor and opencode out of that list); the package asserted Apache-2.0 through 0.10.105, its last public license signal, with the 1.0+ metadata deferring to a LICENSE file no public repository carries.
-The catalog is curated rather than crawled: the marketplace page listed 250 entries before it moved behind sign-in, the homepage's claim ran at 300 plus through 2026-11-29, 290+ through 2026-12-14, and 74 curated skills at the 2026-12-25 relaunch reading, and the 2026-12-30 re-read finds no catalog count on the homepage at all, the skill surface shown as a named list of ready-made jobs with per-skill credit quotes inline (Blog Article 25 credits, Client Proposal 200 credits), across generation-style tasks like blog articles, workbooks, charts, diagrams, PDFs, dashboards, and resumes, each returning downloadable artifacts.
-Authors publish with `skills push`, where every push is a version; the relaunched docs carry no self-hosting page, which the site documented while the CLI, SDK, MCP server, and service code were public in the hasna/skills repository (made public 2026-09-26, answering 404 as of 2026-11-25).
+skills.md is Hasna's hosted-execution skills marketplace: an agent finds a skill through its CLI, SDK, or MCP server, the skill runs on skills.md's servers, and the finished artifacts come back to the project.
+The catalog is curated rather than crawled, a named list of generation-style jobs such as articles, charts, diagrams, PDFs, and dashboards, each with a credit quote shown before you approve the run.
+Authors publish versioned skills with `skills push`, and any MCP-capable host can register the service manually.
+It is a freemium product from Hasna, Inc., free to start with metered paid tiers.
 
 ## Status
 
@@ -103,6 +104,8 @@ My disagreeable claim: this is the first skills product that could actually sust
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched live and the repository, organization, npm-train, pricing, and marketplace-gate claims all held (the hasna/skills repository 404 again with the organization endpoint still at its two public repositories, the relaunch train at 1.3.2 with 228 versions, the four-plan block and 100 free credits still on the homepage, the marketplace page still a 302 to /dashboard/skills, the proposed-section-3 address still a 301 to /privacy, the HN re-run at 13 hits all in the filename-convention class with the nearest items predating this note); the homepage's lead moved again to "The skills library for all your agents" ("One registry for every skill, ours and yours"), replacing the relaunch tagline and quote, and the 74-curated-skills count is gone from the page, the skill surface now a named list with per-skill credit quotes inline.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version and count histories, the re-read trails, and the license-signal history; the facts and the references that still ground claims are unchanged.
+
 ## See also
 
 - [skills.sh](../skills-sh/index.md) - the free registry incumbent this monetizes against

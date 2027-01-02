@@ -16,9 +16,8 @@ Void is Glass Devtools' MIT-licensed desktop app for chats with coding agents, e
 
 ## What it is
 
-A desktop app where coding agents work in parallel, each in its own git worktree cloned copy-on-write from your checkout: you write a spec, an item a line, and an agent works through it, with a swarm manager elevating UI, proposals, and questions from its agents.
-**The worktree hook is the pitch: new worktrees carry your node_modules, .env, and build caches by copy-on-write cloning, at 4.4 seconds and 95 MB against 12.2 seconds and 1.9 GB for git worktree add on a 100k-file repo, per the README's benchmark.**
-The desktop app is Electron, and the legacy editor, the Apache-2.0 VS Code fork this note originally covered, lives on at voideditor/void-legacy and legacy.voideditor.com, with the repository's legacy tag preserving the last editor commit.
+A desktop app (Electron) where coding agents work in parallel, each in its own copy-on-write git worktree cloned from your checkout: you write a spec and an agent works through it item by item, with a swarm manager elevating UI, proposals, and questions from its agents.
+Glass Devtools makes it, MIT-licensed, and the Apache-2.0 VS Code fork editor this repository grew out of lives on as a separate legacy line.
 
 ## Status
 
@@ -92,6 +91,7 @@ Not for anyone expecting the Apache-2.0 editor to resume; that line is legacy, a
 - 2026-12-31 - Volatile re-verification on the pushed and released signals: recorded v0.2.83 (December 30, download-link-only body) above v0.2.82 as the newest release; the repository pushed December 31.
 - 2027-01-01 - Volatile re-verification on the pushed and released signals, recorded v0.2.84 through v0.2.86 (all January 1, download-link-only bodies) above v0.2.83 as the newest releases; the repository pushed January 1, 2027.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the release-train narrative and the fetch trails, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the copy-on-write benchmark and the legacy-line pointers; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

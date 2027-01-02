@@ -16,11 +16,9 @@ OpenSwarm is a solo MIT agentic CI/CD gate (npm `@intrect/openswarm`, by Heewon 
 ## What it is
 
 **The pitch is a merge gate with an exit code a workflow can trust, and the orchestrator that was the product at launch is now the optional layer.**
-The README leads with the gate: `openswarm review` reads the diff, returns 0 for approve or revise, 1 for reject, and 2 when the gate did not run at all, so a quota exhaustion never reads as a pass.
-With `--fix` it groups confirmed findings, fixes them in isolated worktrees, re-reviews the result, and then runs the repository's test and typecheck commands, comparing a failing head against the merge base so older failures do not block unrelated work.
-The judge is your own provider: Codex over a ChatGPT login, any OpenRouter model, local Ollama or LM Studio models, or the Claude Code, Codex, or Cursor CLIs run with their own sandboxes.
-A `reviewAdapter` setting puts the reviewer on a second provider on purpose, because a reviewer from the family that wrote the code is a correlated failure.
-The rest of the CLI is the older product: a Linear-backed autonomous daemon, Discord control, TUI chat, and a per-repository memory, none of which the gate needs.
+OpenSwarm reviews a committed or working-tree diff or a pull request with your own provider, from coding-agent CLIs to local model servers, and returns a three-valued exit code, approve or revise, reject, or did-not-run, so a failed run never reads as a pass.
+An opt-in fix loop repairs confirmed findings in isolated worktrees and re-reviews them, and the gate only passes after the repository's own deterministic checks run.
+It is a free MIT CLI from solo author Heewon Oh, distributed through npm, with an older autonomous-daemon orchestrator bundled around the gate.
 
 ## Status
 
@@ -81,6 +79,7 @@ My disagreeable take: the exit-code discipline (2 means the gate did not run) is
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched live; npm weekly moved from 976 (week to 2026-12-20) to 1,564 (week of 2026-12-20 to 2026-12-26), recorded in Status and Cautions; the compare still 119 commits ahead with its newest commit 2026-11-21, v0.24.4 still the latest of 70 releases with npm at 72 versions and 0.24.4, and the 2 open items standing; the README and changelog claims re-read standing (exit codes, reviewAdapter, the sandbox and telemetry tables, the changelog section still naming v0.22.1, the [Unreleased] breaking section above the 0.25.0 entry); no other factual drift.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the GitHub API URLs through the authenticated client); npm weekly moved from 1,564 (week to 2026-12-26) to 2,172 (week of 2026-12-23 to 2026-12-29), recorded in Status and Cautions, and the Show HN thread's comment count re-read at 20 through the Firebase API (17 at the 2026-12-05 read) with its 34 points standing; the compare still 119 commits ahead with its newest commit 2026-11-21, pushed_at still December 10, v0.24.4 still the latest of 70 releases with npm at 72 versions and 0.24.4, the 2 open items standing, and the README and changelog claims re-read standing; no other factual drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command and flag details and the provider and daemon enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

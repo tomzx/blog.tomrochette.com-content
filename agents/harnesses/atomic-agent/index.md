@@ -16,11 +16,9 @@ Atomic Agent is an MIT local-first agent (TUI, CLI, and a Tauri desktop shell) t
 
 ## What it is
 
-A developer-preview Node.js/TypeScript agent installed by curl script with self-update and a documented uninstall flow, released under MIT (v0.6.7 on 2026-10-07, plus a first desktop-v0.0.1 Tauri build the same day).
-One inference produces a JSON array of tool calls (grammar-constrained on a local llama-server), independent reads run in parallel, risky actions ask first, and long jobs continue past 25-step checkpoints to a 1,000-step or 2-hour ceiling.
-The maker maintains a TurboQuant llama.cpp fork (claiming up to roughly 6.4x KV-cache compression versus F16; the README dropped the 30-50 percent throughput-gain-from-speculative-decoding figure it carried when this note was written, per the 2026-12-19 re-read) and a managed mode that downloads and runs the backend for you.
-Surfaces go beyond the terminal: an HTTP API whose `/v1/chat/completions` maps one request to one full macro-turn, a Tauri sidecar for embedding, Telegram and Discord bots with approval buttons, and Fusion mode where one model plans and a pool of throwaway workers executes via `fusion.delegate` (workers cannot delegate, reach you, schedule tasks, or write memory).
-It imports skills, memory, sessions, and (opt-in) keys from Claude Code, Codex, Pi, Oh My Pi, Hermes, and OpenClaw.
+Atomic Agent is a developer-preview local-first agent that runs open-weight models on your machine through its own TurboQuant llama.cpp fork and drives your browser, files, shell, git, and MCP tools.
+It runs as a TUI, a CLI, and a Tauri desktop app, with an HTTP API, Telegram and Discord bots, and a Fusion mode where a planner model delegates to disposable worker agents.
+Free under MIT, maintained under the AtomicBot-ai GitHub organization, with cloud models billed to your own provider keys.
 
 ## Status
 
@@ -88,6 +86,7 @@ Not for anyone needing a stable API contract today (developer preview), and not 
 - 2026-12-25 - Rotation re-verification, re-fetching every cited reference (all live, the api.github.com references re-read through the authenticated API): v0.12.0 and desktop-v0.0.14 (published December 8) still the newest releases with the pushed date still 2026-12-18, the README re-read with its GAIA 69.8 percent badge and no 30-50 percent throughput figure, the product site re-read carrying the TurboQuant and Inception banners, and the no-HN-thread search re-run with every hit still an unrelated Atomic Agents project, against the GitHub API, the README, the product site, and the Algolia API.
 - 2026-12-28 - Rotation re-verification, re-fetching every cited reference (all live): the releases feed unchanged with v0.12.0 and desktop-v0.0.14 (December 8) still the newest tags and the repository pushed 2026-12-18, the README TurboQuant claims and the site GAIA banner (69.8 percent, Hermes 58.5 percent) re-read intact, and the community-footprint search re-run still returning no thread for this project, against the GitHub API and the fetched pages.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the push date, and the last release per the owner's Status ruling, removing the star, fork, and benchmark-figure prose and the release-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version history, the fetch trail, and the tool and command enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

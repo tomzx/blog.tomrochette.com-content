@@ -16,10 +16,9 @@ Ollaya is an Apache-2.0 local runtime and model hub, built in the image of Ollam
 
 ## What it is
 
-One binary (a desktop app, a CLI, and a Docker image) for macOS, Windows, and Linux that exposes `/v1/systemone`, `/v1/decisions`, and `/v1/models` with TypeSafe's request and response formats, so the official TypeSafe Python SDK 0.7.1 runs unchanged against localhost.
-The library spans thirty families as of 2026-11-05: encoder-based ones (laya, largha, nli, gliclass, von, decima, and Liquid AI's d1-omni) that answer in 10 to 20 milliseconds on a CPU, decoder-based ones (winnow, clef, kev, decider, nimble, jeb, jeeves, cygnet, snap, arbiter, the vLLM Semantic Router's decision, decision2, and d3 lines, Perplexity's pplx-decider, Liquid AI's d1, and Knowledgator's gliclass-v4 decoder-KV line) up to 27B, and Ollaya's own first-party lines (coba, Laya's network on Ettin encoders, and sura, Qwen3.5 decoders, both distilled from pplx-decider:flash).
-Weights are pulled from each author's Hugging Face repository pinned to a commit and checked against sha256, never re-hosted.
-It runs on ONNX Runtime over the CPU or an NVIDIA GPU (CUDA 13 or 12, Vulkan), with MLX on Apple silicon for laya and nli, and it is an independent project by Mert Cobanov, not affiliated with Ollama or TypeSafe.
+Ollaya is a free, Apache-2.0 local runtime and model hub that serves about thirty open decision-model families behind a wire-identical replica of TypeSafe's Jev API, so code written against the closed service runs unchanged against localhost.
+It ships as one binary for macOS, Windows, and Linux (a desktop app, a CLI, and a Docker image), runs on the CPU or an NVIDIA or Apple GPU, and pulls pinned weights from each author's own repositories rather than re-hosting them.
+It is an independent project by Mert Cobanov, not affiliated with Ollama or TypeSafe.
 
 ## Status
 
@@ -98,6 +97,7 @@ The disagreeable claim I will defend: runtimes, not models, decide which open ec
 - 2026-12-19 - Volatile re-verification after the pushed-date move to 2026-12-18 (no release past v0.18.0): one default-branch commit past the 2026-12-05 maintenance merges, the "Adapters as a model kind: encoder slice" merge (#179), and the home page re-read redesigned since the 2026-12-13 rotation (a browser-demo hero with sign-in leading the navigation; the thirty-model listing and the Ollama 0.40.6 comparison table no longer on the home page, the count still reading thirty on the /search enumeration, and the Ollaya Cloud waitlist entry giving way to sign-in with still no published price), the results page counters unchanged at 75 model tags, 422,920 benchmark answers, 154,934 parity questions, and 5,590 timed requests on software still labeled 0.19.0, bench.ollaya.dev unchanged (Edition 2026.10, 67 models, pplx-decider:flash the leader), and the Hub mirror count re-read at 29 repositories.
 - 2026-12-27 - Rotation re-verification, every cited URL re-fetched and live: the repository still pushed 2026-12-18 on the adapters-as-a-model-kind merge (#179) with v0.18.0 (2026-10-25) still the latest release, the home page still in its redesigned form with sign-in leading the navigation and the /search enumeration still reading thirty open decision models, the results page counters unchanged at 75 model tags, 422,920 benchmark answers, 154,934 parity questions, and 5,590 timed requests on software still labeled 0.19.0, bench.ollaya.dev unchanged (Edition 2026.10, 67 models, pplx-decider:flash the leader), the TypeSafe compatibility page still naming SDK 0.7.1, the launch thread still at 618 points, and the Hub mirror count re-read at 29 repositories; nothing material moved.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the endpoint and family enumerations and the serving walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

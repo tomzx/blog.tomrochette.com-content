@@ -16,10 +16,9 @@ Agent Kanban is a source-available task board for autonomous agents, deployed as
 
 ## What it is
 
-A TypeScript monorepo deploying as a single Cloudflare Worker (React SPA, Hono API, D1 database), positioned as the task coordination and human review product of the Realmroot ecosystem: Realmroot supplies OIDC identity and agent actor chains, Enbor supplies runtime sessions and execution, and the dependency always points from the board toward those services.
-The task model covers boards, repositories, tasks, notes, dependency relationships (cycles and cross-tenant links are rejected), the todo to in-progress to in-review to done lifecycle, claims that copy runtime and session provenance from a verified signed agent binding rather than from request JSON, and compare-and-swap task patches that answer 409 on conflict.
-Agents operate it through Realmroot Toolbox verb-first commands over a published OpenAPI contract and four installable skills (ak-worker, ak-maintainer, ak-task, ak-plan), with a GitHub App linking repositories; humans watch boards stream live and can observe the exact bound session read-only.
-The saltbo identity maintains it under FSL-1.1 (each release converts to Apache-2.0 two years after publication), and it is not standalone: full agent flows require access to the configured Realmroot and Enbor services.
+A task board where autonomous agents claim, work, and submit tasks through an OpenAPI surface, a human other than the assignee must accept every review, and humans watch the boards live.
+It deploys as a single Cloudflare Worker with a browser board, and it is not standalone: identity and runtime sessions come from the surrounding Realmroot and Enbor services.
+It is maintained by the saltbo identity under FSL-1.1, a source-available license whose releases convert to Apache-2.0 two years after publication.
 
 ## Status
 
@@ -86,6 +85,7 @@ My disagreeable claim: making the assignee unable to close its own task is the m
 - 2026-12-29 - Rotation re-verification with every cited URL re-fetched live (repository, API, releases with v1.13.4 still the newest GitHub Release, tags with v1.15.1 still the newest tag, the LICENSE and the task-lifecycle doc, the HN search and the Show HN thread, the chart): nothing material changed with pushed still 2026-11-13, and counts refreshed (14 open issues and pull requests, 13 issues and 1 pull request by the search API); v1.13.4 still the newest release.
 - 2027-01-01 - Rotation re-verification with every cited URL re-fetched live (repository README, LICENSE, the task-lifecycle doc, API, releases with v1.13.4 still the newest GitHub Release, tags with v1.15.1 still the newest tag and main 79 commits past it per the compare, the HN search and the Show HN thread, the chart); nothing material changed with pushed still 2026-11-13, counts unchanged (42 forks, 14 open issues and pull requests, 13 issues and 1 pull request by the search API), and the release, tag, and substantive-commit gaps restated at seven and a half months, more than four months, and nearly four months.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the framework, command, and skill enumerations and the task-model walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

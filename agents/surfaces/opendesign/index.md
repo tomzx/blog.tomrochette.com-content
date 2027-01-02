@@ -16,11 +16,10 @@ OpenDesign is a free, Apache-2.0, local-first design agent workspace that turns 
 
 ## What it is
 
-A desktop app for macOS (Apple Silicon and Intel) and Windows x64, with no prebuilt Linux artifact (tracked in issue #4368), plus Docker, Sealos, and from-source installs; the nexu-io organization publishes it as open-source TypeScript under Apache-2.0, and bundled skills and templates keep their own licenses.
-It ships no agent of its own: the coding-agent CLIs on your PATH (Claude Code, Codex CLI, Cursor, VS Code and GitHub Copilot, OpenCode, OpenClaw, Antigravity, Cline, Trae, Kimi CLI, Kiro, Pi, Mistral Vibe, Hermes Agent, and more) are the engine, reached through per-agent install scripts (`od mcp install <agent>`), a stdio MCP server that is read-only by default and binds to 127.0.0.1, and one native runtime adapter (DeepSeek Harness).
-Every render reads the active package's `DESIGN.md` as the brand contract; the repository ships 151 design-system packages, 100 or more functional skills, a separate rendering-template catalog, and a plugin model where plugins carry workflows, skills carry agent behavior, templates carry rendering blueprints, and design systems carry the brand.
-A BYOK proxy exposes Anthropic, OpenAI, Azure, Google, Ollama, and SenseAudio endpoints under `/api/proxy/.../stream` when no CLI is installed, and the artifacts are HTML and CSS you hand back to an engineering agent, or PPTX, PDF, and MP4 exports.
-Projects run locally or in your own deployment, and cloud model and OpenDesign Cloud requests go to those services; the README states that product analytics and session replay are consent-gated while scrubbed safety and reliability telemetry is always on.
+A desktop app for macOS and Windows with no prebuilt Linux build, plus Docker, Sealos, and from-source installs; the nexu-io organization publishes it as open source under Apache-2.0.
+It ships no agent of its own: the coding-agent CLIs already on your machine are the design engine, reached through a read-only local MCP server, and a BYOK proxy connects model providers when no CLI is installed.
+Renders follow the project's DESIGN.md brand contract and come out as HTML and CSS, or PPTX, PDF, and MP4 exports.
+Projects run locally or in your own deployment.
 
 ## Status
 
@@ -93,6 +92,7 @@ Not for Linux desktop users, anyone who needs a write-capable agent surface for 
 - 2026-12-31 - Volatile re-verification on the pushed signal, recorded desktop-next 1.0.0-beta.7 (December 30, Continue Last Project reopening after a restart, Windows sign-in focus fixes, and Save As dialogs in the interface language) as the beta train's new head above beta.6; the stable channel unchanged at open-design-v0.27.4.
 - 2027-01-01 - Volatile re-verification on the pushed and released signals, recorded desktop-next 1.0.0-beta.10 (December 31, the OpenDesign logo shown while Studio loads on Windows instead of a blank window, and draft-saved checks before close, quit, account switch, or update restart, attachments included) as the beta train's new head above beta.7; the stable channel unchanged at open-design-v0.27.4 and the repository pushed January 1, 2027 (Apache-2.0, not archived).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the agent-name enumeration, the install commands, the package-count enumerations, and the telemetry detail; the facts and the references that still ground claims are unchanged, and the od CLI package reference grounding only the removed install command went with it.
 
 ## See also
 
@@ -111,6 +111,5 @@ Not for Linux desktop users, anyone who needs a write-capable agent surface for 
 - https://raw.githubusercontent.com/nexu-io/open-design/open-design-v0.27.4/CHANGELOG.md - the changelog at the v0.27.4 tag: the unreleased section recording the owner-sharing publication polish and the retirement of the official Nix flake and Home Manager/NixOS modules, fetched 2026-12-10
 - https://open-design.ai/pricing - the OpenDesign Go ladder and Free plan terms, fetched 2026-12-02
 - https://open-design.ai/ - the site's positioning and the 100K-stars Go promotion
-- https://registry.npmjs.org/od/latest - the `od` CLI package, version 6.0.2
 - https://hn.algolia.com/api/v1/search?query=open-design.ai&tags=story - the story record, fetched 2026-12-02
 - https://news.ycombinator.com/item?id=47985750 - the launch thread whose top comments ground the star-velocity caution

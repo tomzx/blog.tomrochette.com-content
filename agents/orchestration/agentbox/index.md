@@ -16,10 +16,10 @@ AgentBox is Marco D'Alia's MIT TypeScript CLI that runs coding agents in paralle
 
 ## What it is
 
-`agentbox claude` boots a sandboxed box with your project, skills, plugins, and subscription auth copied in; `agentbox hetzner claude` does the same on Hetzner, and the provider table covers local Docker, remote Docker, Hetzner, Daytona (partial), Vercel, E2B, and DigitalOcean, with the npm package's workspace modules confirming the same provider list.
+AgentBox runs coding agents in parallel sandboxed virtual machines, locally in Docker or on five cloud providers, copying your project into each box with one command.
 Checkpoints capture warm box state so a new box starts in under a second from a previous checkpoint and idle boxes auto-pause to stop burning resources; git credentials and tokens never enter the box, and pushes relay through your host with approval shims.
-Surfaces are a dashboard (box list plus the selected box's live agent session), attach and detach over tmux sessions, webVNC screen sharing, `.local` URL tunnels for box web apps, a macOS menu-bar tray app, and a provider-plugin SDK for adding your own infrastructure.
-MIT, solo-maintained by Marco D'Alia, distributed as the npm package @madarco/agentbox.
+You drive it from a CLI with a dashboard, tmux attach, webVNC screen sharing, and a macOS menu-bar tray app.
+It is MIT-licensed, solo-maintained by Marco D'Alia, and distributed as an npm package.
 
 ## Status
 
@@ -78,6 +78,7 @@ My disagreeable claim: **if warm checkpoints work as advertised, the worktree is
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); npm advanced to 0.38.0 (published 2026-12-16) past 0.36.0 while tray-latest still carries 0.6.0 (2026-12-16), the npm train moving beside the rolling tag.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through gh api behind the shared unauthenticated limit); npm still 0.38.0 and the rolling tray-latest tag still carrying AgentBox 0.6.0 (both 2026-12-16), the repository pushed 2026-12-18, no factual drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command enumerations, the provider-name list, and the docs commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,11 +16,8 @@ AI Unified Process (AIUP) is Simon Martinelli's requirements-first, Apache-2.0 m
 
 ## What it is
 
-An open-source plugin set (`aiup-core` plus eleven layer plugins) installed per agent from its marketplace or as manual skill files, the Tessl registry path dropped in v3.27.0.
-`aiup-core` owns the stack-independent path: `/requirements` builds the catalog from `docs/vision.md`, then `/entity-model`, `/use-case-diagram`, `/use-case-spec` (which asks up to five questions whose answers change the spec before writing), `/business-process`, `/test-case`, `/spec-review`, and `/reverse-engineer` for existing codebases.
-Construction continues with layer plugins (Flyway, jOOQ, JPA, Spring Boot, Vaadin, Angular, Playwright, Shadleaf), one per technical layer, combined per project and recorded by `/stack`; the two original combined stack plugins (Vaadin/jOOQ, Angular/JPA) are deprecated and leave with `aiup-core` 4.0.0, NestJS/Next.js remains combined, and v3.34.0 split the Blazor/.NET combined plugin into the EfCore, DotNet, and Blazor layer plugins.
-Artifacts carry stable identifiers (FR-\*, UC-\*, BR-\*, TC-\*) referenced downstream once, with code markers such as `// UC-005 BR-003: ...` and test annotations tying every business rule to its implementation.
-Coverage moved into core with the layer model: `/use-case-coverage` judges implementation and tests together, and the read-only `uc-coverage` sub-agent survives in the two deprecated combined plugins until 4.0.0 removes them.
+An Apache-2.0 open-source methodology by Java Champion Simon Martinelli that keeps use cases as the living source of truth: coding agents generate code and tests from them and audit the result back against the spec.
+It ships as agent plugins and skills for Claude Code, Codex, Cursor, Copilot, Gemini CLI, and OpenCode, installed from the agents' own marketplaces.
 
 ## Status
 
@@ -97,6 +94,7 @@ The disagreeable claim I will defend: spec-kit taught the industry to write spec
 - 2026-12-31 - Recorded the aiup-core v3.36.0 release (2026-12-30: /architecture-test linking each architecture test to the ADRs it checks), the release head moving from the sixteenth wave's v3.35.0, and refreshed the status date (pushed_at 2026-12-31 from a push past main's 2026-12-30 last commit at the v3.36.0 cut).
 - 2027-01-01 - Recorded the aiup-core v3.36.1 and v3.36.2 releases (both 2026-12-31: v3.36.1 installing from the marketplace in Codex and Copilot CLI and letting /stack find the plugins there (#121), v3.36.2 shipping the coverage checklist with /use-case-coverage so npx skills installs it (#119)), the release head moving from v3.36.0, and refreshed the status date (pushed_at standing at 2026-12-31 with main at the 12-31 fixes' commit).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the plugin and command enumerations and the version history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

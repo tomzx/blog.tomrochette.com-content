@@ -16,9 +16,9 @@ agents-observe is an MIT-licensed real-time observability dashboard for Claude C
 
 ## What it is
 
-A Claude Code plugin (`claude plugin marketplace add simple10/agents-observe`) that registers hooks on every agent event, a Node shim that POSTs each event to an API server running as a Docker container, and a React dashboard on localhost:4981 that renders the stream live over websockets from a local SQLite store.
-The dashboard groups events into agent and subagent trees, expands any event to its full payload (command, tool call, result), filters and searches across sessions, and replays past sessions; version 0.9.7 added per-session token usage and cost breakdowns.
-Codex is supported through a manual CLI path, and the prerequisites are Docker, Node.js, and bash, without which the plugin fails to load.
+agents-observe is a Claude Code plugin whose hooks stream every agent event to an API server that runs in a local Docker container and feeds a live web dashboard from a local SQLite store.
+The dashboard groups events into agent and subagent trees, expands any event to its full payload, filters and searches across sessions, replays past sessions, and breaks down token usage and cost per session.
+It also supports Codex sessions through a manual CLI path, and it needs Docker, Node.js, and bash to run.
 Made by simple10, an independent developer, under MIT.
 
 ## Status
@@ -84,6 +84,7 @@ Not for multi-harness archive analytics, code provenance, or anyone unwilling to
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (53 across the rotation slice; the README's plugin install command, port 4981, v0.9.7 token and cost breakdowns, Codex manual path, and Docker, Node.js, and bash prerequisites re-read as stated, and the launch thread's 77 points standing); no release after v0.9.12 and no push after 2026-09-04; forks unchanged at 89, open issues unchanged at 6 through the issues-only search with the repos endpoint reading 11 beside five open pull requests.
 - 2027-01-01 - The Cautions and Compared-to agentsview figures moved from 75 to the current 79 listed session sources (owed by the 2026-12-30 recount sweep).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the plugin registration command, the port and stack details, and the version 0.9.7 history; the facts and the references are unchanged.
 
 ## See also
 

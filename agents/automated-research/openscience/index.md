@@ -16,13 +16,10 @@ OpenScience is Synthetic Sciences' Apache-2.0 research agent with a workbench ar
 
 ## What it is
 
-You describe the task in plain language, and a research agent plans, gathers evidence, runs code and experiments, and hands back results you can check.
-It ships as a desktop app for macOS, Windows, and Linux, a browser workspace, and a terminal command (`npm install -g @synsci/openscience`, or `npx synsci` without installing), and it runs on your machine against your files.
-The tools are a shell, Python and R kernels, notebooks, a file system with explicit read and write grants, and remote compute on Modal, SSH hosts, or Slurm and PBS clusters, approved before a remote job runs.
-Hundreds of bundled skills (the site counts 371 across biology, chemistry, physics, ML, and writing) and connectors to databases such as ChEMBL, UniProt, PubMed, and arXiv give the agent its scientific reach.
-The lead agent hands bounded work to workers in parallel and keeps the synthesis and the final say, and a `/plan` command agrees the method before anything executes.
-Models are your choice: your own API keys, a supported subscription sign-in, a local model through Ollama, LM Studio, or another endpoint, or Ace, the managed pay-as-you-go option.
-The repository is synthetic-sciences/openscience, created 2026-07-03, and the site names Y Combinator as its backer.
+Synthetic Sciences' research agent with a workbench around it: you describe the task in plain language and it plans, reads the literature, writes and runs code and experiments, and hands back results you can check.
+It runs on your machine and ships as a desktop app for macOS, Windows, and Linux, a browser workspace, and a terminal command, with hundreds of bundled scientific skills, connectors to scientific databases, and remote compute on clusters for work a laptop cannot carry.
+Models are your choice: your own API keys, a supported subscription sign-in, a local model, or Ace, the managed pay-as-you-go option.
+Free and open source under Apache-2.0, made by Synthetic Sciences and backed by Y Combinator.
 
 ## Status
 
@@ -96,6 +93,7 @@ Ace, the managed option, takes a $20 pay-as-you-go balance and settles each requ
 - 2026-12-30 - Volatile re-verification: recorded the December 29-30 batch (the Windows lock-file wait #1241, the sidebar-menu and draft-rename fix #1238, and the skill install-command removal #1234), all unreleased past v2.0.157, and the push date moved to December 30, with the open counts unchanged (13 by the repository API, 3 issues and 10 pull requests by the search API).
 - 2027-01-01 - Volatile re-verification: recorded the December 30 evening through January 1 batch (the AI SDK 6 migration #1239, the headless-run wait #1243, the mid-turn message fix #1245, and the settings, session, skill, and Windows-test fixes through #1255), all unreleased past v2.0.157, and the push date moved to January 1, with the open counts restated (13 by the repository API, 2 issues and 11 pull requests by the search API, against 3 and 10 on December 30).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands and the tool and connector enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

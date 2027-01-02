@@ -16,10 +16,9 @@ The Agent Skills open standard (agentskills.io) defines an agent capability as a
 
 ## What it is
 
-The format was developed by Anthropic, released as an open standard on 2025-12-18, and is stewarded publicly on GitHub (agentskills/agentskills) with a Discord and a `skills-ref` validation library.
-Packaging rules are minimal: name is 1-64 lowercase-hyphen characters matching the directory, description is 1-1024 characters, and the body is unrestricted markdown, recommended under 500 lines and 5k tokens.
-Discovery is by directory convention: each harness scans its own skills paths (`.claude/skills`, `.opencode/skills`, `.gemini/skills`), with `.agents/skills` emerging as the cross-tool path (Codex repo and user locations, Gemini CLI aliases), and Cursor now scans it natively alongside `.cursor/skills` plus the Claude and Codex directories per its own docs (fetched 2026-10-05).
-**Invocation is either explicit (slash commands, `$`, `@`) or implicit, the model matching the task against one description line.**
+Anthropic developed the format and stewards it openly on GitHub with a Discord and a validation library, and the spec, docs, and validator are free.
+Packaging rules are minimal on purpose, so a harness can implement the format cheaply, and skills load either explicitly or when a model matches a task against the description line.
+Every major harness scans its own skills directories, with a shared cross-tool path emerging alongside them.
 
 ## Status
 
@@ -80,6 +79,8 @@ My disagreeable claim: SKILL.md is quietly becoming the interface between softwa
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live and all claims held a thirteenth time (the spec's six fields with the name rule at 1-64 characters, the description max at 1,024, the compatibility 500-character limit, and the under-500-lines and under-5,000-token recommendation unchanged, the client showcase roster live with Claude Code, Codex, Gemini CLI, Cursor, and OpenCode in the page's HTML, the Codex 2% cap with the 8,000-character figure and the skills.max_context_tokens override on the learn.chatgpt.com address, Gemini's consent gate with the Antigravity banner still up, OpenCode's autoinvoke, disable-model-invocation, and @skill-id surface, Mintlify's .well-known convention and install.md deprecation, Cursor's beyond-spec fields and /migrate-to-skills, CodeRabbit's SKILL.md review-guidelines entry, Backpack for Laravel's field report, and Anthropic's untrusted-skill guidance); the Vercel CLI's agent table re-counted at the same 29 rows naming 78 targets with the README headline agreeing at four named plus 74 more, through the v1.13.0 and v1.13.1 release train of 2026-12-29; no claims moved.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the path enumerations, the spec limits, and the fetch date; the facts and the references that still ground claims are unchanged.
+
 ## See also
 
 - [Agent Plugins](../agent-plugins/index.md) - the multi-vendor packaging standard that bundles this format with MCP servers into one installable plugin

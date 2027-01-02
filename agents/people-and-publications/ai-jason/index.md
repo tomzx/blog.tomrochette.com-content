@@ -16,9 +16,8 @@ AI Jason is the YouTube practitioner channel of product designer Jason Zhou, the
 
 ## What it is
 
-A YouTube channel, site, and paid community run by Jason Zhou, a product designer and start-up founder who was Head of Product at Relevance AI and runs the AI Builder Club.
-The channel focuses on hands-on AI experiments, coding-agent workflows, context engineering, and building production apps, with notable videos on cutting tokens with tmux, giving coding agents context the right way, and understanding agent loops.
-He is a VC-backed start-up founder who says he has shipped production AI agents for 3+ years.
+A YouTube channel, site, and paid community run by Jason Zhou, a product designer and start-up founder who was Head of Product at Relevance AI.
+The channel focuses on hands-on AI experiments, coding-agent workflows, context engineering, and building production apps.
 
 ## Status
 
@@ -93,6 +92,7 @@ Not for someone who wants reference-grade depth, a durable archive, or a rigorou
 - 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live, no claim moved: the RSS feed still lists the 2026-12-14 video as newest, the third-party stats hold at 236K subscribers and 104 videos, the five Top 5 video titles re-verified through YouTube's oEmbed endpoint, and the AI Builder Club prices re-read unchanged in the raw page HTML ($37 monthly, $24/mo billed $289 annually, 1,281 builders).
 - 2026-12-31 - Rotation re-verification: a second December upload moved the newest RSS entry to "6 free github repo that prints $$$ for you" (2026-12-27), the third-party stats moved to 105 videos with subscribers and views held, and the AI Builder Club prices re-read unchanged ($37 monthly, $24/mo billed $289 annually, 1,281 builders).
 - 2027-01-02 - Reduced the Status section to the activity verdict and the newest-upload evidence per the owner Status ruling, removing the subscriber and view figures, the quiet-stretch and feed-outage trails, and the monetization line, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the video enumerations and the founder-background line; the facts are unchanged.
 
 ## See also
 

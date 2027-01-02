@@ -14,11 +14,9 @@ whatmodel.sh is a curl-first composite leaderboard that fits every public benchm
 
 ## What it is
 
-A terminal-first leaderboard: `curl whatmodel.sh` returns the overall table, query parameters (`ram=`, `gpu=`, `vram=`, `max=`) filter it to what a given machine can run and afford, and `?format=json` exposes the same data to scripts and agents.
-The scoring fits a single latent ability per model across 22,113 linked results with item response theory, pooling a level per evaluator run so one hot or cold setup cannot move a score ([method](https://whatmodel.sh/method)).
-It covers 998 ranked text models fit from 48,190 published benchmark results across 578 benchmarks, plus separate image, video, TTS, STT, and decision lists, publishes raw results and benchmark definitions as downloads, and measures API speeds itself with the raw runs published ([terms](https://whatmodel.sh/terms), [API](https://whatmodel.sh/api?format=json)) (coverage as of 2026-12-25).
-The application is public: the repository the Show HN links (github.com/jakemanger/whatmodel) is MIT-licensed TypeScript holding the scoring pipeline and the generated leaderboard pages, created 2026-09-28.
-It is operated by Merlinsbeard Pty Ltd, and the site's about-the-author card presents the creator as Jake, first name only, with social links; it launched with a Show HN on 2026-10-12 ([the thread](https://news.ycombinator.com/item?id=50053608)).
+A terminal-first composite leaderboard: it fits public benchmark results onto one item-response-theory scale per model, then filters by what your machine can run and afford, with a JSON view for scripts and agents.
+It is free to query, publishes its raw results and benchmark definitions as downloads, measures API speeds itself, and runs as a hosted site with its application open source under MIT.
+It is operated by Merlinsbeard Pty Ltd, presented on the site's author card as Jake, first name only.
 
 ## Status
 **Active.**
@@ -74,6 +72,7 @@ Not for citation as ground truth: one self-validated method, one operator, and n
 - 2026-12-25 - Rotation re-verification with every cited URL re-fetched: the board stamp moved to 2026-12-24 22:13 UTC and coverage to 998 ranked text models from 48,190 published benchmark results across 578 benchmarks (from 975, 46,407, and 576), and the board changed hands at the top for the second time this note has recorded, GPT-Ada (limited preview) newly first at 90 with GPT-6.3 Astra second at 87, Claude Opus 5.6 third at 86, and Claude Fable 5.2 fourth at 84 (the Astra-and-Fable pair that led through 2026-12-18), the 1 KB plain-text top 10, the JSON task taxonomy and comparison sets, the terms (last updated 2026-10-30, US$99/month through Stripe), the method's pair-accuracy statement and typical-error-2.3 figure, the help surface's lists line, and the one-story HN footprint unchanged, and the repository re-verified (pushed 2026-12-24T23:22:40Z, star figure unchanged by policy).
 - 2027-01-01 - Rotation re-verification with every cited URL re-fetched: the board stamp unchanged at 2026-12-24 22:13 UTC with coverage holding at 998 ranked text models from 48,190 published benchmark results across 578 benchmarks and the same GPT-Ada-led top four (90, 87, 86, 84), the 1 KB plain-text top 10, the JSON task taxonomy and comparison sets, the terms (last updated 30 October 2026, US$99/month through Stripe), the method's pair-accuracy statement and typical-error-2.3 figure, the help surface's lists line, and the one-story HN footprint unchanged, and the repository re-verified (pushed 2026-12-30T01:06:39Z, star figure unchanged by policy).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the query-parameter enumeration, the volatile coverage counts, and the launch and creation dates; the repository-README reference that grounded only the counts went with it, and the facts are unchanged.
 
 ## See also
 
@@ -91,5 +90,4 @@ Not for citation as ground truth: one self-validated method, one operator, and n
 - https://whatmodel.sh/?help=1 - the query-parameter surface behind the machine-fit and price-cap claims (re-fetched 200 via curl, 2027-01-01)
 - https://news.ycombinator.com/item?id=50053608 - the 2026-10-12 Show HN launch, two points and zero comments (re-fetched 200, 2027-01-01)
 - https://api.github.com/repos/jakemanger/whatmodel - the repository the Show HN links: created 2026-09-28, MIT, TypeScript, 43 stars as of 2026-10-29, pushed 2026-12-30 (re-fetched 200, 2027-01-01)
-- https://raw.githubusercontent.com/jakemanger/whatmodel/main/README.md - the repo's generated leaderboard behind the coverage counts (998 models, 48,190 results, 578 benchmarks, stamp 2026-12-24 22:13 UTC) (re-fetched 200, 2027-01-01)
 - https://hn.algolia.com/api/v1/search?query=%22whatmodel%22&tags=story - still exactly one story, the launch thread (re-fetched 200, 2027-01-01)

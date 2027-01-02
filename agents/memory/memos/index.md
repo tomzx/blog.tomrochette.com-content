@@ -17,10 +17,9 @@ MemOS is MemTensor's Apache-2.0 memory operating system for LLMs and agents: a g
 
 ## What it is
 
-MemOS 2.0 ("Stardust") from MemTensor, with the arXiv paper (2507.03724) behind the architecture.
-The engine unifies store, retrieve, and manage for long-term memory: a graph you can inspect and edit rather than a black-box embedding store, multi-modal memory (text, images, tool traces, personas), MemCube knowledge bases with isolation and controlled sharing, asynchronous ingestion through MemScheduler, and natural-language memory feedback for correcting or replacing existing memories.
-Four entry points: a hosted cloud API, self-hosting via docker compose against Neo4j plus Qdrant, and cloud or fully-local plugins.
-The plugin line is the distribution strategy: official OpenClaw plugins (cloud and local, March 2026), Hermes Agent local plugins (April and May 2026), and a DeepSeek Harness connection (August 2026) that adds automatic recall and background capture to dsh without modifying its core.
+A graph-backed memory engine from MemTensor that unifies store, retrieve, and manage for long-term memory: a graph you can inspect and edit rather than a black-box embedding store, multi-modal memory (text, images, tool traces, personas) in MemCube knowledge bases with isolation and controlled sharing, and natural-language feedback for correcting or replacing memories.
+It runs as a hosted cloud API, a self-hosted docker compose stack over Neo4j plus Qdrant, and official cloud or fully-local plugins for OpenClaw, Hermes, and DeepSeek Harness.
+Free and open source under Apache-2.0, with the hosted cloud selling Free, Starter, Pro, and Enterprise tiers.
 
 ## Status
 
@@ -106,6 +105,7 @@ Not for anyone needing published hosted pricing, independent benchmark evidence,
 - 2027-01-01 - Volatile re-verification: no release after v2.0.36 and the plugin train still topping at memos-local-plugin-v2.0.22 (2026-12-19, re-read on the releases list); the batch past the tag stays at 19 commits (newest December 19) and the pushed_at movement to 2026-12-31 sits outside the default branch; no facts changed.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version branding, the component enumeration, and the plugin arrival history; the arXiv-paper reference grounding only that removed mention went with it, and the facts and the references that still ground claims are unchanged.
 
 ## See also
 
@@ -120,7 +120,6 @@ Not for anyone needing published hosted pricing, independent benchmark evidence,
 - https://github.com/MemTensor/MemOS - repository, push record, description
 - https://raw.githubusercontent.com/MemTensor/MemOS/main/README.md - features, the four entry points, plugin news timeline, and the OmniMemEval benchmark table
 - https://memos-docs.openmem.net/ - documentation root (the README's home/overview deep link returned 404 at fetch time, recorded here)
-- https://arxiv.org/abs/2507.03724 - the MemOS paper: a memory OS for AI systems
 - https://pypi.org/pypi/MemoryOS/json - MemTensor's PyPI package (MemoryOS) at 2.0.33; the bare MemOS name belongs to an unrelated project
 - https://memos.openmem.net/ - the hosted platform's landing page, now carrying the Free/Starter/Pro/Enterprise price table, re-verified unchanged as of 2026-10-11 (client-rendered on the 2026-10-06 fetch)
 - https://hn.algolia.com/api/v1/items/44945613 - the August 2025 story (2 points, 0 comments), the thin-discussion record

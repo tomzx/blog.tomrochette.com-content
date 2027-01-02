@@ -16,12 +16,9 @@ Visual Studio 2026 is Microsoft's Windows IDE (version 18.x, GA November 11, 202
 
 ## What it is
 
-The full Windows IDE for .NET, C++, and the domains Visual Studio has carried for decades, proprietary, with a free Community edition under license limits.
-**The AI stack is GitHub Copilot end to end: chat with agent mode and MCP servers, a Plan agent that saves Markdown plans in `.copilot/plans/`, built-in Debugger and Profiler agents, a Git agent that reviews changes and explores pull requests, repository and user-level custom agents, and built-in .NET and Azure skills from 18.8 on.**
-Cloud agents arrived in 18.1: Copilot Chat connects to remote coding sessions that open issues and pull requests in the connected GitHub repository.
-The September 2026 update (18.10) added the BYOK preview, enabled by default across Community, Professional, and Enterprise, connecting Microsoft Foundry, OpenAI, Anthropic, and Ollama deployments (custom endpoints for OpenAI and Ollama), with a new Agent (Preview) built on the same GitHub Copilot SDK that powers the Copilot CLI.
-The October 2026 update (18.11) extends that SDK bet to the whole chat: an opt-in new Copilot chat experience moves Ask mode, Agent mode, and the chat infrastructure onto the same foundation as the Copilot CLI and the GitHub Copilot app.
-The November 2026 update (18.12) makes that new Copilot Chat experience the default for eligible accounts and brings the conventions this section tracks with it: the solution-root AGENTS.md file plus organization custom instructions feed every session through AI Customization, skills get per-skill enablement controls, MCP servers get a management page, and AI Customization's model management accepts Anthropic Messages, OpenAI Responses, and Completions API formats with multiple connections per provider.
+Microsoft's full Windows IDE for .NET and C++, proprietary, with a free Community edition under license limits.
+GitHub Copilot is built in end to end: chat with agent mode and MCP servers, built-in agents for debugging, profiling, and Git review, cloud agents that open issues and pull requests on GitHub, and a BYOK preview connecting other providers including Ollama.
+It updates on a monthly feature-and-servicing cadence.
 
 ## Status
 
@@ -86,6 +83,7 @@ Not for cross-platform teams, and not for anyone who wants an open client or pre
 - 2026-12-26 - Rotation re-verification, every cited URL re-fetched live: the release-notes head stands at 18.13.2 (December 16) with no servicing release above it, and the pricing page's dollar figures are back on the fetched page after the 2026-12-20 fetch dropped them, the ladder re-verified unchanged ($45 and $250 monthly, $99.99 and $499.92 standard annual renewing at $66.59 and $214.09, IDE standalone $499).
 - 2027-01-01 - Rotation re-verification, every cited URL re-fetched live: recorded 18.12.2 (security advisories spanning ten CVEs: .NET and ASP.NET Core denial-of-service, a .NET remote code execution, and an ASP.NET Core information disclosure) as the servicing release under the 18.13 chain, with 18.13.2 (December 16) still the head, and the pricing ladder re-verified unchanged ($45 and $250 monthly, $99.99 and $499.92 standard annual renewing at $66.59 and $214.09, IDE standalone $499); the Copilot docs, the GA post, and the RAM thread (26 points) stand.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the version-train narrative, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version-by-version feature history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

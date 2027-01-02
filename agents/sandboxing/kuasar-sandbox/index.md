@@ -17,10 +17,9 @@ Kuasar Sandbox is a self-hosted, Apache-2.0 microVM sandbox platform that runs a
 
 ## What it is
 
-A high-density microVM platform for Agent, Serverless, and RL workloads (the repository's own description), deployed on your own Linux infrastructure from a published node-infra image, with the quickstart needing no source build, registry, or hand-built overlay filesystem.
-Guests pause with process memory and disk state saved and resume as the same logical session, or restart with disk-only state when a fresh process is preferable, and instances are created, commanded, and reset through a documented lifecycle.
-The API surface is the existing E2B Python SDK: clients point E2B_API_URL, E2B_API_KEY, and E2B_DOMAIN at the platform, with the docs pinning e2b==2.25.1 per release.
-A sibling orchestrator repository owns multi-node clusters, managed lifecycle API fields, and state transitions; the main repository carries the docs index, templates, storage and cache tiers, and a Workbench development tool.
+A self-hosted, high-density microVM sandbox platform for agent, serverless, and reinforcement-learning workloads on your own Linux infrastructure, with guests pausing and resuming with their process memory and disk state intact.
+Clients connect through the E2B Python SDK, so existing E2B pipelines point at it without code changes.
+Free and open source under Apache-2.0, published on GitHub by the kuasar-sandbox organization.
 
 ## Status
 
@@ -74,6 +73,7 @@ Not for anyone needing adoption, external validation, a current SDK line, or a p
 
 - 2027-01-01 - Volatile refresh: the 0.5.0 preview train moved twice more (release-v0.5.0-preview.20261231.2 published 2026-12-31 09:43 UTC and release-v0.5.0-preview.20270101 published 2027-01-01 02:16 UTC, both prerelease objects, the latter the newest release object) beside v0.4.0 the newest stable release, with main slimming Workbench archives and adding offline Piloter and K3s support on x86, and the repository pushed 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the setup notes, the environment-variable enumeration, and the repository inventory; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

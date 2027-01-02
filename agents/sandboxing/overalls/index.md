@@ -15,11 +15,9 @@ Overalls is Geoffrey Huntley's self-hosted, MIT-licensed platform of persistent 
 
 ## What it is
 
-A self-hosted platform for development machines and the AI agents that work on them: every machine is a Firecracker microVM with its own kernel and a ZFS disk (up to 500 GiB) that survives stop, start, resize, clone, and relocation.
-Guests run NixOS (default), Ubuntu 26.04 LTS, or Windows Server 2025, with AlmaLinux, FreeBSD, and illumos marked experimental.
-The Elixir monorepo splits into small services: Marshall (the Phoenix/Ash control plane with Cedar authorization), Lilly (per-host Firecracker runners), Porsche (SSH management), Audi (DNS and ingress), Brady (egress proxy and cache), Ziggy (inference proxy), and Galileo (integration gateway).
-A built-in agent works in threads on any machine and keeps going after you close the laptop; Claude Code and Codex come preinstalled, and no API key ever sits inside a guest.
-Made by Geoffrey Huntley (the Ralph loop author) with support from Antithesis, Cachix, and Namespace Labs; there is no hosted service.
+A self-hosted platform of persistent Firecracker microVM development machines for AI agents: every machine has its own kernel and a durable disk that survives stop, start, resize, clone, and relocation, and guests run NixOS by default with Ubuntu and Windows options.
+A built-in agent works in threads on any machine and keeps going after you close the laptop, and no API key ever sits inside a guest.
+Free and open source under MIT, made by Geoffrey Huntley with support from Antithesis, Cachix, and Namespace Labs, with no hosted service.
 
 ## Status
 
@@ -80,6 +78,7 @@ Not for laptop-scale users (a wrapper like Fence or Landrun is the lighter answe
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and alive (the repository and its website repository, the platform site, the architecture and security pages, the loop announcement, the 2-point loom-era thread, the redirecting loom URL, the coverage search still finding no independent Overalls coverage); the README banner still reads "Overalls launches on 12 November 2026" over the research-preview notice, forty-six days past the announced date, trunk advancing from 2,393 to 2,394 commits with its newest commit still the 2026-12-21 devenv dependency bump, and still no release or tag, so the passed-launch reading stands.
 - 2026-12-31 - Preflight repair: the 2026-12-30 redesign of the overalls-website repository turned the site into a single page and the architecture.html and security/ paths now answer 404, so the component map and the disclosure policy are re-cited to their 2026-10-22 Wayback captures, with the reporting mechanics also grounded in the repository's SECURITY.md (whose canonical-URL clause still names the dead security path); the Status paragraph's trunk reading aligned to the recorded 2026-12-28 rotation (2,394 commits, the 2026-12-21 devenv dependency bump newest, pushed 2026-12-21), re-read unchanged on 2026-12-31.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the service-component enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

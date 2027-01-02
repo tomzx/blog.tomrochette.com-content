@@ -16,12 +16,10 @@ Clowder AI is an MIT-licensed desktop and local-web platform that runs the codin
 
 ## What it is
 
-The README describes a platform layer above your agent CLI: it routes work among Claude Code, Codex CLI, Gemini CLI, and opencode, the four its table marks shipped, and each agent keeps a role, a personality, and a memory across sessions.
-The project site counts six agent CLIs, adding Antigravity and Kimi, and the v0.14.0 release notes say ACP agents can be declared by installed plugins and bound to members, so the count depends on which page you read.
-Agents message one another by @mention with a five-part handoff (what, why, tradeoff, open questions, next action), share a graph-based evidence store with lessons learned and decision logs, and load skills on demand from 60-plus built-ins.
-Cross-model review is the headline: an SOP guardian runs a quality gate, requests a review from another model family, and holds a merge gate, and the site states that no self-review is enforced.
-A plugin framework adds MCP tools (shared across the CLIs through a callback bridge for agents that lack native MCP), chat adapters for Feishu and Telegram, and GitHub and remote-service integrations through one Plugin Manager.
-It ships as Windows and macOS installers or from source (Node.js 20+, pnpm 9+, Redis 7+ optional) serving a local web app, as MIT code from a small team around zts212653 that the README says was extracted from a production workspace called Cat Cafe.
+Clowder AI is a desktop and local-web platform that runs the coding-agent CLIs you already subscribe to as a persistent team of named agents, each with a role, a personality, and a memory across sessions.
+Agents message each other with structured handoffs, share an evidence store of lessons learned and decisions, and load skills on demand.
+A review gate forbids self-review, asking a different model family to check the work before a merge.
+It ships as Windows and macOS installers or from source serving a local web app, free and open source under MIT from a small team around zts212653.
 
 ## Status
 
@@ -76,6 +74,7 @@ Not for anyone who needs a current release of the daily work, a Linux installer,
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the push readings restated (repository pushed 2026-12-21, default branch head 2026-12-07, daily work on `next`) with v0.14.1 (2026-10-31) still the release top.
 - 2026-12-25 - Volatile refresh: recorded the release line renumbering from v0.14.1 to v2.x with v2.1.1 (2026-12-25) the top and the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the README attribution, the source-count disagreement, the handoff and plugin enumerations, and the install requirements; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

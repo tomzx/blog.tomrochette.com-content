@@ -16,10 +16,8 @@ NanoJev is an individual developer's MIT-licensed nano replica of Jev: a 0.6B pa
 
 ## What it is
 
-A complete training pipeline in the Jev pattern: a state, a question, and candidates go in, complete probability distributions come out, with Choice running set attention over 2 to 255 candidates, Boolean a sigmoid, and ordered Score a distribution over 2 to 10 levels.
-One shared checkpoint handles four game tasks (a 50x50 maze, Snake, ViZDoom Basic aiming, and ViZDoom Predict Position moving-target shots), served by a script exposing `POST /api/evaluate` after loading the model once.
-Weights live at C-Tianyu/NanoJev and the mixed-task dataset at C-Tianyu/NanoJev-Data, both downloadable without signing in, pinned to the `unified-games-v1` revision.
-The code is MIT, by an individual developer signing as Tianyu (43 GitHub followers), and RLCD post-training sits on the public roadmap rather than in the shipped model, which is plain cross-entropy SFT.
+NanoJev is an MIT-licensed decision model by an individual developer signing as Tianyu, a 0.6B model that returns probability distributions over supplied candidates with zero output-token decoding.
+It is trained for four game tasks (a maze, Snake, and two ViZDoom aiming tasks), it self-hosts behind a small local serving endpoint, and its weights and training dataset are downloadable from Hugging Face without signing in.
 
 ## Status
 
@@ -81,6 +79,7 @@ The disagreeable claim I will defend: NanoJev beating hosted Jev at three of fou
 - 2026-12-19 - Volatile re-verification after the pushed-date move to 2026-12-18: three evening commits added a CITATION.cff and a README citation section citing NanoJev as "A Nano Replica of Jev" (the README otherwise unchanged, still leading with System1-Arena and JevHarness with RLCD on the roadmap), and the rolling-month counters re-read with a fresh as-of date (weights 797 downloads and 96 likes, dataset 483 and 12, window drift with no trend read into it); the HN submission still 2 points with zero comments.
 - 2026-12-27 - Rotation re-verification: all six references re-fetched and live, the repository still pushed 2026-12-18 on the citation commit batch (forks refreshed to 270), the README re-read with the citation title heading it and System1-Arena, JevHarness, and the RLCD roadmap line all present, the HN submission still 2 points with zero comments, the weights still license-less, and the rolling-month counters re-read with a fresh as-of date (weights 757 downloads and 97 likes, dataset 413 and 12, window drift with no trend read into it); nothing material moved.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the mechanism walkthrough, the endpoint and revision details, and the follower count; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

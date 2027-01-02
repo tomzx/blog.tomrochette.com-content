@@ -16,10 +16,9 @@ LangGraph is LangChain's MIT-licensed, low-level orchestration runtime for build
 
 ## What it is
 
-A Python and JavaScript library from LangChain that builds agents as graphs of steps and model calls coordinated through shared state.
-The documentation's pitch is durable execution, real-time streaming, human-in-the-loop interrupts, and persistence, which is the machinery the session-oriented columns in the orchestration matrix implement for you.
-The core is open source under MIT; LangChain's commercial LangSmith platform is a separate product the documentation references throughout, and I record no prices for it here.
-LangGraph shows up in eight other section articles (this category's feature matrix, the Agno and LangChain notes, and the control-planes coverage among them) without having had a note of its own until now.
+LangGraph is a free MIT-licensed Python and JavaScript library from LangChain that builds stateful agents as graphs of steps and model calls coordinated through shared state.
+Its core primitives are durable execution, real-time streaming, human-in-the-loop interrupts, and persistence.
+LangChain's commercial LangSmith platform is a separate paid product layered on top of it.
 
 ## Status
 
@@ -103,6 +102,7 @@ Not for engineers who want a dashboard, worktrees, and a review flow around exis
 - 2026-12-28 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the npm last-week endpoint re-read at 4,811,350 downloads for the week ending 2026-12-27 and the push refreshed to 2026-12-27 (repo-level), with 1.3.6 still the latest release and PyPI matching.
 - 2026-12-29 - Volatile refresh: recorded the checkpointpostgres package line opening at checkpointpostgres==3.3.1 (2026-12-29).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the documentation commentary and the corpus cross-reference sentence; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -17,9 +17,8 @@ Crush is Charm's terminal coding agent: a single Go binary that pulls context fr
 
 ## What it is
 
-**An LSP-enhanced TUI: language servers feed it context the way they would an IDE, on top of multi-model chat with mid-session model switching.**
-It speaks MCP (stdio, http, sse, with OAuth), supports the Agent Skills standard including Claude-format skill directories, and initializes projects with an AGENTS.md (plus CRUSH.md for Crush-specific rules).
-Configuration is a `crushrc`, which is literally Bash, and its model catalog auto-updates from [Catwalk](https://github.com/charmbracelet/catwalk), a community database.
+Crush is a free terminal coding agent from Charm, shipped as a single Go binary with no runtime dependencies under the FSL-1.1-MIT license.
+It pulls context from language servers the way an IDE would, chats with multiple models including local ones, and switches models mid-session, with its model catalog updating from a community-maintained database.
 It runs on macOS, Linux, Windows, Android, and the BSDs.
 
 ## Status
@@ -94,6 +93,7 @@ Not for license-restricted organizations or communities that relitigate 2025.
 - 2026-12-28 - Rotation re-verification, re-fetching every cited reference (all live): v1.2.1 (published December 24) still the newest release with the rolling nightly tag (December 27) beside it, commits refreshed to 5,376 (GitHub API, as of 2026-12-28, from about 5,333 as of 2026-12-23), the default branch pushed 2026-12-28, and the FSL page, the charm.land welcome-home post, the catwalk model database, and the launch thread re-read live, against the GitHub API and the fetched pages.
 - 2026-12-30 - Volatile pass: the default branch pushed 2026-12-30 (GitHub API), with v1.2.1 (published December 24) still the newest stable on the releases feed, against the GitHub API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the file, protocol, and tool-name enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

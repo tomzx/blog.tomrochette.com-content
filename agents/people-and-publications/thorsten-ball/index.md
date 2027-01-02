@@ -16,10 +16,10 @@ Thorsten Ball is the co-founder and co-creator of Amp and the author of the self
 
 ## What it is
 
-A German programmer, now co-founder of Amp Frontier Corporation after Amp spun out of Sourcegraph in December 2025, with earlier stints at Zed and two runs at Sourcegraph.
-He self-published Writing An Interpreter In Go (2016) and its sequel Writing A Compiler In Go, sold direct as ebooks ($29 each, $50 bundled) plus Amazon paperbacks, and they remain the standard build-it-yourself path into language internals.
-Since April 2023 he has written Register Spill, a Substack newsletter of engineering observations and link digests, over 9,000 subscribers as of 2026-09-24.
-On the Amp side he publishes docs, news posts, and a 26-minute working-day screencast that shows his actual threads, orbs, and production rollouts.
+A German programmer, now co-founder of Amp Frontier Corporation, with earlier stints at Zed and Sourcegraph.
+He self-published Writing An Interpreter In Go and its sequel Writing A Compiler In Go, sold as ebooks and paperbacks.
+He writes Register Spill, a Substack newsletter of engineering observations and link digests.
+On the Amp side he publishes docs, news posts, and a working-day screencast of his real agent-driven development.
 
 ## Status
 
@@ -87,6 +87,7 @@ Not for readers who want vendor-neutral tool comparisons, budget harness options
 - 2026-12-17 - Rotation re-verification, every cited URL re-fetched and live: Register Spill still at #107 (2026-11-21, per the feed fetched this run), a near-four-week pause in the near-weekly cadence, the Amp news window still ending December 3 with the Amp at Honeycomb note (2026-12-10) still the newest Chronicle entry, the Raising an Agent pointer still at season 2 episode 9 (December 9, "How to Spin Out Your Company"), and the books, prices, and GitHub follower count held (3,316).
 - 2026-12-26 - Rotation re-verification, every cited URL re-fetched and live: Register Spill still at #107 (2026-11-21, per the feed fetched this run), a five-week pause the issue itself announced in advance as the last Joy & Curiosity of the year, back in January, the Amp news window still ending December 3 (the Hot-Swappable Orbs item's slug moved to orb-cleanup, the old slug now 404ing) with the Amp at Honeycomb note (2026-12-10) still the newest Chronicle entry, the Raising an Agent pointer still at season 2 episode 9 (December 9, "How to Spin Out Your Company"), and the books, prices, and GitHub follower count held (3.3k).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the spinout and start dates, the book prices, the subscriber count, and the feature enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

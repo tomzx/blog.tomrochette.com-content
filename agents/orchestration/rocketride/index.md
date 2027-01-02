@@ -14,11 +14,9 @@ RocketRide is an open-source AI meta-harness: a visual canvas and a C++ engine t
 
 ## What it is
 
-**It is a pipeline runtime first, and it earns the harness label by claiming the whole stack behind an AI application, not only the agents.**
-A pipeline is a `.pipe` file, plain JSON that starts from a source node (webhook, chat, or file drop), wires nodes on a canvas rendered inside VS Code or Cursor, and ends in a response node that your own code calls.
-Nodes cover LLM providers, vector and graph stores, OCR, NER, PII anonymization, and agents, and the docs list CrewAI, LangChain, LlamaIndex, and Deep Agents agents that run as nodes in one pipeline.
-The engine is written in C++ around a multithreaded runtime, ships for Linux, macOS, and Windows as a native archive or a Docker image, and is published under the MIT license by the rocketride-org organization.
-Coding agents drive it rather than run under it: the engine serves an MCP endpoint whose 33 tools let a connected assistant build, validate, run, and observe pipelines, and a VS Code extension and an Open VSX package carry the canvas.
+A pipeline runtime that builds, runs, and observes agent and data pipelines: pipelines are plain JSON files wired on a visual canvas inside VS Code or Cursor, and agent frameworks such as CrewAI and LangChain run as nodes in one pipeline.
+It ships for Linux, macOS, and Windows as a native archive or a Docker image, and is reached from an IDE extension, a CLI, Python or TypeScript SDKs, or a built-in MCP server that lets a connected coding agent build, validate, run, and observe pipelines.
+Free and open source under MIT, made by the rocketride-org organization.
 
 ## Status
 
@@ -75,6 +73,7 @@ Not for anyone looking to orchestrate parallel coding agents, since RocketRide h
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the four v1.7.0 trains still the newest stable releases with the server-v4.0.0-prerelease and vscode-v2.0.0-prerelease line opened 2026-12-30 recorded past them; the README re-read still carrying the CrewAI and LangChain node support, the no-enterprise-edition MIT statement, and the battle-tested claim.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pipeline walkthrough, the node enumeration, the tool count, and the positioning claim; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

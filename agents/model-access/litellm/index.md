@@ -16,12 +16,9 @@ LiteLLM is the dominant self-hosted AI gateway, a Python SDK plus proxy server t
 
 ## What it is
 
-BerriAI's gateway ships in two pieces: a Python SDK, a drop-in OpenAI-format client for 100+ providers, and a self-hosted proxy server with virtual keys, per-key budgets, rate limits, an admin UI, and spend tracking.
-The Router adds retries, fallbacks, and load balancing across deployments, so an agent survives a single provider's outage or rate limit.
-The proxy now also fronts MCP servers and A2A agents, making one deployment the gateway for models, tools, and agents at once.
-The docs now sell a Decisions API on one /v1/decisions endpoint over decision models, and a leaner litellm-core SDK install without the bundled dashboard.
-A Rust core is in beta, and the repo description now reads "Rust core with Python SDK".
-The core is MIT licensed; the `enterprise/` directory ships under a separate commercial license.
+BerriAI's gateway ships as a Python SDK, a drop-in OpenAI-format client for 100+ providers, and a self-hosted proxy server with virtual keys, per-key budgets, rate limits, an admin UI, and spend tracking.
+The router adds retries, fallbacks, and load balancing across deployments, so an agent survives a single provider's outage or rate limit, and the same proxy fronts MCP servers and A2A agents as well as models.
+The core is MIT licensed, with the enterprise features under a separate commercial license.
 
 ## Status
 
@@ -120,6 +117,7 @@ My disagreeable claim: below three providers, self-hosting LiteLLM is negative v
 - 2026-12-28 - Push refresh: the 12-27 evening and 12-28 pushes fixed context-window-fallback retry billing, final-chunk provider fields, wildcard auto-router answers, and fallback-key matching, added team-level MCP server permissions and role templates, and moved the together_ai DeepSeek-V4.1-Flash-1214-spot cost-map row to Together's new API price, with v1.115.1 (2026-12-25) still the latest stable release (as of 2026-12-28); stars stand at their 2026-10-16 verification.
 - 2026-12-30 - Release and push refresh: v1.116.0 released 2026-12-29 evening (virtual key model aliases in Key Info, streamed refusal chunks kept, tool call names rejoined across deltas, Terraform zero limits and clear_fields on litellm_team, and allowed_tools plus AWS SigV4 on litellm_mcp_server), the v1.108.36 LTS patch (2026-12-30) observed on the older line as a recorded fact, and the 12-30 pushes kept admin connector tool names working, counted tokens once on Redis answers, showed key identifiers and prices in hosted admin results, and moved session retries off just-failed pods, with v1.116.0 the latest stable release (as of 2026-12-30); stars stand at their 2026-10-16 verification.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the docs and repo-description commentary and the feature-arrival lines; the facts and the references that still ground claims are unchanged.
 
 ## See also
 
@@ -133,7 +131,7 @@ My disagreeable claim: below three providers, self-hosting LiteLLM is negative v
 
 - https://github.com/BerriAI/litellm - the subject repository's canonical page, the page membership greps and liveness checks resolve the note by.
 - https://api.github.com/repos/BerriAI/litellm - the repository API: pushed 2027-01-01, grounding the Status activity line.
-- https://docs.litellm.ai/docs/ - the docs: the SDK and proxy feature claims, 100+ providers, the MCP and A2A gateway, the Rust beta, the Decisions API, and the litellm-core lean SDK install.
+- https://docs.litellm.ai/docs/ - the docs: the SDK and proxy feature claims, 100+ providers, and the MCP and A2A gateway.
 - https://docs.litellm.ai/docs/enterprise - the enterprise feature gates: SSO free up to 5 users and the four-recent-minors support window.
 - https://raw.githubusercontent.com/BerriAI/litellm/main/LICENSE - the MIT license text with the enterprise/ directory carve-out. <!-- preflight-license: unknown -->
 - https://futuresearch.ai/blog/litellm-attack-transcript/ - the minute-by-minute discovery of the March 2026 PyPI compromise, its payload behavior, and PYSEC-2026-2.

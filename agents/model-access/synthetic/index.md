@@ -16,8 +16,8 @@ Synthetic (synthetic.new) sells flat monthly subscriptions and pay-per-token bil
 
 ## What it is
 
-A privacy-focused inference provider that runs open-weight models itself rather than reselling closed APIs, with "always-on" models included in subscriptions and usage-based billing for enterprise and on-demand needs.
-Any OpenAI-compatible tool works against api.synthetic.new/v1 (Anthropic-compatible /messages endpoints exist too), and OpenCode ships Synthetic as a native provider you select with /connect.
+A privacy-focused inference provider that runs open-weight models itself on its own US and EU infrastructure rather than reselling closed APIs, with "always-on" models included in subscriptions and usage-based billing for enterprise and on-demand needs.
+Any OpenAI-compatible tool works against its API (Anthropic-compatible endpoints exist too), and coding harnesses like OpenCode ship it as a native provider.
 
 ## Status
 
@@ -82,6 +82,7 @@ My most contestable claim: the "3x Claude limits" line is the weakest reason to 
 - 2026-12-23 - Rotation re-verification: every cited source re-fetched live with Go $9, Standard $30, Big $90, and Bigger $300, the weekly credits, Fast and Infinite modes, and the 1-reset-per-month row unchanged and no price moved; the models docs renamed the syn:large:text target to DeepSeek-V4.1-Flash-1214, the dated-suffix successor of the recorded Flash-1017 row, with the syn: and infinite: aliases and the rotation warning intact; the Show HN thread re-fetched live; the critical Reddit thread answered 403 again.
 - 2026-12-29 - Rotation re-verification: every cited source re-fetched at 200 with Go $9, Standard $30, Big $90, and Bigger $300, the weekly credits, Fast and Infinite modes, and the 1-reset-per-month row unchanged and no price moved; the pricing page's condensed fetch reads the same four tiers, while its raw HTML now carries eleven struck feature lines in a sequence that does not match the recorded 2026-12-11 two-card strike mapping (a comparison-table layer or a card restructure, not separable in this fetch), so the strike-state claim stands at its 2026-12-11 reading pending a card-level re-read next rotation; the Show HN thread live; the critical Reddit thread answered 403 again.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the endpoint and command naming; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

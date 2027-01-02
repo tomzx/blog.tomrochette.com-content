@@ -17,13 +17,9 @@ Repomix is an MIT-licensed CLI (npm, Homebrew, Docker) that packs an entire repo
 
 ## What it is
 
-**One command, one file, four formats.**
-`repomix` emits XML (default, aligned with Anthropic's XML-tag guidance), Markdown, JSON, or plain text, git-aware through .gitignore, with per-file and total token counts (o200k_base default) and a `--token-budget` flag that fails CI when the pack exceeds a limit.
-Security is built in: Secretlint scans for credential patterns and excludes matching files.
-`--compress` runs tree-sitter extraction of signatures and structure (experimental, vendor-claims about 70% token reduction), and `--include-logs`/`--include-diffs` add git history.
-Remote packing takes any GitHub URL, branch, or commit, with remote repo configs untrusted by default, and an MCP server mode (also experimental) exposes pack, read, grep, and file-read tools with a sandbox flag confining it to a workspace root.
-It also generates Claude agent skills and Claude Code plugins, runs in watch mode, and has Chrome, Firefox, and community VSCode extensions plus a web UI at repomix.com.
-It is built by Kazuki Yamada (yamadashy), sponsored by Warp and CodeRabbit.
+A command-line tool that packs an entire repository into a single AI-friendly file for feeding to a model, git-aware, with token counts and a budget mode that fails CI when the pack exceeds a limit.
+It scans for credential patterns before packing, can compress code to just its signatures, packs remote GitHub repositories directly, and offers an optional MCP server mode that lets coding agents read and grep the pack.
+It ships browser and editor extensions plus a web UI, and is built by Kazuki Yamada.
 
 ## Status
 
@@ -103,6 +99,7 @@ My disagreeable claim: for small and mid repos, a Repomix pack plus a good model
 - 2026-12-31 - Recorded main's unreleased 2026-12-31 round above v1.20.0 (the compression-quality wave #2326: multiline base-class-selecting expressions, object literals, and arrow expressions omitted from compressed class headers with Lua signature conflicts limited to visible same-row imports, Lua condition imports preserved beside inline functions, and multiline factory bodies kept out of compressed class headers; @repomix/strip-comments updated to 3.0.0 #2327; the skills round measuring packs after an edit and retiring instructions on macOS #2328; and the website docs round #2329 and #2330), 394 commits above the tag at the compare re-check (was 194); no release since v1.20.0 (releases feed re-checked); the trailing-month npm figure refreshed (1,230,155 summed 2026-11-30 to 2026-12-30, one zero day, beside the 1,181,929 read for the prior window).
 - 2027-01-01 - Corrected the 2026-12-31 round as partial (the same-day read stopped at the #2329 and #2330 docs merges, per the correction convention) and recorded the wave's tail (@repomix/strip-comments updated again to 3.1.0 with an output-length check before trimming #2332, the pack output written without joining it into one string, the monorepo-guide and scripts-and-CI docs round, and the 12-31 afternoon file-processor, prompt-stream, and terraform rounds #2345 through #2347, #2342 and #2343, and #2341 with #2339), 460 commits above the v1.20.0 tag at the compare re-check (was 394); no release since v1.20.0 (feed re-checked, main newest-committed 2026-12-31); the commit count and the trailing-month npm figure refreshed (5,917 and 1,266,543 summed 2026-12-01 to 2026-12-31, no zero day, beside the 1,230,155 read for the prior window).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the flag and command enumerations, the format and extension lists, and the sponsor line; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

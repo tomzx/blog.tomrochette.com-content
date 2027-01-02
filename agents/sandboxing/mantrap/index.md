@@ -14,10 +14,9 @@ mantrap is a local-first Linux CLI that runs untrusted agent commands inside a d
 
 ## What it is
 
-A Python 3.10+ CLI, installed with pip, that wraps each command in a bubblewrap namespace: only filesystem paths you list are visible, network access is off, the environment is cleared except for allowlisted variables, and resource limits are enforced.
-It adds approval gates and a tamper-evident audit trail, and takes snapshots through rsync.
-The sandbox is fail-closed by design: if enforcement cannot be guaranteed, mantrap exits rather than running exposed.
-It is MIT-licensed and built by a solo maintainer (arynull), with no company behind it.
+A Linux CLI that wraps each command in a deny-by-default bubblewrap namespace: only filesystem paths you list are visible, network access is off, the environment is cleared except for allowlisted variables, and resource limits are enforced.
+It adds approval gates, a tamper-evident audit trail, and rsync snapshots, and it is fail-closed: when enforcement cannot be guaranteed, mantrap exits rather than running exposed.
+Free and open source under MIT, built by solo maintainer arynull.
 
 ## Status
 
@@ -70,6 +69,7 @@ Not for macOS or Windows hosts, and not for teams that need vendor support or an
 
 - 2027-01-01 - Volatile refresh recording v1.7.11 (2027-01-01 07:02 UTC, policy YAML duplicate keys rejected instead of silently keeping the last value, a repeated `network:` block or gate `action:` no longer overriding the first without a sign, merge keys keeping their meaning), the newest release moving v1.7.10 -> v1.7.11, PyPI carrying 1.7.11 (fetched 2027-01-01), with the repository pushed 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pip install note and the runtime-version requirement; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

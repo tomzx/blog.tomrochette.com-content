@@ -16,11 +16,10 @@ agentacct is a free, MIT-licensed local dashboard and TUI that turns coding-agen
 
 ## What it is
 
-agentacct reads the local session files of detected coding-agent clients (Claude Code, Codex, OpenCode, and more) and joins two evidence streams on the client ids the logs carry, keeping claims and checks apart.
-Each Work Receipt brings together the participating sessions, the recorded outcome, the estimated cost, the claims, and the checks, and a failed attempt stays visible in the history.
-Work groups anchor a project folder, so you see which agents worked there on one shared timeline, and the dashboard lists the latest recorded work with its client, activity time, outcome, evidence, and cost.
-Usage views filter by date, agent, model, and provider and total the same rows by agent and model, and a top bar says how fresh the local data is.
-It installs with `pipx install agentacct` and `agentacct onboard`, runs as `agentacct tui` or a signed macOS app, and ships as the `agentacct` package on PyPI.
+agentacct reads the local session files of coding-agent clients such as Claude Code, Codex, and OpenCode and joins the claims and the checks in those logs on the client ids they carry.
+Each Work Receipt brings together the participating sessions, the recorded outcome, the estimated cost, the claims, and the checks for one task, and a failed attempt stays visible in the history.
+It runs locally as a dashboard, a TUI, or a signed macOS app, with work groups that show every agent's work in one project folder on a shared timeline and usage views that filter and total the same records by agent and model.
+It is free and open source under MIT, shipped as the `agentacct` package on PyPI, with the copyright held by the agentacct contributors.
 
 ## Status
 
@@ -76,6 +75,7 @@ Not for anyone who wants a tool that leaves client configs untouched, or anyone 
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-10-03, v0.12.11 the newest GitHub release and PyPI upload at 44 versions); open issues unchanged at 36 through the issues-only endpoint with the repos endpoint reading 62 counting open pull requests; forks 81 to 80 and the contributor count 6 to 7 through the anon-inclusive contributors list, both swept through the Status and the Caution; the empty Hacker News footprint unchanged.
 - 2027-01-01 - The Compared-to agentsview figure moved from 75 to the current 79 listed session sources (owed by the 2026-12-30 recount sweep).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pipx install commands, the CLI command names, and the view-by-view walkthrough; the facts and the references are unchanged.
 
 ## See also
 

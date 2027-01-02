@@ -16,13 +16,9 @@ ClawTrace is a hosted tracing and cost-attribution platform for OpenClaw agents:
 
 ## What it is
 
-The `@epsilla/clawtrace` plugin intercepts eight OpenClaw hook types (`session_start`, `session_end`, `llm_input`, `llm_output`, `before_tool_call`, `after_tool_call`, `subagent_spawning`, `subagent_ended`) and batches events to a hosted ingest service.
-The pipeline writes partitioned JSON to cloud storage, materializes it through Databricks into Iceberg tables, exposes it as a Cypher graph in PuppyGraph (Tenant, Agent, Trace, and Span vertices with CHILD_OF edges), and serves a FastAPI backend and a Next.js UI.
-Three views cover each trace: an execution tree with per-node cost badges, a force-directed call graph, and a Gantt timeline, plus a trajectory dashboard with daily trends.
-Tracy is an AI analyst wired to the graph: it runs live Cypher queries, generates charts, and answers plain-English questions such as why a run cost so much or which tool fails most.
-Pricing covers more than 80 models with cache-aware rates (fresh input, cached input, cache write, and output billed separately).
-Setup is three shell commands, and the vendor is Epsilla, the company behind the Epsilla vector database.
+A hosted tracing and cost-attribution platform for OpenClaw agents: an open-source plugin streams each run's full payloads to Epsilla's cloud, which renders trace trees, call graphs, and timelines with per-step dollar cost, beside an AI analyst that answers questions about the traces.
 The repository is Apache-2.0, but the hosted cloud is the product and no self-hosted deployment path is documented.
+Made by Epsilla, the company behind the Epsilla vector database.
 
 ## Status
 
@@ -93,6 +89,7 @@ Not for anyone who needs traces to stay local, multi-harness coverage, or a self
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the repository page, the raw README, the product and billing pages, the install and Tracy docs, the paper, and the 1-point Show HN); repository state unchanged (3 open issues through the issues-only search with the repos endpoint agreeing, pushed 2026-08-15, not archived, forks unchanged at 12), the npm plugin still 0.1.23, and the billing page's credit packages re-read unchanged (100 free credits on sign-up, $10/1,000 through $400/50,000, storage 1.35 credits/MB/day).
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (3 open issues through the issues-only search with the repos endpoint agreeing and no open pull requests, pushed 2026-08-15, not archived, forks unchanged at 12), the npm plugin still 0.1.23, and the billing page's credit packages re-read unchanged (100 free credits on sign-up, $10/1,000 through $400/50,000, storage 1.35 credits/MB/day).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the hook enumeration, the pipeline walkthrough, the setup steps, and the feature and pricing detail; the install-docs reference grounding only that removed content went with it.
 
 ## See also
 
@@ -107,7 +104,6 @@ Not for anyone who needs traces to stay local, multi-harness coverage, or a self
 - https://raw.githubusercontent.com/epsilla-cloud/clawtrace/main/README.md - the plugin, eight hooks, cloud pipeline, graph schema, pricing detail, self-evolve skill, and paper citation
 - https://www.clawtrace.ai/ - the product pitch, three views, and the headline claim of showing what failed and where spend leaked
 - https://www.clawtrace.ai/docs/billing/credits - the credit packages, consumption rates, free credits, and deficit state
-- https://www.clawtrace.ai/docs/getting-started/install-plugin - the eight hook types and the three-step setup
 - https://www.clawtrace.ai/docs/ask-tracy - what the Tracy analyst answers from the trace graph
 - https://arxiv.org/abs/2604.23853 - the paper and its no-aggregate-savings and regression-lane findings
 - https://hn.algolia.com/api/v1/items/47769889 - the 1-point Show HN behind the thin-community claim

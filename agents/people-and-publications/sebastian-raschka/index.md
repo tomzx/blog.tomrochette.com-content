@@ -15,8 +15,8 @@ Sebastian Raschka's Ahead of AI is the from-scratch educator's newsletter on how
 ## What it is
 
 A Substack newsletter by Sebastian Raschka, an LLM research engineer whose site bio puts over a decade of AI experience bridging academia and industry, with roles including senior staff positions at an AI company and a statistics professorship.
-It publishes long technical posts on LLM architectures, training, positional embeddings, reasoning models, and coding agents, plus an annual State of LLMs survey and free video courses, including Building Reasoning Models from the Ground Up (2026-10-24).
-The teaching has an executable form: his Manning book Build a Large Language Model (From Scratch) ships with the LLMs-from-scratch companion repo (110,431 stars as of 2026-12-24), and he maintains the mlxtend Python library (5,203 stars as of 2026-12-24).
+It publishes long technical posts on LLM architectures, training, positional embeddings, reasoning models, and coding agents, plus an annual State of LLMs survey and free video courses.
+The teaching has an executable form: his Manning book Build a Large Language Model (From Scratch) ships with an open-source companion repo, and he maintains the open-source mlxtend Python library.
 
 ## Status
 
@@ -64,6 +64,7 @@ Not for release news or tool reviews; the cadence and focus are depth-first.
 - 2026-12-24 - Created from the alternbits/awesome-ai-newsletters wiring run's back-catalog walk, admitted on active cadence (four posts December 12 to 21, 2026) and a cleared citation bar.
 - 2027-01-01 - Rotation re-verification, every cited URL re-fetched and live, with material movement: the annual survey "The State of LLMs 2026" (2026-12-31) displaced "Is It Still Worth Learning to Code" as the newest piece and took the survey slot in Top 5 (the 2025 edition dropped), the December cadence moved to five posts December 12 to 31, and GitHub followers moved to 41,973 as of 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the star counts, the as-of dates, and the course-arrival date; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

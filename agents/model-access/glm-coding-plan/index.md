@@ -14,10 +14,8 @@ The GLM Coding Plan is Z.ai's subscription that sells access to the GLM model fa
 
 ## What it is
 
-A credit-based subscription from Z.ai (Zhipu) for GLM-5.4, GLM-5.3, and GLM-5.3-Flash (GLM-5.4 added to the plan by the 2026-12-04 read), consumed inside supported coding tools (Claude Code, Cline, OpenCode, Kilo Code, Cursor, Z.ai's own ZCode, and others).
-You point the tool at Z.ai's Anthropic- or OpenAI-compatible endpoints with a plan key, with model switching per the docs' How to Switch Models page (the earlier auto-routing of older GLM versions to 5.3 no longer documented).
-Plans bundle exclusive MCP servers (vision, web search, web reader, Zread).
-Usage outside officially supported tools is contractually prohibited, which makes this a walled-garden subscription rather than an API credit pack.
+A credit-based subscription from Z.ai (Zhipu) for the GLM model family, consumed inside supported coding tools by pointing them at Z.ai's Anthropic- or OpenAI-compatible endpoints with a plan key.
+Plans bundle a few exclusive MCP servers, and usage outside officially supported tools is contractually prohibited, which makes this a walled-garden subscription rather than an API credit pack.
 
 ## Status
 
@@ -86,6 +84,7 @@ Claim to disagree with: the rational entry is a single month of $18 Lite and nev
 - 2026-12-25 - Rotation re-verification: every cited source re-fetched live (the overview's allowances, multipliers, and off-peak rule, the legacy notice's rates, the FAQ's non-refundable and supported-tools answers, and the four third-party snapshots all unchanged) with one move: the GLM-5.3-Flash limited-time offer's end extended from December 24, 2026 to January 31, 2027 on both the overview and the legacy notice; price history row appended.
 - 2026-12-31 - Rotation re-verification: every cited source re-fetched live (the three docs.z.ai pages and the four third-party snapshots) with the $18 entry, the 2,000/10,000, 12,000/60,000, and 28,000/140,000 allowances, the GLM-5.4, GLM-5.3, and GLM-5.3-Flash multipliers (4.6/1.1/16, 6.9/1.7/24, 2.3/0.56/8), the Flash offer still running to January 31, 2027 at 1.15/0.28/4, the 50% off-peak rule, and the legacy notice's GLM-5.4 flagship rates (2x peak, 0.67x off-peak) and Flash halving (0.2x/0.6x beside the standard 0.4x/1.2x) all unchanged; nothing moved.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the model and tool enumerations, the docs commentary, and the fetch trail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

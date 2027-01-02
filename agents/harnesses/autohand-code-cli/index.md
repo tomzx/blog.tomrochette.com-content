@@ -17,12 +17,9 @@ Autohand Code CLI is an Apache-2.0 terminal coding agent from Autohand AI LLC, w
 
 ## What it is
 
-A terminal-native agent (`autohand`, also installed as `autohand-code`, `agent`, and `ah`) with an interactive Ink REPL, one-shot `autohand -p` command mode, JSON streaming for scripts, and an ACP mode for editors.
-It reads AGENTS.md natively (`/init` writes one), plans read-only before editing, carries 40-plus tools including `semantic_search`, `save_memory`, and `recall_memory`, and speaks MCP (client side, with a curated registry) and ACP.
-Skills come in Claude and Codex formats from local directories or the vendor's community registry, and `/import` pulls settings from Claude, Codex, Gemini, Cursor, OpenCode, Kimi, and Grok.
-Around the CLI sit a VS Code extension, Zed and JetBrains hosting over ACP, a Chrome extension, an iOS pairing app, a local Squad app for agent teams, and SDKs in nine-plus languages.
-Providers split three ways: the vendor's hosted models (its own small Fantail and Moa plus GPT-6 Sol, Grok 4.7, GPT-5.6 Luna, DeepSeek V4 Flash, Qwen 3.8 Max, and Gemini 4 Argon on paid plans), BYOK (OpenRouter, LLMGateway, OpenAI, Bedrock, DeepSeek, Azure Foundry, Z.ai), or local Ollama, llama.cpp, and MLX.
-Auto mode works a task on its own branch in a separate worktree, commits checkpoints, and stops on iteration limits (default 50), a runtime cap (default 120 minutes), a cost cap (default $10), or a circuit breaker when it stops making progress.
+Autohand Code CLI is a terminal coding agent from Autohand AI LLC, free under Apache-2.0 and installed locally, with paid hosted plans for the vendor's own models.
+Its auto mode runs a task in its own git worktree under iteration, runtime, and dollar caps with a circuit breaker, and its agent teams are separate processes with task dependencies.
+It works with hosted models, your own API keys, or local models, and reaches editors (VS Code, Zed, JetBrains) beside a Chrome extension, an iOS pairing app, and SDKs in nine-plus languages.
 
 ## Status
 
@@ -97,6 +94,7 @@ Not for organizations needing an unmodified Apache-2.0 story, and not for anyone
 - 2026-12-26 - Rotation re-verification, re-fetching every cited reference (all live; the two api.github.com reads answered 403 to the plain fetcher and were re-read through the authenticated API): the repository pushed 2026-12-22 and the release head v0.9.16 with npm latest 0.9.16 matching Status, the pricing ladder's Free, Lite $6, and Pro $20 headline re-read unchanged, and the commercial license's ARR clause re-read on COMMERCIAL.md; the three stale Reference annotations (pushed date, release head, npm latest) and the Status push line swept to the 2026-12-26 reads, against the npm registry, the pricing page, and the authenticated API.
 - 2026-12-30 - Rotation re-verification, re-fetching every cited reference (all live; the two api.github.com reads answered 403 to the plain fetcher and were re-read through the authenticated API): the repository pushed 2026-12-29 and v0.9.16 (published December 22) still the release head, with the Status push line and the repository annotation swept to the 2026-12-30 reads, against the authenticated API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the push date, and the last release per the owner's Status ruling, removing the star, fork, and release-train narrative and the HN-footprint prose, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command, tool, and provider enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

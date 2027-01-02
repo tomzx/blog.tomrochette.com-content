@@ -17,11 +17,9 @@ TencentDB Agent Memory is Tencent's MIT-licensed memory plugin for OpenClaw and 
 
 ## What it is
 
-An npm plugin (@tencentdb-agent-memory/memory-tencentdb 1.0.3, Node 22+) installed into OpenClaw with one command and zero config, or into Hermes as a Docker image or a wired provider with a local gateway on port 8420.
-Short-term memory offloads full tool outputs to refs/*.md files and condenses task state into a Mermaid canvas the agent reads back via node_id when a detail matters.
-Long-term memory layers L0 conversation, L1 atomic facts, L2 scenarios, and L3 persona as readable Markdown under ~/.openclaw/memory-tdai, with BM25 plus vector plus RRF hybrid recall over SQLite and sqlite-vec by default.
-Defaults run keyless locally against your own model key; the Hermes Docker image defaults to Tencent Cloud's LKE endpoint with DeepSeek-V3.2.
-Published by Tencent (the repository moved from the Tencent org to TencentCloud), with a 24-hour issue-response pledge and a public roadmap.
+An MIT-licensed memory plugin from Tencent for OpenClaw and Hermes agents: short-term tool logs compress into a drill-down Mermaid canvas that keeps a path back to the raw log, so compression stays reversible, while long-term memory layers into a persona pyramid of readable Markdown files.
+Recall runs locally over SQLite by default against your own model key, with a Tencent Cloud vector backend strictly optional, and the Hermes Docker image defaults to Tencent Cloud's LKE endpoint.
+It is published by Tencent with a 24-hour issue-response pledge and a public roadmap.
 
 ## Status
 
@@ -104,6 +102,7 @@ My disagreeable claim: reversible compression, not recall quality, is the featur
 - 2026-12-31 - Volatile re-verification: no release after v2.0.4; the `feat/server_team` default branch moved past the recorded batch to 26 commits past the tag (December 30-to-31: the ChatMemoryPanel toolbar refresh button #2120, hierarchical Wiki Pages tree navigation with link resolution #2121, and the knowledge package entrypoints aligned with the tsdown .mjs output #2198); the push date refreshed to 2026-12-31.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the npm install line with its version, the file-path and port details, the layer walkthrough, and the org-move history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

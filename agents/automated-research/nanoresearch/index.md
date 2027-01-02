@@ -16,10 +16,9 @@ NanoResearch is OpenRaiser's MIT-licensed nine-stage engine that takes a researc
 
 ## What it is
 
-A Python CLI (github.com/OpenRaiser/NanoResearch, MIT, Python 3.10+, v1.0 released March 2026) with a bilingual Chinese-and-English README.
-The nine stages run from literature search (OpenAlex and Semantic Scholar) through experiment blueprints, code generation, GPU job submission, log parsing, figure generation, and LaTeX writing, with checkpoint-and-resume from any failed stage and a different model configurable per stage.
-Execution targets are a local GPU or a SLURM cluster with auto-submission; a Claude Code mode and a Feishu bot add chat and messaging surfaces to the CLI, and an Evo self-evolving pipeline is listed as a feature section in both READMEs.
-The README's core claim: every number, table, and chart in the output paper comes from the pipeline's own experiment outputs, not LLM fabrication.
+A free, MIT-licensed Python CLI by OpenRaiser that takes a research idea to a complete LaTeX paper by running the experiments itself: it submits generated code to a local GPU or a SLURM cluster, parses the training logs that come back, and writes every table and figure from those outputs rather than from model invention.
+Beside the terminal it offers a Claude Code chat mode and a Feishu messaging bot.
+It is published on GitHub, with the claim that every number in the output paper traces to the pipeline's own experiment runs.
 
 ## Status
 
@@ -73,6 +72,7 @@ Not for anyone needing verified data integrity: the binding-to-logs claim is sel
 - 2026-12-19 - Rotation re-verification: status unchanged (last push still 2026-10-09, the single assets release still the whole release train, and the name's HN story search still carrying no thread about the project); every cited URL re-fetched, all live.
 - 2026-12-27 - Rotation re-verification: status unchanged (last push still 2026-10-09, the assets release still the whole release train, re-read through the batched repository-state pass); every cited URL re-fetched, all live, the star-history chart's batched 403 reading as rate limiting beside the solo re-attempt's canonicalization redirect.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version history, the stage-by-stage pipeline list, and the README commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

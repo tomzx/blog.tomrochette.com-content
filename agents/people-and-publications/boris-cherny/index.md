@@ -16,9 +16,8 @@ Boris Cherny is the Anthropic engineer who created Claude Code, and his public r
 
 ## What it is
 
-A software engineer at Anthropic who, per his own about page, created Claude Code and previously worked at Instagram.
-He is the author of O'Reilly's Programming TypeScript and maintains the book's official exercise-answers repository alongside older TypeScript tools like json-schema-to-typescript.
-His GitHub profile lists 12.8k followers as of 2027-01-01, and his about page links Threads, X, and LinkedIn, which are where his actual day-to-day output goes.
+A software engineer at Anthropic who created Claude Code and previously worked at Instagram.
+He is the author of O'Reilly's Programming TypeScript, and his day-to-day output goes to X, Threads, LinkedIn, and a rarely updated personal blog.
 His interviews and rare posts are aimed at engineers who want to understand how Claude Code is built, not at people shopping for opinions on the harness landscape.
 
 ## Status
@@ -78,6 +77,7 @@ Not for anyone looking for a regular feed, tool comparisons, or engagement with 
 - 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live, with material movement: the blog gained "We are entering the software singularity" (2026-12-21), so the Status dormancy framing was rewritten to two posts in three months after two nearly silent years and the post joined Status, Top 5 (displacing the no-fifth-durable-piece placeholder line), and References; GitHub followers moved to 12.6k as of 2026-12-25 (the API reading 12,589).
 - 2027-01-01 - Rotation re-verification, every cited URL re-fetched and live: GitHub followers moved to 12.8k as of 2027-01-01 (the API reading 12,791), the blog still ends at the 2026-12-21 singularity post (the post index checked), and no other claim moved.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the newest-post evidence per the owner Status ruling, removing the blog-train narrative and the interview and release-pace commentary.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the follower figure, the repository and tool enumeration, and the sourcing commentary; the facts are unchanged.
 
 ## See also
 

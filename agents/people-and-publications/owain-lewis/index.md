@@ -16,10 +16,9 @@ Owain Lewis is a UK-based AI engineer and engineering director whose YouTube cha
 
 ## What it is
 
-A YouTube channel (21.5K subscribers as of 2026-12-13) run by Owain Lewis, who describes himself as a principal AI engineer and engineering director with 20 years in software, now running his own AI consultancy.
-Coverage is practical agentic engineering: agent loops, nested subagents, software factories, coding agents built from scratch, and Claude Code and Codex workflows.
-Each video pairs with open source he maintains: Machinist (factory infrastructure, 455 stars), blueprint (agent skills, 403 stars), Push (a coding-agent gateway, 196 stars), Neo (a minimal multi-agent harness, 144 stars), and a youtube-tutorials companion repo.
-Uploads run about weekly, and descriptions read like engineering writeups that state token costs, failure modes, and when he would not use his own build.
+A YouTube channel run by Owain Lewis, who describes himself as a principal AI engineer and engineering director with 20 years in software, now running his own AI consultancy.
+It publishes roughly weekly walkthroughs of practical agentic engineering on Claude Code and Codex, from agent loops and nested subagents to complete software factories.
+Each video pairs with the runnable open-source projects he maintains and links in the description, and the videos are free to watch.
 
 ## Status
 
@@ -88,6 +87,7 @@ Not for someone who wants model-release news, enterprise-scale case studies, or 
 - 2026-12-23 - Rotation re-verification, every cited URL re-fetched and live: new upload "I Deleted ALL My Claude Code Skills" (2026-12-15) makes 26 uploads between May 15 and December 15, 2026, and the feed's channel identity now reads "Owain Lewis - 100x"; the paid community's Skool slug now redirects from skool.com/aiengineer/about to skool.com/100x/about, whose body served empty to this run's fetch, so its $397/year and 159 members keep their 2026-12-13 read with the price reconfirmed on 100xengineering.com; the free Skool community, now titled "AI Developer: Claude, Codex", grew to 728 members (from 519); the channel page served an empty body, so the subscriber and video counts keep their 2026-12-13 read (feed, Skool pages, 100xengineering.com, and the newest video URL fetched this run).
 - 2026-12-30 - Rotation re-verification, every cited URL re-fetched and live: no upload newer than "I Deleted ALL My Claude Code Skills" (2026-12-15, reconfirmed on the feed); the free Skool community grew to 798 members (from 728) and the $397/year price is reconfirmed on 100xengineering.com; the paid community's Skool page still serves an empty body and the channel page served an empty body again, so their figures keep their earlier reads (feed, Skool pages, 100xengineering.com, and the channel page fetched this run).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the subscriber count, the repository-name enumeration with star counts, and the description commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

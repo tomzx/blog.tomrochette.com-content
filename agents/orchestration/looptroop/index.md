@@ -16,10 +16,9 @@ LoopTroop is an MIT-licensed local GUI orchestrator for repo-scale coding ticket
 
 ## What it is
 
-A local web app (installed by curl, npm, Homebrew, Scoop, Bun, pnpm, yarn, or Docker) from looptroop-ai that runs on top of OpenCode.
-The pipeline has three layers: planning, where an adaptive interview produces a PRD that an LLM council drafts, anonymously scores, and refines into atomic "beads" (independent units with acceptance criteria and target files); execution, where OpenCode implements each bead in its own git worktree; and shipping, where a final verification pass hands off to your main branch.
-Its context engineering rebuilds minimal per-status context for each phase rather than passing a bloated transcript, and its Ralph-style retry preserves a compact error trace, discards the degraded workspace, and retries in a fresh worktree, which the site claims sustains ten or more hours of unattended execution.
-A human approval gate sits before any code is committed, and the README and docs cover the ticket state machine, prompts, API, and CLI.
+A local web app from looptroop-ai that orchestrates repo-scale coding tickets on top of OpenCode: it plans each ticket with a multi-model LLM council into small verifiable units, executes each unit in its own git worktree, and requires your approval before anything is committed.
+It runs entirely on your machine, and when an agent run degrades it discards the workspace and retries in a fresh one instead of arguing with it.
+Free and open source under MIT.
 
 ## Status
 
@@ -82,6 +81,7 @@ Not for anyone who needs multi-harness support, parallel tickets, or a mature to
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-22 (main's head commit 2026-12-22) with v0.6.5 (2026-11-24) still the latest release.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install-methods enumeration and the pipeline walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

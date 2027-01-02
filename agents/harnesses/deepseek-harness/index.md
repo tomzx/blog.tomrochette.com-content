@@ -17,11 +17,9 @@ Four weeks in, the bet is unproven and the project says so itself.
 
 ## What it is
 
-A TypeScript CLI and web UI (`npx @deepseek-ai/dsh web`) that runs coding agents against local workspaces with file editing, shell, search, skills, planning, subagents, and workflows.
-Four runtime modes set the tool surface: Standard, Code (the model orchestrates tool calls through generated TypeScript), Minimal (bash plus editor only, aimed at fair benchmarking), and Creator (authoring new plugins at runtime).
-Everything sits on Cordis, a plugin kernel with hot reload and reversible side effects, described in a companion paper from Peking University and DeepSeek-AI.
-Surfaces beyond the web UI: a headless one-shot mode, a JSON-RPC SDK, an ACP adapter for editors, and a Python SDK wheel.
-It is local-first and BYOK: API keys stay in a local credentials file, with providers including Anthropic, OpenAI, Bedrock, Vertex, Azure, and any OpenAI-compatible endpoint.
+DeepSeek Harness is DeepSeek's free, MIT-licensed coding-agent harness, built on the Cordis plugin kernel so the model, tools, and UI are hot-swappable plugins.
+It runs coding agents against local workspaces from a TypeScript CLI and web UI, with headless and SDK surfaces beside them and a Minimal mode aimed at fair model benchmarking.
+It is local-first and BYOK: your API keys stay on your machine, and any major provider works alongside DeepSeek's own.
 
 ## Status
 
@@ -115,6 +113,7 @@ Not for anyone whose threat model includes untrusted repos on day one, or who wa
 - 2027-01-01 - Rotation re-verification, re-fetching every cited reference (all live): recorded dsh-v0.4.0-rc.2 (published December 29: 0644 permissions on files created through write and apply_patch, and the fork button restored on some completed or manually stopped turns) and dsh-v0.4.1-alpha.1 (published December 29, opening the 0.4.1 line with the permission-review upgrade and the five session modes' simplification into one agent mode), sweeping the Status head from rc.1, with the default branch pushed 2026-12-29 and still no stable release, against the GitHub releases feed.
 - 2027-01-01 - Corrected the Pricing section on the pricing page's re-read: the $0.75 per 1,000 per-request billing of model-triggered server-side search and fetch calls ended on November 18, 2026 (12:00 Beijing time), those calls now unbilled with their results billed as model token usage and $0.75 per 1,000 remaining on direct API use, and the Price history gained the matching row, against the DeepSeek pricing page.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the runtime-mode walkthrough, and the provider enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

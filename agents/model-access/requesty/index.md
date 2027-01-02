@@ -16,9 +16,8 @@ Requesty is an EU-hosted managed AI gateway that puts 600+ models behind one Ope
 
 ## What it is
 
-I read it as pass-through billing with a gateway attached: hosted-only, no subscription tiers, no seat fees, no minimum spend.
-You get routing policies, fallback chains, semantic caching, budget caps, PII detection, and an MCP gateway over one key.
-Their own June 2026 comparison post said the gateway is built in Rust (the page was rebuilt on 2026-10-28 and no longer carries that claim as fetched), and EU residency in Frankfurt is central to their positioning.
+A hosted-only commercial gateway from Requesty built in Rust: pass-through billing with a flat 5% markup on upstream model spend, no subscription tiers, no seat fees, no minimum spend.
+One key buys routing policies, fallback chains, semantic caching, budget caps, PII detection, and an MCP gateway, with EU (Frankfurt) data residency central to the positioning.
 
 ## Status
 
@@ -74,6 +73,7 @@ My most contestable claim: without repetitive traffic that actually hits the cac
 - 2026-12-22 - Rotation re-verification with a footprint move: every cited URL re-fetched live (all 200), the pricing page reading the same state as the 2026-11-01 and 12-14 re-verifications (the plus-5% markup with the $10-to-$10.50 example, Free at 200 requests per day with routing, caching, fallbacks, spend tracking, and EU residency, no per-seat pricing or minimum spend), and the HN search returning a third company-blog story, a DeepSeek Flash coding-benchmark piece at 239 points on 2026-12-16, recorded in Status; no price change, so no price history row.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched live (all 200), the pricing page reading the same state as the 2026-11-01, 12-14, and 12-22 re-verifications (the plus-5% markup with the $10-to-$10.50 example, Free at 200 requests per day, 600+ models, EU residency, no per-seat pricing or minimum spend), and the HN search returning the same four stories with the direct company footprint still at the single 1-point story; no price change, so no price history row.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the docs-history commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

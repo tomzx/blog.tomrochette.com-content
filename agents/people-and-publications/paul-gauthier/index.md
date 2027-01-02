@@ -16,10 +16,9 @@ Paul Gauthier is the creator and maintainer of aider, the pioneering open-source
 
 ## What it is
 
-aider (github.com/Aider-AI/aider, originally paul-gauthier/aider) is a Python, Apache-2.0, bring-your-own-key tool that pairs with you in the terminal: you add files, it edits, and every change lands as an automatic git commit.
-His signature contribution is the repo map, documented in his own docs and 2023 essay: tree-sitter extracts symbols from every file, a graph ranking over the file dependency graph picks the most relevant ones, and the result fits the codebase's structure into roughly a 1k token budget.
-Around that core he built lint and test hooks, architect and editor model pairing, voice mode, image support, and a copy-paste mode for driving web chat UIs, across 100+ languages.
-He also built the field's independent yardstick: the polyglot leaderboard of 225 Exercism exercises in six languages, which teams used for two years to compare models on code editing.
+aider is Gauthier's Apache-2.0, bring-your-own-key AI pair programmer for the terminal: you add files, it edits, and every change lands as an automatic git commit.
+His signature contribution is the repo map, which fits a codebase's structure into roughly a 1k token budget.
+He also built the polyglot leaderboard, the field's independent benchmark for comparing models on code editing.
 
 ## Status
 
@@ -75,6 +74,7 @@ Not for teams that need an actively maintained tool or current-model guidance, a
 - 2026-12-22 - Rotation re-verification, every cited URL re-fetched and all live: the default branch's last commit remains 2026-05-22, the latest tagged release remains v0.86.0 (2025-08-09), the leaderboard's newest dated submissions remain 2025-10-03, and the HN record holds at 97 hits with the critical thread still at 139 points and 105 comments (all fetched this run).
 - 2026-12-30 - Rotation re-verification, every cited URL re-fetched and all live: the default branch's last commit remains 2026-05-22, the latest tagged release remains v0.86.0 (2025-08-09), the leaderboard's newest dated submissions remain 2025-10-03, and the HN record holds at 97 hits with the critical thread still at 139 points and 105 comments (all fetched this run).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the rename history, the pipeline walkthrough, the feature enumeration, and the dated docs commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

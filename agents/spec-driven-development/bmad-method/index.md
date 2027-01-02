@@ -16,11 +16,9 @@ BMad Method (bmad-code-org) is the open-source Breakthrough Method for Agile AI-
 
 ## What it is
 
-MIT-licensed (BMad Code, LLC, which reserves the BMad, BMad Method, and BMad Core trademarks in the license file's notice, the extra text behind GitHub's no-license reading) with no paywalled workflows, installed since v7.0.0 (2026-11-29) as Agent Skills: `npx bmad-method` wraps the Skills CLI to install and update whole modules (Node.js 22+, uv plus Python 3.11+ for `bmad setup`, `update`, `status`, and headless CI installs, and a guard that warns before upgrading a v6 project), with direct `npx skills add` installs and Claude Code and Codex marketplace listings beside it.
-The delivery loop runs clarify to plan to build-and-verify to learn-and-adjust, invoked as `bmad-build` in whatever AI coding tool you use, and the method's agents supply specialized perspectives (product, architecture, UX, development, testing) as multi-agent discussions where judgment stays with you.
-**Its distinctive move is durable context: product and technical decisions carry forward as briefs, specifications, and architecture instead of being re-explained in every chat.**
-The ecosystem is modular: BMad Builder, a Creative Intelligence Suite, an enterprise Test Architect, BMad Loop for unattended whole-epic build-verify-retro runs, a Game Dev Studio, and web bundles that package planning workflows as Gemini Gems and ChatGPT GPTs.
-V7.0.0 adds the Toolsmith module (BMad Builder's replacement) for authoring, converting, and evaluating skills, memory agents, and modules, the Founder module coaching 17 business documents, and the Creative module replacing the Creative Intelligence Suite.
+An MIT-licensed open-source agile method from BMad Code, LLC that turns an idea or change request into working software through an explicit clarify, plan, build, learn loop, with the ceremony sized to the change.
+It installs as agent skills into the AI coding tool you already use, and its agents supply product, architecture, UX, development, and testing perspectives while judgment stays with you.
+Product and technical decisions carry forward as briefs, specifications, and architecture instead of being re-explained in every chat, and web bundles package the planning workflows for Gemini and ChatGPT.
 
 ## Status
 
@@ -99,6 +97,7 @@ The disagreeable claim I will defend: within a year the waterfall critique will 
 - 2026-12-31 - Volatile refresh: pushed_at 2026-12-31 from side-branch pushes with main still at the 2026-12-23 commits sitting at the v7.3.0 release, no new release.
 - 2027-01-01 - Volatile refresh: pushed_at 2027-01-01 from a side-branch push with main still at the 2026-12-23 commits sitting at the v7.3.0 release, no new release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands and prerequisites, the module enumeration, and the v7 feature history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

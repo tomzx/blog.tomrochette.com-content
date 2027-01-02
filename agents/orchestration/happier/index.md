@@ -16,12 +16,10 @@ Happier is an open-source, self-hostable control room that runs teams of 100-plu
 
 ## What it is
 
-A desktop app (macOS, Windows, Linux), iOS and Android apps, and a web client, all attached to a CLI and daemon you install on your own machines.
-Sessions sync through the hosted Happier Cloud relay or one you self-host, encrypted end to end either way, and the relay stores and forwards content it cannot read (README, as of 2026-12-05).
-Sessions are E2E encrypted and can spawn subagents across agents: Claude asks Codex for a review, Codex delegates to Claude subagents, and you can switch agents mid-session.
-Seventeen agents ship built in (Claude Code, Codex, OpenCode, Gemini CLI, Auggie, Qwen Code, Kimi, Kilo, Kiro, Devin, Pi, GitHub Copilot, Cursor, Grok, FX, Droid, Antigravity), thirty-plus more are claimed, and anything that speaks ACP adds from settings.
-You approve, steer, review diffs, and commit from whichever device is in your hand, riding your existing agent subscriptions.
-By the happier-dev org, repository created 2025-12-16, MIT licensed, docs at docs.happier.dev.
+A control room from the happier-dev org for teams of coding agents: desktop apps for macOS, Windows, and Linux, iOS and Android apps, and a web client, all attached to a CLI and daemon you run on your own machines.
+Sessions sync end to end encrypted through the hosted Happier Cloud relay or one you self-host, and you approve, steer, review diffs, and commit from whichever device is in hand, with subagents spawning across agents (Claude asking Codex for a review, for example).
+Seventeen agent CLIs ship built in, and anything that speaks ACP adds from settings, riding your existing agent subscriptions.
+Free and open source under MIT.
 
 ## Status
 
@@ -98,6 +96,7 @@ Not for anyone who needs a battle-tested 1.0 or a kanban board, which the README
 - 2026-12-22 - Volatile refresh: recorded the v0.2.29 dev builds advancing to ui-web-v0.2.29-dev.9, ui-desktop-v0.2.29-dev.7, server-v0.2.29-dev.9, and stack-v0.2.28-dev.8 (all 2026-12-21).
 - 2026-12-25 - Volatile refresh: recorded ui-web-v0.2.30 and ui-desktop-v0.2.30 (both 2026-12-24) as the stable heads past ui-web-v0.2.29 with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the agent-CLI enumeration, the repository-creation date, the docs pointer, and the fetch trail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

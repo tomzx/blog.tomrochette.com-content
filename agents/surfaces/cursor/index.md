@@ -17,8 +17,8 @@ Cursor is the AI-native editor by Anysphere: a VS Code fork grown into a platfor
 ## What it is
 
 **A VS Code fork turned platform: the editor plus a CLI, cloud agents that run for hours or days, scheduled automations, a Slack integration, mobile, and Bugbot for agent code review.**
-Model access spans Anthropic, Google, and xAI (whose Grok arrived through the SpaceXAI partnership), plus Cursor's own Composer models and a marketplace for team rules, skills, and plugins; the rules system covers Cursor's own project, user, and team rules and also reads AGENTS.md files from the project root and subdirectories.
-OpenAI notified Anysphere on August 28, 2026 that it is winding down Cursor's direct model access, with a November 12, 2026 shutoff and no new OpenAI models during the transition.
+Model access spans Anthropic, Google, and xAI plus Cursor's own Composer models, with a marketplace for team rules, skills, and plugins and a rules system that also reads AGENTS.md files.
+Closed source, made by Anysphere and owned by SpaceX, sold on subscriptions from a free tier to enterprise plans.
 
 ## Status
 
@@ -94,6 +94,7 @@ On the December 26, 2026 re-read the openai.com wall is gone and the announcemen
 - 2026-12-26 - Rotation re-verification, all cited URLs re-fetched live: the openai.com 403 wall lifted and the announcement now reads in full, carrying a December 2, 2026 update announcing a new OpenAI-SpaceX agreement that keeps OpenAI models available in Grok Build and expands Astra-model access, which supersedes the wind-down thread the Status tracked (Status and Cautions updated); the models docs roster lists Claude Sonnet 5.6 and Claude Opus 5.6 in place of the 5.5 pair; the pricing page still answers its redirect behind the grok.com 403 wall with the $8, $30, $100, and $200 ladder standing dated 2026-11-29.
 - 2026-12-31 - Rotation re-verification, all cited URLs re-fetched live: the models docs roster unchanged from the 2026-12-26 read (Claude Sonnet 5.6 and Opus 5.6 beside the Grok 4.x line, Composer 2.5, Muse Wonder and Ember 1.1, and the GPT-6.3 Astra and GPT-6.2 Sol pair), cursor.com/pricing still answering its redirect behind the grok.com 403 wall, and the rebrand tracking unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the model-access arrival history and the OpenAI wind-down narrative; the facts and the references are unchanged.
 
 ## See also
 

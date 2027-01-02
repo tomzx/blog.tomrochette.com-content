@@ -16,10 +16,9 @@ Lars Faye is a developer and studio owner of more than twenty years whose 2026 e
 
 ## What it is
 
-A personal essay site (larsfaye.com), a coaching practice, and the Confident Coding debugging course, run by Lars Faye, a developer and agency owner with 20-plus years in the industry (Chee Studio since 2013, per his about page).
-The four 2026 essays form one argument arc: delegation as a learnable skill (January), the question as the irreplaceable skill (February), the trap of agentic-first workflows and cognitive debt (April), and why AI coding will prevent expertise from forming at all (July).
-The flagship essay's core claims: the "skilled orchestrator paradox", that supervising agents requires the same coding skills agents erode through use; vendor dependence, where a Claude Code outage stalls whole teams; and an inverted priority list where speed of generation displaces understanding and conciseness.
-He argues from cited research rather than his own experiments, leaning on Anthropic's 2026 coding-skills study, the ACM novice-programmer study JetBrains highlighted, and the UPenn PNAS learning study, and linking each primary source.
+A personal essay site (larsfaye.com) plus a coaching practice and the Confident Coding debugging course, run by Lars Faye, a developer and agency owner with 20-plus years in the industry (Chee Studio since 2013).
+His 2026 essays argue against agent-first development: supervising agents demands the same coding skills that agent use erodes, a case he supports with cited research rather than his own experiments.
+Free to read, with coaching and the course paid.
 
 ## Status
 
@@ -84,6 +83,7 @@ Not for tool selection, release tracking, or anyone looking for the case for age
 - 2026-12-23 - Rotation re-verification, every cited URL re-fetched and live: the feed still ends at the July 22 essay with nothing since (its last-built stamp moved to 2026-12-16), and the course page still reads pre-enrollment open at $199 after early enrollment ends, the figure missing from this run's condensed fetch and confirmed in the raw page HTML; the coaching page still reads hourly or on retainer (feed, course page, and coaching page fetched this run).
 - 2026-12-30 - Rotation re-verification, every cited URL re-fetched and live: the feed still ends at the July 22 essay with nothing since (its last-built stamp moved to 2026-12-28), and the course page still reads pre-enrollment open at $199 after early enrollment ends with no $100 figure in the raw page HTML; the coaching page still reads hourly or on retainer, and the HN flagship record holds at 463 points (feed, course page raw HTML, coaching page, and HN API fetched this run).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the month-by-month essay arc and the study enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

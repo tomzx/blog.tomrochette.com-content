@@ -16,9 +16,9 @@ Task Master (repo claude-task-master, package `task-master-ai`) is Eyal Toledano
 
 ## What it is
 
-An MCP server plus CLI that turns a product requirements document into tasks with dependencies, complexity analysis, and expansion commands (`parse-prd`, `expand`, `next`), designed to slot into Cursor, Claude Code, Windsurf, and any MCP-speaking client.
-The method is PRD-first: write the document, let the system decompose it, then feed agents one dependency-ready task at a time.
-Since the commercialization it is also "Taskmaster", a Hamster product (Wheel Go Fast, Inc., with Ralph Khreish), documented at [docs.task-master.dev](https://docs.task-master.dev/); Hamster's Taskmaster product page was removed from tryhamster.com by 2026-12-16 as the company pivoted its site to Hamster OSS, with the page surviving in a [2026-10-18 archive](https://web.archive.org/web/20261018083456/https://tryhamster.com/research/taskmaster).
+Task Master is an MCP server plus CLI that parses a product requirements document into dependency-chained tasks with complexity analysis, slotting into Cursor, Claude Code, Windsurf, and any MCP-speaking client.
+Since its commercialization it is also Taskmaster, a Hamster product from Wheel Go Fast, Inc. (Eyal Toledano's project, with Ralph Khreish).
+The open-source CLI and MCP server remain free under Commons Clause terms, which makes them source-available rather than open source.
 
 ## Status
 
@@ -93,6 +93,7 @@ For new setups, the choice is beads for multi-agent state or Backlog.md for huma
 - 2026-12-27 - Rotation re-verification with every cited URL re-fetched live (repository, API, releases with 0.43.1 still the newest, docs, the LICENSE, the Hamster pricing page, the archived Hamster research piece, npm): all claims confirmed, pushed_at still reading 2026-12-15 off main, and the npm figure refreshed (62,815 downloads over the trailing month to 2026-12-26).
 - 2026-12-31 - Rotation re-verification with every cited URL re-fetched live (repository, API, releases, the LICENSE, Hamster pricing, the archived Hamster research piece, docs, npm): all claims confirmed, pushed_at still 2026-12-15 off main with main's newest commit still 2026-04-23, 0.43.1 still the newest release, and counts refreshed (2,647 forks, 65,315 npm downloads over the trailing month to 2026-12-27).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command enumeration, the pipeline walkthrough, the documentation pointer, and the product-page-removal history; the facts and the references that still ground claims are unchanged, and the archive and docs references grounding only the removed content went with them.
 
 ## See also
 
@@ -108,5 +109,3 @@ For new setups, the choice is beads for multi-agent state or Backlog.md for huma
 - https://github.com/eyaltoledano/claude-task-master/releases - v0.43.1, 2026-03-31, the last release, re-confirmed 2026-12-26
 - https://github.com/eyaltoledano/claude-task-master/blob/main/LICENSE - the Task Master License read 2026-12-02: the MIT License text under a 2025 Eyal Toledano and Ralph Khreish copyright, then the Commons Clause License Condition v1.0 withholding the right to Sell the software, which GitHub reports as no SPDX assertion <!-- preflight-license: unknown -->
 - https://tryhamster.com/pricing - Hamster OSS instance plans (Micro $9/mo to Large $519/mo with usage pricing) as of 2026-12-16; carried the creator tiers from 2026-09-18, re-verified unchanged 2026-10-07 and 2026-11-13
-- https://web.archive.org/web/20261018083456/https://tryhamster.com/research/taskmaster - the archived Taskmaster product page (the live /research/taskmaster path went 404 by 2026-12-16), carrying the "Open source. Always." and "Taskmaster is MIT licensed" claims, fetched 2026-12-16
-- https://docs.task-master.dev/ - the documentation, still live, re-fetched 2026-12-26

@@ -16,12 +16,9 @@ Laya is an Apache-2.0 decision-model project from ConvAI Innovations whose `pip 
 
 ## What it is
 
-Three checkpoints on Hugging Face under the convaiinnovations org: `laya` (ModernBERT-large, 421M parameters, 512-token context, English), `laya-multilingual` (mmBERT-base, 322M parameters, 1024-token context, 100+ languages), and `laya-typed-decisions` (421M, 1024 context, the Jev-style workflows), plus a built-in Router that detects language in sub-milliseconds and dispatches each request to the right checkpoint.
-The question vocabulary mirrors Jev's primitives: `choice` over enumerated criteria, `score` against a rubric, and `noul`, a 0-1 truth value, all answered with calibrated probabilities in one non-autoregressive pass.
-Training uses reinforcement learning against strictly proper scoring rules, the method both this lab and TypeSafe call RLCD, and the models ship as a `pip install laya` package (0.5.0 as of 2026-11-19 made vega the default engine at `laya.Agent(...)`, with the classic encoder kept by naming it (`laya.Agent("convaiinnovations/laya")`) or passing `vegaml=False`) rather than a hosted API.
-Community runtimes extend it past PyTorch: laya-mlx reports 7-14 ms decisions on an M3 Max, and a CoreML port runs offline on Apple Neural Engine.
-The 0.5.0-to-0.5.13 default engine was vega, from the author's separate Apache-2.0 vegaml package installed with laya: a frozen instruction-tuned reader (0.8B to 27B) supplies the representation and a small physics head settles the input as a particle among candidate-answer valleys, one deterministic pass with no text generation, claiming 73,728-token context, image, audio, and video inputs, abstain thresholds calibrated to a configured risk, conformal prediction sets, and an `unbound` off-distribution flag; the `laya.Learner` helper that learned from confirmed answers on your own machine was removed in 0.5.7 (2026-11-29, together with `laya.Escalator` and `laya.vllm_teacher`, the package now needing vegaml 0.20 or later), and the README now cites the project's first preprint ("From Laya to Vega", doi 10.20944/preprints202611.0781.v1).
-0.6.0 (2026-12-09) restored the encoder default: `laya.Agent()` loads the English encoder again, `laya.Agent(vegaml=True)` keeps the vega engine, and the fitted decision heads that ship with the package route their questions to vega while short English text goes to the fast encoder, which the README reads as about as accurate as vega with its fitted heads, more accurate than vega alone, and 5 to 10 times faster on a CPU.
+Laya is an Apache-2.0 decision-model project from ConvAI Innovations that answers typed decision questions with calibrated probabilities in one pass, with no text generation.
+It ships as a pip-installable Python package with three open-weights checkpoints on Hugging Face, an English model, a multilingual model covering 100+ languages, and a typed-decisions model, plus a router that detects each request's language and dispatches it to the right checkpoint, and it runs on your own hardware with community ports for Apple Silicon and offline inference.
+An optional vega engine pairs a frozen instruction-tuned model with a small physics head to handle long-context and multimodal questions.
 
 ## Status
 
@@ -127,6 +124,7 @@ The disagreeable claim I will defend: the priority fight is the least interestin
 - 2026-12-30 - Volatile re-verification after the pushed-date move to 2026-12-30: two merge commits landed past the v0.7.1 release commit, the README linking vegaml.ai and stating the lab's vision at the top (#1820) and a CI fix distinguishing a single optional audit finding from a failed scan (#1815), no release past 0.7.1.
 - 2027-01-01 - Out-of-rotation board re-read at the coordinator handoff: this note recorded no Decision Index rows, and the live board's 2026-12-31 regeneration (443 configurations) carries an unrecorded Laya row (engine laya-1e28ac20, 9.21 on the private Full score, rank 429 of 443, the board stating no owner for the hash-suffixed engine key), recorded as a first dated read with the entry regeneration unestablished.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version-by-version release history and the engine walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

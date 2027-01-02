@@ -16,11 +16,9 @@ ReviewBench is GitHub's open offline benchmark for AI code review agents: 219 pu
 
 ## What it is
 
-A research preview built by GitHub with Microsoft and announced on 2026-10-05, with the corpus, methodology, judge prompt, and runner in an MIT-licensed repository.
-The benchmark sampled 219 public pull requests from 187 open source licensed repositories across 19 languages, choosing them to match the language and repository-size distribution of 103.9 million GitHub pull requests while weighting PR size toward the reviewable middle.
-Ground truth comes from human review comments, issues inferred from author follow-up commits, deterministic analysis tools, and multiple frontier LLMs, deduplicated and validated under one rubric, with Claude Sonnet 5 as the grader and a separate matcher deciding whether a candidate finding corresponds to a golden one.
-Six metrics score each system: grounded precision, recall, and F1 against the golden set, and augmented versions that also judge unmatched findings, with grounded recall as the headline cross-system comparison and an adjustable Fβ weight for precision-versus-recall preferences.
-Submission is self-serve: sign in with GitHub, register a container image and your own model key, iterate on a 25-PR test set, then run the full 219 three times under the same judge as every other entry.
+ReviewBench is GitHub's open benchmark for AI code-review agents: 219 public pull requests with a multi-source golden set of review findings, graded by an LLM judge under a published rubric, with results on a public leaderboard.
+The corpus, methodology, judge prompt, and runner are published in an MIT-licensed repository, and submission is self-serve through a web portal.
+It is built by GitHub with Microsoft, which also sells the leading reviewer the benchmark scores.
 
 ## Status
 
@@ -98,6 +96,7 @@ Not for CI gating, and not as an unbiased tiebreaker while the publisher runs th
 - 2026-12-27 - Refreshed the activity line: pushed moved to 2026-12-26 as a repository-level side-branch push, the default branch still at the 2026-12-20 Quince rename.
 - 2026-12-29 - Recorded the Qodo onboarding: the qodo-merge vendor itself self-submitted through review-bench.ai and merged 2026-12-28 (PR 143, a public pinned image, its own model API endpoint, and a 3,600-second per-PR timeout), lifting the count to thirty-five onboarded and thirty-four standing registrations; the activity line moved to the 2026-12-29 repository-level side-branch push.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the no-release fact per the owner Status ruling, removing the star figure, the onboarding and leaderboard narratives, and the validation prose, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the sampling methodology, the metric definitions, and the submission walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

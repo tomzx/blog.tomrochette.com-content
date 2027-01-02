@@ -16,11 +16,9 @@ Landrun is a MIT-licensed Go CLI that sandboxes any Linux command with the kerne
 
 ## What it is
 
-`landrun --rox /usr --rw . -- <command>` starts the command inside a Landlock domain with everything denied except what the flags grant: `--ro`, `--rox`, `--rw`, and `--rwx` paths, `--bind-tcp` and `--connect-tcp` ports (TCP restrictions since ABI v4), `--bind-udp` and `--connect-udp` ports (ABI v10), and, on the newest ABI, IPC scoping for abstract UNIX sockets and signals plus per-path UNIX socket grants.
-With no rules given it applies maximum restrictions, and no environment variable crosses unless `--env` names it, so secret-bearing variables stay behind the boundary by default.
-The released v0.2.0 targets Landlock ABI v11 and runs on every kernel from ABI v1 onward: it ships the ABI v10 UDP bind and connect restrictions with port ranges, a strict mode that checks each option against the kernel's ABI before running, a stderr warning listing every restriction the kernel cannot enforce, and statically linked release binaries with a SHA256SUMS file and build-provenance attestations, with `--best-effort` still degrading gracefully on older kernels.
-Installation is go install, and the project is packaged in the Arch AUR, Slackware, Ubuntu 26.04, and Debian forky.
-MIT, by Zouuup (Zoup on Hacker News), with no agent-specific features: it is a general-purpose command sandbox.
+A Linux command-line sandbox that fences any command with the kernel's Landlock LSM alone, no root and no containers, granting filesystem paths, TCP and UDP ports, and IPC scope through flags.
+With no rules given everything is denied, and no environment variable crosses the boundary unless explicitly named, so secrets stay behind it by default.
+Free under MIT, made by Zouuup, a general-purpose command sandbox with no agent-specific features.
 
 ## Status
 
@@ -84,6 +82,7 @@ Not as an agent boundary by itself: no egress policy, no audit trail, no profile
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and alive (repository data and the v0.2.0 release record through the GitHub API, the README flag reference, the 518-point Show HN thread, the author's binaries post); main's v0.2.1 work recorded unreleased (`--accept-unenforced` silencing the known unenforced-restriction warnings, `--env` values keeping their commas, the 0.2.1 version bump) with no v0.2.1 tag or release object, v0.2.0 still the newest release, 0 open issues, with the repository pushed 2026-12-23.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the README, the v0.2.0 release record, and the critical zoup.org piece); the GitHub API citations re-checked through the authenticated API (v0.2.0 of 2026-11-21 still the newest release, pushed 2026-12-23), with the recorded reading unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the flag syntax, the version and release history, and the install and packaging detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

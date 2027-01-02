@@ -16,11 +16,9 @@ Workshop is a free, MIT-licensed local debugger for AI agents from Raindrop that
 
 ## What it is
 
-A Bun-compiled binary (`curl -fsSL https://raindrop.sh/install | bash`) that runs a local daemon plus web UI on port 5899, storing traces in local SQLite unless you opt into Raindrop Cloud.
-Slash-command skills (`/instrument-agent`, `/setup-agent-replay`) install into Claude Code, Codex, Devin, Cursor, and OpenCode, and a local MCP server exposes traces to the agent.
-The self-healing loop is the product: the agent reads a captured trace, writes an eval file, runs your agent, sees the failure, patches the code, and re-runs, plus a replay endpoint that re-feeds a trace into local agent code.
-SDKs exist for TypeScript, Python, Go, and Rust, about 15 frameworks are instrumented, and OTLP JSON ingest keeps it vendor-neutral.
-Made by Raindrop, an agent-observability startup; Workshop is the free local tier of a paid cloud product.
+A local debugger for AI agents from Raindrop, an agent-observability startup: it streams every token, tool call, and decision into a local web UI, where your coding agent can read the traces, write evals against your codebase, and fix what fails.
+It installs as a local daemon with SDKs for TypeScript, Python, Go, and Rust, instrumentation for about 15 frameworks, and OpenTelemetry ingest, storing traces in local SQLite unless you opt into Raindrop Cloud.
+The tool itself is free and MIT-licensed, the free local tier of Raindrop's paid cloud product.
 
 ## Status
 
@@ -91,6 +89,7 @@ Not for teams needing CI-gated eval suites today, or Windows-primary shops hedge
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the repository re-confirmed at pushed 2026-12-17 with the default branch still 2026-11-05 and v0.1.24 the newest release, the raindrop.ai home re-read with Hobby still $0 with 1,000 events a month included and Pro still $299 plus the $0.003 up to 1M then $0.002 per-event overage, the launch thread re-confirmed at 9 points), no dated volatile figure to refresh.
 - 2027-01-01 - Recorded the Raindrop Cloud repricing (Pro $299 a month to $29, the first per-event overage rate $0.003 to $0.0033, Hobby still $0 with 1,000 events a month) and re-verified in rotation: every cited URL re-fetched and live, the repository re-confirmed at pushed 2026-12-17 with the default branch still 2026-11-05 and v0.1.24 the newest release, and the launch thread re-confirmed at 9 points.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the slash-command enumeration, and the loop walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -15,9 +15,8 @@ AG2 is the community-run fork of AutoGen that continued the original line as an 
 
 ## What it is
 
-The repository, created 2024-11-11, describes itself as "AG2 (formerly AutoGen)" and continues the conversational multi-agent framework that Microsoft's original project abandoned to the v0.4 rewrite and later the Microsoft Agent Framework merge.
-It is Apache-2.0, Python-first, installable as `ag2` from PyPI, and documents itself at docs.ag2.ai with a playground and examples repository beside it.
-For this category it fills the successor slot on the community side of the AutoGen story: the [AutoGen](../autogen/index.md) note records the vendor path, this note records the fork path.
+AG2 continues the conversational multi-agent framework that Microsoft's original AutoGen project froze, so teams on the AutoGen line keep a maintained path without the vendor migration.
+It is Apache-2.0, Python-first, distributed from PyPI, and documented at docs.ag2.ai.
 
 ## Status
 
@@ -82,6 +81,7 @@ Not for greenfield projects that can pick a single supported path from day one.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live (repo state and PyPI through gh api); the push refreshed to 2026-12-28 (repo-level) with v1.4.4 still the latest release and PyPI matching.
 - 2026-12-31 - Recorded the release head moving to v1.4.5 (2026-12-30) past v1.4.4 (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the repository-creation date, the version narrative, and the category-commentary sentence; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

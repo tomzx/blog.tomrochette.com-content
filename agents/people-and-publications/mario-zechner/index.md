@@ -16,11 +16,9 @@ Mario Zechner is the creator of pi, the minimal self-extensible coding agent he 
 
 ## What it is
 
-An Austrian (Graz-based) developer, coach, and angel investor who created libgdx, the most used Java game framework of the Android era (25.4k stars on GitHub as of 2026-09-24), handed it to contributors in 2016, and lived through the RoboVM acquisition that turned closed-source under Xamarin.
-His current work is pi, formerly badlogic/pi-mono, now earendil-works/pi: an MIT-licensed TypeScript toolkit (unified LLM API, agent loop, TUI, coding agent CLI) whose flagship philosophy is a system prompt under 1,000 tokens, four tools, YOLO-by-default permissions, and deliberate refusal to ship MCP, plan mode, todos, or subagents.
-The MCP refusal has since softened into mediation: the v0.99.0 release (2026-09-29) shipped codemode, tool search, and MCP support as built-in extensions, with MCP tools hidden behind codemode exposure and a one-line system prompt section instead of declared to the model.
-He documents every refusal in long posts with benchmarks, most notably the November 2025 "What I learned building an opinionated and minimal coding agent" and the November 2025 anti-MCP essay showing a 225-token CLI toolset replacing a 13.7k-token MCP server.
-Since April 2026 pi is owned by Earendil with him at the helm, planned as three tiers: MIT core forever, Fair Source value-adds (shipped as the paid Radius memberships on 2026-12-10), and proprietary enterprise features not yet built.
+An Austrian (Graz-based) developer, coach, and angel investor with two decades of open-source work (libgdx, the most used Java game framework of the Android era) who writes long, argumentative technical posts at mariozechner.at.
+His current work is pi, an MIT-licensed coding agent and TypeScript toolkit known for a minimalist design, a system prompt under 1,000 tokens and a deliberate refusal to ship the extras other agents default to, now owned by Earendil with him at the helm and sold as MIT core plus paid value-adds.
+His essays and tools are free, with the paid Radius memberships the commercial layer around pi.
 
 ## Status
 
@@ -93,6 +91,7 @@ Not for teams that want turnkey guardrails, MCP-centric stacks, or a maintainer 
 - 2026-12-22 - Rotation re-verification, every cited URL re-fetched and live: added v1.11.0 (2026-12-21, decision and image models declarable in models.json with classifier and image types and per-provider overrides) to the release record; the blog still ends at the 2026-05-30 robot post and the Radius membership prices are unchanged (both fetched this run).
 - 2026-12-29 - Rotation re-verification, every cited URL re-fetched and live: added v1.12.0 (2026-12-25, the Radius MCP install description and Google AI Ultra sign-in wording reworked, a semver ReDoS fix, and a bash tool timeout-message fix) to the release record; the blog still ends at the 2026-05-30 robot post and the Radius membership prices are unchanged (both fetched this run).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the star figure, the version and release history, and the tier timeline; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

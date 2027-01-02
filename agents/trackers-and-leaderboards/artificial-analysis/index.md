@@ -16,14 +16,9 @@ Artificial Analysis is an independent benchmarking company whose site measures A
 
 ## What it is
 
-A website and data business covering models (proprietary and open weights), coding agents, inference providers, and accelerator hardware.
-The flagship Artificial Analysis Intelligence Index (v5.1.1 as of 2026-12-27, announced at v5.0 on 2026-10-27) incorporates nine evaluations with published weights across four equal categories (Knowledge Work 25%, Coding 25%, Science 25%, General 25%), with the v5.1 update substituting FrontierPhysics for CritPt v2 (Hard Subset) and lifting AutomationBench-AA to v1.5 and GDP.pdf to v1.1, and a separate Coding Agent Index (v2.1) combines FrontierCode-AA 2.0, Terminal-Bench 4.1, and SWE-Atlas-QnA-AA.
-The homepage's model universe reads 827 models on price per token, output speed, and latency (as of 2026-12-27), and its Endpoint Accuracy Index (v1.1 as of 2026-11-09) re-runs the same evals against 16 third-party providers of one model to measure how much accuracy each endpoint loses to quantization or configuration.
-A Cyber Index (v1) joined the catalog in late September 2026, combining three partner-contributed benchmarks on enterprise cyber defense and launching alongside an industry Alliance, and an 8 October update added trusted-access models to it (GPT-6 Sol Daybreak Blue now leads that board).
-A Safety Index launched on 1 December 2026, combining four public evaluations (FORTRESS-AA, CyberSecEval-AA, Iris Safety-AA, and OR-Bench-AA) with AA-Safety-Adversarial, an evaluation developed by Artificial Analysis that tests whether a model's refusals hold under common adversarial techniques.
-The index families kept widening in October: AA-3D ranks interactive 3D builds by blind panel votes, AA-Robotics v0.1 extends measurement to embodied models, the Decision Index v1.0 scores routing-style decisions, and FrontierCode 1.1 grades agentic contributions to open-source repositories (all announced 12-14 October 2026).
-Products around the data include Optima (build-your-own benchmarks), MicroEvals, a Model Recommender, and a Data Playground.
-Scale claims from the about page: 500+ models benchmarked, 100+ inference providers, 1,000+ endpoints, 1T+ evaluation tokens.
+An independent benchmarking company whose website measures AI models, coding agents, cloud inference providers, and accelerator hardware, publishing leaderboards, price and speed comparisons, a dated public changelog, a flagship Intelligence Index, and specialized indexes for coding agents, endpoints, safety, and more.
+It runs as a hosted web service: the public site is free to read, and revenue comes from an enterprise benchmarking-insights subscription, private custom benchmarking, and a paid data platform.
+It is made by Artificial Analysis, an independent commercial firm backed by private investors.
 
 ## Status
 **Active.**
@@ -77,6 +72,7 @@ My disagreeable claim: the Endpoint Accuracy Index is the most underrated page o
 - 2026-12-27 - Rotation re-verification with every cited URL re-fetched live: coverage to 827 models (from 811), the Intelligence Index recorded at v5.1.1 (the 23 December methodology update moving Terminal-Bench 4.1 and Terminal-Bench-Science to the mini-swe-agent 3.1.0 harness with context compaction and widening FrontierPhysics grading to runs reaching its 20-hour time limit during a tool call), the board's leader changed to Claude Opus 5.6 (Max) at 65 per the 21 December article (at less than half Claude Fable 5.2's Cost per Task), the Decision Index still v2.1 over its six evaluations (the methodology page's weight table re-read: AA-Paperclip 30 percent, EvalSafe-O*NET-AA 15, When2Call 10, AA-Omniscience-Decision v1.1 15, HLE-MultiChoice v1.1 15, AA-Symmetry v1.1 15), the Coding Agent Index still v2.1, the 21-27 December changelog entries recorded (the DeepRSI v1.1 launch article with Opus 5.6 (Max) at 1987 Elo, Ling 3.3 Flash at 41, the Kimi K3.2 Flash evaluations and article at 43, SubQ Savant 1.5 at 51 on the Coding Agent Index, and five providers' performance results), and the about page's founders and backer list (still naming Charlie Songhurst), the three HN items (916, 158, and 207 points), the founding story, and the data-platform terms re-verified unchanged.
 - 2026-12-30 - Out-of-rotation spot check on the coordinator's Decision Index sighting (the board reported regenerated today, its rows growing per the sighting from 407 to 441 configurations): the board page still titles the index v2.1 and the methodology page still reads v2.1 with WildGuardTest in Previous Evaluations (both fetched 200), the board's configuration rows load client-side so the page shell carries no row count, and that row count is not a figure this note records; no standing claim moved, and the sighting's new configurations remain the cross-category scanner's candidates.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the index-by-index version history, the product and scale enumerations, and the as-of counts; the Decision Index and Safety Index references that grounded only that removed content went with it, and the facts are unchanged.
 
 ## See also
 
@@ -92,11 +88,8 @@ My disagreeable claim: the Endpoint Accuracy Index is the most underrated page o
 - https://artificialanalysis.ai/about - founders, backers, scale claims, four-layer scope (re-fetched 200, 2026-12-27)
 - https://artificialanalysis.ai/methodology - methodology hub: scope, blended-price definition, benchmark inventory (re-fetched 200, 2026-12-27)
 - https://artificialanalysis.ai/methodology/intelligence-benchmarking - the Intelligence Index evaluation suite, weights, and scoring detail, v5.1.1 over nine evaluations (re-fetched 200, 2026-12-27)
-- https://artificialanalysis.ai/methodology/decision-index - the Decision Index methodology, v2.1 over six evaluations (re-fetched 200, 2026-12-30)
 - https://artificialanalysis.ai/changelog - update cadence and newest entries through 27 December 2026 (re-fetched 200, 2026-12-27)
 - https://www.latent.space/p/artificialanalysis - founding story, seed round, revenue model, mystery-shopper policy (re-fetched 200, 2026-12-27)
 - https://news.ycombinator.com/item?id=49571632 - the "astra blunder" criticism on the v4.2 thread (re-verified 2026-12-27, 158 points)
 - https://news.ycombinator.com/item?id=45702363 - the "benchmarks are bunk" skeptical comment and its thread (re-verified 2026-12-27, 207 points)
 - https://artificialanalysiscdn.com/legal/ProDataPlatformTerms.pdf - existence of the paid data platform terms (re-fetched 200, 2026-12-27)
-- https://artificialanalysis.ai/evaluations/artificial-analysis-decision-index - the Decision Index board page, titled v2.1 (re-fetched 200, 2026-12-30)
-- https://artificialanalysis.ai/articles/artificial-analysis-safety-index - the Safety Index launch article of 1 December 2026: four public evaluations plus AA-Safety-Adversarial (re-fetched 200, 2026-12-27)

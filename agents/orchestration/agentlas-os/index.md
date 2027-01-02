@@ -15,9 +15,9 @@ Agentlas OS is a local-first hub that keeps specialist agents available and spin
 
 ## What it is
 
-Agentlas OS, created 2026-06-04 and Apache-2.0, ships as a desktop app plus host-embedded runtimes: the hub stores reusable specialist agents and methods, and when work needs a team it brings one, with a temporary orchestrator stood up per task and retired after.
-Its installer writes plugin, command, MCP, and hook configuration into the config directories of the hosts it finds (`~/.claude/`, `~/.codex/`, `~/.cursor/`, `~/.gemini/`), so the agents it manages appear inside the coding CLIs you already run rather than in a separate console.
-Beside the hub it ships Agent Mail (an inbox and draft-review flow for the orchestrator) and the Agentlas Hub, a public directory for publishing and calling agents.
+An Apache-2.0 project that ships as a desktop app plus host-embedded runtimes: the hub stores reusable specialist agents and methods, and when work needs a team it brings one, with a temporary orchestrator stood up per task and retired after.
+It wires itself into Claude Code, Codex, Cursor, Gemini, and Antigravity, so the agents it manages appear inside the coding CLIs you already run rather than in a separate console.
+Beside the hub it ships Agent Mail, an inbox and draft-review flow for the orchestrator, and the Agentlas Hub, a public directory for publishing and calling agents.
 
 ## Status
 
@@ -84,6 +84,7 @@ Not for locked-down machines where an installer that rewrites host configuration
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit, both release feeds re-read through `gh api`); the desktop line run to v2.0.41 (2026-12-17), the engine line unmoved at os-v1.2.102.
 - 2026-12-26 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit, both release feeds re-read through `gh api`); the desktop line run to v2.0.54 (2026-12-26), the engine line unmoved at os-v1.2.102.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the repository-creation date and the installer file-path enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

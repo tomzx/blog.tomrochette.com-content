@@ -16,10 +16,9 @@ Kev is Jared Palmer's Apache-2.0 family of decision models that reimplements the
 
 ## What it is
 
-A repository with training code, a serving server exposing `POST /v1/systemone` (noul, choice, and score questions), a web playground for option-order probes, and frozen eval suites, plus four checkpoints in a Hugging Face collection now versioned together as Kev 1.0: the 0.8B, 4B, and 9B LoRA adapters on Qwen3.5 bases and a full-weights Kev-27B, a complete fine-tune of Qwen's post-trained Qwen3.8-27B, with the earlier Qwen3 generation and a 0.5B prototype kept published.
-Each of the three small checkpoints is a rank-16 LoRA adapter and a small pointer head on a fixed base, with an attention mask giving question isolation (the Qwen3.5 models' recurrent DeltaNet layers run each question as its own row against a shared state cache); Kev-27B trains every backbone weight and ships as 51 GB of bf16 full weights plus the pointer head.
-Code and weights are Apache-2.0, matching the Qwen bases, and the author credits the [Jev's Architecture Unmasked](https://archerhume.com/posts/jevs-architecture-unmasked) write-up for the design and notes the project was built with Devin.
-The API tests run TypeSafe's own example requests against the local server, which is the compatibility claim made testable.
+Kev is a family of open decision models by Jared Palmer that answers typed decision questions with calibrated probabilities on your own hardware, speaking the same API contract as the closed Jev model.
+It self-hosts as a serving endpoint the official TypeSafe SDK can target unchanged, with a web playground for probing answers and four checkpoints downloadable from a Hugging Face collection.
+The code and the weights are Apache-2.0.
 
 ## Status
 
@@ -104,6 +103,7 @@ The disagreeable claim I will defend: the weights are the second-most valuable a
 - 2026-12-31 - Rotation re-verification, every cited URL re-fetched and live, folded with the volatile pass: the pushed-date move to 2026-12-30 on #327 (kev-finetune's convert_data.py keeping object states and ignoring a byte order mark) past the 2026-12-25 #326 KEV_REF re-pin to 80a7055, no new checkpoint or release; fetched and re-cited.
 - 2027-01-01 - Out-of-rotation board re-fetch at the coordinator handoff: the Decision Index's 2026-12-31 regeneration (443 configurations, generated 2026-12-31T02:12:48Z) crowd-shifted the unchanged 59.56 from one hundred fourteenth to one hundred thirty-second, and the rows above it re-read (the Decider 31B eighty-first, the Valen 1.5 27B eighty-sixth, and the AnyJev lm6q row sixty-fourth above, with the AnyJev family's other two rows now below); fetched and re-cited.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the checkpoint enumeration, the architecture walkthrough, and the release history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

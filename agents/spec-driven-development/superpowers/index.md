@@ -16,11 +16,9 @@ Superpowers is Jesse Vincent and Prime Radiant's complete software development m
 
 ## What it is
 
-An MIT-licensed skills-and-plugin suite installed per harness (16 documented installs, from Claude Code, Codex, Cursor, and Gemini CLI to OpenCode, Pi, Kimi Code, and Muse), most often through each harness's official plugin marketplace.
-A session-start bootstrap injects a `using-superpowers` skill that makes the agent check for relevant skills before any task, so the process starts from the first message.
-The core loop runs brainstorming (the spec is teased out in chunks short enough to read), an isolated git worktree, a plan written for "an enthusiastic junior engineer with poor taste, no judgement, no project context, and an aversion to testing", then subagent-driven development or inline execution with a fresh review at the end.
-Test-driven development is enforced with teeth: the skill's rule is red-green-refactor, and code written before its test gets deleted.
-Prime Radiant, the applied research lab behind it, sells commercial support, additional tooling, and managed spending, and publishes the behavioral eval lab the skills are tested against.
+Jesse Vincent and Prime Radiant's MIT-licensed software development methodology for coding agents, distributed as composable skills that trigger automatically and walk every build from a teased-out spec through plan, test-driven development, per-task subagent review, and branch cleanup.
+A session-start bootstrap makes the agent check for relevant skills before any task, so the process runs from the first message, and one skill set installs across 16 documented harnesses, from Claude Code and Codex to OpenCode and Gemini CLI.
+Prime Radiant, the applied research lab behind it, sells commercial support and publishes the behavioral eval lab the skills are tested against.
 
 ## Status
 
@@ -89,6 +87,7 @@ The disagreeable claim I will defend: 297k stars for a mandatory methodology is 
 - 2026-12-31 - Volatile refresh: pushed_at 2026-12-31 from a side-branch push with main still at the v7.1.0 release commit, no new release.
 - 2027-01-01 - Volatile refresh: pushed_at 2027-01-01 from a side-branch push with main still at the v7.1.0 release commit, no new release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install enumeration and the core-loop walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

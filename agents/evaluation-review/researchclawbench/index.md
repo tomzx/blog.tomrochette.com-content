@@ -14,10 +14,8 @@ ResearchClawBench is a benchmark from the AI for Science center of Shanghai AI L
 
 ## What it is
 
-A benchmark plus evaluation harness: 40 official tasks across 10 disciplines (astronomy through physics), each built from a published paper by domain experts who extract the task, write a weighted rubric of text and image items, curate the raw data and related work, and reproduce the result themselves to prove every rubric item is achievable.
-Stage 1 hands the agent the workspace and requires code, figures, and a report; stage 2 has a multimodal LLM judge score each rubric item in one of two modes, target optimization for quantitative results (0 to 100 against the paper's own numbers) or diagnostic analysis for reasoning, under strict-by-design prompting that demands evidence for every claim.
-The judge model is yours to configure (the README example sets gpt-5.1), the rcb-eval CLI batches runs with the agent model and judge model deliberately separated, and built-in presets cover Claude Code, Codex CLI, OpenClaw, ResearchClaw, Nanobot, EvoScientist, LingTai, ARIS Codex, and the ResearchHarness baseline.
-Made by the InternScience organization, MIT licensed for code and dataset, mirrored on Hugging Face and ModelScope, and described in an arXiv paper at v6.
+An academic benchmark from Shanghai AI Laboratory's AI for Science center, published by its InternScience organization: 40 tasks across ten disciplines, each built from a published paper with expert-written rubrics and the raw data needed to reproduce it.
+A configurable LLM judge scores an agent's code, figures, and report against those rubrics, and the code and dataset are MIT-licensed, mirrored on Hugging Face and ModelScope, and described in an arXiv paper.
 
 ## Status
 
@@ -74,6 +72,7 @@ Not for CI gating, and not as a leaderboard to quote at face value while the jud
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, the 2026-12-22 push recorded (the README's NAIStein link updated to the official NST website), and the NAIStein reference moved to that official NST site (fetched this run) with the earlier project page kept as a dated live citation.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live, the repository re-confirmed at its 2026-12-22 push, the HN search re-confirmed at zero hits, and the paper's revision recorded: arXiv moved from v5 (2026-07-03) to v6 (2026-12-18), dated the day of the NAIStein announcement.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the paper revision per the owner Status ruling, removing the star and fork figures, the headline scores, and the adoption commentary, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the stage pipeline, the judging-mode detail, and the agent-preset enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

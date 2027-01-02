@@ -16,13 +16,9 @@ Pipelock (pipelab-org/pipelock) is an Apache-2.0 open-source agent egress firewa
 
 ## What it is
 
-A single Go binary (Go 1.26+, about 31 MiB measured for the Linux build in its own comparison document) with a core under Apache-2.0 and the Enterprise features under Elastic License 2.0, shipped as a binary, Homebrew package, Docker image, Helm chart, and a Kubernetes sidecar launcher contract.
-It scans outbound requests before DNS resolution (an ordered URL pipeline, 74 built-in DLP patterns for keys, tokens, wallet keys, and environment secrets, SSRF and rebinding protection, entropy checks, rate limits, and data budgets) and inbound responses (34 prompt-injection and control-poisoning patterns behind six normalization passes at the 2026-12-29 read, counts the 2026-12-30 README no longer states, with block, strip, warn, or ask actions), including token-by-token SSE streams from model gateways, which it terminates fail-closed on a detection.
-On MCP it wraps stdio servers and bridges or proxies streamable HTTP with bidirectional scanning: tool policy (allow, deny, redirect, defer) runs before execution, a baseline tracks mid-session tool-description changes, integrity manifests pin server binaries by hash, and chain detection matches configured multi-call patterns.
-Three presets set the posture (strict allowlist-only, balanced as the default, audit with ordinary policy warning and the core floors still blocking), with a hostile-model preset layered on strict for agents running uncensored or abliterated models.
-Optional containment closes the direct route: `pipelock sandbox` uses Landlock and network namespaces on Linux and sandbox-exec on macOS, and `pipelock contain` manages a three-UID operator, proxy, agent model where the agent runs in a private network namespace with no route off-host.
-Every mediated action can produce a receipt (verdict, policy hash, transport, scanner layer) in a hash-chained flight recorder with signed checkpoints, verifiable with `pipelock verify-receipt`, anchorable to Rekor, and summarized in a signed posture capsule.
-Named integrations cover Claude Code, Codex, Cline, OpenCode, Pi, Zed, Cursor, VS Code, JetBrains, the OpenAI Agents SDK, Google ADK, AutoGen, CrewAI, and LangGraph, and the repository lists on the CNCF Landscape under Security and Compliance.
+A single self-hosted Go binary (run as a container, Homebrew package, Helm release, or Kubernetes sidecar) that your agents route their network traffic through.
+It inspects every HTTP, WebSocket, MCP, and A2A crossing for secret exfiltration, prompt injection, and risky tool chains, can close the agent's direct route off the machine with optional OS-level containment, and leaves a signed, offline-verifiable receipt for every mediated action.
+The core is free under Apache-2.0 with the fleet-governance plane under Elastic License 2.0, built by Joshua Waldrep's PipeLab project.
 
 ## Status
 
@@ -98,6 +94,7 @@ Not for anyone who needs operator-independent evidence today, a governance plane
 - 2026-12-29 - Volatile refresh: the default branch moved to the 2026-12-29 commits (the config change stopping the per-site request limit in new ordinary configs, #2663, beside the stopped-response lookup fix, #2662, and the contain error-reporting fix, #2661); the counters refreshed by type (2 open issues, 6 open pull requests as of 2026-12-29) with v3.9.0 holding as the latest release.
 - 2027-01-01 - The release train moved to v3.10.0 (2027-01-01), a governance-surface release: balanced and audit configs and the agent presets moved to an unlimited per-site request limit, balanced's publish hold after an untrusted read narrowed to protected targets, taint-ask decisions refusing immediately instead of waiting at a terminal, built-in phrase checks off by default, and integrity manifests extended over Git hooks and configuration; main's newest commits add the ML-DSA release-signature check (#2694) and ML-KEM-1024 escrow evidence encryption (#2691); the counters refreshed by type (2 open issues, 8 open pull requests as of 2027-01-01).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the scanner-pipeline walkthrough, the pattern counts, the preset and integration enumerations, and the containment commands; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

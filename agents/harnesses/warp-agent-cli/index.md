@@ -16,12 +16,9 @@ The Warp Agent CLI is Warp's terminal agent unbundled into a standalone binary t
 
 ## What it is
 
-Launched August 4, 2026, it is the same multi-model agent as Warp Terminal packaged as a CLI for Ghostty, iTerm2, VS Code, or the stock Windows and macOS terminals.
-A Warp account is required, but the app is not.
-It installs through a self-updating script or a Homebrew cask (`warp-agent-cli`).
-Model routing is built in: frontier and US-hosted open-weight models from OpenAI, Anthropic, z.ai, and others, plus custom routers and bring-your-own inference.
-Because it sits on Warp's terminal infrastructure, it muxes agent sessions natively, and cloud agents and multi-agent orchestration are first-class features.
-Warp's Rust codebase is public under AGPL-3.0 at [warpdotdev/warp](https://github.com/warpdotdev/warp), about 65.4k stars as of 2026-10-11.
+Warp's multi-model terminal agent packaged as a standalone CLI that runs in any terminal, with a Warp account required but not the Warp app.
+It sits on Warp's terminal infrastructure, so it muxes agent sessions natively, with built-in model routing across frontier and US-hosted open-weight providers, custom routers, bring-your-own inference, cloud agents, and multi-agent orchestration.
+It is a closed binary from Warp, whose underlying codebase is public under AGPL-3.0.
 
 ## Status
 
@@ -109,6 +106,7 @@ I think the CLI exists to follow developers who fled Warp's AI-heavy terminal fo
 - 2026-12-30 - Re-read the changelog's plain-text feed: the newest section still 2026.12.17 (v0.2026.12.16.08.18) with no newer section since the 2026-12-27 read, and the terminal repository pushed 2026-12-30 (GitHub API), against docs.warp.dev/_llms-txt/changelog.txt and the GitHub API.
 - 2027-01-01 - Re-read the changelog's plain-text feed: the newest section still 2026.12.17 (v0.2026.12.16.08.18) with no CLI-named entry past the recorded train, and the terminal repository pushed 2026-12-31 (GitHub API), against docs.warp.dev/_llms-txt/changelog.txt and the GitHub API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the launch date, the install commands, the provider-name enumeration, and the star figure; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

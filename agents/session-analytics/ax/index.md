@@ -16,11 +16,10 @@ ax is a local-first agent-experience graph for AI coding agents: it ingests six 
 
 ## What it is
 
-A Bun 1.3+ CLI (installed by a curl script) that builds a typed graph over Claude Code, Codex, Pi, oh-my-pi, OpenCode, and Cursor transcripts plus installed skills, local git history, and GitHub PR reviews and checks, stored as an embedded DuckDB file with a small SQLite sidecar for the decisions you make, with no database server and no daemon to run.
-Reading keeps it current: a query against a stale graph quietly forks a catch-up ingest in the background.
-The surfaces: `ax recall` for BM25 search across turns, commits, and skills; `ax costs` for per-session, per-commit, and per-branch pricing resolved through model pricing rows; `ax skills taste` for scoring which installed skills earn their keep; `ax insights` for 31 read-only graph views; `ax studio`, an ephemeral local dashboard that binds a port only while a browser is attached; `ax share`, which publishes a sanitized session as a GitHub gist rendered by a hosted viewer; an MCP server exposing ten read-only graph queries; and `ax improve`, the retro loop that emits structured session retros, ranks proposals, and tracks experiment verdicts.
-A hooks SDK lets you author typed TypeScript guards, backtest them against weeks of your own tool history, and install them into Claude Code and Codex.
-Made by Necmettin Karakaya (Necmttn) under AGPL-3.0, with a paid commercial license offered for uses the AGPL does not permit.
+ax is a CLI that builds an agent-experience graph over the transcripts of six coding harnesses, among them Claude Code, Codex, OpenCode, and Cursor, plus installed skills, git history, and GitHub PR reviews, stored as an embedded DuckDB file on your machine with no database server or daemon to run.
+It answers recall, cost, skill-scoring, and friction questions over that graph, runs a retro loop that turns repeated session friction into reviewed fixes, and exposes ten read-only graph queries to agents through an MCP server.
+Its surfaces are the command line, a temporary local dashboard that opens only while a browser is attached, and a share feature that publishes a sanitized session to a hosted viewer, and a hooks SDK lets you author TypeScript guards for Claude Code and Codex.
+Made by Necmettin Karakaya (Necmttn) under AGPL-3.0, with a paid commercial license for uses the AGPL does not permit.
 
 ## Status
 
@@ -88,6 +87,7 @@ Not for teams needing hosted multi-user analytics today, for AGPL-incompatible e
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines retried through the authenticated API per the transient-403 ruling, the default branch's newest commit still 2026-10-07); no release after v0.44.4 with the 2026-12-23 push still the latest; forks 16 to 17 and the repos endpoint 69 to 70 with the issues-only search's 43 issues unchanged beside open pull requests 26 to 27 (the split recorded with both endpoints named).
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines retried through the authenticated API per the transient-403 ruling, the default branch's newest commit still 2026-10-07); no release after v0.44.4 with the 2026-12-23 push still the latest; forks 17 to 18 with the repos endpoint unchanged at 70 and the issues-only search unchanged at 43 beside 27 open pull requests; the Compared-to agentsview figure swept from 75 listed session sources to the current 79 per the sibling-count ruling (owed by the 12-30 recount).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the curl install note, the command enumeration, and the settings and SDK detail; the facts and the references are unchanged.
 
 ## See also
 

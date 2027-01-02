@@ -17,8 +17,8 @@ Kiro is AWS's agentic IDE: spec-driven by default, with a CLI, web, mobile, and 
 ## What it is
 
 **Two modes organize everything: vibe mode for direct iteration and spec mode, where Kiro generates requirements and design docs you edit before implementation proceeds.**
-Agent hooks trigger on file changes or schedules, and a subscription covers the IDE, the CLI, Kiro on the web, mobile, Crew (parallel agents), and ACP-compatible IDEs, an unusually wide surface list.
-The default model router is Auto, mixing frontier and specialist models, with explicit choices spanning GPT-5.6, Claude Opus 5 and Sonnet 5, DeepSeek, MiniMax, GLM-5, and Qwen3 Coder Next.
+A subscription covers the IDE, the CLI, Kiro on the web, mobile, Crew (parallel agents), and ACP-compatible IDEs.
+It is AWS's product, and the client is closed: its GitHub repository is feedback and docs, not source.
 
 ## Status
 
@@ -105,6 +105,7 @@ Not for credit-averse solo engineers or anyone who wants an open client.
 - 2026-12-23 - Rotation re-verification on the continuation worker, the changelog re-enumerated through the item feed (25 entries back to December 9) and paginated pages per the 2026-12-19 ruling: recorded IDE 1.7.76 (December 22, fewer Approve for Me prompts with batched checks and the reason named on the approval card, the autoCompactionThreshold setting, own MCP servers stopped in untrusted workspaces, Hooks, workflows, and Skills controls, and sandbox, MCP, and custom agent fixes) above CLI 3.13.0, and the December 18 General entry the 2026-12-19 pass had left unrecorded (a documentation update warning that memories stored on one device can be used under another Kiro profile and uploaded to that profile's cloud memory store, possibly in a different AWS Region); the pricing page re-read with the ladder unchanged; prices unchanged.
 - 2026-12-31 - Rotation re-verification with every cited URL re-fetched live: the changelog gained the December 24 entries (Claude Sonnet 5.6 experimental across IDE, CLI, Crew, and Web at a 1M window and 1.3x multiplier, and Crew 0.17.0 with one-card command approvals, a Background tasks list, per-chat browser windows, Linux Computer Use, and Crew ending its Kiro CLI login reuse) recorded above IDE 1.7.76; the pricing ladder unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star figure and the run-by-run release-train chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the hooks feature line and the model-router enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

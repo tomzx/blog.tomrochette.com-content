@@ -16,11 +16,10 @@ Traceroot is an open-core platform that traces AI agent runs in production, judg
 
 ## What it is
 
-TraceRoot AI, Inc., a Y Combinator-backed company, publishes the platform under Apache-2.0 outside `ee/` directories and an Enterprise License inside them.
-Agent traces arrive through OpenTelemetry or the project's own SDKs, with named auto-instrumentation for LlamaIndex, Microsoft Agent Framework, Pydantic AI, and Vercel AI SDK, and a setup wizard that hands the instrumentation task to your coding agent.
-Detectors are LLM judges checked against finished traces: you define what good behavior looks like in plain English and production runs that miss it are flagged automatically.
-Signals cluster judge outputs, and a background coding agent investigates the traces and the linked GitHub code in a sandbox to propose fixes, which offline dataset evals with code and LLM scorers then verify before you ship.
-Deployment is traceroot Cloud or a self-hosted instance through docker-compose, and every cloud plan supports bring-your-own model keys.
+TraceRoot AI, Inc., a Y Combinator-backed company, publishes the platform as open core: Apache-2.0 outside its enterprise directories, an Enterprise License inside them.
+Traces arrive through OpenTelemetry or the project's SDKs, with named auto-instrumentation for the major Python and JS/TS agent stacks and a setup wizard that hands the instrumentation task to your coding agent.
+Detectors are LLM judges checked against finished traces, signals cluster the findings, and a background coding agent proposes fixes that offline dataset evals verify before you ship.
+It runs as traceroot Cloud or self-hosted through docker-compose, with bring-your-own model keys on every cloud plan.
 
 ## Status
 
@@ -87,6 +86,7 @@ Not for local session analytics (the ccusage and agentsview pattern), and not as
 - 2026-12-31 - Volatile re-verification: no release after v1.3.19 (read from the per_page=100 releases feed) with the wave landing unreleased through 2026-12-31 (MCP signal reads #4322, MCP evaluation reads #4321, MCP parity with CLI 0.11.0 #4320, the chat run error fixed live #4229, the long-context live cost fix #4161, and OpenAI service-tier pricing corrected #4140); forks 594 to 601, open issues 655 to 677 beside open pull requests 817 to 851 (the repos endpoint's 1,528 the sum of the two), the pushed date moved to 2026-12-31.
 - 2027-01-01 - Volatile re-verification: no release after v1.3.19 (read from the per_page=100 releases feed) with the wave landing unreleased through 2027-01-01 (detector triggers failing closed on malformed metadata keys, #4667, tied filter values kept in a stable order, #4668, compose SQL gateway caps with the integer-division and read-only-account behavior documented, #4624 and #4625, gemma-4, mistral-5-nano, mistral-5-flash, and gemini-helium pricing rows added, and telemetry, minimatch, and tar dependency security fixes); forks 601 to 608, open issues 677 to 680 beside open pull requests 851 to 868 (the repos endpoint's 1,548 the sum of the two), the pushed date moved to 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the framework-name enumeration and tightening the rest to plain sentences; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

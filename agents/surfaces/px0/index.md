@@ -16,11 +16,10 @@ px0 is Arpit Bhayani's MIT-licensed review workbench and speed-first IDE for AI-
 
 ## What it is
 
-A single Go binary with the web UI embedded (`go:embed`, no Electron, no Node, no CGO), installed by a curl script or built from source, that renders your working tree, any directory, or a pull request from GitHub, GitLab, Gitea or Forgejo, or Bitbucket Cloud in the browser.
-Bare `px0` now opens a review workbench first: a launchpad across projects whose unsubmitted review drafts survive across sessions, with unpushed-commit review beside it, and in-place quick edits (Cmd/Ctrl+E, save with Cmd/Ctrl+S, unsaved-change protection when an agent prompt is overkill) are documented features rather than a workaround.
-The review loop is the product: `px0 <pr-url>` opens scoped merge-base diffs in an ephemeral worktree, inline comments draft from the gutter, formal approvals submit to GitHub, and AI-generated commit messages and pushes go back to PR branches without a terminal.
-Agent integration works through handoff rather than hosting: edits dispatch to Claude Code, Cursor Agent, Antigravity, OpenCode, Codex, Aider, or Goose per the README (the site headline counts four: Claude Code, Cursor Agent, Antigravity, and OpenCode), with multi-turn agent threads anchored to code ranges, live tool-step streams over SSE, and queued batch inline edits with overlap protection.
-Navigation targets the reading case: fuzzy file and symbol search, workspace regex, about 280 languages tokenized through Chroma, virtual rows that open 400,000-line files, optional zero-config LSP, and a remote-first mode (`px0 -host 0.0.0.0`) that serves any VM, container, or CI runner with path-traversal and DNS-rebinding guards, refusing agent edits through public tunnel hostnames.
+A single static Go binary, MIT-licensed by Arpit Bhayani, serving a browser UI that renders your working tree or a pull request from four git hosts.
+Reviewing is the core loop: a pull request URL opens scoped merge-base diffs with inline comments and approvals, with quick in-place edits beside it.
+Agent integration works through handoff rather than hosting: edits dispatch to the coding-agent CLIs you already run.
+A remote-first mode serves the same interface from any VM, container, or CI runner.
 
 ## Status
 
@@ -83,6 +82,7 @@ My disagreeable claim: review, not authoring, is the editor's remaining job in t
 - 2026-12-22 - Rotation re-verification, every cited URL re-fetched live: the repository still pushed December 13 (MIT, not archived), v0.1.21 (November 6) still the newest release, and px0.ai still pitching the speed-first review workbench with the v0.1.21 banner, the no-paid-tier pricing record standing.
 - 2026-12-29 - Rotation re-verification, every cited URL re-fetched live: the repository still pushed December 13, 2026 (MIT, not archived), v0.1.21 (November 6) still the newest release with the train paused fifty-three days, the README and site standing on the review-workbench pitch, and the Show HN thread still reading 7 points and no comments.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install steps, the feature and harness-name enumerations, the command walkthroughs, and the docs commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

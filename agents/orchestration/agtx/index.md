@@ -16,11 +16,9 @@ agtx is a terminal-native agentic development environment that runs eight coding
 
 ## What it is
 
-A Rust TUI installed by script or built with cargo, driving Claude Code, Codex, Cursor, Grok, OpenCode, Gemini CLI, and more (eight CLIs) against a task lifecycle of backlog, planning, running, review, and done with a dependency graph.
-Each phase can run a different agent with automatic switching and context handover, e.g. Grok researching, Claude implementing, Codex reviewing, with the conversation history persisted across the phases.
-When a review task goes idle, agtx checks merge conflicts against the default branch with a non-destructive virtual merge (`git merge-tree`) and hands the agent its own `/agtx:merge-conflicts` skill to resolve and re-commit.
-A QR-paired installable web app puts the board, task details, diffs, and the live terminal (keyboard included, for permission prompts) on your phone over Wi-Fi or a Tailscale tailnet, and an `/agtx:oneshot` skill runs the whole board unattended, planning milestone waves, unblocking workers, judging review, and merging.
-By Fynn Fluegge, repository created 2026-02-08, Apache-2.0 licensed.
+agtx is a terminal-native Rust TUI that runs eight coding CLIs as specialists around one shared kanban task list, each task executed by an agent in its own git worktree and tmux window.
+Different phases of a task can run different agents with automatic handover, a QR-paired web app puts the board and the live terminal on your phone, and an unattended mode runs the whole board by itself.
+Free and open source under Apache-2.0, by Fynn Fluegge.
 
 ## Status
 
@@ -75,6 +73,7 @@ Not for GUI-first users, and not for remote or VPS workflows, which it does not 
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-12-24, not archived); the push refreshed, v1.0.7 (2026-12-19) still the latest release.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-12-24, not archived); the record stands unchanged, v1.0.7 (2026-12-19) still the latest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the command names, the merge-conflict walkthrough, and the repository-creation date; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -15,11 +15,9 @@ Manifest LLM Gateway is an open-source (MIT) gateway that puts provider API keys
 
 ## What it is
 
-A Docker-stack gateway (application plus PostgreSQL, dashboard on port 2099) from mnfst, with a hosted cloud at app.manifest.build.
-You connect API keys, reuse paid subscriptions through 18 flows (ChatGPT Plus/Pro, Claude Pro/Max, Gemini, Grok, GitHub Copilot, the GLM, Kimi, MiniMax, and Qwen coding plans among them), or point at local Ollama, LM Studio, and llama.cpp endpoints.
-Each request authenticates with a mnfst_ harness key, passes a limit check, resolves a model through your routing rules or the literal model id, and walks a fallback chain (one model plus up to five fallbacks on the default tier) when a provider fails.
-Autofix repairs a malformed request and resends it once before fallback, full-body request logs record every attempt, and a CLI plus a remote MCP server (OAuth 2.1) manage routing and logs outside the dashboard.
-Routing resolves in-process with no added provider-side network call, per the docs.
+A self-hosted LLM gateway from mnfst that puts provider API keys, paid consumer subscriptions (about 18 reuse flows), and local model endpoints behind one OpenAI- and Anthropic-compatible endpoint, with per-harness dollar spend limits, routing rules, and fallbacks.
+It runs as a Docker stack (application plus PostgreSQL) you host yourself, or as a hosted cloud.
+Self-hosting is free under MIT with no request limits; your providers bill you directly.
 
 ## Status
 
@@ -83,6 +81,7 @@ Recommended for engineers running several agents against multiple providers who 
 - 2026-12-28 - Release refresh: manifest@6.35.5 through 6.35.7 released 2026-12-27 (streaming disconnects before the first token recorded as cancelled, API keys hashed once per five minutes, and a crash-restarting Docker Compose file) and manifest@6.35.8 released 2026-12-28 (the alert test email sent as an actual alert is), so manifest@6.35.8 is the latest release (as of 2026-12-28).
 - 2026-12-30 - Release refresh: manifest@6.36.0 through 6.36.2 released 2026-12-28 (arrangeable Overview page blocks with an `mnfst layout` path, the Routing page showing older auto-assigned routes with bulk key creation fixed, and the CLI repackaged as the npm `manifest` package while `mnfst-gateway-cli` keeps shipping), so manifest@6.36.2 is the latest release (as of 2026-12-30).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the request-flow walkthrough, the provider-flow enumeration, and the docs commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

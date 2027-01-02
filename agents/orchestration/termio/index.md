@@ -16,12 +16,9 @@ termio is a terminal-first agentic development environment: a native macOS termi
 
 ## What it is
 
-A free macOS 14+ app (dmg or Homebrew cask, Sparkle auto-updates) that wires up each agent's own hooks on first launch, so every session reports working, idle, or needs-you as a sidebar dot, a menu-bar tray ring, and the same signal on your phone.
-Every session's shell lives in `termiod`, a daemon, so quitting the app only detaches: close the laptop, reopen, and the session is where you left it, same process and scrollback, a tmux alternative without the tmux vocabulary.
-Twelve CLIs are named (Claude Code, Codex, OpenCode, Pi, Amp, Cursor, Copilot, Kimi, Antigravity, Crush, Grok, and any other CLI agent).
-The remote mode turns any SSH-reachable Linux VPS into an agent host: termio reads `~/.ssh/config`, copies one binary into `~/.local/bin`, and the session lives on the box, not in the connection, so dropping the link leaves the agent working and reattaching restores the exact screen.
-An iPhone companion (TestFlight beta) pairs by QR code; project sessions pair with worktrees in the sidebar.
-By the termio-sh org, repository created 2026-05-23, MIT licensed, site at termio.sh with docs and a changelog.
+A free macOS terminal app by the termio-sh org that gives coding-agent sessions state and attention routing: every session reports working, idle, or needs-you, and its shells live in a background daemon, so closing the app or the laptop only detaches and the session is intact when you return.
+It detects about a dozen agent CLIs, including Claude Code, Codex, and OpenCode, runs sessions remotely over SSH so a dropped connection never kills work, and pairs with an iPhone companion.
+Free and open source under MIT.
 
 ## Status
 
@@ -79,6 +76,7 @@ Not for Windows or Linux desktop users, and not for anyone needing diff review s
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-23 with main's head commit 2026-12-19 and v0.85.0 (2026-12-12) still the latest release.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the repository pushed 2026-12-28 with main's head commit 2026-12-19 (side branches) and v0.85.0 (2026-12-12) still the latest release, and the Status's stale as-of release snapshots (v0.78.0, v0.80.0, v0.84.0) folded into the head line, the Changes bullets keeping the train record.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install and pairing details, the file names, the CLI enumeration, and the repository-age and site notes; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

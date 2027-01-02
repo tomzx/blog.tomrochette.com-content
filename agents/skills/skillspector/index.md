@@ -17,12 +17,11 @@ SkillSpector is NVIDIA's Apache-2.0 security scanner for AI agent skills: point 
 
 ## What it is
 
-A Python 3.12+ CLI (installed with uv or pip from git, pip from PyPI since v2.13.7, or run as a Docker image) from NVIDIA, built as two analysis stages.
-Stage one is static: eleven analyzers covering 71 vulnerability patterns across 17 categories, prompt injection, data exfiltration, privilege escalation, supply chain, excessive agency, MCP tool poisoning and least privilege, plus AST behavioral checks, taint tracking, YARA signatures, and live CVE lookups against OSV.dev with an offline fallback.
-Stage two is an optional LLM semantic pass (OpenAI, Anthropic, Bedrock, Gemini, Ollama, local runtimes, or NVIDIA's own build.nvidia.com endpoint) that can confirm findings and add explanations but never removes one, and disputed findings stay tagged `llm-unconfirmed` in the JSON and SARIF output.
-Reports land as terminal text, JSON, Markdown, or SARIF for CI, the exit codes are a documented install-gate contract, and an MCP server mode exposes a single `scan_skill` tool so an MCP host can gate installs at runtime.
-CodeRabbit's changelog entry of 2026-06-11 puts the scanner inside its pull request reviews by default, run on changed `SKILL.md`, `mcp.json`, `mcp-config.json`, `claude_desktop_config.json`, `.cursorrules`, and `codex.yaml` files and switched off through `reviews.tools.skillspector.enabled: false`; CodeRabbit's tool guide says the review runs SkillSpector v2.13.7 as a static-only pass with LLM analysis disabled.
-It is the security tier inside NVIDIA's SkillEvaluator and part of the Verified Skills pipeline that scans, evaluates, and signs skills before publishing them to NVIDIA's catalog, with in-session extensions for Pi and OpenCode.
+A Python CLI from NVIDIA, built as two analysis stages.
+Stage one is static analysis covering dozens of vulnerability patterns, from prompt injection to supply chain, with live CVE lookups.
+Stage two is an optional LLM pass on your own provider that can confirm or dispute findings but never removes one.
+Reports land as JSON or SARIF for CI gates, and an MCP server mode lets an MCP host gate installs at runtime.
+It is free under Apache-2.0, made by NVIDIA, and is the security tier in NVIDIA's Verified Skills pipeline.
 
 ## Status
 
@@ -106,6 +105,8 @@ Not for runtime policy enforcement (that is the harness or a control plane), for
 - 2026-12-31 - Volatile refresh on the pushed signal: main's last commit moved to 2026-12-31 (two tp4 fixes merged as PR #1571, the mismatches located in the assessed helper or code block and physical source lines counted in helpers and Markdown fences, all unreleased past v2.14.0); open issues and pull requests at 402 (202 issues by the search API) with forks at 2,890 as of 2026-12-31.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the analyzer and provider enumerations, and the CodeRabbit integration detail; the facts and the references that still ground claims are unchanged.
+
 ## See also
 
 - [SkillMD](../skillmd/index.md) - the verification-first registry, the at-scale version of the per-scan verdict SkillSpector computes

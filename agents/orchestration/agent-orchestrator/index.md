@@ -14,11 +14,9 @@ audience_notes: >
 
 ## What it is
 
-AO is a local desktop workspace (macOS Apple silicon and Intel, Windows, Linux AppImage/deb/rpm) built on a Go backend daemon with an Electron frontend and a SQLite change-data-capture layer that streams session state to the UI.
-A worker is its unit of execution: one task, one coding agent, and one isolated workspace with its own branch and git worktree, with the conversation, terminal, changed files, browser preview, pull request, CI state, and review state attached to that session from start to finish.
-A project-aware orchestrator plans and delegates larger outcomes, a live kanban groups workers by status, and CI or review feedback routes back to the same worker instead of a new session.
-It drives Claude Code, Codex, and the rest of the README's supported-agents tile grid, 44 named (re-checked 2026-12-17; the grid carried 15 names at the 2026-12-09 read and 21 at 2026-12-16, while the repo description still reads "35+ coding agents", re-checked 2026-12-17; 23 counted in Starlog's July review), runs web and mobile access plus account-gated cloud agent sessions, and ships under the Apache-2.0 license.
-The product is branded Orchestrator.inc, the name its docs site docs.orchestrator.inc and main site publish under.
+AO is a free, Apache-2.0 local desktop workspace (macOS, Windows, Linux) that supervises coding agents from a live kanban board, each worker isolated in its own branch and git worktree with conversation, diffs, pull request, and CI state attached to the session.
+A project-aware orchestrator plans and delegates larger outcomes, and CI or review feedback routes back to the same worker instead of a new session.
+It drives 44 named coding agents, plus web and mobile access and account-gated cloud agent sessions, and publishes under the Orchestrator.inc brand.
 
 ## Status
 
@@ -93,6 +91,7 @@ Not for anyone who needs a stable identity to standardize on (four renames and c
 - 2026-12-28 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the push refreshed to 2026-12-28 (repo-level) with v0.16.2 (2026-12-19) still the latest release.
 - 2026-12-31 - Recorded the stable head moving to v0.16.3 (2026-12-28) past v0.16.2 (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the harness-count history, the re-check dates, and the architecture and branding commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

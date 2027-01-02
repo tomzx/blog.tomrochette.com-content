@@ -16,10 +16,9 @@ Nimble is Bespoke Labs' one-day "open Jev": Bespoke-Nimble-9B, an Apache-2.0 LoR
 
 ## What it is
 
-A typed-decision scorer: text plus a flat schema in, one picked answer and per-candidate probabilities out; the original release capped enum fields at 26 single-token letter codes and prompts at 2,048 tokens, limits the 2026-09-24 checkpoint raised to 255 choices per field and 8,192-token prompts (the original preserved under the `original-2676` tag).
-Serving runs on Apple Silicon through an MLX `ParallelScorer` that processes the shared context once, or on CUDA where each field is scored against the full prompt; observed medians are 106 ms per example on an H100 and 444 ms on an M5 Pro, against Jev's 247 ms through its API on the same holdout.
-Training used 2,676 examples built by the project's own contrastive data curation (near-identical pairs differing in one fact that flips the label), LoRA rank 16, one epoch, and the README states no Jev outputs were distilled.
-The authors are Bespoke Labs with Maheswaran Sathiamoorthy, whose earlier Bespoke-MiniCheck work with Greg Durett and Liyan Tang the acknowledgments credit as the foundation.
+Nimble is Bespoke Labs' typed-decision scorer: text and a question schema go in, a picked answer with per-candidate probabilities comes out, with no generated JSON.
+It runs self-hosted on Apple Silicon or CUDA GPUs with weights on Hugging Face, and Bespoke also sells its newest checkpoints through the company's own hosted API.
+The v1 weights are Apache-2.0, the newer generations are CC BY-NC 4.0, and the repository's code and data carry no license file.
 
 ## Status
 
@@ -94,6 +93,7 @@ The disagreeable claim I will defend: this note's most valuable artifact is not 
 - 2026-12-22 - Volatile re-verification after the pushed-date move to 2026-12-22 (no release, no weight or licence change): one default-branch commit past the 2026-12-07 README spelling fix, a PyTorch requirement bump raising Pillow to 13.0.0 (#31, 2026-12-21).
 - 2026-12-30 - Rotation re-verification, every cited URL re-fetched and live: the repository unchanged (pushed 2026-12-22 on branch activity with the default branch still at the Pillow bump #31, no release, the licence still absent and the unknown-licence marker standing), the JevBench re-read moved to the v1.8.179 chain member (a same-draw addendum chain from v1.8.33, roster 380, 325 ranked, 15 not measured, new keys empty, no method change) holding every Bespoke official composite rank unchanged (open-weights v4-max #38 at 73.76, 9B v3 #83 at 70.04, the original 9B #127 at 44.51, API v4-max #12 at 74.82 and v4 #36), and the Decision Index's 2026-12-30 regeneration (441 configurations, generated 06:42 UTC) crowd-shifted the family's rows at unchanged scores (v4.1 Max thirty-first to forty-second at 70.03, v3 186th to 213th, v2 242nd to 272nd); fetched and re-cited.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version-by-version limit history, the serving walkthrough, and the training detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

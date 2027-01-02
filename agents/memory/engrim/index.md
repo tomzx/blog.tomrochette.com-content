@@ -17,10 +17,10 @@ Engrim is a local-first, project-scoped episodic memory engine for AI coding CLI
 
 ## What it is
 
-Engrim is a Python package by Tim Gordon (pip install engrim, Python 3.10+) that stores episodic records (decision, fact, feedback, state, user, reference) in ~/.engrim/memory.db.
-Retrieval is hybrid: SQLite FTS5 with bm25 and a porter stemmer, plus model2vec static embeddings, fused by reciprocal rank, all on CPU with a pure-lexical fallback (ENGRIM_EMBED=off).
-`engrim setup` auto-detects installed environments and wires lifecycle hooks (SessionStart, Stop, UserPromptSubmit), MCP servers, and skills for Google Antigravity, Claude Code, Cursor, Windsurf, Codex CLI, OpenCode, and GitHub Copilot CLI.
-Every record carries an origin_agent field (antigravity, claude-code, cursor, codex, copilot, cli, user), and a flight-recorder log of turns powers `engrim review`, a heuristic "safe to clear" check run before wiping a session.
+A local-first Python package by Tim Gordon that keeps project-scoped episodic memory, decisions, constraints, and session state, in a single SQLite file on your machine, re-injecting a compact memory pack into whichever CLI you open next.
+It wires hooks and MCP servers for seven coding CLIs (Antigravity, Claude Code, Cursor, Windsurf, Codex, OpenCode, and GitHub Copilot CLI), and every record is tagged with the agent that made it.
+Retrieval is hybrid and runs entirely on CPU, with a pure-lexical fallback.
+Free and open source under MIT.
 
 ## Status
 
@@ -91,6 +91,7 @@ My disagreeable claim: the provenance tracking, not the local-first storage, is 
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (the anonymous GitHub API 403s re-read through authenticated gh api, the MIT license and v1.5.2 latest standing), PyPI re-verified in sync at 1.5.2 with no release after v1.5.2 and the tag compare unchanged at two commits; no facts changed.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the repository, PyPI, the Show HN thread, and the chart endpoints), no facts changed (no release after v1.5.2, the repository quiet since 2026-12-22); the push date re-check refreshed to 2026-12-22.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the file path, and the record-type, hook-name, and command enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

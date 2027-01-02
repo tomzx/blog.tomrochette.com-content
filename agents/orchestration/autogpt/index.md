@@ -10,17 +10,16 @@ audience_notes: >
   Assumes you remember the 2023 AutoGPT phenomenon and know what a workflow block is.
 ---
 
-AutoGPT is the platform, frontend plus server, that Significant Gravitas rebuilt from the 2023 autonomous-agent phenomenon: today it is a hosted and self-hostable workflow runner where you describe an agent in plain English through AutoPilot or assemble it from blocks in a visual builder, then run it on demand, on a schedule, or from a trigger.
+AutoGPT is Significant Gravitas's hosted and self-hostable platform for building AI agent workflows and running them on demand, on a schedule, or from a trigger.
 
 **The star count says museum, the commit log says startup: AutoGPT is one of the few 2023 phenomena that survived by shipping a genuinely different product, and the accurate reading of its 187k stars is that they measure the meme, not the platform.**
 
 ## What it is
 
-Four surfaces on one platform per the README: AutoPilot (chat a job into a working agent), Agents (mission control for every run, cost, and approval), Marketplace (ready-made community agents), and Build (the visual canvas).
-The hosted product's current emphasis layers Experts (specialist agents such as an AI SDR or SEO writer) and Otto chat on top of those surfaces, with workflow runs pay-as-you-go behind them.
-The stack is TypeScript and Python under the `autogpt_platform` directory, deployable on their cloud at platform.agpt.co or self-hosted from the repo.
-The old classic agent, Forge, and the AG Benchmark remain in the repo under MIT, but the platform is where development happens.
-It positions itself as "AI agents that finish the work", with file-aware agents, scheduled and event-based triggers, and an integration block library.
+AutoGPT is a platform for building and running AI agent workflows: you can chat a job into a working agent or assemble one in a visual builder, then run it on demand, on a schedule, or from a trigger.
+It covers agent creation, a marketplace of ready-made community agents, run monitoring with cost and approvals, and a library of specialist agents and integrations.
+It runs hosted at platform.agpt.co or self-hosted from the repository, built on TypeScript and Python.
+The platform is source-available under Polyform Shield, with older components under MIT, and it is made by Significant Gravitas.
 
 ## Status
 
@@ -99,6 +98,7 @@ My disagreeable claim: the 187k stars are a liability now, because they attract 
 - 2026-12-28 - Volatile refresh: recorded autogpt-platform-beta-v0.12.27 (2026-12-28) as the platform beta head (GitHub releases feed).
 - 2026-12-31 - Recorded the platform beta head moving to v0.12.30 (2026-12-31) (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the surface enumeration, the docs attribution, the directory name, the legacy-component history, and the marketing commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

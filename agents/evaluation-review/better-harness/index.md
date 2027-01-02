@@ -16,10 +16,9 @@ Better Harness is Qoder's MIT-licensed harness-engineering platform that turns p
 
 ## What it is
 
-A self-hosted platform from Qoder, the commercial coding-agent vendor, distributed as an npm CLI (`@qoder-ai/better-harness`) with thin host adapters and published docs.
-It gathers project evidence and session evidence where the host supports it, evaluates the five work-loop dimensions, and renders reports whose findings carry acceptance checks, so a team can fix one workflow issue at a time and prove the fix later.
-The project opens three layers: engineering-practice guidance, the evaluation model (evidence states, findings, scoring boundaries, longitudinal validation), and the runnable implementation (collectors, analyzers, renderers, host adapters).
-Ten hosts are documented, including Claude Code, Codex, Cursor, Copilot CLI, Qwen Code, Pi, Kimi Code, and the vendor's own Qoder.
+Better Harness is a self-hosted platform from Qoder, a commercial coding-agent vendor, that scores the work loop around an AI coding agent on five dimensions, from fuzzy goals to lost lessons, and renders reports whose findings carry acceptance checks and validation routes.
+It gathers project and session evidence where the host supports it, and it ships thin host adapters for ten coding-agent harnesses.
+It is distributed as an npm CLI and is free and open source under MIT.
 
 ## Status
 
@@ -81,6 +80,7 @@ Not for anyone needing an independent referee (the vendor grades its own categor
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the npm package page again through the registry API, npm still 0.6.6 with eleven versions and 0.7.0-alpha1 the newest publish), the repository re-confirmed quiet since the PR 215 merge with no default-branch commit after 2026-11-11, and the no-thread-of-its-own HN story search re-confirmed.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and live (the npm package page again 403 to the batch fetcher with the registry API read directly, npm still 0.6.6 with eleven versions), and the repository re-confirmed quiet with no default-branch commit after 2026-11-11 and v0.4.1 the newest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the package name and the host and layer enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

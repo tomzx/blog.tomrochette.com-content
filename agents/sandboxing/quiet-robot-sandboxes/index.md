@@ -15,10 +15,9 @@ Quiet Robot Sandboxes gives every AI agent a sealed Linux microVM that the vendo
 
 ## What it is
 
-The sandbox product inside Quiet Robot, a proprietary hosted suite that also sells fresh sandboxes for GitHub Actions jobs, a cloud browser for agents that is already signed in, and an Agent Playground (beta) where a person draws agent steps and approves the risky ones.
-The suite advertises two unreleased helpers: Kip, an AI helper that asks before anything important, and Sithu, described as the vendor's own model deciding in twenty-one milliseconds when Kip asks first.
-Developer documentation covers sandboxes, runners, and the Playground.
-There is no public repository and no self-hosted option.
+The sandbox product inside Quiet Robot, a proprietary hosted suite that also sells fresh sandboxes for GitHub Actions jobs, a cloud browser for agents that is already signed in, and an Agent Playground where a person draws agent steps and approves the risky ones.
+Each sandbox is a sealed Linux microVM wired with outbound network rules, an MCP server, and commands that wait for a person's approval.
+Hosted only: there is no public repository and no self-hosted option.
 
 ## Status
 
@@ -66,6 +65,7 @@ Not for workloads that need verified isolation, an SDK beyond MCP, self-hosting,
 - 2026-12-27 - Created.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and alive (the landing page, the sandboxes page with the half-second claim standing, the pricing page still carrying the $0.0315-per-hour headline figure with no published tier detail, the docs index, the sandboxes docs page, the mapped source); the vendor-published figures remain unverified with no independent coverage found this run, so the young-and-partially-shipping reading stands.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the unreleased-helper detail and the documentation commentary, and trimmed the docs-index reference that grounded only the removed line; the other facts and references are unchanged.
 
 ## See also
 
@@ -79,6 +79,5 @@ Not for workloads that need verified isolation, an SDK beyond MCP, self-hosting,
 - https://www.quietrobot.ai - the suite's landing page, the product list including the coming-soon helpers.
 - https://www.quietrobot.ai/sandboxes - the sandboxes product page, the half-second start and resume claims, network rules, MCP, and approval waits.
 - https://www.quietrobot.ai/pricing - the headline $0.0315-per-hour figure and the consulting offer, fetched 2026-12-27.
-- https://www.quietrobot.ai/docs - the developer documentation index for sandboxes, runners, and the Playground.
 - https://www.quietrobot.ai/docs/sandboxes - the sandboxes documentation page.
 - https://github.com/arjan/awesome-agent-sandboxes - the mapped source whose 2026-12-26 addition surfaced the candidate, carrying the Linux-microVM description, read through the GitHub API this run.

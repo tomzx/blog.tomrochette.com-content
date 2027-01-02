@@ -18,15 +18,8 @@ Anthropic's research-math program points unreleased Claude research models, and 
 
 ## What it is
 
-A series of Anthropic Science results produced by Claude models working in a Claude Code multi-agent harness, validated and published with artifacts.
-On August 10, 2026, Anthropic reported that an unreleased research version of Claude, asked to take a real stab at the Riemann hypothesis, failed at the hypothesis itself but raised the lower bound for the share of zeta zeros on the critical line from 41.6 to 67.2 percent.
-The run took two sessions and 31 million output tokens: after 650 failed ideas, Claude spent a day and a half coordinating about sixty subagents that ran 2,400 shell commands and hundreds of Python scripts, checked against known zeta zeros, refereed one another, and downloaded 54 arXiv papers to confirm novelty.
-Anthropic mathematicians Levent Alpöge and Ralph Furman validated the result, external experts Brian Conrey and Dan Goldston reviewed it on short notice, and the Lean formalization passes the comparator checker in the public anthropics/formal-math repository.
-On September 4, 2026, Anthropic published the first complete computer-checked proof of Fermat's Last Theorem: 11 days, largely autonomous, 13 million lines of Lean, 30,300 theorems proved along the way, about six billion output tokens from an internal research model described as roughly comparable to Claude Fable 5.1, reviewed by Kevin Buzzard.
-The FLT effort succeeded only after switching to Prove2Me, a platform maintaining a directed acyclic graph of theorem statements so parallel agents stop losing track of project state.
-Anthropic's own zeta post footnote also credits a Claude model with disproving the Jacobian conjecture, which press coverage attributes to Fable 5 via Alpöge's announcement.
-The human-piloted variant arrived on November 20, 2026: Alpöge, a number theorist at Anthropic on leave from Harvard, posted a four-page note and a 17-million-line Lean library, writing that he believes he has, working with Claude, discovered a proof of the Riemann hypothesis, one that extends to its generalized form for Dirichlet L-functions.
-His note calls the argument a descendant of Stepanov's function-field proof that recovers multiplicity over the integers by chaining theta lifts, gives a timeline from an October 6 Stepanov determinant to GRH on November 16, says Claude far outpaced him near the finish line, and states that he decided to only present Lean rather than post what he calls a massive unreadable travesty, with the write-up he generated for his own amusement running past 250,000 pages.
+Anthropic's research-math program: a series of results where Claude models work inside a Claude Code multi-agent harness on open mathematics problems, with Lean machine-checking and named human mathematicians as the validation gates.
+Anthropic publishes each result's machine-checkable artifacts in the open anthropics/formal-math repository under Apache-2.0, while the research models driving the loops stay unreleased, so the loops themselves cannot be rerun.
 
 ## Status
 
@@ -98,6 +91,7 @@ Not for anyone expecting to rerun the exact research-model loops, since the mode
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the formal-math light star-history chart's batched 403 answered 200 on a solo re-attempt), no push on formal-math since December 2, the community riemann-hypothesis cleanup repository still moving (pushed December 22) with its recorded description standing, and Nature's November 20 report answering 503 to scripted and browser-user-agent clients, the wall recorded on its citation line.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the dated result narratives; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

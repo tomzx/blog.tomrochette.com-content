@@ -16,10 +16,10 @@ OpenCode extends through two separate mechanisms: Agent Skills (SKILL.md folders
 
 ## What it is
 
-Skills load from `.opencode/skills`, `~/.config/opencode/skills`, and the Claude-compatible (`.claude/skills`) and agent-compatible (`.agents/skills`) paths, project and global, discovered by walking from the current directory to the filesystem root (the docs' current wording; earlier reads said the worktree root).
-All frontmatter is optional at runtime, with `name`, `description`, and `metadata` documented and portability fields like `license` and `compatibility` accepted but not interpreted; as of 2026-11-07 the unified skills docs page no longer carries the OpenCode-1 disclaimer and documents the v2 surface directly: single-file skills, HTTP skill catalogs configured in `opencode.json`, ID-precedence discovery, explicit `@skill-id` prompt loads, and a `metadata.opencode/autoinvoke: false` (or `disable-model-invocation`) opt-out from the model-facing list.
-The model loads a skill on demand by calling the `skill` tool, and permissions can allow, deny, or ask per pattern, be overridden per agent, or the tool can be disabled entirely.
-Plugins are JS/TS modules from `.opencode/plugins` directories or npm packages, configured in the `opencode.json` plugins array (or the `plugin` CLI), that can register custom tools and hook lifecycle events; as of 2026-12-26 the current plugins docs page covers configuration, discovery, and control only, and the hook-event API (`tool.execute.before`, `session.idle`, `experimental.session.compacting`) now lives on the Build > Plugins migration page.
+Skills are SKILL.md folders loaded from project and global directories, Claude-compatible and shared cross-tool paths included, that the model invokes on demand, with permissions able to allow, deny, or ask per skill.
+All frontmatter is optional at runtime, and unknown keys are ignored.
+Plugins are JavaScript or TypeScript modules loaded from local directories or npm packages that register custom tools and hook lifecycle events.
+Both mechanisms ship inside OpenCode, a free and MIT-licensed open-source harness.
 
 ## Status
 
@@ -77,6 +77,8 @@ My disagreeable claim: plugins, not skills, are OpenCode's actual differentiator
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live; the release train moved to v2.7.0 (published 2026-12-29) with the cli-rs side line extended to preview.10 and preview.11 (published 12-26 and 12-30) and the 1.x line still at v1.19.6, grounded through the releases endpoint, and the Status release sentence, which the 2026-12-26 pass had left naming v2.6.6 its newest, now carries v2.6.7 and v2.7.0; the skills docs (unified and v2, byte-identical) and the plugins docs re-fetched unchanged in substance with the hook-event API still on the Build > Plugins migration page; the ecosystem counts held (29 plugins, 10 projects, 2 agents, recounted 12-31) on the previous-version docs tree; the agentskills.io client list held (OpenCode listed); and the Vercel CLI compatibility table still shows No on both the `context: fork` and hooks rows for OpenCode.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the path and event enumerations, the docs commentary, and the dated re-grounding trails; the facts and the references that still ground claims are unchanged.
+
 ## See also
 
 - [OpenCode](../../harnesses/opencode/index.md) - the harness this extends

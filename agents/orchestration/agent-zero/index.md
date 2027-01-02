@@ -17,13 +17,9 @@ Agent Zero is an MIT-licensed, self-hosted general-purpose agent from Jan Tom√°≈
 
 ## What it is
 
-You run it as one Docker container on your machine or a server, reached through a Web UI, with an A0 Launcher desktop app for Windows, macOS, and Linux, an `a0` CLI connector that extends it onto files, commands, and a browser on your own computer, and a Telegram integration.
-The agent has its own Linux workspace with a terminal, a built-in browser with an annotate mode, an XFCE desktop with LibreOffice, and Time Travel snapshots of the workspace that it can roll back.
-Its multi-agent model is delegation by spawning: the agent hands parts of a task to other agents, each with its own instructions and conversation, and the Linux Foundation's research report describes the design as agents summoning sub-agents recursively, each acting as a quasi-atomic primitive.
-Agent Profiles give a chat a repeatable role (developer, researcher, reviewer, writer), and the repository ships bundled profiles for a developer, a hacker, and a researcher.
-Projects isolate workspaces, instructions, memory, secrets, knowledge, and model presets, skills load on demand, and LiteLLM routes any provider, a ChatGPT account, or a local model.
-Outside tools and agents come in through MCP, a Plugin Hub of community plugins, and A2A, which the README describes as the way to connect other agents.
-The stack is Python 3.12 or later with Flask, Alpine.js, LiteLLM, and Socket.IO, and the license file is MIT text headed with the company's name, which is why GitHub reports NOASSERTION.
+You run it as one self-hosted Docker container reached through a web UI, with desktop launcher apps for Windows, macOS, and Linux, a CLI connector that extends it onto your own machine, and a Telegram integration.
+The agent gets its own Linux workspace with a terminal and a browser, snapshots it can roll back, and it delegates by spawning sub-agents that each hold their own instructions and conversation.
+It routes any model provider, a ChatGPT account, or a local model, takes outside tools and agents over MCP, and is MIT-licensed from Agent Zero, s.r.o.
 
 ## Status
 
@@ -85,6 +81,7 @@ Not for unattended use on anything you care about, for exposure to the internet,
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-24 (repo-level, GitHub API).
 - 2026-12-28 - Rotation re-verified: every cited URL re-fetched and live (repo state, the NVD keyword search, and the HN Algolia query re-read); the NVD keyword search re-read at thirteen CVE records, unchanged since 2026-12-05, and the push refreshed to 2026-12-27 (repo-level) with v2.16 still the latest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the feature and stack enumerations and the license-file commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

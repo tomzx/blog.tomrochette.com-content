@@ -17,12 +17,10 @@ Hindsight is Vectorize's MIT-licensed agent memory system: it retains conversati
 
 ## What it is
 
-A server (Docker, Helm, or pip with an embedded PostgreSQL) from Vectorize, Inc. (the repository moved from the vectorize-io organization to hindsightai on 2026-12-01, and the web addresses cut over to hindsight.ai the same day), exposing retain, recall, and reflect operations over REST, Python, TypeScript, and Go SDKs, and a built-in MCP server.
-Recall runs semantic, keyword (BM25), graph, and temporal searches in parallel, fuses them by rank, reranks with a cross-encoder, and cuts to a token budget instead of a top-k.
-A background worker consolidates overlapping facts into observations that cite their evidence with quotes and a proof count, refine instead of overwrite, and keep their history.
-Banks carry a mission, directives, and a disposition (skepticism to empathy on a 1 to 5 scale) that apply only to the reflect loop.
-Knowledge pages are living documents the bank writes about itself, mountable on disk as ordinary markdown with `hindsight fs mount`.
-Documented surfaces cover 18 coding-agent CLIs (Claude Code, Codex, OpenCode, Cursor, Copilot, Hermes, OpenClaw, and more), LangGraph, CrewAI, Vercel AI SDK, and apps, with an embedded in-process mode for Python and Node.
+A self-hostable agent-memory server (Docker, Helm, or pip with an embedded PostgreSQL) from Vectorize, Inc., exposing retain, recall, and reflect operations over REST and Python, TypeScript, and Go SDKs, with a built-in MCP server.
+It retains conversations as linked memory networks in Postgres, consolidates overlapping facts into observations that cite their evidence, and answers questions through an agentic reflect loop, with self-written knowledge pages that can mount on disk as ordinary markdown.
+It documents integrations with 18 coding-agent CLIs (Claude Code, Codex, OpenCode, Cursor, Hermes, and more) plus LangGraph, CrewAI, and the Vercel AI SDK.
+Self-hosted it is free and MIT-licensed, and Vectorize also sells a pay-as-you-go cloud and an enterprise tier.
 
 ## Status
 
@@ -119,6 +117,7 @@ Not for solo coding-agent use, where local files or claude-mem cost nothing, or 
 - 2027-01-01 - Volatile re-verification: no release after v1.4.1; the pending batch extended from 18 to 21 commits past the tag (December 30-to-31: the memory-defense card-number check narrowed, the worker's startup recovery skipping schemas with nothing to recover, and the root workspace locked to Python 3.11.5+); the push date refreshed to 2026-12-31.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the recall pipeline walkthrough, the bank and disposition details, the org-move history, and the surface enumerations; the v1.3.1 release-notes reference grounding only that removed history went with it, and the facts and the references that still ground claims are unchanged.
 
 ## See also
 
@@ -135,4 +134,3 @@ Not for solo coding-agent use, where local files or claude-mem cost nothing, or 
 - https://benchmarks.hindsight.ai/ - the live benchmark site operated by Vectorize (benchmarks.hindsight.vectorize.io redirects here since 2026-12-01) and its downloadable run artifacts
 - https://hindsight.ai/pricing - the self-host/Cloud/Enterprise ladder and the per-operation rates published in its FAQ (retain $10.00/1M, recall $0.75/1M), as of 2026-10-12
 - https://hn.algolia.com/api/v1/search?query=%22hindsight%22%20agent%20memory&tags=story - the thin-discussion record (4-point Show HN 2025-12-16, 3-point milestone thread 2026-04-22, 2-point story 2026-10-05)
-- https://github.com/hindsightai/hindsight/releases/tag/v1.3.1 - the v1.3.1 release notes (published 2026-12-02): the org move to hindsightai and the hindsight.ai cutover, the knowledge-bank rerank option, and the Hermes page tools

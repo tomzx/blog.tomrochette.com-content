@@ -16,10 +16,9 @@ Databricks Unity Gateway is the governance layer, folded into Unity Catalog in A
 
 ## What it is
 
-A Databricks platform capability (AWS, Azure, and GCP docs), announced April 15, 2026, when AI Gateway became part of Unity Catalog and took its name.
-Every request to a model or MCP server passes through the gateway: service policies (guardrails) run on requests and responses, rate limits apply at endpoint, user, or group level in QPM or TPM, and every call logs to Unity Catalog system tables with actual dollar costs.
-MCP servers are first-class securables, with on-behalf-of execution so an MCP call runs with the requesting user's exact permissions instead of a shared service account.
-Guardrails cover PII detection and redaction, content safety, prompt-injection detection, data-exfiltration prevention, and hallucination checks, each backed by an editable prompt and model (rolling out in beta), and inference tables capture full request and response payloads for debugging and audit.
+A managed governance gateway inside Databricks Unity Catalog that routes every model and MCP service request from one control plane with permissions, guardrails, rate limits, budgets, and audit trails.
+It runs on Databricks across AWS, Azure, and GCP, with MCP calls executing under the requesting user's exact permissions instead of a shared service account.
+A commercial platform capability with no standalone price, made by Databricks.
 
 ## Status
 
@@ -75,6 +74,7 @@ Not for multi-cloud agent fleets, for batch-inference-heavy workloads that need 
 - 2026-12-23 - Full rotation re-verification: all ten references re-fetched live and the claims re-grounded: the service-policies page (updated 2026-12-10) still in Beta with the streaming and embedding-input checks re-read on the page, the agent-services page (updated 2026-12-17) still Beta with registration only, the rate-limits page (updated 2026-12-03) still without the batch-inference sentence in the text a scripted fetch returns, the GA post still carrying the August 4, 2026 date and the smart-routing line, and the GovCloud absence re-found in the third-party guide's raw HTML after the condensed fetch dropped it; the vendor forum serving again; no drift.
 - 2026-12-29 - Full rotation re-verification: all ten references re-fetched live and the claims re-grounded (the service-policies page still carrying streaming evaluation in Beta, embedding input checks only, and the Agent Services skip, the agent-services page still Beta with registration only, the rate-limits page still without the batch-inference sentence in the text a scripted fetch returns, the GA post still carrying the August 4, 2026 date and the Smart Routing beta line, the announcement still carrying on-behalf-of execution, the vendor forum serving, and the third-party guide's text still without the GovCloud sections); no drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the vendor-activity dates, and the no-releases line per the owner Status ruling, removing the beta inventory and the page re-read trails, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the announcement history and the guardrail enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

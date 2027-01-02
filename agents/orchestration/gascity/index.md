@@ -16,11 +16,9 @@ Gas City is the MIT orchestration-builder SDK extracted from Gas Town: six compo
 
 ## What it is
 
-A Go binary (`gc`) plus the beads CLI that runs a declarative `city.toml`: rigs register projects, agents are configuration with prompt templates, and formulas compile into bead graphs the controller/supervisor loop reconciles to running state (README and docs, fetched 2026-10-12).
-Runtime providers cover tmux, subprocess, exec, ACP, Kubernetes, and herdr, so a city can drive local terminals or a cluster.
-The v1 model runs single-agent, in-session formulas; the v2 model decomposes a job into beads, fans ready work out in parallel across agents, gates each step on dependencies, and retries failures to completion.
-It is maintained by the gastownhall org, the same lineage as Steve Yegge's Gas Town, with docs on Mintlify and Blacksmith as the visible sponsor.
-Yegge's own Gas Town page names Gas City the retired build's successor, which splits Gas Town into parts reusable in an SDK for building orchestrators, and says Gas City is run by a company he advises; his homepage pairs Beads with Gas City and lists Gas City under the companies he advises (fetched 2026-11-25).
+An MIT-licensed orchestration-builder SDK from the gastownhall org, the same lineage as Steve Yegge's Gas Town, run by a company Yegge advises: you describe a fleet job once and its engine decomposes the work into units, fans the ready work out in parallel across coding agents, gates steps on dependencies, and retries failures to completion.
+It runs as a Go binary beside the beads CLI, configures rigs, agents, and formulas from a declarative file, and drives runtimes from local terminals (tmux) up to Kubernetes clusters.
+Free and open source under MIT.
 
 ## Status
 
@@ -83,6 +81,7 @@ Not for teams that need a release line with months of seasoning, or anyone unwil
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the push refreshed to 2026-12-30 with v1.5.3 (2026-12-16) still the stable head and the v1.6.0-rc1/rc2 prerelease line (2026-12-29) recorded past it; the migration doc re-read still carrying the Mayor, Polecat, and Refinery mapping tables.
 - 2026-12-31 - Recorded the first stable v1.6.x landing: v1.6.0 (2026-12-30) and v1.6.1 (2026-12-31), past the rc pair recorded here (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the file-name and provider enumerations, the version-history narrative, the fetch trails, and the docs commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

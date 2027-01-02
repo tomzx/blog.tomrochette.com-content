@@ -17,10 +17,10 @@ Instructor is an MIT-licensed Python library (with TypeScript, Go, Ruby, Elixir,
 
 ## What it is
 
-**A thin patch over provider SDKs, not a framework.**
-You wrap a client with `instructor.from_provider("openai/gpt-4o")`, pass `response_model=SomePydanticModel`, and get a typed instance back, with the same interface covering 15+ providers including Anthropic, Gemini, Ollama, vLLM, and LiteLLM.
-Failed Pydantic validations trigger automatic retries (default `max_retries=3`) that send the validation error back to the model.
-It also streams partial objects, iterates lists, exposes hooks for logging and monitoring, and was created by Jason Liu; it now lives under the 567-labs organization.
+A thin, MIT-licensed Python library, with ports to TypeScript, Go, Ruby, Elixir, and Rust, that patches over provider SDKs rather than acting as a framework: you wrap a client, pass a Pydantic model, and get a typed instance back.
+The same interface covers 15-plus providers including Anthropic, Gemini, Ollama, vLLM, and LiteLLM.
+Failed Pydantic validations trigger automatic retries that send the validation error back to the model, and it also streams partial objects, iterates lists, and exposes hooks for logging and monitoring.
+It was created by Jason Liu and is maintained under the 567-labs organization.
 
 ## Status
 
@@ -98,6 +98,7 @@ Not for teams that need agents, evals, or hard latency budgets.
 - 2026-12-28 - Rotation re-verification, every cited URL re-fetched and live: pushed 2026-12-22 on branch activity with no default-branch commit past the 2026-11-26 documentation pass (#3130), 1.18.0 still the latest release and the PyPI version, the monthly download figure re-read at 8,963,841 (easing from 10,047,750 with no release in between, no trend read), and the docs landing's example-model lead re-grepped reading gpt-6-luna on this read (the What-it-is `from_provider` example illustrative and unchanged).
 - 2026-12-30 - Volatile re-verification after the pushed-date move to 2026-12-29: branch activity with no default-branch commit past the 2026-11-26 documentation pass (#3130), 1.18.0 still the latest release and the PyPI version, and the monthly download figure re-read at 9,085,704 (up from the 8,963,841 of 2026-12-28, no release in between, no trend read).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the code-level usage walkthrough and the retry flag default; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

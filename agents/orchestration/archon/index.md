@@ -16,10 +16,8 @@ Archon is Cole Medin's MIT workflow engine for AI coding agents: you define a de
 
 ## What it is
 
-A Bun-built CLI and web application, MIT licensed, installed by script, Homebrew, or Docker, with the docs at archon.diy (23,636 stars, pushed 2026-10-07, as of 2026-10-07).
-Workflows live as YAML files in `.archon/workflows/`, committed to your repo: nodes form a DAG with dependencies, loops, and conditional logic; deterministic nodes run bash scripts, tests, and git operations; AI nodes do planning, implementation, and review; a loop node iterates until a condition with fresh context per iteration.
-Every workflow run gets its own git worktree, so parallel runs do not collide, and a kicked-off run completes on its own and returns a finished PR with review comments.
-Setup runs through Claude Code itself (the guided wizard is a Claude Code session, and compiled binaries want a `CLAUDE_BIN_PATH`), with multi-provider support for the Claude Code SDK, Codex SDK, and local models via Pi.
+A MIT-licensed workflow engine from Cole Medin: you define a development process as a YAML graph of deterministic and AI nodes committed to your repo, and it runs that graph reliably from the CLI, web UI, Slack, Telegram, GitHub, or Discord.
+Every run gets its own git worktree so parallel runs do not collide, and it drives the Claude Code SDK, Codex SDK, or local models via Pi.
 
 ## Status
 
@@ -83,6 +81,7 @@ Not for teams outside the Claude Code ecosystem today, and not for anyone who ne
 - 2026-12-29 - Volatile refresh: recorded the breaking v0.21.0 release (2026-12-28: event files under ~/.archon/events requiring `archon event move`, a plugin marketplace, crash isolation for PostgreSQL, plugins, and projects).
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through gh api behind the shared unauthenticated limit); the dev default branch pushed 2026-12-29 with v0.21.0 (2026-12-28) still the latest release, no factual drift past the volatile record above.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install channels, the star figures with their fetch dates, the file-path and setup details, and the node-type walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

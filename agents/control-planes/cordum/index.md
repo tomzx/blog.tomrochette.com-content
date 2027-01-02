@@ -16,11 +16,9 @@ Cordum (cordum-io/cordum) is a BUSL-1.1 source-available agent control plane fro
 
 ## What it is
 
-A Docker Compose or Helm deployment of six services (API gateway, scheduler, safety kernel, workflow engine, context engine, React dashboard) connected over NATS and Redis, with workers joining through CAP (Cordum Agent Protocol) SDKs for Go, Python, and Node.
-Declarative YAML policies map risk to verdicts, a policy simulator replays rules against historical jobs, and a built-in MCP server adds tenant-scoped tool discovery with an opt-in policy gate before tool calls.
-Cordum Edge is the developer entry point: `cordumctl edge claude` installs a command hook and a local agent daemon so Claude Code shell and file actions are allowed, denied, or held for approval, and a destructive retry must match a resolved approval audit event for the same tenant, approval reference, and action hash.
-The site now headlines the same model as the Action Firewall, and the vendor sibling CordClaw extends it to OpenClaw: an Apache-2.0 plugin and localhost daemon that hook the OpenClaw gateway at four points (agent start, prompt build, tool call, message write) and return one of five typed decisions (ALLOW, DENY, THROTTLE, REQUIRE_HUMAN, CONSTRAIN), with connected-mode routing through Cordum policy still marked in progress and result gating roadmap.
-Enterprise features (SSO, SCIM, advanced RBAC, SIEM export, legal hold) ship in the core and unlock by license entitlement.
+A self-hosted agent control plane whose safety kernel evaluates every job and returns ALLOW, DENY, or REQUIRE_APPROVAL before a worker runs, with policies written as declarative YAML.
+It ships as Docker Compose or Helm over your own infrastructure, and its Cordum Edge component applies the same gate to local Claude Code tool calls.
+Source-available under BUSL-1.1 (Apache-2.0 at the 2029 change date), made by Cordum Inc.
 
 ## Status
 
@@ -90,6 +88,7 @@ Not for OSI-only shops, and not for anyone who needs an adopted project with ind
 - 2026-12-23 - Volatile refresh: the counters refreshed by type (13 open issues, 10 open pull requests as of 2026-12-23) with the default branch holding at the 2026-12-19 dev-dependency bump and the repository pushed 2026-12-22 off it.
 - 2026-12-29 - Full rotation re-verification: every cited URL re-fetched, all live including the three cordum.io pages serving again, with the pricing caps re-read identical (Community at 3 workers, 3 concurrent jobs, 500 requests per second, a single approver per gate, and 7-day audit retention; Team at 25 workers, 2,000 requests per second, multi-approver gates) and the CordClaw page still marking control-plane recording as in progress; the CAP SDK registries re-read holding at 2.19.0 on both PyPI and npm; no release past v1.3.2 with the default branch holding at the 2026-12-19 dev-dependency bump and the counters unchanged by type (13 open issues, 10 open pull requests as of 2026-12-29); no drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the service and hook-point enumerations, and the site-framing commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,11 +16,9 @@ Ellipsis (ellipsis.dev) is a YC-backed company that launched in 2023 as an autom
 
 ## What it is
 
-Ellipsis AI Inc (New York, founded 2023, YC Winter 2024, founders Hunter Brooks and Nick Bradford) sells a platform where every coding agent is a YAML file in your repo, and each session runs in its own sandbox with scoped credentials, hard budget caps, and searchable transcripts.
-Sessions start from GitHub, Slack, Linear, or Sentry events, cron schedules, the `agent` CLI, or a REST API, and the platform fronts Claude Code, Codex, Copilot, Gemini, Cursor, Grok Code, Antigravity, OpenCode, and Pi.
-Code review survives as a configurable agent use case, not the fixed install-and-forget bot of 2024, and the platform deploys either in Ellipsis's cloud or into your own AWS VPC.
-The core product is proprietary: its GitHub org publishes only tooling, an agent CLI, a homebrew tap, a Python and TypeScript SDK mirror, and the blink codebase-search repo, five public repos in total as of 2026-10-11, down from six on 2026-09-21 because the AWS installer repo is no longer public, six again as of 2026-12-25 with the new examples repo.
-Blink (100 stars as of 2026-10-11) was created on September 16, 2026.
+Ellipsis sells a managed cloud where coding agents run in governed sandboxes: each agent is defined as a config file in your repository, sessions start from GitHub, Slack, Linear, or Sentry events or on a schedule, and every run gets scoped credentials, budget caps, and searchable transcripts.
+Code review survives as one configurable agent use case rather than a standalone product.
+It is proprietary SaaS from Ellipsis AI Inc (New York, founded 2023, YC Winter 2024, founders Hunter Brooks and Nick Bradford) that deploys in the vendor's cloud or into your own AWS VPC.
 
 ## Status
 
@@ -108,6 +106,7 @@ I will take the unpopular position that leaving review was the right call: a fix
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live; all claims standing (the homepage leads the same We have a free tier banner with the credit line Start with $100 in credit on our managed platform and the Developers 590+, Sessions 24k+, and Lines reviewed 2.2M+ counters; the pricing page still reads the 10 percent fee past the first $1,000 of usage, CPU at $0.0504/core-hour, memory at $0.0162/GiB-hour, and the Sign up bonus row, with no credit wording; the org still six public repos with the CLI repo and SDK mirror pushed December 21; the blog's newest post still December 4, 2026; the YC directory still carrying the agent-cloud headline with Active status; the Show HN thread unchanged at 121 points and 64 comments); no factual drift, no price-history row.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live; all claims standing (the homepage leads the same We have a free tier banner with the credit line Start with $100 in credit on our managed platform and the Developers 590+, Sessions 24k+, and Lines reviewed 2.2M+ counters; the pricing page still reads the 10 percent fee past the first $1,000 of usage, CPU at $0.0504/core-hour, memory at $0.0162/GiB-hour, and the Sign up bonus row, with no credit wording; the blog's newest post still December 4, 2026; the YC directory still carrying the agent-cloud headline with Active status; the Show HN thread unchanged at 121 points and 64 comments); the org still six public repos with the CLI repo and SDK mirror pushed December 31 (was December 21); no factual drift, no price-history row.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the agent-name enumerations, the public-repo inventory, and the product-history contrast; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

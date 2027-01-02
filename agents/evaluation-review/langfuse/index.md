@@ -16,10 +16,9 @@ Langfuse is an open-source (MIT core) observability and evaluation platform for 
 
 ## What it is
 
-A self-hostable web platform (Docker Compose locally, Kubernetes templates for production) or Langfuse Cloud, instrumented through Python and JS SDKs, OpenTelemetry, an LLM gateway such as LiteLLM, or the docs' 100-plus library and framework integrations.
-Traces, sessions, users, and costs land in a UI where agents render as graphs; evaluation attaches to the same data through managed LLM-as-judge evaluators, custom code evaluators, user feedback, manual annotation queues, and custom score APIs.
-Prompt management versions and deploys prompts with server and client caching, a playground iterates on them, and datasets and experiments run pre-deployment evaluations against them.
-Made by Langfuse (YC W23), acquired by ClickHouse in January 2026, with the root LICENSE copyright now reading ClickHouse, Inc.
+An observability and evaluation platform for LLM applications and agents: it traces every run, attaches LLM-as-judge and human evaluations to the same data, and manages prompts, datasets, and experiments in one web UI.
+It runs self-hosted (locally in Docker or in production on Kubernetes) or as Langfuse Cloud, with apps instrumented through Python and JavaScript SDKs or OpenTelemetry.
+The core is free and open source under MIT with proprietary enterprise modules, made by Langfuse (YC W23), part of ClickHouse since its January 2026 acquisition.
 
 ## Status
 
@@ -127,6 +126,7 @@ Not for pytest-style CI gating (use deepeval) or for observing coding-agent sess
 - 2026-12-30 - Refreshed the activity line: pushed moved to 2026-12-30 with the per-turn token and cost counts on session turn dividers, the grpc-js bump, and the 12-29 fixes, and recorded the v4.107.0 release (2026-12-29, J and K trace navigation and the in-house span middleware).
 - 2027-01-01 - Refreshed the activity line: pushed moved to 2027-01-01 with the default branch's 2026-12-31 release commit, and the release train's head moved to v4.108.0 (2026-12-31).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star figures and the release-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the docs commentary and the feature enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

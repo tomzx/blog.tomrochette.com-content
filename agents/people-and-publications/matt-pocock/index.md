@@ -16,10 +16,9 @@ Matt Pocock is a full-time developer educator who built Total TypeScript and now
 
 ## What it is
 
-Total TypeScript is the original business: five professional workshops (Pro Essentials, Type Transformations, Generics, Advanced Patterns, Advanced React with TypeScript) taught exercise-first, plus free tutorials, a book, tips, and articles, run by an ex-XState core team member and ex-Vercel developer advocate.
-AI Hero is the newer property: posts, a skills catalogue, an AI Coding Dictionary, workshops, cohorts, and events, concentrated on Claude Code, MCP, evals, and the Vercel AI SDK.
-On GitHub (62.1k followers as of 2026-12-29) the flagship is the skills repo, "Skills for Real Engineers", MIT-licensed, at 277.3k stars as of 2026-10-06, alongside sandcastle (sandboxed coding agents in TypeScript, 8.3k stars), dictionary-of-ai-coding (4.9k stars), and ts-reset (8.6k stars).
-The skills are deliberately small, composable, and forkable: grill-me, grill-with-docs, wayfinder, to-spec, to-tickets, tdd, code-review, and a setup skill at the core, organized around four failure modes of agentic coding, and the September 2026 batch graduated implement-spec, pr, and retro into the engineering set while renaming the shared-language convention from CONTEXT.md to GLOSSARY.md.
+The education business of Matt Pocock, an ex-XState core team member and ex-Vercel developer advocate: Total TypeScript, the exercise-first TypeScript workshops, and AI Hero, its AI-era successor with posts, a skills catalogue, an AI Coding Dictionary, and paid workshops and cohorts.
+His flagship open-source project is the MIT-licensed "Skills for Real Engineers" repo, deliberately small and composable skills for coding agents, alongside a handful of other TypeScript and agent tools.
+Free to learn from, with the workshops and cohorts paid.
 
 ## Status
 
@@ -80,6 +79,7 @@ Not for anyone seeking model research, benchmarks, or vendor-neutral evaluation 
 - 2026-12-20 - Rotation re-verification, every cited URL re-fetched (GitHub facts via the API, as in earlier runs): commit activity through 2026-12-19 (the GitLab glab MR-template commit) with no tagged release after v1.3.2, commits refreshed to about 620, GitHub followers moved to 60.9k (both as of 2026-12-20), and the site changelog still listing v1.3 as newest; the 2026-10-12 star figure keeps its date per the stars-never-refreshed rule.
 - 2026-12-29 - Rotation re-verification, every cited URL re-fetched (GitHub facts via the API, as in earlier runs): commit activity through 2026-12-28 (the skill-docs internal-link commits) with no tagged release after v1.3.2, commits refreshed to about 628, GitHub followers moved to 62.1k (both as of 2026-12-29), and the site changelog still listing v1.3 as newest; the 2026-10-12 star figure keeps its date per the stars-never-refreshed rule.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the workshop and repo enumerations, the star counts, and the skill-arrival history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

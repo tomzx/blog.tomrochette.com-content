@@ -15,9 +15,9 @@ Agent Teams is a free AGPL desktop app that runs a boss-and-team hierarchy of co
 
 ## What it is
 
-Agent Teams, created 2026-02-21 and licensed AGPL-3.0, is a TypeScript desktop application distributed from its own site, agentteams.live, with a Discord as the community channel.
+Agent Teams is an AGPL-3.0 TypeScript desktop application distributed from its own site, agentteams.live.
 Its model puts you as the boss over an organization of agents with roles, runtimes, and models, who handle tasks autonomously, message each other, and review each other's work.
-It connects Claude Code, Codex, OpenCode, Cursor, SuperGrok, GitHub Copilot, Z.AI, MiniMax, and Kiro, and ships a built-in free model that needs no signup, API key, or card.
+It connects nine coding CLIs and ships a built-in free model that needs no signup, API key, or card.
 
 ## Status
 
@@ -77,6 +77,7 @@ Not for teams that need vendor accountability or a permissive license.
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-28 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api); the push refreshed to 2026-12-28 (repo-level) with v2.19.0 (2026-11-25) still the latest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the creation date, the CLI-name list, and the community-channel note; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

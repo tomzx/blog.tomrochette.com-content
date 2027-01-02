@@ -16,12 +16,9 @@ Kata is an MIT-licensed, local-first issue ledger for coding agents: a single Go
 
 ## What it is
 
-A Go daemon (auto-started on first use, idle-shutdown opt-in) holding issues in SQLite under `KATA_HOME`, with PostgreSQL as the production option, so the repository carries only a small `.kata.toml` binding file.
-Surfaces: a CLI with `--agent` and `--json` modes, a terminal TUI, a daemon-served browser workspace, a native MCP server with on-demand section loaders (the README no longer states a count, 2026-12-02), a versioned HTTP API, and a Go package for in-process embedding.
-Issues carry short refs, parent and child links, blocks and blocked-by ordering, labels, durable cursor-addressable events, and closes that must cite evidence (`--commit`, `--test`, `--evidence`).
-The coordination primitives are the draw: atomic claims (`kata claim --if-unowned`, with user-set TTL leases of one minute to 24 hours since v0.19.0), revision-guarded writes (`--if-match`), idempotent creates and closes, teammate identities with per-recipient inboxes, and `kata notify` attention requests.
-Beyond one machine: a remote daemon, import and optional two-way status sync with GitHub, Notion, Plane, Linear, Twenty, Todoist, and TickTick plus a Forgejo connector, project sharing between federation hubs, and daemon-to-daemon federation, with a `kata import --source-format beads` path off beads.
-Kenn Software LLC maintains it under MIT, with documentation at katatracker.com.
+Kata is a single Go daemon that keeps an issue ledger for coding agents in SQLite beside your repository (PostgreSQL as the production option), served over a CLI, a terminal TUI, a browser workspace, MCP, and an HTTP API.
+Agents coordinate through atomic claims with TTL leases, revision-guarded writes, teammate inboxes, evidence-based closes, and attention requests, and the ledger syncs with hosted trackers or federates across daemons and machines.
+Free and open source under MIT, maintained by Kenn Software LLC.
 
 ## Status
 
@@ -110,6 +107,7 @@ My disagreeable claim: a tracker 250 milliseconds away is a different species fr
 - 2026-12-31 - Raised main's unreleased count past v0.28.0 to 363 commits dated 2026-12-23 to 12-31 (the compare total, its array truncating at 250) and refreshed counts (486 open issues and pull requests, 456 issues and 30 pull requests by the search API, pushed 2026-12-31 on main); v0.28.0 still the newest release.
 - 2027-01-01 - Raised main's unreleased count past v0.28.0 to 373 commits dated 2026-12-23 to 2027-01-01 (the compare total, its array truncating at 250; the joined wave: hidden web tabs paused through the shared kit-ui helper, date tests kept passing past the year change, stale llms.txt and embedding and design docs corrected, shell tools found through the caller's PATH, and the daemon recognizing more proxy headers for local requests) and refreshed counts (77 forks, 487 open issues and pull requests, 457 issues and 30 pull requests by the search API, pushed 2027-01-01 on main); v0.28.0 still the newest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the file names, command flags, the sync-target enumeration, the version history, and the documentation commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

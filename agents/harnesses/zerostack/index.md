@@ -16,12 +16,9 @@ Zerostack is a solo-maintained GPL-3.0 coding agent written in pure Rust that pi
 
 ## What it is
 
-Written by Giuseppe Dellavedova and explicitly inspired by [pi](https://pi.dev/docs/latest/usage) and [OpenCode](https://opencode.ai), per the README.
-The core is about 30k lines of Rust with a 26 MB binary, about 16 MB average and 24 MB peak RAM, against roughly 300 to 700 MB for JS-based agents.
-It is BYOK across OpenRouter, OpenAI, Anthropic, Gemini, Ollama, and custom providers.
-The surface is unusually complete: 15 runtime-switchable system prompts, five permission modes with per-tool globs, session save/resume with auto-compaction, MCP (a compile-time feature), subagents, Ralph Wiggum loops (deprecated in v1.8.5, kept until the next major), git worktrees, bubblewrap/zerobox sandbox mode, ACP editor integration, persistent Markdown memory, Claude Code-compatible hooks, a second-model advisor, and multimodal input.
-Several of those sit behind gated compile-time flags, so the shipped default is smaller than the feature list.
-An ARCHITECTURE.md file complements AGENTS.md with shared core knowledge for agents on the same codebase.
+A solo-maintained, GPL-3.0 coding agent written in pure Rust by Giuseppe Dellavedova, explicitly inspired by pi and OpenCode, pitching a 26 MB binary and about 16 MB of average RAM against hundreds of megabytes for JavaScript competitors.
+It is BYOK across major providers and local servers.
+Its surface is unusually complete for a solo project (permission modes, session resume with compaction, MCP, subagents, sandboxing, editor integration over ACP, persistent memory, hooks, a second-model advisor, multimodal input), though several features sit behind gated compile-time flags, so the shipped default is smaller than the feature list.
 
 ## Status
 
@@ -90,6 +87,7 @@ I think the Rust-rewrite wave confuses a small memory footprint with a good agen
 - 2026-12-25 - Refreshed the push date to 2026-12-24 (GitHub API), with v1.8.7 (published December 9) still the newest release.
 - 2026-12-27 - Recorded the v1.8.8 release (published December 26, crates.io's max version): default Bash permissions tuned less strict, the system prompt edited to prioritize native tools over Bash commands such as grep and find, compaction output capped at 8k tokens, and tool-call references in sessions fixed (#392); swept the Status head from v1.8.7 and the pushed date to 2026-12-26 (GitHub API), against the GitHub releases API and crates.io.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the provider-name enumeration, the version-history parenthetical, and the file-name aside; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

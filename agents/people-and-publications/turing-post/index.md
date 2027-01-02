@@ -14,9 +14,9 @@ Turing Post is an independent editorial publication, founded in 2022 and run fro
 
 ## What it is
 
-A team-run publication led by Ksenia Se, a writer and editor with more than seven years covering machine learning and prior editor-in-chief roles, who sets the editorial direction, leads the Inference interview series, and produces the Attention Span video series (per the site's authors page).
-The surface is turingpost.com, with the weekly Froth on the Daydream digest mirrored on Substack (the legacy mirror's subscribe page names over 95,000 readers; the site's own about page claims 115,000+ subscribers as of 2026-12-24).
-Recurring series cover the model layer (AI 101 explainers, a History of LLMs series), organizations (the Unicorn Chronicle has profiled OpenAI, Anthropic, Inflection, Hugging Face, and Cohere), and interviews (Inference).
+A team-run publication led by Ksenia Se, a writer and editor with more than seven years covering machine learning and prior editor-in-chief roles, who sets the editorial direction, leads the Inference interview series, and produces the Attention Span video series.
+The surface is turingpost.com, with the weekly Froth on the Daydream digest mirrored on Substack.
+Recurring series cover the model layer, the organizations behind it, and interviews.
 
 ## Status
 
@@ -64,6 +64,7 @@ Not for tool-release coverage or hands-on workflows; the register is synthesis, 
 - 2026-12-24 - Created from the alternbits/awesome-ai-newsletters wiring run's handoff, admitted on weekly cadence (five digests November 25 to December 22, 2026) and a cleared citation bar.
 - 2026-12-31 - Newest piece moved to "Your Ultimate Guide to RSI in 2026 and 2027" (2026-12-30); the harness guide dropped to fifth on the homepage listing behind the 2027 predictions piece and the December-models recap.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the subscriber claims, the as-of date, and the source-page commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

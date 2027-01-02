@@ -16,11 +16,9 @@ Yolobox is Finbarr's MIT-licensed CLI that runs coding agents (Claude Code, Code
 
 ## What it is
 
-`yolobox claude` (or `codex`, `gemini`, `kimi`, `agy`, `antigravity`, or a bare command) starts a container running as a sudoer user with the current project mounted at its host path, so absolute-path tooling and sessions survive, while SSH keys, dotfiles, cloud configs, and unrelated projects stay invisible unless you opt in.
-Persistent named volumes keep installed tools and session state across runs, `--exclude` and `--copy-as` narrow what the agent sees of the project, and network access is on unless you turn it off.
-Claude, Codex, and Kimi Code get built-in yolobox guidance so the agent understands the sandbox it is running in, a small touch no other member of this category ships.
-Install is Homebrew or an install script; the trust boundary is the container runtime itself, per the docs' Security Model page.
-MIT, solo author (Finbarr), docs at yolobox.dev.
+A CLI that runs coding agents (Claude Code, Codex, Kimi Code, Gemini, and others, or any command) inside a Docker container where the agent has full sudo, the project is mounted at its host path, and your home directory stays invisible unless you opt in.
+Installed tools and session state persist across runs, network access is on unless you turn it off, and the trust boundary is the container runtime itself.
+Free and open source under MIT, by solo author Finbarr.
 
 ## Status
 
@@ -81,6 +79,7 @@ Not for hostile code, by its own docs, and not on hosts where Docker is unavaila
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and alive (repository, the docs site, the Security Model page, the 122-point launch thread, the release record and the v0.19.9 through v0.19.11 release notes through the authenticated API path, the api.github.com URLs having answered the unauthenticated rate limit); no release or push since the 2026-11-28 record, v0.19.14 still the newest release on the seventy-three-release train, and 1 open issue by the search API as of 2026-12-25 (the repository API's 4 counting pull requests), so the reading stands.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and alive (the repository, yolobox.dev and its security page, the release records, and the two HN item records); the GitHub API citations re-checked through the authenticated API (v0.19.14 of 2026-11-28 still the newest release, pushed 2026-11-28), with the recorded reading unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command syntax, the flag enumeration, the install methods, and the docs commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

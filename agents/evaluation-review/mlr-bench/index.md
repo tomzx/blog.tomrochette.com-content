@@ -16,10 +16,8 @@ MLR-Bench is a NeurIPS 2025 Datasets and Benchmarks benchmark from a National Un
 
 ## What it is
 
-Three components: a benchmark dataset of 201 research tasks drawn from ICLR, ICML, and NeurIPS workshops over 2023 to 2025 across nine ML topics, the MLR-Agent scaffold (idea generation, proposal formulation, experimentation through a coding agent, paper writing), and MLR-Judge, which combines structured review rubrics with two LLM reviewers whose scores are averaged.
-Evaluation runs either stepwise (each stage judged separately) or end-to-end (the final paper judged, with the judge also reading execution logs and supplementary code).
-It is MIT-licensed Python, with the task set published as a 201-row Hugging Face dataset and the rubrics and judge prompts printed in the paper's appendix.
-The authors are academic (NUS with UCSB and SUTD, Hui Chen, Miao Xiong, Bryan Hooi, and colleagues), the paper was accepted as a NeurIPS 2025 D&B poster, and a full end-to-end run costs only your own model tokens, which the paper measured at $1.15 to $2.40 per paper at 2025 prices.
+An academic benchmark from a National University of Singapore-led team (with UCSB and SUTD): a set of 201 open-ended machine learning research tasks, an agent scaffold that works the tasks, and a rubric-based LLM judge that scores the papers the agents produce.
+It is MIT-licensed Python with the task set published as a Hugging Face dataset, peer-reviewed as a NeurIPS 2025 Datasets and Benchmarks poster, and free to run at the cost of your own model tokens.
 
 ## Status
 
@@ -77,6 +75,7 @@ Not for anyone shopping a maintained leaderboard or a supported tool: the artifa
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched and live including the NeurIPS poster page and the OpenReview venue record (both 200 again this run), the Hugging Face download figure refreshed (153 to 163 over the last month), and the zero-hit HN search, zero-push, and one-issue records re-confirmed.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live including the NeurIPS poster page and the OpenReview venue record (both 200 again this run), the Hugging Face download figure refreshed (163 to 182 over the last month), and the zero-hit HN search, zero-push, and one-issue records re-confirmed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the paper's newest version per the owner Status ruling, removing the star figures, the download counts, the adoption commentary, and the re-fetch trail, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the component enumeration, the evaluation-mode walkthrough, and the per-paper cost detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

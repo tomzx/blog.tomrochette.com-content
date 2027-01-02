@@ -17,9 +17,9 @@ Codex is OpenAI's coding agent: a Rust CLI, an IDE extension, a desktop app, and
 
 ## What it is
 
-The `codex` CLI runs locally against your repository, with `/init` writing an AGENTS.md, sandboxed permissions, `/review` for local code review, skills and a plugin marketplace, subagents, and `codex exec` for scripts and CI.
-**Codex cloud runs the same agent** in cloud environments reachable from web, CLI, and GitHub (`@codex` on issues and PRs), and the SDK, app server, and MCP server expose the harness as a platform.
-Default models are the GPT-6 family (Astra, Sol, and Luna) rolling out across plans alongside the GPT-5.6 family (Sol, Terra, Luna), with GPT-6.1 Sol now listed on Plus and Pro for Work and Codex and GPT-5.5 retiring from ChatGPT on October 14, 2026.
+Codex is OpenAI's coding agent: an Apache-2.0 Rust CLI that runs locally against your repository with sandboxed permissions, skills, plugins, subagents, and a headless mode for scripts and CI.
+The same agent runs in OpenAI's cloud, reachable from the web, the CLI, and GitHub, and an SDK and MCP server expose the harness as a platform.
+It is included in ChatGPT plans from the Free tier up (or driven by your API key) and runs OpenAI's current GPT model families.
 
 ## Status
 
@@ -113,6 +113,7 @@ Not the cheapest path if your usage is light and token-based (aider or OpenCode 
 - 2026-12-27 - Recorded the alpha burst continuing through rust-v0.181.0-alpha.27 (published December 27, alpha.23 on December 26 and alpha.24 through alpha.27 on December 27) past the recorded alpha.22, bodies bare, with the stable rust-v0.180.0 unmoved and the repository pushed 2026-12-27, against the GitHub releases API.
 - 2026-12-28 - Recorded the alpha burst continuing through rust-v0.181.0-alpha.33 (published December 28, alpha.28 through alpha.32 landing December 27) past the recorded alpha.27, with the stable rust-v0.180.0 unmoved and the repository pushed 2026-12-28, against the GitHub releases API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command enumerations and the model-rollout history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

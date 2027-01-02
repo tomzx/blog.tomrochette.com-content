@@ -16,9 +16,9 @@ Jesse Vincent (obra) is a programmer with an open-source track record long enoug
 
 ## What it is
 
-A long-running personal blog (546 posts as of 2026-10-25) where he publishes point-in-time writeups of how he works with agents, plus Superpowers, an MIT-licensed skill suite (295.8k stars, 26.4k forks, 683 commits as of 2026-10-06) that packages his brainstorm, plan, worktree, subagent-driven development, TDD, and two-axis code review loop as mandatory workflows for 16 coding-agent harnesses.
-Wikipedia credits him with publishing the Architect/Implementer pattern and a SKILL.md-formatted skills approach about a week before Anthropic shipped its native skills framework.
+A long-running personal blog where Jesse Vincent publishes point-in-time writeups of how he works with coding agents, plus Superpowers, an MIT-licensed skill suite that packages his brainstorm, plan, worktree, subagent-driven development, TDD, and code-review loop for a set of coding-agent harnesses.
 He is founder and CEO of Prime Radiant, the applied research lab behind Superpowers, which sells commercial support around it and maintains a public eval suite.
+The blog and the skill suite are free.
 
 ## Status
 
@@ -79,6 +79,7 @@ Not for token-budget-tight users, TDD-averse codebases, or readers who want mini
 - 2026-12-20 - Rotation re-verification, every cited URL re-fetched live: added his 2026-12-16 post "The Mentor", the revived one-model-uplifts-another mentoring loop, to Status and References (URL fetched this run); no tagged release after v7.1.0 with repo commits through 2026-12-18 (releases and commits fetched this run).
 - 2026-12-28 - Rotation re-verification, every cited URL re-fetched live (the two Wikipedia pages included, both 200 on this run's retry after earlier 429s): no post newer than "The Mentor" (2026-12-16), no tagged release after v7.1.0, and repo commits through 2026-12-25 (releases and commits fetched this run).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the post and star counts and the before-Anthropic timing claim; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

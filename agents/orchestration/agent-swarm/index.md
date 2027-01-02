@@ -16,10 +16,9 @@ Agent Swarm is an MIT-licensed, self-hosted lead/worker orchestration platform w
 
 ## What it is
 
-A Docker Compose (or Helm on Kubernetes) deployment built by Desplega Labs, the company behind desplega.sh.
+A Docker Compose (or Helm on Kubernetes) deployment built by Desplega Labs, the company behind desplega.sh, free and open source under MIT.
 A lead agent plans and assigns subtasks through an MCP API server over SQLite, workers execute inside their own containers with full dev environments, and results ship as PRs, Slack replies, or email.
-It drives Claude Code (recommended), Codex, pi, Devin, Claude Managed Agents, an experimental in-process opencode server, and any ACP-speaking agent.
-Around that core it layers a dashboard UI, DAG workflows with human-in-the-loop gates, scheduled tasks, a skills system, vector-searchable shared memory, persistent per-agent identity, and an E2B-backed eval harness.
+It drives several coding agents (Claude Code recommended) and layers a dashboard, human-in-the-loop DAG workflows, scheduled tasks, shared memory, and persistent per-agent identity around that core.
 
 ## Status
 
@@ -115,6 +114,7 @@ Not for solo local parallelism (a worktree manager is lighter) or for anyone who
 - 2026-12-29 - Volatile refresh: recorded the train moving to v2.25.2 (2026-12-29) past v2.24.0 through v2.25.1.
 - 2026-12-31 - Recorded the release head moving to v2.25.4 (2026-12-31) (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the harness-name list and the feature-detail enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

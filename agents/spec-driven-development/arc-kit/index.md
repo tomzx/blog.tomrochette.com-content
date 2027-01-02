@@ -16,10 +16,9 @@ Arc Kit is a solo-maintained, MIT-licensed governance harness for enterprise arc
 
 ## What it is
 
-A command catalog plus templates, scripts, and bundled MCP servers (AWS Knowledge, Microsoft Learn, Google Developer Knowledge, and UK public-sector scrapers), created by a UK-public-sector-background maintainer in October 2025.
-Claude Code is the premier platform (autonomous research agents, automation hooks, automatic marketplace updates, with the standalone `arckit-claude` marketplace now the recommended install); the same 76 commands ship as a Gemini CLI extension, Copilot prompt files, a Mistral extension, Kimi Code skills, and Codex and OpenCode formats, plus an experimental Google Antigravity plugin since v6.25.0.
-The catalog covers architecture principles, stakeholder analysis, Orange Book risk, Green Book business cases, requirements with ERD and GDPR checks, build-versus-buy research, Wardley Mapping, Mermaid diagrams, vendor RFPs, formal design reviews, ServiceNow design, requirements traceability, and inline citation markers for external documents.
-A plugin system composes regional and sector overlays, twenty optional plugins by the README's count as of 2026-12-04 (community-contributed overlays among them: the Netherlands, UK legacy-IT and food-sector, agent-architecture, O-AA, arc42, and repo packs among the newer), from the EU, UAE, France, Austria, and Canada to Australia and USA federal packs, NHS clinical safety, UK finance, Australian energy, and TOGAF ADM, and every artifact carries a provenance record of the model and effort level that produced it; the project also ships an Open Badges certification program.
+An MIT-licensed governance harness for enterprise architecture: 76 lifecycle commands, from strategy and requirements through design, delivery, and assurance, that turn the work into structured, citation-marked drafts inside your coding agent.
+Claude Code is the premier platform, and the same commands ship for Gemini CLI, Copilot, Codex, OpenCode, Mistral, and Kimi Code.
+It is solo-maintained by Mark Craddock, an author with a UK public-sector background, with regional and sector overlay plugins composing onto the core.
 
 ## Status
 
@@ -96,6 +95,7 @@ Not for pure software spec work (Spec Kit and peers are lighter), multi-maintain
 - 2026-12-30 - Volatile refresh: pushed 2026-12-30 with the default branch carrying the checklist-wording refactor (#1330) and the doctrine fix (Done when taking Phase I gaps first within the top 5) past the 12-29 gov-reuse and site-generator fixes, v6.31.0 still the newest release.
 - 2027-01-01 - Rotation re-verification of every cited source (all alive: the repository, arckit.org, the README still counting 76 core commands and 20 optional plugins, the LICENSE's terms unchanged (MIT with the proprietary arckit-uk-gcloud carve-out and CC BY-SA 4.0 on the arc42 template and Q42 quality material), the release atom, and the footprint check still finding only the one 1-point self-submission); the repository stays at its 2026-12-30 push with v6.31.0 (2026-12-27) still the newest release, and meaning otherwise unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command-catalog enumeration, the overlay-plugin list, and the install detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

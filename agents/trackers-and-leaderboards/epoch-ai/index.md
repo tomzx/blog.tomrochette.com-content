@@ -16,10 +16,9 @@ Epoch AI is a 501(c)(3) research nonprofit that maintains open datasets on AI mo
 
 ## What it is
 
-A research organization of about 70 people (73 names listed on the team page as of 2026-12-28), whose public products are data explorers (AI Models with over 3,700 entries from 1950 to today, AI Data Centers, Chip sales, Chip owners, Companies, Polling, plus newer sets on cyber vulnerabilities, frontier-lab hiring, and ChatGPT usage), benchmarks (the Epoch Capabilities Index, FrontierMath, MirrorCode, EBR-bench, Epoch Automation Reports), papers and reports, short Data Insights, the Gradient Updates newsletter, and the Epoch After Hours podcast.
-FrontierMath itself has grown into a three-part program: Tiers 1-4, Open Problems, and FrontierMath Erdős, a set of Erdős problems formalized in Lean that opened in August 2026.
-Data is free to use with attribution under Creative Commons (CC BY), and a Python client library and data repositories live on its GitHub org.
-Its numbers are the citation of record for AI trend claims, used by Our World in Data, government AI-safety reports, and the financial press.
+A research nonprofit (501(c)(3)) of roughly 70 people that tracks AI progress with open datasets on models, compute, data centers, chips, and companies, including an AI-models dataset going back to 1950, and runs its own benchmarks such as FrontierMath, publishing papers, a newsletter, and a podcast.
+Its data is free to download and use with attribution under CC BY, through a hosted website with interactive data explorers and a Python client library.
+It is donation funded, and it discloses every funder and paid consultation on a public transparency page.
 
 ## Status
 **Active.**
@@ -68,6 +67,7 @@ My disagreeable claim: the FrontierMath episode made Epoch more trustworthy, not
 - 2026-12-22 - Rotation re-verification with every cited URL re-fetched live: the team page lists 74 unique names on 75 cards (from 66), data-page stamps run through Dec. 22 (four sets stamped that day and two Dec. 21), GitHub pushes run through Dec. 21 across 43 repositories (count unchanged), the newest publication is the Dec. 17 Data Insight on Slay the Spire 2's Dread Mode (approaching human players, trailing the top human), the AI-models explorer still reads over 3,700 models, and the transparency page's itemization and consultation list re-verified unchanged, as is FrontierMath's three-part program.
 - 2026-12-28 - Rotation re-verification with every cited URL re-fetched live: the team page lists 73 unique names on 75 cards (from 74; 67 staff cards, the five-person board, and three advisors), data-page stamps run through Dec. 28 (three sets stamped that day), GitHub pushes run through Dec. 23 across 43 repositories (count unchanged), the newest publications are the Dec. 23 Report on how US adults used AI for the 2026 midterms and the Dec. 23 Update on Nvidia's Rubin, with the two Dec. 22 Data Insights and the Dec. 17 Slay the Spire 2 insight still listed, the AI-models explorer still reads over 3,700 models, and the transparency page's itemization and consultation list re-verified unchanged, as is FrontierMath's three-part program.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the product enumeration, the FrontierMath program detail, and the adoption commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

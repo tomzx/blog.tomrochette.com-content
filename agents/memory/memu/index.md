@@ -17,12 +17,9 @@ memU is an Apache-2.0 personal memory layer that stores knowledge as a wiki of m
 
 ## What it is
 
-A lightweight system from NevaMind with a core of about 500 lines, installable through the memu-cli Python package (PyPI 0.10.0).
-Each supported host gets an adapter binary that binds two seams: record (a scheduled bridging task slices new session logs into self-contained jobs) and inject (a standing instruction in the host's instruction file tells the agent to retrieve before answering).
-The judgment stays inside the agent: it reads related existing pages, then chooses to do nothing, patch a page, or create one, and the service only stores, embeds, and retrieves the markdown.
-Automatic skill extraction turns useful history into named markdown skills with workflows, branches, and pitfalls, which any connected agent can retrieve later.
-The README's support matrix covers ChatGPT (Work mode), Claude Code, Codex, Cursor, OpenClaw, Hermes Agent, WorkBuddy, and pi across macOS, Windows, and Linux; Codex has its own `memu-codex` adapter (2026-10-27) that mines `~/.codex/sessions/**/*.jsonl` and patches `~/.codex/AGENTS.md`, and the earlier Cola adapter and the generic `memu-agent` JSONL-dialect detector were removed upstream (November 16, with an "Upgrading from Cola or generic" section left in the README; the Cola adapter returned in v3.0.0-beta.0, December 9, while the generic detector stays removed; the README itself has not changed since November 16 (its host matrix still reads without Cola and the upgrade section still instructs uninstalling `memu-cola`), so the return lives in the release notes and the adapter binaries, not in the README matrix).
-Deployment is a free hosted service (API key from memu.so, cross-device) or a self-hosted mode (private, single-device, your own embedding key).
+A personal memory layer from NevaMind, Apache-2.0, that stores what your agents learn as a wiki of markdown pages the agents themselves distill from session history, with repeated workflows turned into retrievable markdown skills.
+It runs on ChatGPT, Claude Code, Codex, Cursor, OpenClaw, Hermes Agent, WorkBuddy, and pi across macOS, Windows, and Linux.
+Deployment is a free hosted service (cross-device, API key from memu.so) or a self-hosted mode (private, single-device, your own embedding key).
 
 ## Status
 
@@ -113,6 +110,7 @@ Not for teams needing multi-user memory APIs, contractual hosting terms, or any 
 - 2027-01-01 - Volatile re-verification: recorded memu-cli-v0.11.1b1 (December 30, published after the December 30 pass recorded the 0.11.0 final, a beta cut past the final); the batch past the memu-cli-v0.11.0 tag is 3 commits (December 30: the 0.11.0 release notes on the docs site, the memu-cli draft staged before its PyPI publish, and piped payloads read as UTF-8 #980), with PyPI's memu-cli still at 0.11.0; the push date refreshed to 2026-12-31.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the pipeline walkthrough, the file-path enumeration, and the adapter history; the SKILL.md and v3.0.0-beta.0 release-notes references grounding only that removed content went with it.
 
 ## See also
 
@@ -126,9 +124,7 @@ Not for teams needing multi-user memory APIs, contractual hosting terms, or any 
 - https://github.com/NevaMind-AI/memU - repository, push record, license file (Apache-2.0 text) <!-- preflight-license: unknown -->
 - https://raw.githubusercontent.com/NevaMind-AI/memU/main/README.md - the record/inject seams, skill-extraction flow, host support matrix with its own limitations, and the hosted-versus-self-host split
 - https://memu.pro - product surface: agent-driven memory, cross-agent memory, skill extraction, readable markdown
-- https://memu.pro/SKILL.md - the agent-facing install skill: memu-cli install path and the per-host adapter binaries
 - https://memu.so - the hosted API-key surface (free, cross-device)
 - https://pypi.org/pypi/memu-cli/json - the memu-cli package record, latest 0.11.0 as of 2026-12-30
 - https://hn.algolia.com/api/v1/items/46511540 - the January 2026 Show HN (11 points, 4 comments), the launch record
 - https://hn.algolia.com/api/v1/items/49070470 - the July 2026 story (4 points, 0 comments), the thin-discussion signal
-- https://github.com/NevaMind-AI/memU/releases/tag/v3.0.0-beta.0 - the v3.0.0-beta.0 release notes (2026-12-09): cloud-backed memory behind the CLI, the Cola host adapter, and the breaking one-event-name change (#621)

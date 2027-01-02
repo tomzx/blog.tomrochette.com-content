@@ -16,10 +16,8 @@ System1-Arena is an Apache-2.0 academic benchmark and leaderboard that gives Sys
 
 ## What it is
 
-A benchmark suite, scoring harness, and leaderboard from a five-author academic team (Tianyu Chen, the NanoJev author, with Xinyang Liu, Ruyi An, Zhendong Wang, and Mingyuan Zhou), released as an arXiv paper on 2026-10-15 with code, dataset, and site the same week.
-The static side assembles 52,199 requests across 105 decision kinds in 16 domains (text classification, knowledge, professional, code, judging, safety, routing, agent steps, games, embodied) from 268 public sources, every request carrying typed questions with probability-scored options.
-The dynamic side is the differentiator: 138 closed-loop environments (web shopping, SWE-bench coding control, robotics, games, driving), including a real-time mode where the world evolves while the model decides, which none of the category's other boards attempt.
-Thirty models sit on the leaderboard: 10 System One models, 7 closed LLMs, and 13 open LLMs read at the answer token, all scored on accuracy, Brier, latency, and cost per 1,000 requests.
+System1-Arena is an Apache-2.0 academic benchmark, scoring harness, and leaderboard from a five-author academic team led by the NanoJev author, published with an arXiv paper.
+It gives System One decision models and generative LLMs the same typed decision requests and scores their probability distributions on accuracy, calibration, latency, and cost, drawing its static questions from public sources and its dynamic side from closed-loop environments where the world keeps moving while the model decides.
 
 ## Status
 
@@ -78,6 +76,7 @@ The disagreeable claim I will defend: a benchmark whose authors include a wave m
 - 2026-12-23 - Rotation re-verification, every cited URL re-fetched and live: repository unchanged (last push 2026-10-16), the leaderboard site re-read with the same headline models present (Claude Opus 5.5, GPT-6 Astra, Decision-2.0-Vega-27B, Gemma-4-31B), the HN footprint still zero for both spellings, and the only movement the dataset's download count (576 to 580 as of 2026-12-23, last modified still 2026-10-16, the rolling window swinging both ways, no trend read).
 - 2026-12-29 - Rotation re-verification, every cited URL re-fetched and live: repository unchanged (last push 2026-10-16), the leaderboard site re-read with the same headline models present (Claude Opus 5.5, GPT-6 Astra, Decision-2.0-Vega-27B, Jev 1.13, Gemma-4-31B), the HN footprint still zero for both spellings, and the only movement the dataset's download count (580 to 638 as of 2026-12-29, last modified still 2026-10-16, the rolling window swinging both ways, no trend read).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the task and model-count enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

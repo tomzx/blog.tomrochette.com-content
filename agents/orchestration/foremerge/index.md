@@ -16,12 +16,10 @@ Foremerge is an Apache-2.0 coordination protocol for coding agents, built above 
 
 ## What it is
 
-A single Rust binary with three adapters over one SQLite store that lives in the repository's git common directory, which linked worktrees share automatically: a CLI with `--json` output, an authenticated loopback JSON API, and an MCP server exposing eighteen tools (`publish_intent`, `claim_work`, `check_conflicts`, `publish_changeset`, `run_verification`, and more).
-Agents declare intents with semantic scopes, `symbol:PaymentService=replace`, `api:POST /v1/charges`, `schema:invoices.total`, covering twelve scope kinds, because file paths miss API, schema, and cross-language collisions.
-Detection is deterministic and explainable, never an LLM: the same inputs produce the same findings, each naming the rule that fired and suggesting a resolution.
-Claims are leased and advisory; nothing locks, because a crashed agent must not stall the fleet.
-Acceptance is gated on verification the tool runs itself against the exact Git fingerprint of the candidate, and agent-reported test results are recorded as provenance, not proof.
-The author is Nick Woodhead, who built it as internal tooling at GPTree, a company that runs Claude Code, Codex, and Cursor on one repository at once, and open-sourced it in September 2026.
+A coordination layer for parallel coding agents built by Nick Woodhead as internal tooling at GPTree and released as open source: agents publish what they are about to change before changing it, and a deterministic, non-LLM detector flags plan collisions that Git would merge cleanly.
+Agents declare intents in semantic scopes covering APIs and schemas rather than only file paths, claims are leased and advisory instead of locks, and acceptance is gated on verification the tool runs itself.
+It ships as a single Rust binary exposing a CLI, a local JSON API, and an MCP server, with state kept in the repository so linked worktrees share one picture.
+Free and open source under Apache-2.0.
 
 ## Status
 
@@ -86,6 +84,7 @@ My disagreeable claim: this is the missing layer the whole worktree-manager cate
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-21 (repo-level, GitHub API).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api: pushed 2026-12-21, repo-level, not archived); v1.0.0 (2026-12-14) still the latest release with the README banner reading 1.0.0 first-stable, no factual drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the tool-name and scope enumerations, the verification walkthrough, and the open-source date; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

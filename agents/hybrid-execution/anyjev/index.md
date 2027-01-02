@@ -16,10 +16,9 @@ AnyJev is Nokia Applied Research's Apache-2.0 method that turns any instruction-
 
 ## What it is
 
-A pip-installable Python method plus a paper (arXiv 2610.00831, submitted 2026-09-30, authors from Nokia, Tencent Hunyuan, and Hong Kong Polytechnic University) from nokia-applied-research (1,271 stars as of 2026-10-15, pushed 2026-10-21).
-The raw readout restricts the next-token distribution at the answer position to the option tokens; AnyJev then corrects its two documented defects by dividing out a label prior estimated from unlabelled inputs and averaging log-probabilities over the K cyclic rotations of the option list, which lowers the order-flip rate from 0.33 to 0.14 and 0.18 on two 20-option tasks and raises accuracy on 11 of 11 models tested.
-A stopping rule selected on unlabelled splits cuts the rotation count: 10.6 of 18 rotations at a verified 0.008 disagreement bound on two of four cells, or 7.3 when selected on one split, which served 2.2 times as many decisions per second on vLLM.
-The same team publishes Tacit, a self-distilled 1.7B-to-9B model line on Hugging Face that compresses the method to one forward pass per decision, with an adaptive mode routing a capped share of low-confidence decisions back to the base model's reasoning.
+A training-free method from Nokia Applied Research, published as an Apache-2.0 Python package with an arXiv technical report, that turns any instruction-tuned LLM you already serve into a Jev-style decision model.
+It reads a typed choice as probabilities straight from the model's logits and corrects the label-prior and option-order biases that readout suffers, spending extra prefills only where a stopping rule says calibration needs them.
+It runs on models you serve yourself (the paper uses vLLM), and the same team publishes Tacit, a companion line of distilled checkpoints on Hugging Face that runs the method in one forward pass.
 
 ## Status
 
@@ -85,6 +84,7 @@ Not for single-digit-millisecond budgets, where the trained single-pass models k
 - 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live: the repository unchanged (pushed 2026-10-21, v0.3.0 still the newest release), the arXiv report, the Tacit collection, mesa-anyjev (still zero stars, pushed 2026-11-08), and the third-party local-jev-bench suite re-read with the suite grown to 84 engines on its 2026-12-07..14 pass and the level-with claims narrowed to KLUE-YNAT and transfer-v4 with an L0 drift of minus 3.3 recorded since the 2026-11-17..22 pass, and the Decision Index's 2026-12-21 regeneration (407 configurations) crowd-shifted the family's five rows at unchanged scores (lm6q fifty-fourth, Tacitus sixty-fifth, L0 eighty-fourth, lora1 157th, lora7 198th) with none entering or leaving; fetched and re-cited.
 - 2026-12-30 - Rotation re-verification, every cited URL re-fetched and live (the two api.github.com URLs answered 403 to the scripted check and resolved through the authenticated client, the 2026-11-24 tool-specific-blocking form): the repository unchanged (pushed 2026-10-21, v0.3.0 still the newest release, not archived), the arXiv report, the Tacit collection, and mesa-anyjev (still zero stars, pushed 2026-11-08) all live, the third-party local-jev-bench suite unchanged (84 engines, the 2026-12-07..14 pass, the AnyJev drift note standing, the method still reading level with Winnow on transfer-v4), and the Decision Index's 2026-12-30 regeneration (441 configurations, generated 06:42 UTC) crowd-shifted the family's five rows at unchanged scores (lm6q fifty-fourth to sixty-fourth, Tacitus sixty-fifth to seventy-seventh, L0 eighty-fourth to ninety-eighth, lora1 157th to 180th, lora7 198th to 226th) with none entering or leaving; fetched and re-cited.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pip install hint, the star and push figures, the paper dates, and the benchmark-number pipeline detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 
@@ -97,7 +97,7 @@ Not for single-digit-millisecond budgets, where the trained single-pass models k
 ## References
 
 - https://github.com/nokia-applied-research/AnyJev - repository, Apache-2.0 license, the readout and correction design, and the Tacit line
-- https://api.github.com/repos/nokia-applied-research/AnyJev - created date, the 2026-10-15 star baseline quoted in What it is, and the push date (2026-10-21, unchanged as of 2026-12-30)
+- https://api.github.com/repos/nokia-applied-research/AnyJev - created date and the push date (2026-10-21, unchanged as of 2026-12-30)
 - https://arxiv.org/abs/2610.00831 - the technical report: rotation-averaging and prior-division results, the early-exit bounds, and the vLLM serving numbers
 - https://api.github.com/repos/nokia-applied-research/AnyJev/releases - the v0.0.2 through v0.3.0 releases, v0.3.0 on 2026-10-07
 - https://raw.githubusercontent.com/tak-bro/local-jev-bench/HEAD/README.md - the third-party Apple Silicon benchmark running AnyJev against Kev, Winnow, Clef, Von, Jeff, Laya, and CLM, the independent coverage the Cautions call hobbyist-scale

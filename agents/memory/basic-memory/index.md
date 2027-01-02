@@ -17,11 +17,9 @@ Basic Memory is an AGPL-3.0 local-first knowledge base for AI agents: a Python M
 
 ## What it is
 
-A Python MCP server from Basic Machines (PyPI basic-memory 1.0.0, Python 3.12+), usable from any MCP client: Claude, Codex, Cursor, ChatGPT, with a Hermes Agent memory-provider plugin in the repository's integrations directory.
-Notes are Obsidian-compatible markdown with observations and wikilinks that compound into a knowledge graph.
-Search is semantic with optional cross-encoder reranking for hybrid and vector results.
-Every tool is tagged with behavior hints (read-only, destructive, idempotent) for progressive tool discovery, so agents pick the right tool without probing.
-The cloud adds cross-device sync, browser and mobile access, and shared workspaces; the local server stays free and air-gapped.
+A Python MCP server from Basic Machines, usable from any MCP client, including Claude, Codex, Cursor, and ChatGPT.
+Notes are Obsidian-compatible markdown with observations and wikilinks that compound into a knowledge graph, with semantic search on top.
+The local server is free under AGPL-3.0 and works air-gapped; an optional paid cloud adds cross-device sync, browser and mobile access, and shared workspaces.
 
 ## Status
 
@@ -116,6 +114,7 @@ Not for products embedding a memory engine (AGPL); teams get live shared workspa
 - 2026-12-28 - Volatile re-verification: no release after v1.1.0 (PyPI re-verified at 1.1.0); the pending train extended from 145 to 163 commits past the tag (December 24-to-27: Claude Code session transcript import with source sessions written before copies, incomplete-archive preservation with shared-fork reconciliation, quoted Boolean phrases kept in search parsing, litellm off the event loop, serialized SQLite vector preparation, and the new-note mode probe rework #2410); the push date refreshed to 2026-12-28.
 - 2026-12-30 - Volatile re-verification: no release after v1.1.0 (PyPI re-verified at 1.1.0); the pending train extended from 163 to 166 commits past the tag (December 28-to-29: project and workspace lookup misses typed in MCP #2468, unknown search projects refused as invalid arguments #2463, and filtered pgvector ranking avoiding repeated joins #2465); the push date refreshed to 2026-12-30.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the PyPI version line, the plugin enumeration, and the tool-tagging feature detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,11 +16,9 @@ CCB (Claude Code Bridge) is an AGPL-3.0 multi-agent terminal workspace that runs
 
 ## What it is
 
-The README describes a lightweight multi-agent TUI: every interactive CLI agent is a full native terminal you can type into or take over, and agents delegate and hand off with `/ask`, in collaboration graphs such as `A -> B -> C` or `A,B -> C`.
-A blank project now opens one window with a single `demo` agent rather than a mounted team; teams are configured, and the README's example binds workers to their own worktrees (`codex(worktree)`, `claude(worktree)`) beside a reviewer and a qa agent.
-Requests and returned results share one chronological queue per target agent, and a human/agent queue mode holds incoming messages while you type.
-Role Packs follow the maker's Agent Roles Spec, which packages skills, memory, and tool dependencies as installable specialists; `.ccb/ccb_memory.md` is the project-wide shared memory; and an Android app gives remote voice control, file transfer, and a terminal.
-It installs from npm (`@seemseam/ccb`) or a release package on Linux, macOS, WSL, and Windows beta, from SeemSeam, the top of 49 contributors.
+CCB is a multi-agent terminal workspace that runs your coding-agent CLIs as full native terminals inside one TUI, with agents handing requests and results to each other through per-agent queues.
+You can type into or take over any agent's terminal, bind workers to their own git worktrees, and share project memory across the team, with an Android app for remote control.
+It runs on Linux, macOS, WSL, and Windows (beta), free and open source under AGPL-3.0 from SeemSeam.
 
 ## Status
 
@@ -73,6 +71,7 @@ Not for a team that needs the canonical license text on file, a queue implementa
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit re-read through gh api); v8.7.26 (2026-12-06) still the latest release with the default branch pushed 2026-12-06, no factual drift.
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); v8.7.26 (2026-12-06) still the release head, main pushed 2026-12-25 with the prose push reading moved past the 2026-11-25 recorded here.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the README attribution, the command and file-name details, the feature-arrival narrative, the install instructions, and the contributor count; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

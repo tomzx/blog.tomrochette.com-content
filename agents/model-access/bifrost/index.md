@@ -16,10 +16,9 @@ Bifrost is Maxim's high-performance open-source AI gateway: one Go service unify
 
 ## What it is
 
-An Apache-2.0 Go gateway by Maxim (the LLM-evaluation company), deployable with npx, Docker, or Kubernetes Helm charts, with a built-in web UI for configuration and monitoring (8,762 stars, pushed 2026-10-13, as of 2026-10-14).
-The core routes across 20-plus providers (OpenAI, Anthropic, Bedrock, Vertex, Azure, and more) with weighted key distribution, automatic fallbacks, and semantic caching; governance layers virtual keys, budgets, and rate limits per consumer, team, or customer.
-Around the core sit an MCP gateway that is both client and server (with OAuth, tool filtering, and an agent mode), a relay layer added 2026-10-29 that calls non-LLM APIs (search, document extraction, speech) through stored credentials with per-route pricing mapped to virtual-key budgets, a plugin system in Go or WASM, Prometheus and OpenTelemetry instrumentation, and SDK drop-in replacements for the OpenAI, Anthropic, Bedrock, and Google GenAI SDKs.
-The enterprise tier adds clustering with gossip-based sync, RBAC with Okta and Entra identity providers, guardrails through Bedrock and Model Armor, in-VPC deployment, and audit logs aimed at SOC 2, GDPR, and HIPAA.
+An Apache-2.0 Go gateway by Maxim (the LLM-evaluation company) that routes agent traffic across more than twenty providers with automatic failover, load balancing, semantic caching, and budgets and rate limits per team or customer.
+It speaks an OpenAI-compatible API, proxies MCP tools as both client and server, and runs self-hosted or clustered behind a built-in web UI for configuration and monitoring.
+The core is free and open source, with the clustering, RBAC, and audit governance features sitting in a paid enterprise tier.
 
 ## Status
 
@@ -99,6 +98,7 @@ Not for the broadest provider matrix or the largest community, where LiteLLM sti
 - 2026-12-29 - Release refresh: transports/v2.10.0 released 2026-12-28 evening, the first release past the 2026-12-18 train (an `openai_config.exclude_chatgpt_passthrough_from_limits` setting leaving Codex requests sent on the caller's own ChatGPT sign-in token out of budgets and rate limits with their cost still logged under a `usage_not_charged` row, and agents requiring AWS IAM SigV4 registrable and callable on Amazon Bedrock AgentCore), with the repo pushed 2026-12-29 (as of 2026-12-29); stars stand at their 2026-10-16 verification.
 - 2026-12-30 - Release refresh: the ent-v2.10.0-base enterprise docs tag published 2026-12-29 (the audit-logs datadog connector type in the config schema, Helm chart, and docs, native Decisions support for Vertex Decision models, and the Typesafe integration serving the endpoint's native model listing after dropping its pinned Jev catalog), with the repo pushed 2026-12-30 (as of 2026-12-30); stars stand at their 2026-10-16 verification.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install methods, the provider and feature enumerations, the stale star figure, and the feature-arrival history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 
@@ -113,4 +113,4 @@ Not for the broadest provider matrix or the largest community, where LiteLLM sti
 - https://api.github.com/repos/maximhq/bifrost - the repository API: created 2025-03-19, pushed 2026-12-31, grounding the Status activity line.
 - https://docs.getbifrost.ai - the feature surface: failover, virtual keys, budgets, semantic caching, the MCP gateway, plugins, the enterprise tier, and the 11-microsecond benchmark claim the Cautions line cites.
 - https://api.github.com/repos/maximhq/bifrost/releases - the release line: transports/v2.10.0 (2026-12-28), the ent-v2.10.0-base enterprise docs tag (2026-12-29), and helm-chart-v2.1.55 (2026-12-31).
-- https://raw.githubusercontent.com/maximhq/bifrost/HEAD/README.md - the quickstart surfaces (npx, Docker) and the provider list behind the gateway cells.
+- https://raw.githubusercontent.com/maximhq/bifrost/HEAD/README.md - the provider list behind the gateway cells and the OpenAI-compatible surface.

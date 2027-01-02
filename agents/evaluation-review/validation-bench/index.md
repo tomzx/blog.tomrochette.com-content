@@ -16,11 +16,8 @@ Validation Bench is Greptile's open benchmark for AI code review: 168 merged pul
 
 ## What it is
 
-A benchmark launched 2026-12-23 alongside Greptile v6, built by Greptile (Tabnam, Inc.) and authored by Rohan S. Kumar, Erel Ozen, and Nikita Agarwal, with the dataset, rubric, graders, and harness in an Apache-2.0 repository and results at validationbench.com.
-The corpus is 168 merged pull requests from 36 open-source repositories (Kubernetes, VS Code, the Rust compiler, ClickHouse, Flutter, Kafka, and Grafana among them), chosen from 67 widely used projects by finding PRs that a later PR fixed or reverted, scoring how hard each regression would have been to catch, cutting the bottom 30 percent that models saturated, and keeping only PRs with at least one critical or severe bug; all 168 merged between July 1 and October 22, 2026 to dodge training cutoffs, with a median of 5 files and 179 changed lines.
-The answer key holds 1,046 verified bugs (3 P0, 224 P1, 819 P2): 174 traced from subsequent fixes and reverts (including 169 of the 227 critical and severe ones), 424 found by frontier models, and 448 by commercial reviewers (CodeRabbit, Qodo, Cursor Bugbot), each candidate verified as an actual bug the PR introduced, with four findings that only Greptile reported excluded outright.
-Recall is the share of the 227 P0 and P1 bugs a reviewer's comments match, graded by Claude Sonnet 5.5 with cross-file matches allowed; unmatched comments can still earn precision credit if two judges from different model families (Claude Code with Opus 5.5 and Codex with GPT-6.2 Sol) independently confirm the comment names a bug that exists in the change, the "judged precision" the team headlines instead of ReviewBench's grounded precision.
-Each reviewer ran three attempts per PR with one of three catches credited, and the whole thing runs on [Harbor](../harbor/index.md) 0.30: every PR is a task whose image rebuilds the PR at its exact commits, with GitHub access blocked during review so nobody reads the later discussion or fixes.
+A benchmark for AI code-review agents from Greptile (Tabnam, Inc.): 168 merged open-source pull requests labelled with the 1,046 bugs they introduced, scored by published graders, with results on a leaderboard at validationbench.com.
+The dataset, rubric, graders, and harness are published under Apache-2.0, and anyone can run it with their own reviewer and grader model keys.
 
 ## Status
 
@@ -70,6 +67,7 @@ Not as proof that Greptile v6 beats the alternatives, not for CI gating, and not
 - 2026-12-26 - Created from the daily-refresh entrant resolution (the code-review handoff), profiling Greptile's Validation Bench v0.1 with the vendor-conflict, team-run-board, and one-week-adoption cautions.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live, nothing moved since the 2026-12-26 creation (the repository still pushed 2026-12-23, the HN story search still zero).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the corpus-selection methodology, the answer-key composition, and the metric definitions; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

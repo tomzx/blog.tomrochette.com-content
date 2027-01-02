@@ -16,12 +16,9 @@ Crewplane is an Apache-2.0, CLI-first orchestrator that turns coding-agent CLI c
 
 ## What it is
 
-A Python 3.13+ tool (installed with `uv tool install crewplane`, pip, or npm) from crewplaneai that runs a workflow DAG described in Markdown plus YAML front matter.
-Each node names a provider, so one workflow can hand off across Claude Code, Codex, Gemini CLI, GitHub Copilot CLI, Kilo Code, Pi, DeepSeek Harness, OpenCode, or any other command, and nodes run sequentially or in parallel with explicit stage artifacts between them.
-Crewplane invokes provider CLIs directly rather than wrapping a vendor SDK, and it neither installs nor manages those CLIs or their credentials.
-A run writes a full record under `.crewplane/`: rendered inputs, per-stage outputs and logs, manifests, and final results, so a failed later stage can resume from validated boundaries instead of replaying everything.
-Optional features include a tmux dashboard, Git-backed workspace isolation, review loops with findings artifacts, and reusable workflow composition; a companion crewplane-lab publishes reproducible multi-agent experiments with the workflow, responses, telemetry, and logs.
-The repository is Python, passes an OpenSSF Best Practices badge, and documents an install-to-inspect path that runs a mock invoker before any real provider call.
+A Python CLI orchestrator from crewplaneai that runs coding-agent work as Markdown-defined workflows: stages route to whichever agent CLI fits, run sequentially or in parallel, and leave a resumable, inspectable record of every run on disk.
+It calls provider CLIs directly rather than wrapping a vendor SDK, so it works with Claude Code, Codex, OpenCode, or any other command-line agent, and you install and authenticate those CLIs yourself.
+Free and open source under Apache-2.0.
 
 ## Status
 
@@ -87,6 +84,7 @@ Not for anyone who wants a visual board, and not for shops that need a mature, m
 - 2026-12-28 - Volatile refresh: recorded v0.4.6 (2026-12-28) as the latest release (GitHub releases feed).
 - 2026-12-31 - Recorded the release head moving to v0.4.7 (2026-12-31) past v0.4.6 (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the provider enumeration, the file-name and feature lists, and the documentation commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

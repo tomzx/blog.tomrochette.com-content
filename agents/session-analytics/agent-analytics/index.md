@@ -16,12 +16,10 @@ Agent Analytics is an agent-readable web analytics platform: one tracker script 
 
 ## What it is
 
-The open-source server accepts a single `tracker.js` tag that captures page views, paths, referrers, UTM sources, sessions, device and browser, country, and first-touch attribution, with optional custom events, consent mode, click tracking, errors, performance, vitals, SPA tracking, and opt-in session replay.
-Analytics are exposed to agents rather than humans: an operating skill and an autoresearch skill, an MCP server, an official CLI, and an HTTP API, documented through LLM-readable `llms.txt` and `llms-full.txt` exports.
-The self-hosted server runs on Cloudflare Workers plus D1, on Docker or Kubernetes with SQLite, or as a plain Node process you point the CLI at.
-Documented integrations cover Claude Code, Claude Desktop and Cowork, Codex, ChatGPT (through the hosted MCP server in OpenAI developer mode, with local plugin testing only and no public plugins-directory listing yet), Cursor, OpenClaw, Paperclip, Hermes, Instinct, and OpenWork.
-Made by Agent Analytics, the same maintainer behind the Awesome Multi-Agent Orchestrators directory.
-The README claims MIT, and the MIT LICENSE file landed on the default branch on 2026-11-20 (PR 6), closing the gap this note carried since creation.
+The open-source server takes one tracker script that captures page views, paths, referrers, UTM sources, sessions, device and browser, country, and first-touch attribution, with optional custom events, click tracking, errors, performance, and opt-in session replay.
+The analytics reach agents rather than humans, through a skill, an MCP server, a CLI, and an HTTP API, with integrations documented for Claude Code, Codex, Cursor, ChatGPT, and other agent clients.
+You self-host it on Cloudflare Workers plus D1, on Docker or Kubernetes with SQLite, or as a plain Node process, or you use its hosted cloud.
+It is made by Agent Analytics, the same maintainer behind the Awesome Multi-Agent Orchestrators directory, under the MIT license.
 
 ## Status
 
@@ -94,6 +92,7 @@ Not for observing coding-agent sessions, token cost, or provenance, despite livi
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines retried through the authenticated API per the transient-403 ruling); repository state unchanged (pushed 2026-11-28, no commit after the README skills-repository link); the npm CLI still 0.5.44 (re-read), open issues unchanged at 0, and the Hacker News footprint still zero.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live; repository state unchanged (pushed 2026-11-28, no commit after the README skills-repository link); the npm CLI still 0.5.44 (re-read), forks unchanged at 2, open issues unchanged at 0, and the Hacker News footprint still zero.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the file names, the integration enumeration with its ChatGPT caveat, and the license-arrival history; the facts and the references are unchanged.
 
 ## See also
 

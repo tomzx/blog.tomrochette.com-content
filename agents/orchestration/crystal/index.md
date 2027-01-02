@@ -17,10 +17,9 @@ Crystal was an MIT-licensed desktop app from Stravu for running multiple Claude 
 
 ## What it is
 
-An Electron desktop app (macOS first, Linux later) where each agent session got its own worktree, with built-in git operations (rebase, squash, diff viewer) and the ability to build and run the application inside its worktree.
-The author pitched it as the first "IVE (Integrated Vibe Environment)" rather than an IDE.
-**On deprecation, the README now points all users to Nimbalyst, which keeps worktree isolation but adds visual editors for markdown, mockups, diagrams, spreadsheets, and data models, a session kanban, and an iOS companion app.**
-Nimbalyst's desktop and iOS apps are MIT-licensed and free for individuals.
+A deprecated MIT-licensed Electron desktop app from Stravu for running multiple Claude Code and Codex sessions in parallel git worktrees, each session isolated with built-in git operations like rebase, squash, and diff review.
+It ran on macOS first and Linux later.
+Deprecation points users to Nimbalyst, the successor from the same team, which keeps the worktree isolation and adds visual editors, a session kanban, and free MIT-licensed desktop and iOS apps for individuals.
 
 ## Status
 
@@ -80,6 +79,7 @@ My disagreeable claim: Stravu read the market correctly, because harness CLIs we
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); the dead record stands unchanged (v0.3.5, default branch quiet since 2026-02-26).
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations re-read through the authenticated client, v0.3.5 re-confirmed at 2026-02-26, the repository still quiet); nimbalyst.com still carrying the agent-management successor.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the marketing pitch, the README commentary, and the feature enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

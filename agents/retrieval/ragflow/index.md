@@ -16,10 +16,10 @@ RAGFlow is an Apache-2.0 open-source RAG engine from InfiniFlow that turns docum
 
 ## What it is
 
-A full engine, not a library: DeepDoc handles layout analysis, OCR, and table recognition, chunking is template-based per document kind (Word, slides, Excel, images, scanned copies, structured data, web pages, and more), and every answer ships with traceable citations plus a chunk view you can correct by hand.
-Since August 2026 it compiles datasets into agent-usable knowledge artifacts (wikis, graphs, trees, page indexes, mind maps, timelines, skills) and runs agentic retrieval, whose v1.0 release candidates replaced the Low, Medium, High, and Ultra thinking levels with a single Agentic chat mode.
-Surfaces: a web UI, REST API and Python SDK, an optional MCP server and sandbox executor, Docker deployment, and a hosted cloud.
-Made by InfiniFlow, with v1.0.0-rc1 (2026-09-29) rewriting the service layer in Go: API, Admin, Ingestor, and Syncer as one Go service, NATS for messaging, Kvrocks for cache and checkpoints.
+A full RAG engine, not a library: it parses documents with layout-aware parsing and template-based chunking, and every answer ships with traceable citations plus a chunk view you can correct by hand.
+It compiles datasets into agent-usable knowledge artifacts and runs agentic retrieval.
+It runs as a web UI with a REST API and Python SDK, deploys self-hosted over Docker or as a hosted cloud, and offers an optional MCP server so coding agents can query the knowledge base directly.
+Free and open source under Apache-2.0, made by InfiniFlow.
 
 ## Status
 
@@ -117,6 +117,7 @@ My disagreeable claim: what RAGFlow actually sells is trust, and the star count 
 - 2026-12-31 - Refreshed the repository activity (pushed 2026-12-31 with the default branch's latest commit the chunk-and-setting-page PageFrame unification, #24612, 665 open issues on the series' repository-API metric, down from 962 on 2026-12-30, a one-day drop of 297); v1.1.0 remains the latest tagged release and the Docker-pulls badge re-read still at 4.3M.
 - 2027-01-01 - Refreshed the repository activity (pushed 2027-01-01 with the default branch's latest commit the deepdoc unused-debug-printout removal, #24686, 676 open issues on the series' repository-API metric, up 11 from 665 on 2026-12-31); v1.1.0 remains the latest tagged release and the Docker-pulls badge re-read still at 4.3M.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the file-kind and component enumerations and the release-history narration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

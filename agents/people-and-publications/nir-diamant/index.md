@@ -15,8 +15,8 @@ DiamantAI, Nir Diamant's newsletter, is the code-first tutorial voice for RAG, a
 ## What it is
 
 A monthly Substack newsletter by Nir Diamant, a GenAI consultant whose GitHub bio names him an open-source hub and best-selling book author, publishing deep-dive tutorials on RAG techniques, generative AI agents, and LLM engineering practice.
-The teaching has three companion repositories: GenAI_Agents (25,373 stars), RAG_Techniques (30,829 stars), and agents-towards-production (22,164 stars), all as of 2026-12-24, each holding numbered, runnable tutorial implementations.
-The 2026 output connects the tutorials to daily practice, most directly "When Claude Code Subagents Help and When One Session Wins" (2026-11-17) and a paid course whose first module is free (2026-09-04).
+Every tutorial ships as runnable code in three companion GitHub repositories, open source and free.
+A paid course sells around the free layer, with its first module free.
 
 ## Status
 
@@ -64,6 +64,7 @@ Not for release tracking or model analysis; the cadence and format are tutorial-
 - 2026-12-24 - Created from the alternbits/awesome-ai-newsletters wiring run's back-catalog walk, admitted on active monthly cadence (newest 2026-11-17) and a cleared citation bar.
 - 2027-01-01 - Rotation re-verification, every cited URL re-fetched and live, no claim moved: the feed still ends at the 2026-11-17 subagents piece, the homepage counter still reads 41,000 subscribers, and GitHub followers moved to 6,205 as of 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the repo and star enumerations and the dated output history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

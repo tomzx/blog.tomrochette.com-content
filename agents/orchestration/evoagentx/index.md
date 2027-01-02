@@ -16,10 +16,9 @@ EvoAgentX is a research team's MIT Python framework that generates multi-agent w
 
 ## What it is
 
-A five-layer platform (basic components, agent, workflow, evolving, evaluation) per the July 2025 arXiv paper: a `WorkFlowGenerator` turns a goal into a structured workflow graph, an `AgentManager` instantiates the agents, and a `WorkFlow` executes the graph, while the evolving layer iteratively refines prompts, tool configurations, and topology against a dataset and metric.
-It ships toolkits for code interpreters (Python, Docker), search, filesystem, databases, image analysis, browser automation, and MCP tools, plus memory modules and human-in-the-loop interceptors that pause a workflow for approval or input as first-class workflow nodes.
-Models connect through OpenAI, Qwen, LiteLLM, SiliconFlow, and OpenRouter, covering Claude, DeepSeek, and Kimi alongside the native providers.
-MIT per the LICENSE file (GitHub's license detection reports NOASSERTION), by Yingxu Wang, Siwei Liu, Jinyuan Fang, and Zaiqiao Meng of Glasgow, with the repository since moved from the EvoAgentX org to ANative-Lab (the paper's and README's old links redirect).
+An MIT-licensed Python framework from a Glasgow research team (Yingxu Wang, Siwei Liu, Jinyuan Fang, and Zaiqiao Meng) that generates a multi-agent workflow from a natural-language goal, executes it, and then optimizes its prompts, tool configurations, and topology against your dataset and metric.
+It ships toolkits for code interpreters, search, files, databases, browsers, and MCP tools, with human-approval gates built in as workflow nodes, and it connects to major model providers.
+The repository lives under the ANative-Lab organization.
 
 ## Status
 
@@ -75,6 +74,7 @@ My disagreeable claim: **the framework family's next differentiator is not anoth
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-10-31, not archived); the record stands unchanged, v0.1.4 still the latest release.
 - 2026-12-25 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-10-31, not archived); the record stands unchanged, v0.1.4 still the latest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pipeline walkthrough, the tool and provider enumerations, and the paper and license-detection commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

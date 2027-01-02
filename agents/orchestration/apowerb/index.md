@@ -17,11 +17,9 @@ apowerb is an Apache-2.0, self-hosted Python platform for building and running p
 
 ## What it is
 
-A Python stack from thaink² (its founder posted the HN threads): a FastAPI server, a Typer CLI, a REST API, and a companion Next.js interface, deployable with Docker Compose or Helm.
-Agents are defined in the database and materialized as Python modules at startup, then executed through Google ADK, with LiteLLM in front of Anthropic, OpenAI, Mistral, Gemini, Azure AI Foundry, OVHcloud, and other providers, so model choice never touches agent code.
-The toolset is the pitch: 24-plus tool modules covering Google Workspace, Microsoft 365, GitHub, HubSpot, Pipedrive, Odoo, SQL databases, Oracle, MongoDB, S3, web search, OCR, speech, and sandboxed Python, plus built-in RAG over files, URLs, query results, and S3 buckets, and Text-to-SQL against your own schema.
-Orchestration covers the four execution patterns plus hierarchical sub-agents, and runs start from a chat, a schedule, a new Gmail or Outlook message, or a webhook, each leaving an auditable session trace.
-It is an open core by declaration: the published package is a complete generic server, while billing, identity-provider sign-in, MFA, token accounting and quotas, B2B prospecting, agent evaluation, and the administration panel are commercial bricks that are absent from the open-source build, not flag-gated.
+A self-hosted Python stack from thaink² (a FastAPI server, a REST API, a CLI, and a web interface, deployable with Docker Compose or Helm) for building and running unattended business agents with any model provider.
+It ships more than twenty-four built-in tool modules for office suites, CRMs, ERPs, databases, and search, orchestrates agents in four execution patterns plus hierarchical sub-agents, and leaves an auditable trace on every run.
+It is an Apache-2.0 open core: billing, sign-in, quotas, and an administration panel are paid commercial additions, absent from the open-source build.
 
 ## Status
 
@@ -88,6 +86,7 @@ Not for coding-agent orchestration, and not without pinning versions and verifyi
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-21 (repo-level, GitHub API).
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through gh api behind the shared unauthenticated limit); v0.2.101 (2026-12-17) still the latest tag and PyPI release, the default branch quiet since 2026-12-17 with the repository pushed 2026-12-21 on side branches, no factual drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the provider and tool-name lists, the trigger enumeration, and the materialization pipeline detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

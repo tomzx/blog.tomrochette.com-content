@@ -16,10 +16,9 @@ gptme is an MIT terminal agent by Erik Bjäreholt, first committed on March 24, 
 
 ## What it is
 
-A Python package on PyPI (`pipx install gptme`) offering a plain CLI, a Textual TUI, a server with a REST API and self-hostable web UI, and a desktop app since v0.32.0 (July 2026).
-Built-in tools cover shell, IPython, file edits, Playwright browsing, vision, tmux sessions, full-desktop computer use, subagents, and GitHub through the gh CLI.
-Extensibility is layered: Python plugins, Anthropic-format skills, keyword-matched lessons, and lifecycle hooks, with MCP in both directions (client and server) and ACP for editors.
-Providers are your choice: Anthropic, OpenAI, Google, Grok, DeepSeek, OpenRouter, existing ChatGPT or SuperGrok subscriptions, or local Ollama, LM Studio, vLLM, and llama.cpp.
+A Python package by Erik Bjäreholt offering a plain CLI, a TUI, a self-hostable server with a REST API and web UI, and a desktop app, all running locally on your machine.
+Its built-in tools cover shell, file edits, browsing, vision, and full-desktop computer use, extendable through plugins, skills, and hooks, with MCP and editor hosting over ACP.
+Providers are your choice, from the major API vendors to local models, or reuse of an existing ChatGPT or SuperGrok subscription.
 
 ## Status
 
@@ -95,6 +94,8 @@ Not for teams needing a large independent community, published hosted pricing, o
 - 2026-12-30 - Recorded the v0.41.2 release (published December 29, with the v0.41.2.dev20261229 dev cut the same day: ChatGPT sign-ins able to attach pictures and scanned documents that until now never reached the model with gptme saying nothing, piped input read until the feeding command ends so a command that never ends, such as `tail -f`, now waits, and the TUI no longer letting the message you are writing answer an open question), sweeping the Status head from v0.41.1 and the push date to 2026-12-30 (GitHub API), against the GitHub releases API.
 - 2027-01-01 - Recorded the v0.41.3 release (published December 31, with the v0.41.3.dev20261231 and v0.41.4.dev20261231 dev cuts the same day: before saving over a file the web UI shows which lines change, the terminal waiting for you after an `n` instead of trying another way, better reads of bank, Excel, and PowerPoint files, and gaps closed in the rules that decide when gptme asks before it runs, the release asking everyone to upgrade), sweeping the Status head from v0.41.2 and the push date to 2027-01-01 (GitHub API), against the GitHub releases API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the version arrival, and the tool and provider enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,9 +16,9 @@ H2O-Lightning-4B is H2O.ai's Apache-2.0 decision model, a Qwen3.5-4B fine-tune t
 
 ## What it is
 
-A multimodal decision fine-tune of Qwen3.5-4B (pipeline tag image-text-to-text) that returns a probability for every option: choice over named options, the probability a statement is true, and an ordinal score level with its distribution.
-The serving path is deliberately boring: stock vLLM 0.30.0 plus `h2o_lightning_shim.py`, a standard-library shim that exposes the decision surface, so nothing custom has to be installed or trusted beyond the weights (the current card's recommended two-way path adds the vendor's own 30-file per-request-attention vLLM build on top, with stock vLLM as the one-way fallback).
-The measured board row (2026-10-04, composite 72.52, calibration axis 90.0, about $0.021 estimated per 1,000 decisions) comes from the benchmark's own runs, not the vendor's; the card's own number-one headline, which carried a claim window from October 7 through October 20, was retired outright in the 2026-10-27 card rewrite for v1.4.1.
+A multimodal decision fine-tune of Qwen3.5-4B from H2O.ai, Apache-2.0, that returns a probability for every option: a choice over named options, the probability a statement is true, or an ordinal score level with its distribution.
+It answers choice, yes/no, and score questions about a record and its attached images in one forward pass, with no generated reasoning.
+You serve it yourself on stock vLLM through a small standard-library shim, so nothing custom has to be installed or trusted beyond the weights, which are published on Hugging Face.
 
 ## Status
 
@@ -80,6 +80,7 @@ The disagreeable claim I will defend: a company checkpoint taking the open lead 
 - 2026-12-25 - Rotation re-verification, every cited URL re-fetched and live: the Hub card unchanged since its 2026-12-17 card-only commits with the checkpoint re-read at 5,075 downloads and 118 likes (5,769 and 116 on 2026-12-18, the rolling window down), JevBench's citation extended to the v1.8.79 artifact (a same-draw addendum chain from v1.8.33, pool epochs 1 and 2, roster 380 and ranked 325 unchanged) holding the family's open-weights composite ranks unchanged (v1.1 fourth at 77.94, the 31B v1.3.4 second, the older 31B v1.0.7 seventeenth, the v1.4.1 row still unranked, no v2.0 row), and the Decision Index's 2026-12-21 regeneration (407 configurations) crowd-shifting the three sibling rows at unchanged scores (the 31B v1.3.0 thirty-third, the Bolt 74B 130th, the E4B 202nd) while a fourth sibling row, the 27B v2.0, entered thirty-second at 69.96, with the 4B still absent; fetched and re-cited.
 - 2027-01-01 - Rotation re-verification, every cited URL re-fetched and live: the Hub card unchanged since its 2026-12-17 card-only commits with the checkpoint re-read at 4,102 downloads and 119 likes (5,075 and 118 on 2026-12-25, the rolling window down with the like count up one), JevBench's citation extended along the same-draw addendum chain to the v1.8.99 artifact (pool epochs 1 and 2, roster 380 and ranked 325 unchanged) holding the family's open-weights composite ranks unchanged (v1.1 fourth at 77.94, the 31B v1.3.4 second, the older 31B v1.0.7 seventeenth, the v1.4.1 row still unranked, no v2.0 row), and the Decision Index's 2026-12-31 regeneration (443 configurations) crowd-shifting the four sibling rows at unchanged scores (the 27B v2.0 forty-third, the 31B v1.3.0 forty-fourth, the Bolt 74B 149th, the E4B 230th) with the 4B still absent; fetched and re-cited.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pipeline tag, the shim file name and vLLM version, the card-rewrite history, and the dated board-row figures; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

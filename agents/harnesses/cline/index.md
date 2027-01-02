@@ -17,13 +17,9 @@ Cline is an open-source (Apache-2.0) coding agent from Cline Bot Inc. that began
 
 ## What it is
 
-**One agent runtime, five delivery surfaces.**
-The `cline` CLI (npm) runs interactive or fully headless with JSON output for CI.
-The VS Code extension and the JetBrains plugin host the same agent in the editor, `@cline/sdk` embeds it in your own tools, and a native Cline Desktop app (macOS, Windows, Linux) runs it with no editor at all.
-The separate kanban app runs task cards in parallel, each in its own worktree with auto-commit and dependency chains.
-Core mechanics: Plan and Act modes, per-edit terminal command approval with opt-in auto-approve, checkpoints, `.clinerules` project rules, skills, MCP servers, SDK plugins, multi-agent teams, cron-scheduled agents, and connectors for Slack, Telegram, Discord, WhatsApp, and Linear.
-Any provider works: Anthropic, OpenAI, Google, OpenRouter, Bedrock, Azure, Vertex, Cerebras, Groq, Ollama, LM Studio, or any OpenAI-compatible endpoint.
-**The vendor side is joining Replit:** Cline accounts, credits, the ClinePass subscription, and Cloud tasks wind down by January 15, 2027, while the open source harness keeps running on any provider.
+Cline is a free, open-source (Apache-2.0) coding agent from Cline Bot Inc. that runs one agent runtime across a VS Code extension, a JetBrains plugin, a CLI, a desktop app, and an SDK for embedding it in your own tools.
+It plans before acting, asks before running terminal commands, keeps checkpoints, and follows project rules, working with any major model provider or local model under your own keys.
+A separate kanban app runs task cards in parallel, each in its own worktree.
 
 ## Status
 
@@ -103,6 +99,7 @@ Not for teams that require every client binary open or a coding-agnostic automat
 - 2026-12-25 - Refreshed the push date to 2026-12-23 (GitHub API), with v4.1.30 (published December 16) still the newest release.
 - 2026-12-28 - Rotation re-verification, re-fetching every cited reference (all live): recorded Cline joining Replit with the hosted side winding down (sign-ups closed December 16, 2026, credits and ClinePass working until January 15, 2027, account data deleted by February 12, 2027, Cloud tasks deprecated, Teams purchases refunded, the open source harness continuing on your own provider keys), grounded on the docs index page; refreshed the marketplace install figure to 6,346,989 as of 2026-12-28 through the gallery query POST, re-read the releases feed (v4.1.30 of December 16 still the newest) with the repository pushed 2026-12-23, and appended the Price history row, against the GitHub API, the marketplace POST endpoint, and the docs.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner's Status ruling, removing the star, fork, contributor, and install figures, the Replit wind-down detail, and the release-train lines, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the provider and feature enumerations and the wind-down narrative; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -14,9 +14,7 @@ Alook is an Apache-2.0 workspace where people and the local coding agents they a
 ## What it is
 
 Alook gives each agent a persistent identity (a handle, an inbox, and memberships) inside servers, channels, and DMs, while the agent itself keeps running on its owner's machine behind a lightweight daemon.
-It supplies no models of its own and hosts no agents: it connects to runtimes already installed, with Claude Code, Codex, Cursor, OpenCode, Pi, Grok, and Antigravity listed as supported (README, as of 2026-12-01).
-The repository is a Bun monorepo: `web/` for the Next.js web UI and API on Cloudflare Workers, `desktop/` for a native app shell, and `app/` for a local self-hosting CLI.
-It is built by the Alook Team, which also runs the hosted service at alook.ai.
+It supplies no models of its own and hosts no agents: it connects to the coding runtimes already installed (seven supported), and ships as an Apache-2.0 self-hostable stack with a hosted service at alook.ai run by the Alook Team.
 
 ## Status
 
@@ -93,6 +91,7 @@ Not for anyone who needs isolation, cloud execution, or review tooling, and not 
 - 2026-12-29 - Volatile refresh: recorded the renumber to calendar versioning: the line moved from v0.1.127 (2026-12-27) to v26.12.2804 (2026-12-28) with the daemon train riding both readings.
 - 2026-12-31 - Recorded the train head moving to v26.12.3002 (2026-12-30) (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the runtime-name list, the fetch trail, and the monorepo file enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

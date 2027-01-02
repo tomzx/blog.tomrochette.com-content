@@ -17,11 +17,9 @@ YYLO is an MIT, Rust-native CLI that coordinates coding agents through a typed t
 
 ## What it is
 
-An open-source system from JUNO AI INC., rebuilt as a native Rust monorepo on 2026-12-27 (release v3: CLI 0.4.3, yylo-flow 0.2.1, yylo-ledger 1.0.5).
-The launcher is the YYLO CLI (`yylo` / `yy`), a sub-1ms, zero-dependency Rust binary that drives harnesses such as Pi, Codex, and agy through `execve(2)` with no resident wrapper process, tracks sessions O(1) per terminal pane, and enforces config-driven safeguards: deny lists for paths and commands, confirm prompts, tool-output truncation receipts, native Git hooks, and one sub-500-token AGENTS.md across harnesses.
-The task layer is `yylo-flow`, the optional Rust companion running parallel isolated task worktrees with Git-style task and merge commands over `git merge-tree`.
-The memory layer is `yylo-ledger`, the optional Rust companion carrying the ledger, kanban, and wiki commands, so task truth stays Git-native instead of a database.
-The npm package `@yylo/cli` still serves the older TypeScript line (0.2.21 as of 2026-12-28) and trails the Rust release line, so installing from npm does not get the rewrite.
+A Rust CLI from JUNO AI INC. that coordinates coding agents through a typed task lifecycle: each task records one bounded outcome, runs in its own worktree, passes delivery verification at finish, and lands through a merge under Git expected-old-ref protection.
+Its launcher drives harnesses such as Pi, Codex, and agy behind config-driven safeguards, and optional companion layers add parallel task worktrees and a Git-native ledger that keeps task and kanban state in the repository rather than a database.
+Free and open source under MIT.
 
 ## Status
 
@@ -83,6 +81,7 @@ Not for teams wanting a GUI, and not without tolerance for 0.2.x churn and exact
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-28 - Volatile refresh and preflight fix: the repository restructured into the native Rust monorepo (CLI 0.4.3, yylo-flow 0.2.1, yylo-ledger 1.0.5, release v3 of 2026-12-27) with npm trailing at 0.2.21 on the TypeScript line; What it is rewritten against the v0.4 README, and the dead CHANGELOG.md citation (the file was removed by the rewrite) re-grounded on the repository README.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the rewrite and version history, the command and file names, and the implementation detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

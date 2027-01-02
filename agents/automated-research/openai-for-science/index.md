@@ -16,10 +16,9 @@ OpenAI for Science is the lab program, launched October 2025 under Kevin Weil, t
 
 ## What it is
 
-A dedicated OpenAI team (announced October 2025, led by VP Kevin Weil, formerly chief product officer, with a physics PhD past) charged with making scientists more productive on GPT-5-class models.
-The stated mechanism is collaboration rather than oracle: models surface forgotten results, sketch proofs, and propose tests, with a model-as-its-own-critic workflow passing output between generator and critic before the human sees it.
-Weil's framing: "2026 will be for science what 2025 was for software engineering".
-The program backs academic researchers with free and discounted access, and published a case-study collection in November 2025.
+OpenAI's dedicated team for applying frontier models to scientific and mathematical research, led by Kevin Weil, charged with making scientists more productive on GPT-5-class models.
+The stated mechanism is collaboration rather than oracle: models surface forgotten results, sketch proofs, and propose tests, with generator and critic passes running before a human sees the output.
+It backs academic researchers with free and discounted model access and publishes case studies of the work.
 
 ## Status
 
@@ -85,6 +84,7 @@ Not a source of settled results as of 2026-10-12; the Navier-Stokes certificate 
 - 2026-12-19 - Rotation re-verification: every reference re-fetched (the two Wikipedia pages answered 429 to the scripted clients and 200 to a browser-user-agent request, a rate limit, and the New Scientist piece answered 200 to the scripted check); recorded openai/math's December 12 and December 14 entries (twelve manuscripts led by the Transcendence family 382, then four in the arithmetic-tensor-geometry family 385 proving Beal's conjecture with a new Fermat's Last Theorem proof and settling the Erdős-Mollin-Walsh conjecture), merged as pull requests #8 and #9, with the preprints directory at 783 folders and ten-proofs still unchanged since August 5.
 - 2026-12-28 - Rotation re-verification: every reference re-fetched (the three Wikipedia pages answered 429 to the scripted clients with FrontierMath answering 200 to a browser-user-agent request, the standing rate limit; the Nature piece answered 503 to both clients again, the wall standing; the api.github.com references re-read through the authenticated API); openai/math had no entry past the recorded December 27 merge, the catalogue holding at 764 manuscripts in 382 families with 795 preprint folders, and ten-proofs unchanged since August 5.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the announcement history and the founder quote; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

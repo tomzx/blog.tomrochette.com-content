@@ -16,10 +16,8 @@ CrewAI is the MIT-licensed Python framework for orchestrating role-playing auton
 
 ## What it is
 
-A Python (3.10 to 3.13) framework where you compose agents with roles, goals, and backstories into crews that run tasks sequentially or in parallel.
-It is built by CrewAI Inc, a San Francisco and Brazil company founded by João Moura, with the open source framework launched in late 2023.
-The platform side adds a visual editor, an AI copilot, GitHub integration, and enterprise governance (SSO, RBAC, PII redaction).
-The repo sits at 59,709 stars with 8,729 forks, MIT licensed, created 2023-10-27 (GitHub API, as of 2026-10-15).
+A Python framework where you compose agents with roles, goals, and backstories into crews that run tasks sequentially or in parallel, free and open source under MIT.
+It is built by CrewAI Inc, a San Francisco and Brazil company founded by João Moura, which also sells a hosted enterprise platform that adds a visual editor and governance controls.
 
 ## Status
 
@@ -97,6 +95,7 @@ Not for coordinating parallel coding agents (that is the rest of this category),
 - 2026-12-25 - Volatile refresh: the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-28 - Volatile refresh: recorded 1.15.56 (2026-12-27) as the latest release with the push refreshed to 2026-12-28 (repo-level, GitHub API).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the star and fork counts, the repository-creation date, and the launch-date history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

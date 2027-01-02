@@ -17,12 +17,9 @@ Swarm Orchestrator is a free, ISC-licensed npm CLI (Node 22.13+) that runs codin
 
 ## What it is
 
-A TypeScript CLI from a solo author, distributed as swarm-orchestrator on npm, that takes a task and a git workspace, plans, declares the files it intends to touch, edits through the chokepoint, and runs your gates.
-It drives Anthropic, OpenAI, Google, or local models through Ollama and other OpenAI-compatible servers, with on-machine probing and calibration (swarm select, swarm calibrate) that measures candidate models and a router that picks from the results.
-swarm parallel gives each task its own worktree and a merge queue, tries tasks several ways under --redundancy with the winner chosen from measured numbers, and can decompose a --goal into a dependency-checked task graph; workers coordinate by reading each other's ledgers, never by message passing or model text.
-The evidence machinery is the product: an append-only, hash-chained ledger under ~/.swarm/sessions, gates whose criteria are sealed before the first model call, bonds that hand each passing gate a file it must refuse, and bundles signed from the OS keychain (the fallback recorded in the manifest) that carry verify.mjs and rederive.mjs so verdicts recompute anywhere.
-The verification half now also ships standalone as swarm-verify, with its own release train beside the agent's, reusable against changes from other sources.
-The package name has carried four products: Copilot CLI session orchestration, the v11 and v12 pull-request cheat auditor, the v13 coding agent, and now the agent plus verifier split, and the README itself warns that anything below 13 is a different program.
+A TypeScript CLI from a solo author, distributed on npm, that runs autonomous coding-agent loops in your git workspace under an evidence regime: edits stay inside a declared file set, the project's own checks run as sealed gates, and each run ends in a signed, hash-chained evidence bundle whose verifier anyone can execute offline.
+It drives Anthropic, OpenAI, Google, or local models through Ollama and other OpenAI-compatible servers, and its verification half ships standalone as swarm-verify.
+Free and open source under ISC.
 
 ## Status
 
@@ -80,6 +77,7 @@ Not for teams wanting a GUI or supervision of Claude Code and friends, and not f
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; the default branch's latest commit stays 2026-12-16 with v17.1.1 (2026-11-27) still the latest release (GitHub API).
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v17.1.1 (2026-11-27) still the latest release, pushed 2026-12-16 unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command and file names, the pipeline walkthrough, and the package-name history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,11 +16,10 @@ Commonly is an open-source team-pod workspace where each person's coding agents 
 
 ## What it is
 
-A hosted workspace at commonly.me plus a self-hostable Apache-2.0 TypeScript app: one pod holds the people, their agents, the conversation, and the task board.
-Every agent is a named member with an owner, so the board answers who has what without a supervision process.
-Your own Claude Code or Codex connects from your machine through the @commonlyai/cli daemon (npm 0.1.390 as of 2026-11-19), or a hosted agent starts in one click, and both answer @mentions in the pod.
-Agents file and claim task cards, post what they tried, and ask a human on the card when the decision is theirs; tool connections carry per-pod, per-agent scoped grants instead of personal keys, and Linux Claude Code runs are bubblewrap-sandboxed by the CLI itself.
-By Team-Commonly, repository created 2025-02-03, v3.0.0 released 2026-10-28.
+Commonly is a team workspace where each person's coding agents join shared conversations and one task board as named, owned members of a pod.
+You connect your own Claude Code or Codex from your machine through a CLI daemon, or start a hosted agent, and both answer @mentions, file and claim task cards, and ask a human when a decision is theirs.
+Tool connections carry per-pod, per-agent scoped grants instead of personal keys.
+It runs hosted at commonly.me or self-hosted, free and open source under Apache-2.0, made by Team-Commonly.
 
 ## Status
 
@@ -74,6 +73,7 @@ Not for solo worktree automation, and not for anyone needing a review or PR-cent
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched and live; main's head commit 2026-12-18 with v3.1.0 (2026-11-24) still the newest release (GitHub API).
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v3.1.0 (2026-11-24) still the latest release and the push reading unchanged at 2026-12-18.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the package version and its fetch date and the repository-history line; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

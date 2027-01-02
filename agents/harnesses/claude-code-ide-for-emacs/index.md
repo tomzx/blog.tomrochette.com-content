@@ -13,12 +13,10 @@ audience_notes: >
 Claude Code IDE for Emacs ([manzaltu/claude-code-ide.el](https://github.com/manzaltu/claude-code-ide.el)) is a GPL-3.0 Emacs Lisp package that embeds the Claude Code CLI in an editor side-window and bridges the editor to it over the Model Context Protocol, so the agent reads the active file, the selection, and buffer diagnostics and offers its edits through ediff.
 **Its claim to the harnesses category is the same as Avante.nvim's, the editor integration for one harness, with one difference: it runs no agent loop of its own, so everything it adds is editor state.**
 ## What it is
-The package runs the installed Claude Code CLI inside Emacs through the vterm, eat, or ghostel terminal packages, and starts one MCP server per instance that feeds the CLI the cursor's file, the selected text, and Flycheck and Flymake diagnostics.
-Diffs open in ediff, so you modify a suggestion before applying it, and a transient menu (`M-x claude-code-ide-menu`) gathers the commands for starting, resuming, renaming, and switching instances.
-A project can run several instances side by side, each with its own MCP server, while cursor and selection context reach every instance of that project.
-An opt-in setup command, `claude-code-ide-emacs-tools-setup`, exposes built-in Emacs tools over xref (LSP navigation through eglot or lsp-mode), tree-sitter, imenu, and project.el.
-It is Yoav Orot's personal repository, written in Emacs Lisp, requiring Emacs 28.1 or later plus the websocket, transient, and web-server packages, and licensed GPL-3.0 with the file header granting version 3 or later.
-It installs from git through package-vc, straight.el, or Doom Emacs, and the releases feed is empty.
+
+Claude Code IDE for Emacs is a GPL-3.0 Emacs Lisp package maintained in Yoav Orot's personal repository that pairs the Claude Code CLI with your Emacs buffers over MCP.
+The agent reads the active file, the selection, and diagnostics, and proposes its edits through ediff before anything lands, with several instances per project each carrying the editor's context.
+Free and open source, installed from git, with no tagged releases.
 ## Status
 
 **Active.**
@@ -64,6 +62,7 @@ Not for anyone who wants a released package, a second provider, or a multi-agent
 - 2026-12-27 - Rotation re-verification, re-fetching every cited reference (all live): the repository unchanged (pushed 2026-11-20, no releases on the feed), against the GitHub API.
 - 2026-12-30 - Rotation re-verification, re-fetching every cited reference (all live): the repository unchanged (pushed 2026-11-20, no releases on the feed), against the GitHub API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue evidence, and the no-releases fact per the owner's Status ruling, removing the star, fork, contributor, and thread-adoption prose, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command, package, and install-method enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

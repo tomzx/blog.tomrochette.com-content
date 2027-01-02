@@ -15,10 +15,9 @@ Panes rents persistent Windows computers to AI agents, each one a full desktop v
 
 ## What it is
 
-A proprietary hosted service: each agent gets a Windows Server computer, described by the listing that surfaced it as a full QEMU/KVM virtual machine, with PowerShell and desktop Excel, Word, and PowerPoint that activate against the user's own eligible Microsoft 365 plan.
-The desktop is reachable through a viewer link, so the human can inspect or grab the machine mid-run.
-The documentation covers machines, snapshots and forks, templates, auto-stop, network, backups, and usage, and the blog publishes tested Windows and Office workflows with reproducible steps.
-There is no public repository and no self-hosted option.
+A proprietary hosted service that rents each agent a persistent Windows Server computer, described as a full QEMU/KVM virtual machine, with PowerShell and desktop Excel, Word, and PowerPoint activating against the user's own eligible Microsoft 365 plan.
+A viewer link lets a person inspect or take over the machine mid-run.
+Hosted only: there is no public repository and no self-hosted option.
 
 ## Status
 
@@ -68,6 +67,7 @@ Not for Linux-native code execution, not for self-hosters, and not yet for anyon
 - 2026-12-27 - Created.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and alive (the landing page, the pricing page, the docs index and quickstart, the blog index listing 107 Excel, 57 Word, 48 PowerPoint, 40 Windows-agent, and 4 research guides, the mapped source); the prepaid-from-$5 terms and both per-second rates re-read unchanged, the pricing page adding optional hourly backups billed per GB (storage $0.018 per GB kept per month, copies $0.00035 per GB copied, restores $0.0003 per GB restored, two copies on separate encrypted storage) since the 2026-12-27 baseline, recorded in Price history, and the Hacker News search still returning no story about the product.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the documentation commentary and the listing-provenance aside, and trimmed the blog reference that grounded only the removed line; the other facts and references are unchanged.
 
 ## See also
 
@@ -82,5 +82,4 @@ Not for Linux-native code execution, not for self-hosters, and not yet for anyon
 - https://usepanes.com/pricing - the prepaid-from-$5 terms and the two per-hour tiers, fetched 2026-12-27.
 - https://usepanes.com/docs - the documentation index, machines through backups, snapshots and forks, network.
 - https://usepanes.com/docs/quickstart - the quickstart page and the docs' section map.
-- https://usepanes.com/blog - the blog index, tested Windows and Office workflow guides.
 - https://github.com/arjan/awesome-agent-sandboxes - the mapped source whose 2026-12-26 addition surfaced the candidate, carrying the QEMU/KVM per-computer description, read through the GitHub API this run.

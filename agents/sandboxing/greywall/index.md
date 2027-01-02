@@ -16,10 +16,9 @@ Greywall is GreyhavenHQ's Apache-2.0 Go CLI that sandboxes coding agents on Linu
 
 ## What it is
 
-`greywall -- <command>` runs with filesystem and network denied by default, command deny rules, and built-in agent profiles for Claude Code, Codex, Cursor, Aider, Goose, Gemini CLI, OpenCode, Amp, Cline, Copilot, Kilo, Auggie, and Droid.
-Every connection routes through greyproxy, a companion SOCKS5 proxy with a live allow-and-deny dashboard, so network policy is visible instead of silent.
-Credential protection detects credential-bearing environment variables, replaces their values with placeholders, and greyproxy substitutes the actual values at the HTTP layer, so keys never enter the sandbox.
-Attribution is stated in the README: Greywall is a fork of Fence, created by JY Tan at Tusk AI, and inspired by Anthropic's sandbox-runtime; installs come through a Homebrew tap, an install script, or Go, and a Go library surface exists.
+Greywall is a local CLI from GreyhavenHQ that sandboxes coding agents on Linux and macOS, denying filesystem and network access by default and replacing credential-bearing environment variables with placeholders so keys never enter the sandbox.
+A watch-first mode logs what an agent tries before you restrict it, and every connection routes through greyproxy, a companion proxy whose live dashboard makes network policy visible.
+Free and open source under Apache-2.0, it is a fork of Fence created by JY Tan at Tusk AI.
 
 ## Status
 
@@ -84,6 +83,7 @@ Not for containing actively malicious code (its own docs say so), and not as the
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and alive (repository data, greyproxy with its push still holding at 2026-06-02, the release record still ending at v0.3.7 (2026-06-01), the security-model, platform-support, and credential-protection docs, the site, the HN search still returning the near-zero footprint, the independent review); the repository push date holds at 2026-10-17, v0.3.7 remains the newest release, and open issues hold at 31 (the star figure untouched per the exemption).
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command syntax, the agent-profile enumeration, the install methods, and the README-attribution commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

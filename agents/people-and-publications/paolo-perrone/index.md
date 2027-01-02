@@ -14,9 +14,9 @@ Paolo Perrone's The AI Engineer is a twice-weekly Substack publication that expl
 
 ## What it is
 
-A Substack publication (theaiengineer.substack.com) by Paolo Perrone, who describes over ten years building production AI systems in fintech and logistics, writing engagements for NVIDIA, Google, LangChain, and Y Combinator, and a role as founding editor of Medium's Data Science Collective (per the about page, fetched this run; these are his own claims).
-The format is one concept explained on Tuesdays and one tool comparison or production case study on Fridays, at a stated 8-to-10-minute read each, over 34,000 subscribers as of 2026-12-24.
-The about page names its gap explicitly: between "what is ChatGPT?" posts and arxiv papers, for the engineer who has to make the thing work.
+A twice-weekly Substack publication by Paolo Perrone, an AI engineer who describes over ten years building production AI systems in fintech and logistics.
+It explains AI engineering for working engineers: one concept piece on Tuesdays and one tool comparison or production case study on Fridays, for the engineer who has to make the thing work.
+The concept pieces are free to read, with the hands-on tutorials sold as paid courses.
 
 ## Status
 
@@ -70,6 +70,7 @@ Not for experts seeking benchmarks or novel technique; the register is the struc
 - 2026-12-24 - Created from the alternbits/awesome-ai-newsletters wiring run's handoff after the named-voice check passed (Paolo Perrone signs the about page and every post), admitted on twice-weekly cadence (twelve posts November 12 to December 24, 2026).
 - 2026-12-31 - Newest piece moved to "How to Debug From Logs With a Coding Agent" (2026-12-30), fourteen posts November 12 to December 30; the homepage's paid tiers became readable ($19 a month, $185 a year) and Price history is seeded; Top 5's first entry moved to the new piece.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the fetch trail, the subscriber count, and the about-page commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

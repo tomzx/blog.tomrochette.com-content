@@ -16,11 +16,9 @@ AgentInspect is Raju Dandigam's MIT, local-first evidence toolkit for TypeScript
 
 ## What it is
 
-An npm CLI and library (`agent-inspect`, Node 20+) that captures a run as local JSONL through manual instrumentation, official adapters, supported standards files, or structured logs you already emit, and serves three jobs from the same trace.
-Debug: `npx agent-inspect view` and `report` render nested steps, tool calls, LLM calls, model and token metadata, durations, errors, and the first causal failure.
-Prevent: `npx agent-inspect check --preset trajectory --required-tool <name>` runs deterministic checks that exit 1 on a failed expectation, with Vitest and Jest reporters for CI, and the README is explicit that trajectory checks do not invent outcomes from tool or run success.
-Share: `bundle` writes a redacted Evidence v2 artifact whose manifest's file hashes `bundle verify` rechecks offline, and `verify-safe` grades a run's shareability as SAFE, SAFE WITH WARNINGS, UNSAFE, or UNKNOWN.
-The adapter list covers the TypeScript agent stack (LangChain, LangGraph, OpenAI, Vercel AI SDK, MCP), and the README declares the support level in-repo through SUPPORT-LEVELS.md and NETWORK-BEHAVIOR.md.
+AgentInspect records TypeScript AI-agent runs as local traces and serves three jobs from the same trace: a readable debug view, deterministic trajectory checks that fail CI when the agent took the wrong tool path, and shareable evidence bundles.
+It runs on Node as an npm CLI and library, stays local-first with no account or default upload, and connects to the common TypeScript agent frameworks through adapters.
+Free and open source under MIT, made by Raju Dandigam.
 
 ## Status
 
@@ -76,6 +74,7 @@ Not for judging output quality, and not as a validated safety gate until someone
 - 2026-12-29 - Refreshed the activity line: pushed moved to 2026-12-29 with the 7.0.1 patch prep and recording (PRs 667 and 669, starter pins moved to 7.0.1) and the offline SkillCI routing recipe with an optional first-read check (PR 666), and npm moved from 7.0.0 to 7.0.1 (2026-12-29); @agent-inspect/eval@6.31.37 still the newest GitHub release.
 - 2027-01-01 - Refreshed the activity line: pushed moved to 2027-01-01 with the 7.0.3 patch (evalRun check-entry validation, its release recording, and the starter pins moved to 7.0.3, packaged through the Version Packages batch, PR 678), and npm moved to 7.0.3 (published 2027-01-01); @agent-inspect/eval@6.31.37 still the newest GitHub release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the command and adapter enumerations, and the docs commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

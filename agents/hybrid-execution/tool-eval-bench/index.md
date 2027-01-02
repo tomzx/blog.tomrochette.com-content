@@ -16,12 +16,8 @@ tool-eval-bench is an MIT benchmark harness that audits how well an LLM serving 
 
 ## What it is
 
-A Python CLI (installed from PyPI, from git with `uv tool install`, or Docker) that drives scenarios through OpenAI-compatible `/v1/chat/completions` endpoints on vLLM, SGLang, LiteLLM, llama.cpp, Strata, TabbyAPI, NInfer, TensorFold, TandemLLM, Splash, Flare, and Rapid-MLX, plus hosted Gemini and Anthropic.
-Each scenario observes one assistant conversation with mock tools, 12 universal tools or 52 in the large-toolset scenarios, and payloads carry deliberate noise so a model that can only read clean fixtures does not pass.
-Every scenario is scored by a deterministic evaluator as PASS (2), PARTIAL (1), or FAIL (0), the loop runs to an 8-turn default limit, and multi-trial runs report Pass@k and Pass^k; throughput, long-context retrieval, and accuracy benchmarks run against the same endpoint.
-The lineage is a credited extension of ToolCall-15, positioned by the project's own comparison tables (the methodology page's comparison section since the 2026-12-24 docs cleanup dropped the related-work page) against BFCL, ToolBench, API-Bank, and PinchBench as the local-first, multi-turn, deterministic option.
-An optional local web UI (`tool-eval-bench serve`, added 2026-10-14) reports runs in a browser behind a strict CSP, with performance presets, session ids, and a shareable results card.
-The decision-model track (`--decision`) measures how accurate a `/v1/systemone` endpoint's probabilities are, scoring accuracy, KL and Brier distance against the soft gold distributions of the vendored Typed Decisions test split (served through llama.cpp's `/v1/systemone`), with an optional `--decision-judge` answer audit and a `decision-live` canary monitor that do not change official scores, and it aborts with a message rather than scoring zeros when the surface is missing.
+tool-eval-bench is a free, MIT-licensed benchmark harness by GitHub user SeraphimSerapis that audits how well a language-model serving stack actually calls tools, running deterministic multi-turn scenarios with mock tools against any OpenAI-compatible endpoint, from self-hosted stacks to hosted APIs.
+It installs as a Python CLI with an optional local web UI for reading runs, and a second track scores Jev-class decision-model probabilities over the same surface the rest of this category speaks.
 
 ## Status
 
@@ -102,6 +98,7 @@ The disagreeable claim I will defend: this category spent September learning to 
 - 2026-12-31 - Volatile re-verification after the pushed-date move to 2026-12-31 (no release past v3.3.0): the unreleased batch past the tag grown to one hundred and seventeen commits (the 2026-12-30 refactors and hardening #500 to #505, then the pyarrow 26.0.1 security upgrade with its TC-19 CodeQL fix #509, the prefix-splitting and regex performance fixes #508 and #506, and the 200%-text-resize web fix #507); pushed date moved to 2026-12-31.
 - 2027-01-01 - Recorded the v3.4.0 release (published 2027-01-01T08:35, PyPI 3.4.0 the same day) shipping the one-hundred-and-seventeen-commit unreleased batch the volatile reads had tracked past v3.3.0, with two commits unreleased past the release commit (the automated-PyPI-publish release documentation #520 and the Windows ReDoS timing-budget widening #521); fetched and re-cited.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the backend and scenario enumerations, the scoring walkthrough, and the feature-arrival history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

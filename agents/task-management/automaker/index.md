@@ -16,11 +16,9 @@ Automaker is an MIT-licensed, Electron-and-web AI development studio that turned
 
 ## What it is
 
-An Electron desktop app (React 19, Vite, Express 5) also runnable in a browser or Docker, built as an npm-workspace monorepo with eight shared libraries under `libs/` beside the server and UI apps.
-The board runs Backlog, In Progress, Waiting Approval, and Verified: cards are feature descriptions carrying text, screenshots, and configuration, and moving one to In Progress spawns an agent, the Claude Agent SDK by default with Codex, Copilot, Cursor, Gemini, and OpenCode as further providers, inside an isolated git worktree.
-Four planning modes from skip to full let a team dial autonomy per card, plan approval gates implementation, spec mode spawns one dedicated agent per subtask, and verification is structural: finished cards land in Waiting Approval with a git diff, and approval is what releases the commit and the pull request.
-Storage is file-based JSON under the project's `.automaker/` directory plus a global DATA_DIR, with no database.
-It came out of the Agentic Jumpstart camp, Web Dev Cody's $129 Claude Code and Cursor course, as that community's flagship demonstration, with the README and Discord routing users to the course.
+An AI development studio that turns a kanban board into an agent orchestrator: a feature described as a card and dragged to In Progress is implemented end to end by an AI agent working in its own git worktree, with human approval releasing the commit and pull request.
+It runs as an Electron desktop app, in a browser, or in Docker, and stores its state as file-based JSON with no database.
+It is free under MIT, was built as the flagship demonstration of Web Dev Cody's Agentic Jumpstart course community, and the project itself declares it no longer actively maintained.
 
 ## Status
 
@@ -88,6 +86,7 @@ My disagreeable claim: Automaker's death is worth more to this category than its
 - 2026-12-23 - Rotation re-verification with every cited URL re-fetched (repository page, README with the no-longer-maintained declaration and the credit-pool advertisement intact, LICENSE with the Project Status block above the MIT text, API, releases with v1.0.0 still the final release, the dead product site re-confirmed 404 solo after the batch checker's dead verdict and kept as the evidence of its passing, the HN search still car-industry only, the course site still at $129, Anthropic's Agent SDK article with the pause standing, the source list): nothing moved (pushed still 2026-05-22, v1.0.0 still the final release, 9 open issues and pull requests) and the fork count ticked to 582.
 - 2026-12-30 - Rotation re-verification with every cited URL re-fetched (repository page, README with the no-longer-maintained declaration and the credit-pool advertisement intact, LICENSE with the Project Status block above the MIT text, API, releases with v1.0.0 still the final release, the dead product site kept as the evidence of its passing, the HN search still car-industry only, the course site still at $129, Anthropic's Agent SDK article with the pause standing, the source list): nothing moved (pushed still 2026-05-22, v1.0.0 still the final release, 9 open issues and pull requests) and the fork count ticked to 578.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the framework versions, the library and provider enumerations, and the planning-mode and storage walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

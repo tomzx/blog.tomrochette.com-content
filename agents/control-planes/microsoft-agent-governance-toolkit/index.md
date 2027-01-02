@@ -16,10 +16,9 @@ The Microsoft Agent Governance Toolkit (microsoft/agent-governance-toolkit) is a
 
 ## What it is
 
-`pip install "agent-governance-toolkit[full]"` installs a policy engine with YAML, OPA Rego, and Cedar support, plus a `govern()` wrapper that checks, logs, and enforces every tool call.
-The packages are Agent OS (policy), Agent Mesh (DID identity and trust scoring), Agent Runtime (execution rings and sandboxing), Agent SRE (SLOs, circuit breakers, kill switch), Agent Compliance (OWASP and EU AI Act mapping), Agent Marketplace, Agent Lightning, and Agent Hypervisor.
-SDKs exist for Python, TypeScript, .NET, Rust, and Go, with first-party plugins for Claude Code, Copilot CLI, Codex CLI, and OpenCode, and adapters for LangGraph, CrewAI, the OpenAI Agents SDK, Semantic Kernel, and Microsoft Agent Framework.
-It is published under the Microsoft organization, but the team states an intent to move it to a foundation, and the README calls it a public preview that may break before GA.
+A policy engine that intercepts each agent tool call, message send, and delegation in your application code and checks it against policy before the action happens.
+It ships as SDKs in five programming languages with plugins and adapters for the common agent harnesses and frameworks, self-hosted inside your applications.
+Free and open source under MIT, published by Microsoft as a public preview.
 
 ## Status
 
@@ -85,6 +84,7 @@ Deployment guides cover Azure, AWS, GCP, and Docker Compose.
 - 2026-12-27 - Volatile refresh: the counters refreshed by type (78 open issues, 143 open pull requests as of 2026-12-27) with the default branch holding at the 2026-12-23 hono bumps and the 2026-12-26 repository push landing off main.
 - 2026-12-29 - Volatile refresh: the counters refreshed by type (78 open issues, 144 open pull requests as of 2026-12-29) with the default branch holding at the 2026-12-23 dependency bumps and the repository pushed off it.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the package and framework enumerations, and the foundation-intent commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -18,9 +18,9 @@ LLMLingua is Microsoft Research's MIT-licensed prompt-compression toolkit, a Pyt
 
 ## What it is
 
-A family of four methods behind one `pip install llmlingua` entry point: LLMLingua (perplexity-based token pruning with a small causal LM such as GPT-2 or a sub-8GB quantized Llama-2-7B, claiming up to 20x compression with little loss), LongLLMLingua (question-aware compression plus document reordering that attacks lost-in-the-middle, claiming up to 21.4 percent better RAG performance on a quarter of the tokens), LLMLingua-2 (compression distilled from GPT-4 into a BERT-class token classifier, task-agnostic, 3x to 6x faster and better out-of-domain), and SecurityLingua (security-aware compression that exposes jailbreak intent, CoLM 2025).
-It is a library for pipeline builders, not an agent tool: delivery is the Python API plus integrations written into LangChain (document compressor), LlamaIndex (node postprocessor), and Microsoft Prompt flow, with no MCP server, no proxy, and no hooks.
-MIT-licensed, built by the Microsoft Research group behind the papers (Huiqiang Jiang, Chin-Yew Lin, Lili Qiu, and colleagues), running anywhere a Hugging Face model runs.
+A family of four prompt-compression methods behind one Python entry point: the original perplexity-based token pruner (LLMLingua), the question-aware compression with document reordering (LongLLMLingua), the GPT-4-distilled token classifier (LLMLingua-2), and the security-aware variant that exposes jailbreak intent (SecurityLingua).
+It is a library for pipeline builders, not an agent tool: delivery is the Python API plus integrations written into LangChain, LlamaIndex, and Microsoft Prompt flow, with no MCP server, no proxy, and no hooks.
+It is MIT-licensed, built by the Microsoft Research group behind the papers, and runs anywhere a Hugging Face model runs.
 
 ## Status
 
@@ -83,6 +83,7 @@ My disagreeable claim: the newer compression products in this category are selli
 - 2026-12-25 - Full rotation re-verification: every cited URL re-fetched and intact (repository API, pull request #265, README with the method family, the 20x and 21.4 percent claims, and SecurityLingua unchanged, PyPI frozen at 0.2.2 across 14 releases since 2024-04-09, all four arXiv pages, the launch thread still at 149 points, and the Microsoft Research project page); the package remains frozen at 0.2.2 and the default branch's newest commit remains the 2026-11-24 context_budget merge with the pushed movement still the non-default-branch actions bump; forks and open issues refreshed (485 and 135).
 - 2026-12-30 - Full rotation re-verification: every cited URL re-fetched and intact (repository API, pull request #265, README with the method family, the 20x and 21.4 percent claims, and SecurityLingua unchanged, PyPI frozen at 0.2.2 across 14 releases since 2024-04-09, all four arXiv pages, the launch thread still at 149 points, and the Microsoft Research project page); the package remains frozen at 0.2.2 and the default branch's newest commit remains the 2026-11-24 context_budget merge with the pushed movement still the non-default-branch actions bump; forks and open issues refreshed (488 and 135).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the per-method claim figures, the author-name list, and the venue detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,11 +16,10 @@ Chorus is an open-source team harness that takes a team of coding agents plus th
 
 ## What it is
 
-A self-hosted web app (TypeScript over Node, embedded PGlite by default, PostgreSQL 17 or Docker Compose for scale) that opens at localhost:8637, plus an npm CLI (`@chorus-aidlc/chorus`, 0.24.1).
-Work follows the AI-DLC method: a human writes an idea, an agent drafts a proposal with a PRD and a task DAG, agents execute the tasks, and admin actors verify and close.
-Every stage carries a permission matrix (five actions across three actor kinds, granted to humans, agents, or both), so the actor doing a task and the actor verifying it are different grants.
-Remote daemons pick up assigned tasks on your machines and drive Claude Code, Codex, Pi, Kiro, Hermes Agent, and TRAE CLI through plugins and gateways; results and approval requests come back into the project.
-By Chorus-AIDLC, repository created 2026-02-04, an implementation of AWS's AI-DLC (AI-Driven Development Lifecycle) methodology.
+Chorus is a self-hosted web app that runs a team of coding agents and their humans through one Idea, Proposal, Task pipeline: a human proposes, an agent drafts the plan, agents execute the tasks, and admin actors verify and close.
+Every stage carries a permission matrix, so the actor doing a task and the actor verifying it are separate grants.
+Remote daemons drive your installed coding-agent CLIs on your own machines and report results and approval requests back into the project.
+Free and open source under AGPL-3.0, made by Chorus-AIDLC as an implementation of AWS's AI-DLC methodology.
 
 ## Status
 
@@ -73,6 +72,7 @@ Not for solo terminal speed runs, and not for teams needing inline diff review, 
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations behind the shared unauthenticated limit, repo state and releases re-read through `gh api`); recorded v0.25.0 (2026-12-18, the /pending view and Antigravity CLI support) as the new latest release, the default branch pushed 2026-12-18 with it.
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v0.25.0 (2026-12-18) still the latest release, with the repository now reading pushed 2026-12-26 (repo-level).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the package-and-version details, the port, the CLI enumeration, and the repository-created date; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

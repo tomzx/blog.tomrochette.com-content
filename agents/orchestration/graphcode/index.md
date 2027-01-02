@@ -16,11 +16,10 @@ GraphCode is an FSL-1.1-MIT source-available native macOS workspace that arrange
 
 ## What it is
 
-A native SwiftUI app for macOS 15 or later on Apple Silicon, from scgopi, installed with a Homebrew cask or a signed DMG.
-The unit is a loop, an agent session that runs repeatedly in one of four modes: turn-based (pauses each turn for review), goal-based (runs until a goal is met, optionally proven by a shell command exiting 0), time-based (a cadence written into the prompt, like `/loop 1h triage`), or composite (a sub-graph that plans its own steps).
-Each loop runs in a worktree and its terminal is a `zmx` PTY session that survives quitting the app, restarting the daemon, or rebooting, so reopening attaches to the same session with one scrollback rather than starting a duplicate.
-Edges between nodes fire on conditions (always, on success, on failure) with a cycle guard, and loops message each other by name across graphs and repositories, staged into memory when the peer is asleep.
-It bundles no agents and drives five backends (Claude Code, GitHub Copilot CLI, Codex, OpenCode, and Pi), exposes an app, a `graphcoded` daemon, a `graphcode` CLI, and a shared GraphcodeKit framework, keeps all state under `~/.graphcode/`, and writes nothing inside the project folders you open.
+A native macOS app for Apple Silicon Macs (macOS 15 or later) from scgopi that arranges coding-agent sessions into a graph where the unit is a loop, an agent session that runs repeatedly until reviewed, a goal is proven, or a cadence completes.
+Each loop runs in its own git worktree, its terminal survives app quits and reboots so you can reattach mid-run, and loops message each other across graphs and repositories over conditional edges.
+It bundles no agent CLIs and drives five backends, including Claude Code, Codex, and OpenCode, writing nothing inside your project folders.
+The app is source-available under FSL-1.1-MIT (MIT after the license's delay), with MIT-licensed integration surfaces.
 
 ## Status
 
@@ -88,6 +87,7 @@ Not for Intel Macs, Linux, or Windows, and not for anyone who requires an OSI op
 - 2026-12-25 - Volatile refresh: recorded v0.1.91 (2026-12-25) as the release head with the push refreshed to 2026-12-25 (repo-level, GitHub API).
 - 2026-12-28 - Volatile refresh: recorded v0.1.93 (2026-12-27) as the release head with the push refreshed to 2026-12-28 (repo-level, GitHub API).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install methods, the mode and backend enumerations, and the file-path details; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

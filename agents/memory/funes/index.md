@@ -17,10 +17,9 @@ Funes is Hugging Face's Apache-2.0 Rust binary that indexes past sessions from C
 
 ## What it is
 
-A single binary from Hugging Face, built and mostly written by David Corvoysier (dacorvo): indexing is a deterministic pipeline (parse, chunk, embed with a pinned local model, write to a Lance dataset), so no model summarizes or extracts facts on the way in.
-Each memory fixes one embedding model (an English or a multilingual one, chosen at first index); recall fuses vector and BM25 search, reranks a deep pool with a local cross-encoder, and reweights hits by recency.
-`funes add` wires an agent in one command: the read tools, per-turn indexing hooks, and, with a memory bound, publication at session boundaries to a Hugging Face dataset repo you own, private by default.
-Beyond the four maintained integrations the surfaces are a read-only MCP server (recall, get, status), a JSONL turns format any producer can write, and community integrations for OpenCode and jcode maintained by their authors.
+A single binary from Hugging Face, built and mostly written by David Corvoysier (dacorvo), that indexes past sessions verbatim with no model summarizing or extracting facts on the way in.
+It hooks Claude Code, Codex, pi, and Hermes directly and serves recall to any MCP client, and a memory can publish at session boundaries to a Hugging Face dataset repo you own, private by default, for cross-machine and team recall.
+Free and open source under Apache-2.0, with embedding and reranking running on your own hardware.
 
 ## Status
 
@@ -96,6 +95,7 @@ Not for workflows that need memory surfaced without being asked, for users who n
 - 2027-01-01 - Volatile re-verification: no release after v1.16.0 and zero commits past the tag (the pushed_at movement to 2027-01-01 sits outside the default branch); no facts changed.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the indexing and recall pipeline walkthrough, the `funes add` setup command, and the integration enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

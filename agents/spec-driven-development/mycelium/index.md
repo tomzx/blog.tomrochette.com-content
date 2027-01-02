@@ -17,10 +17,8 @@ Mycelium is a MIT Claude Code plugin that structurally gates implementation on a
 
 ## What it is
 
-A plugin installed through Claude Code's marketplace (`/plugin marketplace add haabe/mycelium`) from Håvard Bartnes (haabe), with the files and skills documented as porting to OpenCode, Codex, and Cursor.
-`/mycelium:start` sets up the `.claude/` state and asks the four questions once per repo, writing `.claude/canvas/purpose.yml` and `jobs-to-be-done.yml`, a decision log at `.claude/harness/decision-log.md`, and delivery diamonds at `.claude/diamonds/active.yml`.
-Sixty-three optional skills carry the method above the gate, grouped across six layers from purpose (L0) to market (L5) and named for their theories: Jobs To Be Done, Wardley maps, Cynefin, DORA, Opportunity Solution Trees.
-The standing cost is about six thousand tokens of context per session, always on.
+An MIT-licensed Claude Code plugin by Håvard Bartnes that structurally gates implementation on a discovery contract: the agent cannot create a new source file until the four discovery questions are answered into YAML the repository keeps.
+Its files and skills are documented as porting to OpenCode, Codex, and Cursor.
 
 ## Status
 
@@ -91,6 +89,7 @@ Not for teams needing a stable interface (pre-1.0, schema moves between minors),
 - 2026-12-30 - Recorded the v0.339.12 release (2026-12-29: three fix-shaped findings from the open list fixed and the manifest naming the hosts the plugin reaches, with setup installing jsonschema and referencing in a second step so a failed step leaves the gates' PyYAML in place, the security review asking about data rules and spend, and the trust document dropping the tag-wrapping claim), the train's head moving from v0.339.11, and refreshed the status date (pushed 2026-12-29).
 - 2026-12-31 - Repaired a paren nesting defect in the Status chain (the v0.337.10 description's closing parenthesis had no opener, leaving the section one paren short); no facts changed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the marketplace install command, the file-path walkthrough, and the skill enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

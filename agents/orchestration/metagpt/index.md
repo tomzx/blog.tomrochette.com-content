@@ -16,11 +16,9 @@ MetaGPT is the MIT-licensed Python framework from FoundationAgents that pitched 
 
 ## What it is
 
-A framework where roles collaborate through standardized operating procedures, which the original paper (arXiv 2308.00352, fifteen authors including Chenglin Wu and Jürgen Schmidhuber, submitted 2023-08-01) argued reduces error cascades versus free-form chat chains.
-The README's promise is concrete: it takes a one line requirement and produces documents, diagrams, and a working codebase assembled by its internal software company.
-It runs as a Python library and CLI, and its paper became one of the field's most cited artifacts, with an ICLR 2024 oral presentation per the HN submission record.
-The commercial continuation is MGX (MetaGPT X, mgx.dev), launched February 2025 as "the world's first AI agent development team" per the README news log.
-The framework itself is free software; MGX is the hosted product.
+MetaGPT is a free MIT-licensed Python framework from FoundationAgents where agent roles modeled on a software company (product managers, architects, engineers) collaborate through standardized operating procedures to turn a one-line requirement into documents, diagrams, and code.
+It runs as a Python library and CLI.
+The commercial hosted continuation is MGX (MetaGPT X), sold separately from the free framework.
 
 ## Status
 
@@ -82,6 +80,7 @@ My disagreeable claim: OpenManus, not MetaGPT, is the real continuation of this 
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit re-read through gh api); the repository still dormant (last push 2026-01-21) with the releases list still at v0.8.2 against releases/latest answering v0.8.1, and mgx.dev still redirecting to atoms.dev, no factual drift.
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v0.8.2 (2025-03-09) still the published head with releases/latest still answering v0.8.1, the divergence as recorded.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the paper and reception commentary, the launch history, and the source trails; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

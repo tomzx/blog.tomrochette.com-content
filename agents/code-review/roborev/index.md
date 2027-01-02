@@ -16,10 +16,9 @@ roborev is an MIT-licensed background code review daemon from Kenn Software that
 ## What it is
 
 **It moves the review loop from the pull request to the commit, where agent-written code is still cheap to fix.**
-A post-commit git hook (installed with `roborev init`) reviews each commit in the background using auto-detected local agents, with twelve named in the docs from Codex and Claude Code through Muse Code.
-Findings land in a terminal or browser UI ledger, persist until they are addressed, and flow back into active agent sessions through the agent hook.
-The PR layer arrived with 0.57: a daemon CI poller reviews open GitHub pull requests through subagent review panels with a synthesis parent review, and GitLab merge requests get the same treatment.
-It is a Go binary from Kenn Software LLC, the company led by Wes McKinney (the creator of pandas), free under MIT with Homebrew, script, and `go install` installs.
+A post-commit git hook reviews each commit in the background using the coding agents you already run, auto-detected, and findings persist in a terminal or browser ledger until they are addressed, flowing back into active agent sessions.
+A CI poller also reviews open GitHub and GitLab pull requests through multi-agent panels with a synthesis review.
+It is a free MIT Go binary from Kenn Software LLC, the company led by Wes McKinney, the creator of pandas.
 
 ## Status
 
@@ -114,6 +113,7 @@ My disagreeable take: the PR is a legacy interface for agent-written code, and c
 - 2026-12-30 - Volatile re-verification: the push and main's latest commit moved to December 30 (the #2907 update of the kenn-io/kit action to v0.77.0); v0.80.0 still the latest release.
 - 2027-01-01 - Volatile re-verification: the push and main's latest commit moved to January 1 (dependency-update merges #2933 and #2940); v0.80.0 still the latest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the install-path list, the agent-name detail, and the version-arrival marker; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,12 +16,10 @@ Memanto is an Apache-2.0-licensed memory agent from Moorcheh AI (MIT until v0.3.
 
 ## What it is
 
-A CLI-first system (pip install memanto, Python 3.10+) with Python, TypeScript, and Go SDKs, a local REST API, a browser dashboard, and MCP.
-Memory falls into 13 typed categories (instruction, fact, decision, goal, commitment, preference, relationship, context, event, learning, observation, artifact, error), so recall filters by type instead of ranking one undifferentiated blob.
-Two backends: fully local (Docker plus Ollama, no account, no outbound calls) or Moorcheh Cloud (free API key, 100,000 free operations), switchable with one command.
-The whole estate exports as Open Knowledge Format markdown (memanto memory export --okf), and memanto migrate imports from Mem0, Letta, Supermemory, Zep, and Hindsight.
-memanto connect wires capture and recall into 13 coding CLIs (Claude Code, Codex, Cursor, Devin Desktop, Antigravity, Cline, Continue, OpenCode, Goose, GitHub Copilot, Augment, Kimi Code, and Pi, as of 2026-12-05).
-Made by Moorcheh AI, with the April 2026 paper (arXiv 2604.22085) behind the retrieval engine.
+A CLI-first memory manager with Python, TypeScript, and Go SDKs, a local REST API, a browser dashboard, and MCP, made by Moorcheh AI with an April 2026 paper behind its retrieval engine.
+It sorts memory into 13 typed categories so recall filters by type, runs fully local (Docker plus Ollama, no account, no outbound calls) or on Moorcheh Cloud (free key tier), and exports the whole estate as Open Knowledge Format markdown.
+It wires capture and recall into thirteen coding CLIs, including Claude Code, Codex, Cursor, and OpenCode.
+Free and open source under Apache-2.0 in local mode.
 
 ## Status
 
@@ -96,6 +94,7 @@ My disagreeable claim: the management layer, not the store, is where memory prod
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the repository, raw README, docs, the arXiv paper, PyPI, the HN search, and the chart endpoints), with the dead-source readings standing (api.memanto.ai still gone with its preflight-allow marker, mcp.memanto.ai 401 unauthenticated as its auth gate); no facts changed (no release after integrations/vapi/v0.2.0, the repository quiet since 2026-12-18); the push date re-check refreshed to 2026-12-18.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the category enumeration, the CLI commands, and the dated client-list enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

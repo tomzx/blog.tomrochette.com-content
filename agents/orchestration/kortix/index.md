@@ -17,14 +17,9 @@ Kortix CompanyOS is the open-source agent platform from Kortix AI that runs alwa
 
 ## What it is
 
-Kortix calls CompanyOS "the cloud-native agent harness for companies", and the repository description calls it "the open-source operating system for your company".
-You write custom agents on pi, an open-source agent harness, and declare each with its prompt, model, permissions, skills, tools, and connectors as files in one git repository, so a `kortix.yaml` plus an agents tree is what you review and ship through the `kortix` CLI.
-Every session runs on its own cloud computer that sleeps 15 to 20 minutes after the last turn and wakes on the next message or event with its history, and state lives in the repository, in Drive (the shared folders and company memory), in the session's workspace, and in the session record.
-Triggers start agents from schedules, signed webhooks, connector events, App events, and merged change requests, with a filter in code that drops noise before any model runs.
-You talk to one built-in agent, My Kortix, which hands writing, research, code, and app work to the agent built for it in a session of its own and reports back, and sessions hand work to each other in background swarms that the README says scale to "thousands of agents in parallel on one config".
-An Outcome pairs a goal with a definition of done, and a separate verifier session that did none of the work decides whether each criterion passed.
-Agents reach more than 3,000 apps through connectors plus MCP, OpenAPI, GraphQL, and raw HTTP, and people reach the agents from web, desktop, and mobile apps, the terminal, Slack, Microsoft Teams, and email.
-The stack is TypeScript with a `dev` default branch, the license is Elastic License 2.0, and Kortix AI Corp was founded by Marko Kraemer and Domenico Gagliardi.
+Kortix CompanyOS is an agent platform from Kortix AI, licensed under Elastic License 2.0, where custom agents live as files in one git repository you review and ship like code.
+A built-in router agent hands work to swarms of these agents, each session running on its own cloud computer that sleeps when idle and wakes on the next message or event, and people reach the agents from web, desktop, and mobile apps, the terminal, Slack, Microsoft Teams, and email.
+It runs self-hosted or on the vendor's cloud, and Kortix AI Corp was founded by Marko Kraemer and Domenico Gagliardi.
 
 ## Status
 
@@ -115,6 +110,7 @@ Not for anyone who needs to offer it as a hosted service, to run it disconnected
 - 2026-12-26 - Volatile refresh: recorded v0.18.29 (2026-12-26) as the train head (GitHub API).
 - 2026-12-31 - Recorded the train head moving to v0.18.33 (2026-12-30) (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the marketing quotes, the trigger and connector enumerations, the command mentions, and the feature walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

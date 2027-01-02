@@ -16,11 +16,9 @@ Spec-Driven Develop is a solo-maintained, MIT-licensed pack of three pure-Markdo
 
 ## What it is
 
-Three Markdown skills (the main Spec-Driven Develop pipeline, Deep Discuss for structured problem analysis, and Review SPD for findings-first code review) plus optional plugin manifests for Claude Code, Codex, and OpenCode, install scripts for Cursor, and a generic copy-the-SKILL.md path for any agent that reads Markdown skills.
-No runtime, no SDK, no dependencies.
-The pipeline runs intent capture, deep analysis with a per-module S.U.P.E.R health score, grounded intent refinement, task decomposition into delivery batches, MASTER.md progress tracking, a confirmation gate, then execution and archiving.
-In GitHub modes it creates one Issue per task organized by Milestones and Labels and integrates one batch PR per phase; without the `gh` CLI it degrades to local-only markdown.
-Release v1.15 made execution orchestrator-centric with tiered subagent dispatch (direct execution as the norm, one coder for heavy batches, up to four parallel lanes in worktrees) and tiered review (machine validation and the orchestrator's own diff by default, an independent reviewer reserved for lanes and high-risk work).
+Three Markdown skills that run a seven-phase pipeline over large changes, tracking the work in GitHub Issues and Milestones and landing one reviewable batch pull request per phase, with no runtime or dependencies.
+They install into Claude Code, Codex, and OpenCode as plugins, and any other agent that reads Markdown skills can copy them in.
+Free and open source under MIT from a solo maintainer.
 
 ## Status
 
@@ -77,6 +75,7 @@ Not for small changes, not for repos outside GitHub's tracker model, and not for
 - 2026-12-29 - Rotation re-verification of every cited source (the repository, both READMEs, the release atom, and the HN search alive, hysenlabs.com's review answering 522 again with its citation standing at its last full read); the repository stays dormant at its 2026-07-26 push with v1.15.0 still the newest of the five releases, and still no Hacker News thread.
 - 2027-01-01 - Rotation re-verification of every cited source (the repository, both READMEs with the LLM-Friendly Summary and S.U.P.E.R content confirmed in place, the release atom at five entries with v1.15.0 the newest, and the HN search still returning zero stories all alive; hysenlabs.com's review answering 522 again with its citation standing at its last full read); the repository stays dormant at its 2026-07-26 push with v1.15.0 still the newest of the five July releases.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the skill-name enumeration, the pipeline walkthrough, and the release history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

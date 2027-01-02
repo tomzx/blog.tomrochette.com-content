@@ -16,10 +16,9 @@ WrenAI is Canner's open-source GenBI engine: a governed semantic layer (MDL as r
 
 ## What it is
 
-An Apache-2.0 core (MDL semantic layer, governed text-to-SQL, MCP server, CLI, SDK, and an installable agent skill that fetches workflow guides on demand) with commercial Wren AI Cloud and self-hosted Enterprise editions on top, made by Canner; the repository's LICENSE is a path-based overview (Apache-2.0 on the code paths and root files, CC BY 4.0 on `docs/`, the AGPL-3.0 text carried ahead of any future module, per-package manifests governing published artifacts) that GitHub's detection reports as NOASSERTION.
-The pipeline claims schema-aware retrieval, MDL planning, dry-plan validation, row limits, value profiling, and structured errors with hints, and serves 22+ data sources (BigQuery, Snowflake, PostgreSQL, ClickHouse, Databricks, and more) on one Apache DataFusion engine.
-Delivery is built for agents: `pip install wrenai` for the CLI and SDK, an MCP server, and a roughly 50-line discovery stub via `npx skills add Canner/WrenAI` so instructions match the installed version.
-Everything Wren writes is plain YAML and Markdown in a repo you own, and Git Sync turns that repo into a governed team deployment with CI on definition changes.
+An open-source GenBI engine made by Canner: a governed semantic layer whose metric definitions live as reviewable YAML in a repo you own, plus a text-to-SQL context layer with dry-plan validation and row limits that gives coding agents the business meaning behind a warehouse's data.
+Delivery is built for agents you already run, over MCP, a CLI and SDK, and an installable agent skill, meeting tools like Claude Code, Cursor, Cline, and Codex.
+The Apache-2.0 core (its docs CC BY 4.0) self-hosts and serves 22+ data sources, with commercial Wren AI Cloud and self-hosted Enterprise editions on top and Git Sync for governed team deployment.
 
 ## Status
 
@@ -113,6 +112,7 @@ Not for code tasks, and not for anyone who needs independently verified SQL accu
 - 2026-12-30 - Recorded main's unreleased 2026-12-30 commit above wren-v0.19.0 (queries that already carry a LIMIT wrapped so the wrap does not double-bound them, #2960), twelve commits above the tag at the compare re-check (was eleven); no release since wren-v0.19.0 (releases feed re-checked); forks and open issues refreshed (2,178 and 225, the open-issues figure falling while commits climb, recorded as-is).
 - 2026-12-31 - Recorded main's unreleased 2026-12-31 round above wren-v0.19.0 (per-call MCP project selection over stdio #2969, MySQL DATE_TRUNC keeping the time in its hour, minute, and second parts #2966, cube filter precedence kept for compound dimension expressions #2968, and set-operation scopes read under their sqlglot 30.19 name #2975), sixteen commits above the tag at the compare re-check (was twelve); no release since wren-v0.19.0 (releases feed re-checked); forks and open issues refreshed (2,179 and 218, the open-issues figure falling while commits climb, recorded as-is).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the release-train and compare chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the pipeline walk-through, and the license-detection commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

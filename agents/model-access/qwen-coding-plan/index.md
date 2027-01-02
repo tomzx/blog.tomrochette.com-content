@@ -15,10 +15,9 @@ The Qwen Coding Plan is Alibaba Cloud Model Studio's flat-rate subscription that
 
 ## What it is
 
-A subscription from Alibaba Cloud (Model Studio, the international DashScope platform) now sold in two generations.
-The older request-based Coding Plan charges $50/month for Pro and deducts per request; the newer credits-based Token Plan (Singapore region) deducts from a shared Credits pool spanning text, image, video, and speech models.
-Both expose OpenAI-compatible and Anthropic-compatible endpoints and require a plan-specific `sk-sp-` key with a dedicated base URL, so one subscription feeds Claude Code, OpenCode, Codex, Cursor, Cline, Qwen Code, Qoder, Kilo CLI, and OpenClaw.
-The Pro roster pins exact model snapshots (qwen3.7-plus, qwen3.6-plus, qwen3.5-plus, kimi-k2.5, glm-5, MiniMax-M2.5), and the docs page updated 2026-10-11 no longer lists the qwen3-coder line, stating that models not listed are not supported.
+A flat-rate coding subscription from Alibaba Cloud (Model Studio, the international DashScope platform), sold in two generations: the older request-based Coding Plan and the newer credits-based Token Plan whose shared Credits pool spans text, image, video, and speech models.
+Both expose OpenAI-compatible and Anthropic-compatible endpoints through a plan-specific key, so one subscription feeds most major coding agents.
+The roster bundles Qwen with rival labs' models (Kimi, GLM, MiniMax, and DeepSeek on the Token Plan), with Pro models pinned to exact snapshots.
 
 ## Status
 
@@ -87,6 +86,7 @@ Claim to disagree with: the $50 Coding Plan Pro that Alibaba's docs still headli
 - 2026-12-20 - Rotation re-verification: every cited vendor row re-verified standing (the Coding Plan caps, pinned roster, and automation-ban wording with the stamp and $50 row outside this read's text layers, the campaign page's relaunch pricing unchanged, the FAQ's Personal no-unsubscribe statement confirmed, the guide still stamped 2026-11-13) with no price move, so no price history row; the common-buy purchase URL now answers 302 into the login page; the codingplan.org tracker moved again with new-user 50% off lines until January 1, 2027 on the ¥39/¥79/¥139 China rows and optional ¥100-per-20,000-Credits top-up packs beside the confirmed team seats and family night split; the critical review still updated November 28, 2026.
 - 2026-12-28 - Rotation re-verification: every cited vendor row re-verified standing (the Coding Plan caps, pinned roster, sk-sp- rules, and automation-ban wording with the stamp and the $50 row outside this read's text layers, the Token Plan overview still the Bailian CLI quick-start, the guide still the thin Get Started nav, and the FAQ's Personal no-unsubscribe statement confirmed) with no price move, so no price history row; the campaign page again served only its title (now reading HappyWan Token Plans: Access Qwen & Top AI Models), so the relaunch prices stand at their 2026-12-20 read, and the common-buy purchase URL still answers behind its login UI; the codingplan.org tracker re-dated its data stamp to 2026-12-27 with every recorded row confirmed (the China ladder, the seats, the family night split, the new-user 50% off lines, and the top-up packs); the critical review still updated November 28, 2026.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the harness enumeration, the key naming, and the snapshot-list history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -14,11 +14,9 @@ tuios is a MIT-licensed Go terminal window manager that knows what the coding ag
 
 ## What it is
 
-A terminal multiplexer and window manager built on Charm's Bubble Tea v2: BSP tiling, workspaces, a command palette, kitty graphics, a daemon that keeps sessions alive across restarts, SSH server and web terminal modes, and phone pairing with push notifications.
-The agent layer is the differentiator: `tuios integration install` wires 19 harnesses (Claude Code, Codex, Gemini CLI, opencode, Crush, Cursor Agent, and more) to report state, 24 agent CLIs are detected by process and screen, and any program can report through the OSC 7501 protocol.
-`tuios fan` starts one prompt in several agents, each in its own git worktree, with keep, compare, verify, and diff commands over the attempts; agents message each other through a fenced mailbox; turn checkpoints make each agent turn reviewable and undoable; and `tuios ship` takes an agent's worktree to a commit, merge, or pull request.
-It also speaks herdr's socket protocol and ships a tmux shim, so tools built for either multiplexer keep working, and it runs across machines over SSH and Tailscale.
-Gaurav Gosain maintains it as a solo project with 5,500-plus commits.
+A Go terminal window manager maintained solo by Gaurav Gosain that knows what the coding agents in its panes are doing: per-pane agent state, one inbox for everything the agents wait on, agent-to-agent mail, and worktree fan-out that runs one prompt in several agents side by side.
+It detects about two dozen agent CLIs, with roughly twenty harnesses reporting state directly, and reaches beyond the local terminal through a daemon that keeps sessions alive, SSH and web modes, phone pairing, and compatibility with tmux and herdr tooling.
+Free and open source under MIT.
 
 ## Status
 
@@ -76,6 +74,7 @@ Not for GUI-first teams, and not for anyone whose threat model needs sandboxed i
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api: pushed 2026-12-30, repo-level, not archived); v0.13.3 (2026-11-16) still the latest release with the default branch at 2026-12-29, and the AGENT_STATE.md guide re-read still grounding the agent-state and Inbox claims.
 - 2026-12-31 - Recorded the release head moving to v0.14.0 (2026-12-30) past v0.13.3 (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command names, the harness enumerations, and the protocol and feature detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

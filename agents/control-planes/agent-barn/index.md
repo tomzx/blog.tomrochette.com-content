@@ -16,14 +16,9 @@ Agent Barn (aai-labs/agent-barn) is an Apache-2.0 open-source control plane from
 
 ## What it is
 
-A FastAPI control plane with a Next.js UI, deployed locally with one script (Docker Compose plus a k3d cluster) or to Kubernetes with Helm and Helmfile over PostgreSQL and Redis, with the product API, ingest API, communications gateway, memory gateway, and credential gateway as separate HTTP boundaries.
-Every agent is a template (Markdown bundles: soul, identity, tools, boot, heartbeat) plus a model, communication connections, and credentialed skills; seeds include a PR reviewer, a documentation agent, an email reminder, a Jira task helper, and a scrum master, and a skill only attaches once its provider credential is present.
-A LiteLLM proxy in your namespace mints one virtual key per agent, so token use and spend attribute to individual agents and organisations rather than one opaque monthly number, and each organisation sets a model default and allowlist.
-Identity is multi-tenant from the start: fixed permission-backed organisation roles plus separate per-agent access roles and assignments, isolated at the data layer, with per-agent channel allowlists and DM policy beside them.
-Audit is three trails pushed from the runtime: conversation history, a tool-call log, and a domain-event trail with a transactional outbox and a security-audit projection.
-Two agent runtimes ship behind one protocol: OpenClaw as the default, where command approval is always automatic, and Hermes, which supports a per-agent command-approval mode.
-Installs report pseudonymous business events to the vendor's PostHog project (EU) by default, with `ANALYTICS_ENABLED=false` as the documented opt-out; agent names, prompts, and content are excluded by design.
-Built by AAI Labs, a company in Vilnius, Lithuania.
+A self-hosted control plane that runs AI agents as chat coworkers in Slack, Microsoft Teams, Telegram, and Discord, one pod per agent on your own Kubernetes cluster.
+A per-agent virtual API key attributes every agent's token use and spend, beside organisation and per-agent access roles and conversation, tool-call, and event audit trails.
+Free and open source under Apache-2.0, built by AAI Labs, a company in Vilnius, Lithuania.
 
 ## Status
 
@@ -91,6 +86,7 @@ Not for teams that need per-command approval on the default runtime today, a sta
 - 2026-12-29 - Volatile refresh: the default branch moved to the 2026-12-29 staging promotion (#640) carrying the API pod's memory limit raised to 1.5Gi (#639); the counters holding by type (16 open issues, 8 open pull requests as of 2026-12-29).
 - 2027-01-01 - Volatile refresh: the default branch holding at the 2026-12-29 staging promotion (#640) with the 2027-01-01 repository push landing off main; the counters refreshed by type (16 open issues, 7 open pull requests as of 2027-01-01).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the deployment-script detail, the template, gateway, and runtime enumerations, and the telemetry opt-out line; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

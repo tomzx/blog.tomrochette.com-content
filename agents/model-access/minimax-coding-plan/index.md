@@ -16,11 +16,9 @@ In October 2026 the Token Plan itself closed to new purchases, replaced by the M
 
 ## What it is
 
-MiniMax (a Hong Kong-listed Chinese AI lab) now sells the M Plan in Go, Explore, Build, and Scale tiers, Explore metered at 3x Go usage, Build at 7.5x, and Scale at 11.5x (the fourth tier live by 2026-12-10), with quotas shared across text, image, and audio models and H3 video generation on Explore and Build, the text roster led by M3.1 Flash after the Preview name was retired (old-name requests now serve the GA model, as of 2026-10-31) and M4, a new flagship released 2026-12-03, on the roster beside it by 2026-12-10 (the docs banner reading M4 Flagship Released!).
-Existing Token Plan (Plus/Max/Ultra) subscribers keep their plan, price, and perks while automatic renewal stays on; new buyers can only get the M Plan, and upgrading is one-way.
-Usage runs through a Subscription Key separate from the pay-as-you-go API key, and Anthropic-compatible endpoints let Claude Code-style harnesss plug in directly.
-Quota uses a 5-hour rolling window plus a weekly window, with no carryover, and by 2026-12-10 M4, image, and video models count only toward the weekly limit on Go, Explore, and Build while Scale carries a weekly window only (no 5-hour limit), the weekly-only carve-out naming DeepSeek V4.1 Flash beside M4, image, and video by the 2027-01-01 read, with the intro table listing DeepSeek V4.1 Flash on all four tiers.
-Credits packages at 1,000 per dollar cover overflow once subscription quota runs out.
+MiniMax, a Hong Kong-listed Chinese AI lab, sells the M Plan on platform.minimax.io, a usage-based token subscription in Go, Explore, Build, and Scale tiers whose shared quotas cover text, image, and audio models, with video generation on Explore and Build.
+Usage runs through a Subscription Key separate from the pay-as-you-go API key, metered in 5-hour and weekly windows with no carryover, and Anthropic-compatible endpoints let Claude Code-style harnesses plug in directly.
+Credits packages cover overflow once subscription quota runs out, and legacy Token Plan subscribers keep their plans while they stay on automatic renewal.
 
 ## Status
 
@@ -87,6 +85,7 @@ I will claim something arguable: until the quota denominator and per-call billin
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched live (all 200), the monthly-offer page still carrying the ended October 14 launch offer under the standing-promotions framing with the tier table unchanged, the intro reading the same roster (M4 beside M3.1 Flash, Go/Explore/Build/Scale) and the usage rules holding the 5-hour and weekly windows with the M4, image, and video weekly-only carve-outs and Scale weekly-only, and the off-peak offer still live at 50% with the end date unannounced; the billing-bug issue still open at 5 comments; every price stands at its last dated read and no price history row.
 - 2027-01-01 - Rotation re-verification with a quota-mechanics move: the weekly-only carve-out on Go, Explore, and Build now names DeepSeek V4.1 Flash beside M4, image, and video (added since the 2026-12-27 read), with the intro model table listing DeepSeek V4.1 Flash on all four tiers beside M4 and M3.1 Flash; every cited URL re-fetched live (all 200), the monthly-offer page still carrying the ended October 14 launch offer under the standing-promotions framing with the $22/$55/$132 tier prices, the usage rules holding the 5-hour and weekly windows with Scale weekly-only, and the off-peak offers still live at 50% with the end date unannounced; the billing-bug issue still open at 5 comments; every price stands at its last dated read and no price history row.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the tier, roster, and quota-history narrative and the fetch-read dates; the facts and the references that still ground claims are unchanged (the M4-release-date reference went with the removed content).
 
 ## See also
 
@@ -106,5 +105,4 @@ I will claim something arguable: until the quota denominator and per-call billin
 - https://github.com/MiniMax-AI/MiniMax-M2.7/issues/47 - critical billing-bug report: passive quota drain, unverifiable cache discount, $20 Plus in June 2026 (open at 5 comments as of 2027-01-01)
 - https://news.aibase.com/news/28699 - the June 2, 2026 apology, compensation package, and Coding Plan to Token Plan switch
 - https://eu.36kr.com/en/p/3993817731234817 - the developer backlash around the June 2026 billing switch
-- https://github.com/MiniMax-AI/MiniMax-M4 - the M4 flagship repository grounding the M4 release date (2026-12-03) in What it is
 - https://platform.minimax.io/docs/m-plan/off-peak-offer.md - the off-peak offers: 50% subscription-quota discount on MiniMax language models in MiniMax Code (7:00 AM to 5:00 PM PST daily) and DeepSeek V4.1 Flash at 50% off in DeepSeek's off-peak hours

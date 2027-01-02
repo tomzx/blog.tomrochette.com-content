@@ -16,9 +16,9 @@ audience_notes: >
 
 ## What it is
 
-A Rust-and-TypeScript runtime from Exo Labs (exoharness.ai, MIT) where an agent is a markdown file (`harness:` front matter picks Codex, Claude Code, or Pi, plus model and credential) and `exo run` hosts it behind an API with durable conversations, resumable tasks, per-user credential vaults, Firecracker sandboxes, and network egress policies.
-Slack and custom adapters reach the hosted agents, and the architecture doc's stated bet is harness agnosticism: the harness's semantics stay with the harness you chose, while Exo owns the infrastructure layer, so you can switch harnesses or models without rewriting the application.
-The first-year product, the self-modifying harness with an append-only event log as its brake, is preserved under `examples/self-improving-agent/` with its RSI.md design document, and the docs' "Earlier Exo" archive section names it as a previous iteration.
+A Rust-and-TypeScript runtime from Exo Labs (exoharness.ai, MIT) that hosts agents defined as markdown files behind an API, wrapping them in durable conversations, credential vaults, sandboxes, and network egress policies.
+The agents run on the coding harness you pick, Codex, Claude Code, and Pi included, and Slack or custom adapters can reach them, so you can switch harnesses or models without rewriting the application.
+The project's earlier self-modifying harness is retired and kept in the repository as an archived previous iteration.
 
 ## Status
 
@@ -90,6 +90,8 @@ I read the pivot as the market's verdict on self-modifying harnesses: the infras
 - 2026-12-27 - Refreshed the pushed date to 2026-12-27 (GitHub API, side branches, the default branch's latest commit still December 24 on the commits API), with the releases feed still empty and the FrontierHarness board re-read with its rows unchanged (codex still leading at 66.7 percent pass and $3.47 per pass, exo still the cheapest effective cost at $1.05 on 53.3 percent), against the GitHub API and the board data.
 - 2027-01-01 - Rotation re-verification, re-fetching every cited reference (all live; both star-history chart variants answered the sweep's 403 while sibling charts answered 200 the same minute, transient rate limiting): the releases feed still empty, the docs' under-construction banner and hosting-runtime pitch re-confirmed, the FrontierHarness board re-read with its rows unchanged (codex still leading at 66.7 percent pass and $3.47 per pass, exo still the cheapest effective cost at $1.05 on 53.3 percent, board generated 2026-08-22), the default branch's latest commit now dated 2026-12-31, and the repository pushed 2027-01-01, against the GitHub API, the docs, and the board data.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the front-matter and command names, the architecture-doc commentary, and the archived-iteration file trail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

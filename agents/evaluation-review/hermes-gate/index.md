@@ -16,11 +16,9 @@ HermesGate is Hermes Labs' Apache-2.0 receipt-bound quality gate for coding agen
 
 ## What it is
 
-A Python 3.11+ CLI (`pip install hermes-gate`) with no daemon and no runtime dependencies beyond Git, from Hermes Labs, an agentic-infrastructure vendor whose tagline is "assurance, not theater".
-`hermes-gate init` detects repository-native commands (Ruff, pytest, npm, lint, typecheck, build) and writes a reviewable `.hermes/gate.toml` profile, a checksum-bound standard-library runner, and a CI workflow, wrapping the repo's own tools rather than installing or replacing them.
-Three completion workflows cover `fast` (changed paths, seconds), `full` (the whole local test contract), and `review` (one bounded semantic review after fast passes), each emitting one terminal JSON state from PASS, FAIL, NOT_APPLICABLE, NOT_CONFIGURED, REVIEW_UNAVAILABLE, PARKED, or ERROR, and `boundary commit|push|pr-create|pr-ready` verifies receipts before a Git operation without performing one.
-The `review` mode is the only model-touching path: it consumes CodeRabbit agent-mode JSONL or any local reviewer command emitting a completion claim against the exact diff digest, and unparseable, timed-out, or unavailable review output is never relabeled PASS.
-Distribution is PyPI, a pinned GitHub Action (`hermes-labs-ai/hermes-gate@v0.1.7`), and a self-contained Claude Code plugin wiring SessionStart, Stop, and PreToolUse (Bash) hooks, all of which fail open; a hidden `delegate-judge` command adapts the same engine as the quality gate for NousResearch's Hermes Agent.
+HermesGate is a receipt-bound quality gate for coding agents from Hermes Labs, an agentic-infrastructure vendor: it runs a repository's own declared checks, binds the PASS result to an exact content digest and the tool versions that produced it, and re-verifies the receipt before Git operations and in CI.
+It installs as a Python CLI plus a GitHub Action and a Claude Code plugin, and its one optional review mode can attach a model reviewer's verdict without ever relabeling an unavailable review as PASS.
+Free and open source under Apache-2.0.
 
 ## Status
 
@@ -81,6 +79,7 @@ Not as a trusted dependency today: with three stars and no independent validatio
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched and live, the redirect from the org path to roli-lpci/hermes-gate re-confirmed, the default branch re-confirmed at the 2026-12-14 review-capacity merge (PR 65) with the repository-level 2026-12-28 push landing off main, PyPI re-confirmed at 0.1.7 (2026-09-19) with the changelog's Unreleased block still carrying the prepared v0.1.8 material, the vendor catalog still not listing HermesGate, and the Hacker News search still returning no threads.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and live, the redirect from the org path to roli-lpci/hermes-gate re-confirmed (301), the default branch moved 2027-01-01 with PR 66 (the plugin marketplace add moved to hermes-labs-ai/plugins with a migration note), PyPI re-confirmed at 0.1.7 (2026-09-19) with the changelog's Unreleased block still carrying the prepared v0.1.8 material, the vendor catalog re-read and still not listing HermesGate (now an eleven-project catalog), and the Hacker News search re-run with no HermesGate threads among its hits.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the command and JSON-state enumerations, the workflow walkthrough, and the distribution detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

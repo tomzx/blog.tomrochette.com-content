@@ -14,10 +14,9 @@ Unreal Agent is an async-first coding-agent harness whose tool calls run in the 
 
 ## What it is
 
-A Go harness from Unreal Labs, shipped as three surfaces: a Go library you embed in your own service, a runner executable comparable to `claude -p` or `codex exec`, and a benchmark runner compatible with Harbor.
-The architecture is a coordinator around an append-only, forkable session store, tool translators that validate calls into serializable operations, and an actor-style operations manager that executes those operations in the background.
-The context builder returns the assembled model input together with a record of everything it omitted, truncated, or compacted.
-Unreal Labs says it was founded by engineers from CERN, Meta, Snap, Bloomberg, and DeepMind, and is backed by Sequoia and First Round.
+An async-first coding-agent harness from Unreal Labs, shipped as three surfaces: a Go library you embed in your own service, a standalone runner executable, and a benchmark runner.
+Its tool calls run in the background so the model never spends tokens managing waits or polls, letting a user steer mid-setup.
+It is MIT-licensed, made by Unreal Labs, a startup founded by engineers from CERN, Meta, Snap, Bloomberg, and DeepMind and backed by Sequoia and First Round.
 
 ## Status
 
@@ -80,6 +79,7 @@ The plain summary is that its one claim, async tool calls cut harness token over
 - 2026-12-25 - Rotation re-verification, re-fetching every cited reference (all live): the vendor blog's Harbor-linked figures (57.9 percent at 1.73M input tokens on Terminal-Bench 4.0 against Pi's 55.0 at 2.83M, on GPT-6 Astra xhigh), the company backing line, and the launch thread (still 247 points) re-confirmed, with the default branch quiet since 2026-10-06, v0.3.1 still the newest release, and the repository-level pushed date moved to 2026-12-21 on side branches, against the GitHub API and the fetched pages.
 - 2026-12-29 - Rotation re-verification, re-fetching every cited reference (all live): the vendor blog's Harbor-linked figures (57.9 percent at 1.73M input tokens on Terminal-Bench 4.0 against Pi's 55.0 at 2.83M, on GPT-6 Astra xhigh), the company backing line, and the launch thread (still 247 points) re-confirmed, with the default branch quiet since 2026-10-06, v0.3.1 still the newest release, and the repository-level pushed date still 2026-12-21 on side branches, against the GitHub API and the fetched pages.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the architecture pipeline walkthrough and the tool-name comparisons; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

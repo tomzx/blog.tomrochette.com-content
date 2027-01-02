@@ -17,11 +17,9 @@ Entroly is an Apache-2.0, local-first context layer that selects evidence within
 
 ## What it is
 
-A Python package (`pip install entroly`) carrying the full surface (CLI, SDK, localhost proxy, MCP server, dashboard), plus a Node/WASM CLI on npm, a Rust binary, a Homebrew tap, and a Docker image, all published at the same version and smoke-tested by the release workflow, by a solo maintainer (juyterman1000).
-Selection is budgeted and query-conditioned: `compress`, `compress_messages`, and `optimize` return smaller payloads whose omitted spans get content hashes, and `entroly recover sha256:...` restores any of them exactly.
-Delivery is wherever the request already flows: a proxy on localhost:9377 you point `ANTHROPIC_BASE_URL` or `OPENAI_BASE_URL` at, an MCP server, a reversible prompt hook for Claude Code, Codex, Cursor, Kiro, Gemini CLI, and VS Code plus a native OpenClaw context-engine plugin, and SDK calls in your own prompt assembly.
-A runaway-session rescue compacts bulky tool output in flight while keeping the prompt prefix byte-stable so the provider's warm cache survives.
-Two offline commands are the trust surface: `entroly verify-claims` runs twelve local checks with no API key, and `entroly simulate` measures selection on your own repo before you connect a paid key.
+Entroly is a free Apache-2.0 Python package by solo maintainer juyterman1000 that sits at the request boundary, selecting evidence within a token budget before the request leaves your machine, receipting every omission, and recovering the exact original bytes on demand.
+It delivers through a local CLI, SDK, localhost proxy, and MCP server, plus reversible prompt hooks for common coding agents, with an in-flight rescue that compacts bulky tool output mid-session without breaking the provider's prompt cache.
+Everything runs locally; there is no service.
 
 ## Status
 
@@ -100,6 +98,7 @@ My disagreeable claim: this category's arms race measures the wrong thing, and a
 - 2026-12-29 - Recorded main's unreleased 2026-12-29 round (the Cloudflare rollout and rollback revision verification with scheduled-probe identification #718, and the Cloudflare rate-limit checks kept within a one-minute window #719), seven commits above the 1.0.94 tag at the compare re-check (was five); PyPI and npm unchanged at 1.0.94 (registries re-checked); pushed refreshed to 2026-12-29 and the adoption figures refreshed (1,363 PyPI downloads in the trailing month, 3,067 npm downloads summed 2026-11-29 to 2026-12-29, one zero day, beside the 3,009 read for the prior window).
 - 2026-12-30 - Recorded main's unreleased 2026-12-30 round (the replayable RSI benchmark showing AI verification and reliability #720, and local cache estimates with the engine building from source #723), nine commits above the 1.0.94 tag at the compare re-check (was seven); PyPI and npm unchanged at 1.0.94 (registries re-checked); pushed refreshed to 2026-12-30 and the adoption figures refreshed (1,384 PyPI downloads in the trailing month, 3,053 npm downloads summed 2026-11-30 to 2026-12-29, one zero day, beside the 3,067 read for the prior window); the Status chain also gained the 2026-12-29 round its prose had lacked.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the distribution-channel and command-name enumerations, and the release-workflow detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

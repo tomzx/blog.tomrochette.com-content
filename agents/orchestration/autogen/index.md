@@ -10,17 +10,16 @@ audience_notes: >
   Assumes you know Python packaging and have used at least one agent framework.
 ---
 
-AutoGen is Microsoft's Python framework for applications where multiple agents, and humans, talk to each other in conversations to finish tasks, and as of its own README it is archived: Microsoft provides no bug fixes, security fixes, new features, or support, and routes users to Microsoft Agent Framework.
+AutoGen is Microsoft's archived Python framework where multiple agents, and humans, talk to each other in conversations to finish tasks.
 
 **The most instructive fact in this note is that the best-known corporate multi-agent framework reached maintenance mode within three years of launch and archived itself within four, and Microsoft's own README now routes new users elsewhere.**
 
 ## What it is
 
-A framework where AssistantAgent and UserProxyAgent converse, execute code, and iterate, with the v0.4+ architecture splitting an AgentChat high-level API from a Core event-driven runtime and shipping extensions per model provider.
-It is Python (3.10+), installable as `autogen-agentchat` plus `autogen-ext`, with AutoGen Studio as the no-code GUI on top.
-The repo sits at 61,411 stars with about 9.3k forks, created 2023-08-18 (GitHub API, as of 2026-10-15).
-The published packages remain MIT (autogen-agentchat 0.7.5 on PyPI), while GitHub's license detection on the repo root now reports CC-BY-4.0, a quirk worth knowing before you vendor anything.
-Its research lineage is real: the framework came out of Microsoft Research and Pennsylvania State University work on multi-agent conversations.
+AutoGen is a Python framework where assistant agents and human users converse, execute code, and iterate on tasks together.
+It ships as Python packages with a high-level chat API over an event-driven core runtime, plus AutoGen Studio, a no-code GUI.
+The published packages are MIT-licensed (GitHub's license detection on the repository reports CC-BY-4.0), and the framework came out of Microsoft Research and Pennsylvania State University work.
+Microsoft has archived the project and routes users to its successor, Microsoft Agent Framework.
 
 ## Status
 
@@ -81,6 +80,7 @@ My disagreeable claim: conversation-first multi-agent programming, the pattern A
 - 2026-12-20 - Rotation re-verified, every cited URL re-fetched live; microsoft/agent-framework's python train advanced to python-1.29.0 (2026-12-18) past python-1.28.0 (2026-12-15) with the dotnet train still at dotnet-1.29.0 (2026-12-08), the archived-and-dead record on AutoGen itself unchanged.
 - 2026-12-26 - Rotation re-verified: every cited URL re-fetched live; GitHub's archived flag reads true as of 2026-12-26 (repo API), the platform flag catching up with the project's own archive declaration while issues and pulls stay open, and the successor repository re-read at pushed 2026-12-24 with both release trains unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version-history line, the install package names, the star and fork counts, and the package version; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

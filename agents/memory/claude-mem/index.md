@@ -16,11 +16,9 @@ claude-mem is an open-source Apache-2.0 plugin that gives coding agents persiste
 
 ## What it is
 
-A TypeScript plugin (Node 20+ or Bun) that hooks session lifecycle events: SessionStart injects context from recent sessions, UserPromptSubmit and PostToolUse capture activity, PreToolUse on Read adds file context, Stop summarizes.
-A background worker compresses observations through the Claude Agent SDK (or Gemini or OpenRouter), and storage is a local SQLite database with FTS5 full-text search and optional Chroma vector search.
-Retrieval is exposed as MCP tools plus a `mem-search` skill using three-layer progressive disclosure, which the project credits with roughly tenfold token savings over fetching full observations.
-It targets Claude Code first-class, with install paths for OpenCode, Codex CLI, Gemini CLI, Cursor, Windsurf, Antigravity, OpenClaw, and, since v13.34.0, first-party Pi and DeepSeek Harness extensions.
-Made by Alex Newman (thedotmack), a solo author in the Vercel OSS Program, with a commercial cloud arm at cmem.ai.
+A TypeScript plugin that gives coding agents persistent cross-session memory: it captures session activity, compresses it into observations in a local SQLite database, and injects relevant context back into future sessions, with retrieval exposed over MCP.
+Claude Code is the first-class host, with plugins and install paths for OpenCode, Codex CLI, Gemini CLI, Cursor, Windsurf, and more.
+Made by Alex Newman (thedotmack), a solo author in the Vercel OSS Program, free under Apache-2.0, with a commercial cloud arm at cmem.ai.
 
 ## Status
 
@@ -148,6 +146,7 @@ Not for privacy-strict environments, anyone unwilling to run a local worker serv
 - 2026-12-31 - Volatile re-verification: recorded v18.3.0 and v18.3.1 (both December 30, published after the December 30 pass read the train at v18.2.0 with the release-prep commit #8543 recorded, the lead moved, npm in sync at 18.4.0) and v18.4.0 (December 31): the connect card drawn inside any chat with one line (v18.3.0, shipping the recorded #8540 item), the install finishing where GitHub is unreachable through the Bun fallback build (v18.3.1), and TeamBrain access requests in a group chat reaching the agent of the person asked (v18.4.0); 47 commits sit past the tag (December 31: the Windows backslash-path fix #8632 and the timeline token estimate aligned with search #8635 at the head); the push date refreshed to 2026-12-31.
 - 2027-01-01 - Volatile re-verification: no release after v18.4.0; the pending batch jumped from 47 to 216 commits past the tag (December 31 to January 1), the next train in flight: observer capture coverage (curl with joined options, kubectl, helm, terraform, docker-compose, and gh writes) and wire secret-scrub hardening (keys cut before their END line, dozens more services #8802), with compaction keeping a turn's advice and Azure DevOps name decoding among the fixes; the push date refreshed to 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the hook walkthrough, the compression-pipeline detail, the mem-search token-savings commentary, and the version-stamped host history; the v15.9.0 reference grounding only the removed Devin install-path detail went with it.
 
 ## See also
 
@@ -166,7 +165,6 @@ Not for privacy-strict environments, anyone unwilling to run a local worker serv
 - https://cmem.ai/pricing - the restructured CMEM ladder ($30/$70/$100), TeamBrain a design-partner pilot without public pricing
 - https://github.com/thedotmack/claude-mem/releases/tag/v14.0.0 - the My Work dashboard announcement and the TeamBrain self-serve $50/seat/month pricing (2026-10-17)
 - https://github.com/thedotmack/claude-mem/releases/tag/v15.2.0 - the browser install funnel: the 30-day history scan and the default owner-prompt upload to CMEM Cloud (2026-10-25)
-- https://github.com/thedotmack/claude-mem/releases/tag/v15.9.0 - the Devin install paths, the My Work manual refresh and remote-worker setting, and the redaction batch (2026-11-02)
 - https://github.com/thedotmack/claude-mem/releases/tag/v16.1.0 - the standalone Cloud Sync plan and its prices (2026-11-23)
 - https://github.com/thedotmack/claude-mem/releases/tag/v16.1.3 - the OpenRouter HTTP-200 error-envelope capture-loss fix (2026-11-24)
 - https://news.ycombinator.com/item?id=47422611 - the critical take from a competing memory author on the capture-everything approach

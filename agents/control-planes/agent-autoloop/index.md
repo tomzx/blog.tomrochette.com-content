@@ -16,11 +16,9 @@ Agent Autoloop (KKKKhazix/agent-autoloop) is an MIT-licensed TypeScript kernel w
 
 ## What it is
 
-A single Node 24+ install (an `install.sh` script or a PowerShell one-liner) with no cloud server and no inbound port, configured by one `~/.agent-autoloop/rules.json` file where each rule says what wakes it (a cron expression or a source and event types), which agent handles it, in which directory, and with which prompt or skill.
-The event sources, agents, notification channels, and the delivery pipeline are plugins: GitHub and GitLab webhooks, an HTTP interface, and an issue-polling script on the source side; Claude Code, Codex, ACP, DeepSeek Harness, ZCode, and a generic command plugin on the agent side; desktop notifications by default and Feishu plus webhook templates for DingTalk, WeCom, Slack, and Discord on the channel side.
-The agent contract needs no SDK: the last reply carries the result, and an `agent-autoloop` code block in it can ask a question, post a notice, resolve a card, schedule a later re-check, or emit a new event.
-The kernel reads no clock, uses no randomness, and makes no outbound requests; its four mechanisms are zero-cost suspension (the process exits while it waits on you, with the state in the database), event sourcing (all state is computed from an append-only log written with its index in one transaction before the ack), instruction-data separation (external text goes into files marked as material, never into the prompt), and a hop circuit breaker.
-It is made by KKKKhazix (the copyright line reads 数字生命卡兹克), documented in Chinese first with an English README.
+A self-hosted scheduler that turns cron schedules and webhook events into work for the coding-agent CLIs already installed on your machine, then exits after each round until a person answers an approval card on chat.
+It runs on a single Windows, macOS, or Linux machine with no cloud server and no inbound port, and asks its questions on Feishu, DingTalk, WeCom, Slack, Discord, or the desktop.
+Free and open source under MIT, made by GitHub user KKKKhazix and documented in Chinese first with an English README.
 
 ## Status
 
@@ -85,6 +83,7 @@ Not for teams that need roles and isolation, anyone who needs tool-call-level en
 - 2026-12-27 - Volatile refresh: v1.14.7 (2026-12-26) ships a governance-surface change, a rule-level doneRequiresReceipt flag making a timed task demand a completion receipt whose absence walks the task's failure-retry and alert flow, beside the delivery plugin choosing a commit's review mode from its trusted-account-declared development source; main's newest commit moved to that release content and the counters refreshed by type (1 open issue, 1 open pull request as of 2026-12-27).
 - 2027-01-01 - Volatile refresh: v1.15.1 (2027-01-01) ships a governance-surface change, the opt-in codex-strict resume that stops a job with an explanation instead of starting over in a new session when the original session is busy or its result cannot be confirmed, beside v1.15.0's (2026-12-30) blank-card-key disambiguation and timed-channel re-send rules; main's newest commits are the 2027-01-01 strict-resume wave (#692 through #697); the counters holding by type (1 open issue, 1 open pull request as of 2027-01-01).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star, fork, and contributor figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the plugin enumerations, and the kernel-mechanism walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -17,10 +17,9 @@ bb is an MIT-licensed agentic IDE built to control, customize, and automate itse
 ## What it is
 
 A local-first IDE organized around threads: work runs in threads you follow live, steer at any point, or hand to another agent, each in its own worktree.
-It drives the provider CLIs you already authenticated (Claude Code, Codex, Pi, OpenCode, Grok Build, oh-my-pi, Hermes Agent, Google Antigravity's `agy`, Vercel Labs' fx, and more), so model access stays on your own subscriptions and bb adds no billing layer.
-Almost anything in the app is prompt-changeable, and the flagship features are themselves plugins: the GitHub integration, agent memory, scheduled jobs, and remote access.
-The `bb spawn` CLI is open to any program, so a cron job, a shell script, or a Telegram bot can start a thread that waits in your sidebar.
-It is free and MIT end to end, installed as a macOS (Apple Silicon) desktop build or anywhere via `npx bb-app@latest`, with Linux and Windows builds in alpha and a nightly channel alongside.
+It drives about nine provider CLIs you already authenticate, so model access stays on your own subscriptions and bb adds no billing layer.
+Almost anything in the app is prompt-changeable, and its flagship features are themselves plugins written with its own agents, so anything you can describe becomes part of the editor.
+Free and open source under MIT, made by the get-bb project, shipped as a macOS (Apple Silicon) desktop build with Linux and Windows builds in alpha.
 
 ## Status
 
@@ -97,6 +96,7 @@ Not for Windows or Linux daily drivers, and not for anyone who needs independent
 - 2026-12-29 - Volatile re-verification on the pushed and released signals, recorded desktop-v0.52.1 (December 28, the desktop security fix for links that could take over the desktop window and run commands, a reasoning slider, steadier threads and diffs) as the current latest stable with its notes in the changelog's 0.52.1 entry; the repository pushed December 29, 2026 (MIT, not archived).
 - 2027-01-01 - Volatile re-verification on the pushed signal: the repository pushed January 1, 2027 (MIT, not archived), the release train unchanged at desktop-v0.52.1 (December 28).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the provider-CLI roster, the plugin enumeration, and the install command; the facts and the references are unchanged.
 
 ## See also
 

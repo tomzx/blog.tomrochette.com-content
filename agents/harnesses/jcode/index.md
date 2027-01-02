@@ -17,10 +17,9 @@ jcode is a Rust terminal coding agent from Solo Systems, the one-person company 
 
 ## What it is
 
-An MIT-licensed, Rust-native harness with a TUI, headless `jcode run`, a persistent server/client daemon (`jcode serve`, `jcode connect`), and a TypeScript SDK ([repo](https://github.com/1jehuang/jcode), [docs](https://jcode.sh/docs)).
-It carries 30-plus provider integrations, subscription OAuth (Claude, ChatGPT, Gemini, Copilot, Azure) with multi-account switching, local models via Ollama and LM Studio, native AGENTS.md, hooks, and skills injected by embedding match rather than loaded at startup.
-MCP is supported but stdio-only, and jcode reads your Claude Code MCP config live instead of importing a copy.
-Its three distinctive systems are an embedding-based memory graph with passive recall and consolidation, same-repo swarm coordination with conflict notifications and agent messaging, and self-dev mode where the agent edits, rebuilds, and hot-swaps its own binary.
+An MIT-licensed Rust terminal harness from Solo Systems, Jeremy Huang's one-person YC S26 company, with a TUI, a headless mode, a persistent daemon, and a TypeScript SDK.
+It speaks to more than thirty providers plus subscription sign-ins and local models, reads AGENTS.md natively, and adds hooks and skills.
+Its distinctive systems are a vector-embedded memory graph, same-repo swarm coordination, and a self-dev mode where the agent rebuilds its own binary.
 
 ## Status
 
@@ -136,6 +135,8 @@ Not for teams needing IDE integration, HTTP MCP, or independent benchmarking tod
 - 2026-12-28 - Refreshed the push date to 2026-12-28 (GitHub API), with v1.12.0 (published December 27) still the newest release, against the GitHub API.
 - 2027-01-01 - Recorded the v1.12.1 release (published January 1: a brief Cloud disconnect rejoined for up to 30 seconds without resending the prompt, new Cloud sessions reusing an existing authorized Cloud login when no model or provider is chosen, and a shared computer reconnecting to a running Bash command or collecting its result after a short outage) and the v1.12.2 release (published January 1: compatible Cloud turns moving to a new runtime after a tool finishes without repeating the command, Cloud showing the current and target runtime with the protocol needed and what keeps a turn on its original server, and a verified client update only when a newer protocol requires it), sweeping the Status head from v1.12.0, with pushes re-checked 2027-01-01, against the GitHub releases API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command names and the provider and feature enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

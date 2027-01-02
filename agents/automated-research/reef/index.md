@@ -16,12 +16,8 @@ Reef is the Human-Agent Society's Apache-2.0 infrastructure for continually self
 
 ## What it is
 
-A Python package (`reef-infra` 0.1.3, Python 3.12 or newer) installed from PyPI or a source checkout that needs the `git-lfs` system package for its artifact repositories.
-Its learning cycle has four steps: Serve (agent requests and interaction records), Observe (feedback matched to recorded interactions), Grow (an update produced from eligible records), and Commit (the configured selection policy applied and accepted updates published).
-It has two learning surfaces: model weights, trained with Slime and SGLang (or Tinker, since October 2026), and the agent harness, a tree of text files holding prompts, rules, and skills that a method edits and the evaluation re-runs the agent against.
-A third path, test-time training, runs open-ended discovery recipes against a measurable objective.
-Its inference endpoints are OpenAI-, Anthropic-, and Responses-compatible (`/v1/chat/completions`, `/v1/responses`, `/v1/messages`), so an existing application points at Reef and starts producing training signal.
-The same organization builds [CORAL](../coral/index.md), and the site records Coral test-time training landing as a beta recipe on September 9, 2026.
+An Apache-2.0 Python server from the Human-Agent Society that turns a served agent into a continual learning loop: it records every response against a receipt, matches later feedback to those records, and publishes accepted updates to the agent's model weights or harness as versioned releases.
+It learns on two surfaces, model weights and the agent's harness (a tree of prompts, rules, and skills), adds test-time training as a third path, and serves OpenAI-, Anthropic-, and Responses-compatible inference endpoints so an existing application can point at it and start producing training signal.
 
 ## Status
 
@@ -93,6 +89,7 @@ Not for anyone who needs a stable interface this quarter, and not for a project 
 - 2026-12-30 - Volatile re-verification: recorded the December 30 batch (float-overflowing rewards treated as invalid #3391, Slime score-centering tails preserved above small floors #3413, input and scheduler progress resumed from a Slime checkpoint #3404, the single-pass vocabulary divergence #3100, the observability restore-commit fix #2133, and the dependency bumps led by transformers 5.10.1 to 5.25.0 #2601), none of it released past v0.1.3, and the open counts restated (472 by the repository API, 375 issues and 97 pull requests by the search API, against 376 and 116 on December 28).
 - 2027-01-01 - Volatile re-verification: recorded the January 1 test wave (thirty-plus commits across every subsystem beside the artifact checkout-cleanup fix #3693 and the CI post-merge guard #3691), none of it released past v0.1.3, and the open count restated at 169 (142 issues and 26 pull requests by the search API, against 375 and 97 on December 30).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the package and install details, the four-step cycle walkthrough, and the dated Coral mention; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

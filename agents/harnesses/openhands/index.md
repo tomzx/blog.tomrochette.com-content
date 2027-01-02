@@ -16,10 +16,9 @@ OpenHands is the open-source (MIT) AI software development platform from All Han
 
 ## What it is
 
-The project paper describes an open platform for AI software developers as generalist agents, built around conversations that can edit files, run commands, and drive a browser inside sandboxes.
-The project began as OpenDevin in March 2024 and was renamed OpenHands mid-development; the repository now lives at the `OpenHands` organization with about 90.7k stars and 12.0k forks under MIT as of 2026-10-12.
-Today's component map per the docs is Agent Canvas (the open-source browser client), an Agent Server backend plus Software Agent SDK, OpenHands Cloud, Enterprise, and a Sandbox Server.
-**The docs place the old Local GUI and CLI in their Legacy section, the Local GUI explicitly deprecated**, and one unusual flex stands out: Agent Canvas can drive Claude Code, Codex, Gemini CLI, Pi, or OpenCode as ACP agents instead of its own loop ([ACP agents docs](https://docs.openhands.dev/openhands/usage/agent-canvas/acp-agents)).
+An open platform for AI software developers: generalist agents in sandboxed conversations that edit files, run commands, and drive a browser, delivered as an Agent Canvas browser client over an Agent Server backend, plus OpenHands Cloud, an Enterprise tier, and a Sandbox Server.
+It runs locally, in All Hands AI's cloud, or in your VPC, and its browser client can drive other coding harnesses as ACP agents in place of its own loop.
+It is open source under MIT, made by All Hands AI.
 
 ## Status
 
@@ -115,6 +114,7 @@ Not for someone who wants a zero-migration, opinionated coding workflow today, b
 - 2026-12-27 - Refreshed the pushed date to 2026-12-27 (GitHub API), with v1.60.0 (shipped December 24) still the newest release on the feed.
 - 2027-01-01 - Rotation re-verification, re-fetching every cited reference (all live): recorded the v1.60.1 release (published January 1: the model router editor keeping a typed custom classifier, factories card and time-series rendering fixes, and the chat Send button staying in step with Canvas composer writes), sweeping the Status head from v1.60.0 and the pushed date to 2027-01-01, against the GitHub releases API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the rename history, the star figures, the harness-name enumeration, and the docs commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

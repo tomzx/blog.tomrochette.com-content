@@ -16,12 +16,9 @@ AgentGrid is a closed-source desktop app for macOS, Windows, and Linux that puts
 
 ## What it is
 
-A commercial desktop application built by a two-person team in Vancouver (@0xPaperhead and @yagudaev), distributed as a download with a hosted pricing plan.
-Each space in the title bar binds a project folder and owns a pane layout, so new agents and terminals open in the right working directory.
-It supports eleven harnesses (Claude Code, Codex, OpenCode, Antigravity, Cursor, Devin, Grok, Hermes, Kimi, Pi, and Muse Code), enable-and-ordered in settings, and any pane can be an agent, terminal, source-control view, browser, or note.
-Beta iPhone and Android apps follow and steer sessions away from the desk, and a standalone CLI runs a headless host the desktop app connects to.
-A master (or orchestrator) agent starts workers for focused tasks through AgentGrid's MCP tools, choosing any installed harness and an optional model per role, and agent sessions can launch in their own git worktrees with concurrent launches isolated automatically.
-A built-in source-control view and an agent review bot put worktree state, pull request conversations, and file diffs beside the canvas.
+A commercial, closed-source desktop application for macOS, Windows, and Linux, built by a two-person team in Vancouver and distributed as a download with a hosted pricing plan.
+It puts coding agents, terminals, browsers, source control, and notes as movable panes on one canvas, supports eleven coding harnesses, and lets a master agent start and steer worker agents through its MCP tools, with agent sessions isolated in their own git worktrees.
+Beta iPhone and Android apps follow and steer sessions away from the desk.
 
 ## Status
 
@@ -85,6 +82,7 @@ Not for anyone who requires open source, an auditable supply chain, or pricing t
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched live; the changelog rendered server-side this run and reads v2.12.16 (2026-12-16, relay-only guest sharing, canvases in database projects, basic OpenCode v2 turns, and credential masking in guest transcripts) past the recorded v2.12.15, and the pricing page rendered with Free $0 and Pro annual at $32.50/month billed $390 yearly (2 months free), the recorded tiers standing.
 - 2026-12-26 - Rotation re-verified: every cited URL re-fetched live; recorded the changelog at v2.12.26 (2026-12-25) past v2.12.16 and a pricing restructure (Pro raised to $49/month, the annual option and the coming-soon Team tier dropped, Max added at $200/month, Enterprise custom), with a Price history row.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the release evidence per the owner Status ruling, removing the pricing summary and the community-footprint commentary, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the harness-name list and the pane and setup details; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

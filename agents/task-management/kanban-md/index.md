@@ -16,11 +16,10 @@ kanban-md is an MIT-licensed, single-binary Go kanban board stored entirely as m
 
 ## What it is
 
-A Go CLI (Homebrew, `go install`, release binaries, `kbmd` as a shorthand alias) with a full terminal TUI; `kanban-md init` creates `kanban/config.yml` and `kanban/tasks/`, where every task is a markdown file whose frontmatter carries id, status, priority, tags, assignee, and due date.
-The command surface is built for agent loops: `pick --claim` finds and claims the next unblocked task in one call, `--compact` gives one line per task for cheap polling, JSON output everywhere, and `context` writes a board summary into AGENTS.md or CLAUDE.md.
-Claims are cooperative leases: they expire (default one hour), `require_claim` statuses (in-progress, review) refuse anonymous moves, and claimed task files are made read-only on Unix as an accident guard, which the README states outright is not a security boundary.
-The board model adds classes of service (expedite, fixed-date, standard, intangible), WIP limits, parent and dependency links with cycle rejection, flow metrics, and a bounded best-effort activity log.
-The antopolskiy identity maintains it under MIT, and two installable skills ship with the CLI: command usage and a full kanban-based development loop (claim, worktree, implement, merge, done, with explicit defer-to-user rules).
+A single-binary Go kanban board stored entirely as markdown files, with a terminal interface for humans and a command surface built for agent loops.
+Every task is a markdown file, and several agents share one board through cooperative claim leases that expire, so parallel agents coordinate without a database.
+The board adds the kanban essentials, WIP limits, dependency links, and flow metrics, and ships with installable skills covering a full development loop.
+The antopolskiy identity maintains it, free and open source under MIT.
 
 ## Status
 
@@ -84,6 +83,7 @@ My disagreeable claim: markdown files plus expiring leases cover the small-team 
 - 2026-12-28 - Rotation re-verification with every cited URL re-fetched live (repository page with the config schema still at version 13 and the two bundled skills still listed, the kanban-based-development SKILL.md, API, releases, the HN search with the launch thread still at 19 points, the chart): nothing material changed, with v0.40.0 (2026-12-04) still the newest release, the last push still 2026-12-04, and main level with the tag, and counts refreshed (35 forks, 10 open issues and pull requests).
 - 2026-12-31 - Rotation re-verification with every cited URL re-fetched live (repository page, the kanban-based-development SKILL.md, API, releases, the HN search with the launch thread still at 19 points, the chart): nothing material changed, with v0.40.0 (2026-12-04) still the newest release, the last push still 2026-12-04 with main level with the tag, and counts unchanged (35 forks, 10 open issues and pull requests).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install methods, the command and field enumerations, and the board-feature walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

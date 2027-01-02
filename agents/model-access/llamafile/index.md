@@ -16,10 +16,8 @@ llamafile is Mozilla's single-file LLM distribution format: it folds llama.cpp a
 
 ## What it is
 
-A Mozilla Builders project launched November 2023, built by Justine Tunney (the Cosmopolitan Libc author) and now revamped by Mozilla.ai, licensed Apache-2.0 with its llama.cpp changes MIT so they can move upstream (26,232 stars, pushed 2026-10-12, as of 2026-10-14).
+A Mozilla Builders project, built by Justine Tunney (the Cosmopolitan Libc author) and maintained by Mozilla.ai, licensed Apache-2.0 with its llama.cpp changes MIT so they can move upstream.
 You point it at a GGUF weights file and get one cross-platform binary containing the weights, the inference engine, and a web UI, runnable on macOS, Linux, Windows, and the BSDs across six OS targets, on CPU or GPU, with no install step.
-The same packaging ships whisperfile, a single-file speech-to-text and translation tool on whisper.cpp.
-Release 0.10.6 (September 2026) moved to a new build system on the 0.10 line, and the project publishes pre-built llamafiles for popular models through Mozilla's docs.
 
 ## Status
 
@@ -80,6 +78,7 @@ Not as a daily driver for people who churn models weekly, and not for serving ag
 - 2026-12-22 - Push refresh: the default branch took two commits 2026-12-21 (agentfile's agent.cpp moved to upstream main with its patches trimmed, #1114, and concurrent image request tests on the server, #1113), with 0.10.7 still the latest release and the repo pushed 2026-12-21 per the API; stars stand at their 2026-10-07 verification.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (the repository page, the API, the commits, the releases, the README, the LICENSE, the launch post, the docs hub, and the supported-systems page) with every claim held, 0.10.7 still the latest release and the repo pushed 2026-12-21 unchanged; the recorded 12-17 read missed the agentfile -hf model download (#1112), now listed beside the 12-14 through 12-21 train; stars stand at their 2026-10-07 verification.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the stale star figure, the launch and release history, and the sibling-tool mention; the facts and the references that still ground claims are unchanged.
 
 ## See also
 
@@ -90,11 +89,11 @@ Not as a daily driver for people who churn models weekly, and not for serving ag
 
 ## References
 
-- https://github.com/mozilla-ai/llamafile - the repository, README, licensing badge, whisperfile, and the 0.10 build-system note.
+- https://github.com/mozilla-ai/llamafile - the repository, README, and licensing badge.
 - https://api.github.com/repos/mozilla-ai/llamafile - the repository API: created 2023-09-10, pushed 2026-12-31, and the NOASSERTION license field behind the short LICENSE file.
 - https://api.github.com/repos/mozilla-ai/llamafile/commits?since=2026-11-04T00:00:00Z - the default-branch commit feed behind the pushed date and the PR numbering (latest #1115, 2026-12-30).
 - https://hacks.mozilla.org/2023/11/introducing-llamafile/ - the launch announcement: the six-OS goal, Justine Tunney's authorship, and the Apache-2.0 plus MIT split.
-- https://docs.mozilla.ai/llamafile - the Mozilla.ai docs hub, the pre-built llamafiles, and the whisperfile surface.
+- https://docs.mozilla.ai/llamafile - the Mozilla.ai docs hub and the pre-built llamafiles behind the Cautions pre-built-set line.
 - https://docs.mozilla.ai/llamafile/reference/support - the supported-systems page grounding the CPU claim: AMD64 requires AVX (Intel Core 2006+ or AMD K8 2003+), with AVX2, AVX512, FMA, F16C, and VNNI conditionally enabled at runtime.
 - https://api.github.com/repos/mozilla-ai/llamafile/releases - the releases feed: 0.10.7 published 2026-12-04, the latest release.
 - https://raw.githubusercontent.com/mozilla-ai/llamafile/HEAD/README.md - the llama.cpp plus Cosmopolitan architecture and the 4GB Windows single-file limit the Cautions carry.

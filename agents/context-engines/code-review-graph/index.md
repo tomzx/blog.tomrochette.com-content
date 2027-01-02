@@ -16,10 +16,9 @@ code-review-graph is a local-first Python tool that parses a repository into a T
 
 ## What it is
 
-A pip or pipx CLI (MIT, Python 3.10+) by Tirth (tirth8205), solo maintainer, with an MCP server on stdio or localhost HTTP and one SQLite graph per repository in `.code-review-graph/`.
-Tree-sitter parses 30-plus languages and notebooks into nodes (functions, classes, imports) and edges (calls, inheritance, tests); queries return blast radius, risk-scored change detection, hub and bridge detection, community maps, execution flows, dead code, and a generated wiki.
-`install` detects up to eighteen AI coding tools (Codex, Claude Code, Cursor, Windsurf, Zed, Continue, OpenCode, and more) and writes each one an MCP entry plus hooks, skills, and rules-file text; `uninstall` removes exactly what it wrote.
-A composite GitHub Action posts risk-scored PR comments updated in place, with an optional fail-on-risk merge gate, running the graph on your runner with no source sent anywhere; there is no telemetry, and cloud embeddings are opt-in behind a printed egress warning.
+A free MIT-licensed Python CLI by solo maintainer Tirth (tirth8205) that parses a repository (30-plus languages) into a Tree-sitter knowledge graph and serves it to AI coding tools over MCP.
+Queries answer change-focused structural questions such as blast radius, risk-scored change detection, and dead code, and a GitHub Action posts risk-scored pull-request comments with an optional merge gate.
+Everything runs locally on your own machine and runner with no telemetry and no source sent anywhere; cloud embeddings are opt-in behind a printed warning.
 
 ## Status
 
@@ -84,6 +83,7 @@ Pricing does not apply.
 - 2026-12-30 - Recorded the 2026-12-29 promotion landing on main (pull #1386 folding the train/staging-4 branch in): the terse path:line answers for query and search (#1350), git hooks updating the graph in the background (#1361), Markdown and RST docs linked to the code they name (#1363), parser-change re-parsing (#1349), JS and TS importer re-parses on an import-setting change (#1362), co-change seeded from a changed file that holds code (#1348), the edit saved during another graph write still reaching the graph (#1351), writes through a link in the graph's data folder refused (#1365), and the opt-in eval test of a real agent with and without crg (#1347); main 141 commits above the v2.4.0.1 tag at the compare re-check (was thirteen, the jump reading as the staged train's span folding into main) and staging 137 above, diverged (was eleven above and two behind); forks and open issues and pull requests refreshed (3,062 and 115), pushed refreshed to 2026-12-29; no release since v2.4.0.1 (feed re-checked).
 - 2026-12-31 - Recorded the 2026-12-30 evening promotion (the parser-fix wave merged on staging through the #1406 and #1410 review rounds, then pull #1403 folding staging into main at 20:41 UTC with pull #1415 folding the testing branch in at 21:18 UTC), main 338 commits above the v2.4.0.1 tag at the compare re-check (was 141) and staging 332 above and diverged (was 137); no release since v2.4.0.1 (feed re-checked); forks and open issues and pull requests refreshed (3,066 and 86), pushed refreshed to 2026-12-31.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install and uninstall instructions, the query-type and host-tool enumerations, and the setup details; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

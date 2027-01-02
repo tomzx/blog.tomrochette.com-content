@@ -16,11 +16,9 @@ Hunk is a free, MIT-licensed, review-first terminal diff viewer from Modem, buil
 
 ## What it is
 
-A TUI built on OpenTUI and Pierre diffs that reviews working trees, commits, GitHub PRs, patches piped from stdin, and raw file comparisons in one scrollable stream with a sidebar.
-Agents annotate inline: a session comment API (hunk session comment add and apply) drops summary, rationale, and author above the hunk it explains, and a pointer skill (installed with `npx skills add modem-dev/hunk -g --skill hunk-review`) that runs `hunk skill show`, falling back to `hunk skill path`, teaches any agent to drive a live review session from another terminal, so the instructions always match the Hunk version on your PATH.
-Git, Jujutsu, and Sapling are first-class (native revsets per VCS), watch mode reloads as the tree changes, and Hunk doubles as a pager and git difftool.
-Install paths are a standalone binary (a checksum-verified install script), npm hunkdiff, Homebrew, mise, and Nix, on macOS, Linux, and Windows; extensions are plain TypeScript; it also ships as a default tool in Omarchy.
-The maker is Modem (modem.dev), the company credited in hunk.dev's footer.
+Hunk is a review-first terminal diff viewer (TUI) from Modem that shows working trees, commits, GitHub pull requests, and piped patches as one scrollable multi-file stream, with the agent's annotations rendered beside the code they explain.
+It treats Git, Jujutsu, and Sapling as first-class version control systems, doubles as a pager and git difftool, and any coding agent can annotate or drive a live review session through its session comment API and agent skill.
+Free and MIT-licensed, installed from a standalone binary or your package manager on macOS, Linux, and Windows, made by Modem.
 
 ## Status
 
@@ -92,6 +90,7 @@ Not for CI gating and not for anyone expecting a machine verdict; Hunk deliberat
 - 2026-12-29 - Recorded the v0.27.0 stable release (2026-12-29, the changelog publication, PR 1565, and the publish, PR 1566) after the v0.27.0-beta.1 prerelease (2026-12-28, the startup isolation work, PR 1564, and the Bun startup-files-in-cwd fix, PR 1562), and refreshed the activity line: pushed moved to 2026-12-29 with the Modem credit moved to modem.ai (PR 1468); the update channels now serve 0.27.0.
 - 2027-01-01 - Refreshed the activity line: the default branch moved 2026-12-31 with the inline note-card theme backgrounds fix (PR 1540), the session-list daemon-reachability field (PR 1535), and the character-anchored highlights fix (PR 1576); v0.27.0 still the newest stable release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the command and install-path enumerations, and the bundling detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

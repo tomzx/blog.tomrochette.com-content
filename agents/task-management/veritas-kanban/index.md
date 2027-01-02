@@ -16,10 +16,9 @@ Veritas Kanban is an MIT local-first kanban board (React UI, Node server, packag
 
 ## What it is
 
-A TypeScript application from Brad Groux (Digital Meld's CEO and a podcast host), started as a local board: markdown task files with YAML frontmatter under `tasks/`, with file and SQLite repositories carrying a lease-safe worker foundation, a CLI (`vk`), and a packaged, signed Mac app through Homebrew cask.
-The agent surface mounts in layers, each with a readiness stop point: board only, CLI, MCP read, MCP write (a 42-tool server), agent-ready (runners for Buzz, Grok Build, Codex, Claude Code, Copilot CLI, Hermes, and OpenClaw), then external wake and delivery through Squad Chat webhooks or OpenClaw.
-The v6 control plane is the substance: phase capability profiles (versioned execution-phase authority contracts with deterministic intersections), a phase transition journal (durable compare-and-set transitions with approval and override controls and restart recovery), a run access summary (one digest-bound, redacted view of a run's filesystem, network, tools, budgets, and authority), and run-scoped tools (per-launch catalogs from validated server definitions, immutable `run-tool-catalog/v1` digests, denied and approval-required tools withheld from native provider configs, approvals bound to exact arguments and catalog digest, credential-bound entries mediated through a one-shot bridge).
-Around the board: subtasks, bidirectional depends_on and blocks dependencies with cycle detection, sprints, templates, RBAC with agent tokens, YAML pipelines, enforcement gates, PRD-driven autonomous development (stories run in fresh context under a 4-by-10 review-gate score), team rosters with capability routing for delegated intake, and reflection-to-memory promotion.
+Veritas Kanban is a local-first kanban board in TypeScript from Brad Groux (Digital Meld's CEO), keeping tasks as markdown files with a CLI and a packaged Mac app.
+Its agent layer mounts in verified layers, from board-only up through an MCP server and runners for several coding agents, and its runtime gates what an agent may do per execution phase through approval-bound, run-scoped tool catalogs.
+Free and open source under MIT, self-hosted.
 
 ## Status
 
@@ -94,6 +93,7 @@ My disagreeable claim: the run-scoped tool catalog belongs at the MCP layer, not
 - 2026-12-31 - Refreshed the v7-staging claim (main's newest commit dated 2026-12-31 with the day's push landing on main, the compare reading 932 commits past v6.4.0 with its array truncating at 250 and the visible span dated 2026-12-24 to 12-31) and refreshed counts (14 open issues and pull requests, 11 issues and 3 pull requests by the search API); v6.4.0 still the newest tagged release.
 - 2027-01-01 - Refreshed the v7-staging claim (main's newest commit dated 2027-01-01 with the day's push landing on main, the compare reading 941 commits past v6.4.0 with its array truncating at 250 and the visible span dated 2026-12-24 to 2027-01-01, reviewed native builds qualified on manual standard runner jobs among the new joins) and refreshed counts (95 forks, 43 open issues and pull requests, 39 issues and 4 pull requests by the search API), returning the misplaced 2026-12-23, 2026-12-26, and 2026-12-27 bullets to date order; v6.4.0 still the newest tagged release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the file and tool enumerations, the install detail, and the feature-list walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

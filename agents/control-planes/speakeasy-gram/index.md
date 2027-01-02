@@ -16,13 +16,10 @@ Speakeasy Gram (speakeasy-api/gram) is the AGPL-3.0 open-source stack behind Spe
 
 ## What it is
 
-The open-source repository holds the full stack (a Go backend on the Goa design-first framework, a TypeScript dashboard, Temporal for workflows, Polar for billing, OpenRouter as the LLM gateway), and `./zero` brings the whole thing up locally with Mise and Docker, seeding a realistic org with sessions, telemetry, and risk findings.
-The product renamed to Speakeasy Control Plane, previously Gram, per the README's own naming note at the 2026-12-30 read, with the repository still speakeasy-api/gram; the rewritten page is a shorter product outline whose scope line adds Skills and Assistants beside MCPs, and the four-product framing, the Tailscale gateway-node note, and the agent-hooks list keep their earlier reads off the rewritten page.
-The commercial form is the hosted platform at app.getgram.ai, and an enterprise self-host option runs in your own cloud or on-premises, on Kubernetes, with customer-managed KMS keys and, since 2026-10-13, gateway nodes reachable only on your own Tailscale tailnet.
-Four products share one identity, policy, and audit trail: the MCP gateway (distribution with RBAC at team, server, and tool granularity, synced from Okta, Entra ID, or Google Workspace over SCIM), agent identity (Speakeasy acts as the OAuth 2.1 authorization server and brokers upstream credentials, so agents never hold vendor API keys), agent security (inline detectors for secrets, PII, financial data, government IDs, and health data, plus custom CEL and plain-language rules), and agent observability (OpenTelemetry token and cost tracking per team with budgets).
-Policy actions are log, warn or confirm, deny, or quarantine the session, with the admin choosing fail-open or fail-closed, and every allow-or-deny decision lands in a searchable audit trail that streams to Slack, PagerDuty, or a SIEM.
-Agent hooks (Anthropic hooks, LiteLLM, Cursor hooks, and a device agent for macOS, Windows, and Linux) extend enforcement into the session itself, covering prompts, shell commands, and file edits a gateway alone cannot see.
-The vendor holds SOC 2 Type II and ISO 27001 certifications and publishes GDPR, CCPA, and HIPAA BAA postures for the hosted platform.
+An enterprise MCP gateway: agents reach MCP servers through one governed path, provisioned by role from the company's identity provider, with policy enforced on every prompt, response, and tool call in flight and every decision in a searchable audit trail.
+It runs as an AGPL-3.0 open-source stack you self-host (with an enterprise option on your own Kubernetes and customer-managed keys) or as Speakeasy's hosted, usage-priced control plane.
+Agents never hold vendor API keys: the gateway brokers upstream credentials and acts as the OAuth authorization server.
+Made by Speakeasy, which holds SOC 2 Type II and ISO 27001 certifications for the hosted platform.
 
 ## Status
 
@@ -95,6 +92,7 @@ Not for teams that need an OSI-approved license, a lightweight local gate on one
 - 2026-12-23 - Volatile refresh: the default branch moved to the OAuth authorization-server header work (static headers supported, #1006, encrypted header storage added, #1007); the counters read by type (1 open issue, no open pull requests, against the combined counter of 10) with no release past server@2.49.0.
 - 2026-12-30 - Volatile refresh: the product renamed to Speakeasy Control Plane (repository still speakeasy-api/gram) and the README rewritten as a shorter product page adding Skills and Assistants beside MCPs; the four-product framing, the Tailscale gateway nodes, and the agent-hooks list keep their earlier reads.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the tech-stack and product enumerations, the rename history, and the fetch trails; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

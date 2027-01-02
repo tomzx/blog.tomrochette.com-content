@@ -16,9 +16,9 @@ AgentRQ is an AGPL-3.0, self-hosted human-in-the-loop task platform where agents
 
 ## What it is
 
-A self-hosted platform (web, desktop, and a Chrome extension) that exposes a task management workspace to AI models over MCP and accepts work from any harness with ACP support, designed around the Claude subscription you already have.
-Humans break goals into tasks and delegate; agents pull assignments, update statuses, and request permissions for sensitive actions in realtime; the board renders captures of the running app rather than mockups, per its own README.
-A companion Chrome extension carries the board into the browser; the README carried a Discord link until v0.12.0 removed it, so the community channel is currently undocumented.
+A self-hosted human-in-the-loop task platform: humans break goals into tasks and delegate, agents pull assignments and update statuses over MCP, and permission requests for sensitive actions land in the realtime board the human is watching.
+It runs as a web app, a desktop app, and a Chrome extension, and accepts work from any harness with ACP support while agents run on the Claude subscription you already have.
+It is published by the agentrq GitHub organization, free under AGPL-3.0 with a commercial licence from Contextual, Inc. for proprietary use.
 
 ## Status
 
@@ -114,6 +114,7 @@ Not for AGPL-constrained teams, or anyone needing repository-native task storage
 - 2026-12-31 - Recorded the v0.37.1 through v0.39.0 line (2026-12-30 to 12-31: the permission-ask cleanups stopping asks when all open tasks allow all commands with terminal questions one line and Allow once immediate, Allow-all-commands kept with its tasks for ten minutes past a close, park, hand-on, move, or delete, account imports carrying their files with attachments and Pano-doc files fetched from the old server after the import, approvals stricter about AgentRQ's own tools with Codex and Gemini CLI 0.67 or newer no longer asked, and the sidebar becoming the workspace list with each workspace's working-agent count, current task, and named forks and the app opening on your tasks) with main carrying 11 commits dated 2026-12-31 past v0.39.0; refreshed counts (3 open issues and pull requests, 1 plain issue and 2 pull requests by the search API, pushed 2026-12-31 on main); v0.39.0 now the newest release.
 - 2027-01-01 - Recorded the v0.39.1 through v1.1.0 line (2026-12-31 to 2027-01-01, all published after the same day's pass read v0.39.0 newest with main carrying 11 commits dated 2026-12-31: v0.39.1's fork menus gaining New task and Open terminal, v0.39.2's redesigned emails carrying a button to the task or page they are about, v0.39.3 removing agentrqd's own per-account and per-machine agent caps so only the server limits how many run on a machine, the v1.0.0 stamp shipping v0.39.3's code with nothing changed but the number and no new setting and no new table, v1.0.1 moving a stalled permission question to the agent's new connection so the answer reaches the agent, and v1.1.0's Merge forks folding every inactive fork of a workspace at once from its sidebar menu) with main carrying 2 commits dated 2027-01-01 past v1.1.0; refreshed counts (93 forks, 5 open issues and pull requests, 1 plain issue and 4 pull requests by the search API, pushed 2027-01-01 on main); v1.1.0 now the newest release after the 1.0 stamp.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures, the release-train narratives, and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version history behind the Discord link's removal; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

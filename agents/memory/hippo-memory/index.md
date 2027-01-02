@@ -16,11 +16,9 @@ Hippo Memory (the hippo-memory npm package) is an MIT-licensed Node CLI and MCP 
 
 ## What it is
 
-`hippo init` creates a `.hippo/` store in the project, adds a short block to an existing `CLAUDE.md` or `AGENTS.md`, installs Claude Code's hooks, and schedules a daily run at 6:15 that stores lessons from the day's commits and installs a local embedder (each part skippable with a flag).
-`hippo recall` is keyword search with no model or network call, and `--why` shows the match.
-A `SessionEnd` hook pins what you said as always, never, or must; `hippo outcome --bad` weakens the memories behind a bad answer; `hippo supersede` retires a replaced fact while keeping it on record; `hippo sleep` merges related memories and stores faded ones ready to restore.
-It works with Claude Code, Codex, Cursor, Pi, OpenClaw, OpenCode, Gemini CLI, and any MCP client, imports notes from ChatGPT, `CLAUDE.md`, Cursor rules, Slack, and markdown, and needs Node.js 22.16 or newer.
-It is made by kitfunso, a single author holding 1,271 commits against 124 by a Claude account and 19 by dependabot (GitHub API, as of 2026-11-25).
+It stores the rules and lessons you teach one coding agent in a per-project SQLite store with markdown mirrors, serves the same store to every agent you run over MCP, and manages memory health through pinning, weakening behind bad answers, superseding, and consolidation.
+Recall is keyword search with no model and no network call, and it works with Claude Code, Codex, Cursor, Pi, OpenClaw, OpenCode, Gemini CLI, and any MCP client.
+It is free under MIT with optional provider-billed features and a commercial team edition, made by kitfunso, a single author.
 
 ## Status
 
@@ -106,6 +104,7 @@ Not for anyone who needs retroactive memory of past sessions, per-project access
 - 2027-01-01 - Volatile re-verification: recorded v3.46.0 (December 31, published after the December 31 pass read the train at v3.45.1, the lead moved): a deleted note staying deleted in the writer's own store with schema step 73, and card-comment handling reworked; 9 commits sit past the new tag (December 31); the push date refreshed to 2027-01-01.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the setup commands and flags, the per-command walkthrough, the import enumeration, and the commit-count figures; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

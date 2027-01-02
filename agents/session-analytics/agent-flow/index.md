@@ -16,11 +16,10 @@ Agent Flow is a free, Apache-2.0 licensed VS Code extension and browser app that
 
 ## What it is
 
-Agent Flow auto-detects Claude Code sessions in `~/.claude/projects/` and Codex sessions in `~/.codex/sessions/` and watches both at once, or one runtime when `agentVisualizer.runtime` is set.
-Claude Code events arrive through a lightweight HTTP hook server that the extension configures on the first open of its panel, and Codex events come from tailing the `rollout-*.jsonl` files (respecting `CODEX_HOME`), which also surfaces the token counts Codex writes itself.
-The canvas pans and zooms over the node graph, with multi-session tabs, a timeline and transcript panel, and a file attention heatmap.
-It can also tail any JSONL event log (`agentVisualizer.eventLogPath`), so a recorded event stream can be replayed or watched the same way.
-The author built it while developing Antics, an AI-driven game creation platform, because debugging agent behavior was painful, and it runs as the `agent-flow-app` npm package or the marketplace extension published by Simon P.
+Agent Flow watches the local Claude Code and Codex session files and draws each session as a live node graph of tool calls, branching, sub-agents, and return flows.
+The canvas pans and zooms, with multi-session tabs, a timeline and transcript panel, and a file attention heatmap, and it can also replay a recorded JSONL event log.
+It runs as a VS Code extension, with Claude Code events arriving through a hook the extension sets up on first open, or as a browser app, and it is free and open source under Apache-2.0.
+The author built it while developing Antics, an AI-driven game creation platform, and Simon P publishes it on the VS Code marketplace and npm.
 
 ## Status
 
@@ -76,6 +75,7 @@ Not for anyone who needs a cost report, a cross-session record, or a tool that n
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.9.7 (read from the per_page=100 releases feed) and the pushed date unchanged at 2026-12-16; forks 225 to 226, the issues-only count unchanged at 6 with the repos endpoint reading 18, and the Marketplace listing refreshed 4,353 to 4,508 installs.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live; no release after v0.9.7 (read from the per_page=100 releases feed) and no default-branch commit after 2026-12-16, the pushed date unchanged; forks 226 to 225, the issues-only count unchanged at 6 with the repos endpoint reading 18 (12 open pull requests per the count ruling), and the Marketplace listing refreshed 4,508 to 4,553 installs.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the session-file paths, the settings keys, the rollout-tailing walkthrough, and the package name; the facts and the references are unchanged.
 
 ## See also
 

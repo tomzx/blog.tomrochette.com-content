@@ -16,10 +16,8 @@ Valen is an Apache-2.0 open-weights multimodal decision model in the Jev family:
 
 ## What it is
 
-A training repository plus model family from an independent team, explicitly inspired by the Jev System One model lineage, with vision added: the models read screenshots, documents, and video frames, and emit decision probabilities for routing, gating, and classification calls.
-The v0.4.0 release (2026-11-10) opened the second generation, Valen-Decision-1.5, in five sizes: the decision head on Qwen3.5 backends at 0.8B, 2B, 4B, and 9B plus a 27B on Qwen3.8-27B, each with block-bidirectional attention and a bbox grounding head, native weights storing the backbone in BF16 and the decision and grounding heads in FP32, per-size ONNX variants, and per-size F32/Q8_0-plus-vision GGUFs.
-The Hugging Face org carries the model cards, the training and evaluation datasets, and a live demo Space; ONNX and GGUF exports landed 2026-10-13, a documentation site with a web chat and a free hosted decision API followed on 2026-10-21, and by 2026-10-25/26 the export story matured into refreshed modular ONNX variants per size with Python, JavaScript, and C++ SDKs over ONNX Runtime (CPU, CUDA, and a browser WebGPU path) plus qualified F32/Q8_0 GGUFs in all three launch sizes that run on Valen's own custom CPU runtime, with unmodified llama.cpp and Ollama support explicitly not claimed.
-The README reports results on VisualDecisionBench and a game-evaluation set, with the Jev lineage anchor (the typesafe.ai System One post) cited directly.
+Valen is an Apache-2.0 open-weights multimodal decision-model family from an independent team, explicitly built on the Jev System One pattern with vision added: text, screenshots, documents, and video frames go in, decision probabilities for routing, gating, and classification come out.
+It ships in five sizes from 0.8B to 27B on Hugging Face with the training code, datasets, and evaluation sets published alongside, it runs locally through ONNX and GGUF exports or self-hosted serving, and it is also offered as a free hosted decision API and web demo.
 
 ## Status
 
@@ -98,6 +96,7 @@ Not for production routing without independent evaluation, or for anyone needing
 - 2026-12-31 - Volatile re-verification after the pushed-date move to 2026-12-30 (no release past v0.4.2): the macOS Bash submission-script fix (#63) and the approved-issue pull-request gate (#58 to #60) past the 2026-12-28 #56 vLLM serving fix and README refresh commits; pushed date moved to 2026-12-30.
 - 2027-01-01 - Out-of-rotation board re-fetch at the coordinator handoff: the Decision Index's 2026-12-31 regeneration (443 configurations, generated 2026-12-31T02:12:48Z) crowd-shifted the family's five unchanged-score 1.5 rows (the 27B seventy-third to eighty-sixth at 65.21, the 9B 151st to 174th, the 4B 192nd to 219th, the 2B 261st to 294th, the 0.8B 320th to 354th) while Jev 1.14 crowd-shifted to one hundred twenty-fourth, the above-vendor standing intact; fetched and re-cited.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the release history and the export and surface walkthroughs; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

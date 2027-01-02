@@ -16,12 +16,10 @@ Claude Code Agent Monitor (CCAM) is an MIT-licensed local dashboard that watches
 
 ## What it is
 
-A Node.js application (22.22 or newer) built on Express, React, SQLite, and WebSockets, run from source (npm run setup, with the dashboard on localhost:5173 in development and 4820 in production), as Electron desktop apps (macOS DMG and Windows NSIS or portable), or in Docker and Podman with Kubernetes and Terraform deployment docs.
-Claude Code and Codex report through their native hooks, while Cursor rides compatible live events plus native `~/.cursor` transcript discovery, and history import pulls Claude transcripts from `~/.claude` and Codex rollouts from `~/.codex/sessions` with snapshot retention so conversations survive source removal; since v2.4.0 a remote-ingest endpoint accepts transcript uploads from machines that cannot run hooks locally.
-The views cover live fleet state, full conversations with rendered Markdown and tool-specific renderers, parent-child agent trees, workflow analytics across eleven D3 sections, alerts with webhook fan-out to 14 providers, and configuration explorers that inspect Claude Code and Codex settings, skills, hooks, MCP servers, rules, plugins, and memory.
-Cost tracking is configurable per model and per session, with dated introductory rates, per-subagent cost, the 272K GPT token boundary, and separate Cursor-native and third-party pricing catalogs.
-A `ccam` CLI and a local MCP server (103 typed tools across 16 modules) expose the same data to agents and scripts, and the repository also ships 14 plugins, 66 plugin skills, 18 subagents, 34 commands, and 77 repository skills.
-Made by hoangsonww under MIT, listed under Session Monitors in the awesome-claude-code directory.
+Claude Code Agent Monitor (CCAM) is a Node.js application that watches Claude Code, Codex, and Cursor sessions live through their native hooks and transcript discovery, and renders conversations, agent trees, token cost, and workflow analytics in one web interface.
+It runs from source, as Electron desktop apps for macOS and Windows, or in Docker and Podman, and it can also launch, steer, and resume the agents it watches.
+A CLI and a local MCP server with about a hundred typed tools expose the same data to agents and scripts.
+Made by hoangsonww under MIT.
 
 ## Status
 
@@ -92,6 +90,7 @@ Not for minimal-footprint audit tooling (ccusage and AgentTrace stay far smaller
 - 2026-12-30 - Volatile re-verification: repository state unchanged except counts (no release after v2.5.1, no default-branch commit after the 2026-12-07 release merge, the 2026-12-28 push landing off the default branch); forks 292 to 296, open issues unchanged at 26 through the issues-only search with open pull requests 32 to 33 (the repos endpoint's 59 agreeing), the pushed date moved to 2026-12-28.
 - 2027-01-01 - The Compared-to Token Monitor figure moved from 58 to the current 59 named tools (owed by the v0.118.0 release sweep).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the ports and file paths, the version history, the extension-count enumeration, and the directory listing; the facts are unchanged, and the awesome-claude-code reference that grounded only the removed listing line went with it.
 
 ## See also
 
@@ -108,4 +107,3 @@ Not for minimal-footprint audit tooling (ccusage and AgentTrace stay far smaller
 - https://api.github.com/repos/hoangsonww/Claude-Code-Agent-Monitor/releases - v2.5.1 (2026-12-07) the latest release, above v2.5.0 (2026-11-21, the session-folder launcher and Windows test-gate fix) and v2.4.0 (2026-10-20, the remote-ingest endpoint)
 - https://api.github.com/repos/hoangsonww/Claude-Code-Agent-Monitor/contributors - the maintainer concentration behind the single-maintainer caution (re-fetched 2026-11-21)
 - https://hn.algolia.com/api/v1/search?query=Claude-Code-Agent-Monitor - the one 1-point thread behind the empty-community-footprint claim
-- https://raw.githubusercontent.com/hesreallyhim/awesome-claude-code/HEAD/README.md - the Session Monitors listing that grounds the distribution claim

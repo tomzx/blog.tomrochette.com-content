@@ -17,10 +17,9 @@ Archcore is the archcore-ai org's Apache-2.0 Go CLI plus per-agent TypeScript pl
 
 ## What it is
 
-An install script plus `archcore init` that adds the CLI and connects the agents you choose through MCP and hooks: plugins for Claude Code, Codex CLI, and GitHub Copilot CLI, native support for Gemini CLI, OpenCode, Roo Code, and Cline, and one extra setup step for Cursor.
-The workflow is four skills: `/archcore:init` reads the repository and proposes the first documents (or imports existing CLAUDE.md, AGENTS.md, and rule files), `/archcore:plan` writes the spec, examples, and tasks a change needs, `/archcore:document` turns one sentence into a linked, typed decision or rule, and `/archcore:review` checks the branch against all of it before merge.
-The package sizes itself to the change: a small fix gets no documents, a settled choice gets a decision record, a migration gets a plan, a multi-capability initiative gets a PRD and one spec per capability.
-Documents carry their type in the filename (`rate-limiting.spec.md`, `token-bucket-in-redis.adr.md`), link to related documents, and version with the code, and the project's own `.archcore/` tree is the published example.
+An Apache-2.0 tool from the archcore-ai org that keeps a project's specs, plans, decisions, and rules as typed Markdown files in Git and drives coding agents to plan, document, and review against them.
+Its review command checks a branch against those documents and returns a verdict naming the guilty side: the code or the document.
+It runs as a Go CLI with per-agent plugins or native support for Claude Code, Codex CLI, Copilot CLI, Gemini CLI, OpenCode, Roo Code, Cline, and Cursor.
 
 ## Status
 
@@ -91,6 +90,7 @@ The disagreeable claim I will defend: naming the guilty side (code-wrong or spec
 - 2026-12-31 - Recorded the v0.19.0, v0.19.1, and v0.19.2 releases (2026-12-30 twice and 12-31: the plugin-lightening and measured-defects merges with the branch review ordered to read the actualize checks it names, the general rules listed after all changed files' hints with the Codex hook tests outwaiting a loaded machine, and a finished plan closing in the task that finishes it without a question) and refreshed the status date (pushed_at 2026-12-31 with main at the v0.19.2 cut).
 - 2027-01-01 - Recorded the v0.20.0 and v0.20.1 releases (both 2026-12-31: v0.20.0 shipping three commands, /archcore:init, /archcore:plan, and /archcore:review, with a plain sentence between plan and review recording the document and /archcore:document removed, and v0.20.1 fixing plan without a shell, the draft and journey status rules, the rfc rule, and the managed instruction block at v6) and refreshed the status date (main at the v0.20.1 cut).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install steps, the command walkthrough, and the file-name examples; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -10,13 +10,14 @@ audience_notes: >
   Assumes you know what a multi-agent framework is and have met AutoGen or CrewAI.
 ---
 
-ChatDev is OpenBMB's Apache-2.0 multi-agent platform, reborn on 2026-01-07 as ChatDev 2.0 (DevAll), a zero-code YAML workflow engine for building and running multi-agent systems, after the 2023 virtual-software-company original that made its name.
+ChatDev is OpenBMB's Apache-2.0 multi-agent platform, a zero-code YAML workflow engine for building and running multi-agent systems.
 
 ## What it is
 
-The 1.0 lineage is the ACL 2024 paper from Tsinghua's THUNLP and ModelBest: CEO, CTO, and Programmer agents role-play a software company through chat chains, and the project became one of the most-starred artifacts of the 2023 wave.
-ChatDev 2.0 keeps that history as one demo workflow and pivots the repository to a platform: a FastAPI backend and Vue 3 web console where agents, Python, tooling, and human nodes are wired into YAML workflow graphs, with memory and thinking modules, MCP tool integration, a drag-and-drop canvas, and a Python SDK on PyPI (`chatdev` 0.1.0).
-It needs Python 3.12+, Node 18+, and your own model keys, runs from `make dev` or Docker Compose, and OpenClaw can create and invoke ChatDev workflows as skills.
+ChatDev is a platform for building and running multi-agent systems as zero-code YAML workflow graphs, assembled on a drag-and-drop web console from agents, Python, tooling, and human nodes, with memory and thinking modules and MCP tool integration.
+The original 2023 project, where role-playing agents simulated a software company, survives as one demo workflow.
+It runs self-hosted from Docker Compose or a local development setup and brings your own model keys.
+Free and open source under Apache-2.0, made by OpenBMB, the research collaboration of Tsinghua's THUNLP and ModelBest behind the original project.
 
 ## Status
 
@@ -67,6 +68,7 @@ Not for teams wanting a maintained software-company pipeline, because that produ
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the api.github.com citations behind the shared unauthenticated limit re-read through gh api); the repository quiet since 2026-11-06 with v2.2.0 still the newest tag, no factual drift.
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v2.2.0 (2026-03-23) still the latest release, pushed 2026-11-06 unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version-history narrative, the install requirements, and the package version; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

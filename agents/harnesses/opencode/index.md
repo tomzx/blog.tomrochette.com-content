@@ -17,10 +17,9 @@ OpenCode is the open-source (MIT), provider-neutral coding agent from Anomaly: a
 
 ## What it is
 
-The `opencode` TUI ships build and plan agents (Tab to switch), a general subagent, `/undo` and `/redo` of agent changes, and shareable conversation links.
-**One codebase also produces a desktop app, a VS Code extension, a web view, an SDK, a server, and `opencode acp`, which hosts the agent inside ACP-speaking editors (Zed, JetBrains, Neovim) unchanged.**
-One third party builds on the SDK: OpenAgents' `@openagentsinc/agent` package is, per its README, an embedded coding-agent engine over `@opencode/sdk/effect`, and its desktop app runs on that package.
-Providers are configured by API key; OpenCode Zen is the team's curated, tested model gateway.
+The `opencode` TUI is the primary surface, and one codebase also produces a desktop app, a VS Code extension, a web view, an SDK, a server, and an ACP mode that hosts the agent inside ACP-speaking editors (Zed, JetBrains, Neovim) unchanged.
+It runs provider-neutral on your own API keys, with OpenCode Zen as the team's curated, tested model gateway when you want managed billing.
+It is free and open source under MIT, made by Anomaly.
 
 ## Status
 
@@ -104,6 +103,7 @@ Not for teams that need subscription billing simplicity or cannot audit a fast-m
 - 2026-12-30 - Recorded the v2.7.0 release (published December 29): Code Mode calling allowlisted OpenCode API routes through `fetch("opencode:///api/...")` under the new `opencode_api` permission, the standalone `webfetch` tool folded into Code Mode's `fetch()` still gated by the `webfetch` permission with `execute` enabled on `explore` by default, subagents waiting for their background work before reporting with compaction checkpoints retaining subagents and active jobs, and balanced-column Desktop Markdown tables, with the side train still at cli-rs-v0.1.0-preview.10 (December 26); the default branch pushed 2026-12-30 (GitHub API), sweeping the Status head from v2.6.7, against the GitHub releases API.
 - 2027-01-01 - Noted the side train's cli-rs-v0.1.0-preview.11 (published December 30) continuing the `opencode-native` Rust terminal client previews past preview.10, with v2.7.0 (published December 29) still the newest stable and the default branch pushed 2027-01-01 (GitHub API), against the GitHub releases API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command enumerations, the third-party SDK adoption note, and the two references that grounded only removed content; the remaining facts are unchanged.
 
 ## See also
 
@@ -117,7 +117,6 @@ Not for teams that need subscription billing simplicity or cannot audit a fast-m
 ## References
 
 - https://opencode.ai/docs/ - the V2 (latest) docs: install through opencode.ai/v2/install or the `@opencode/cli` npm package, commands, providers (the V1 docs sit behind the site's V1 switcher, as of 2026-11-24; the install commands re-read 2026-12-05)
-- https://opencode.ai/docs/agents/ - the Built-ins table: Build as the default coding agent, Plan as a primary agent that explores and plans without editing normal project files, the General subagent, the hidden compaction, title, and summary agents, and modes (fetched 2026-12-05; the page names the built-ins without the Tab key)
 - https://opencode.ai/docs/migrate-v1/ - the V1 to V2 migration page: V1 plugins do not run in V2, and the V2 curl installer replaces the V1 binary
 - https://api.github.com/repos/anomalyco/opencode/releases - the release trains, v2.7.0 the newest stable (published December 29) and v1.19.6 the v1 head
 - https://github.com/anomalyco/opencode - repository scale, MIT license, desktop builds, as of 2026-10-12; README: two built-in agents, build and plan, switched with the Tab key, plus the general subagent (fetched 2026-12-05)
@@ -125,4 +124,3 @@ Not for teams that need subscription billing simplicity or cannot audit a fast-m
 - https://cy.md/opencode-rce/ - CVE-2026-22812 disclosure with versions and mitigations
 - https://securitylabs.datadoghq.com/articles/opencode-upgrade-remote-code-execution/ - the GHSA-632h-h47v-g4x4 disclosure (2026-09-24): attack flow, the 1.18.22 fix, and Anomaly's no-CVE reasoning, fetched 2026-10-04
 - https://systima.ai/blog/claude-code-vs-opencode-token-overhead - the measured baseline and cache comparison
-- https://github.com/OpenAgentsInc/openagents - README: `packages/agent` as an embedded coding-agent engine over `@opencode/sdk/effect`, and the desktop app embedding that package (fetched 2026-12-05)

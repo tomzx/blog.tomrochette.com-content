@@ -16,14 +16,10 @@ Octomind is Muvon's Apache-2.0 coding-agent harness: one Rust binary that gives 
 
 ## What it is
 
-A single static binary (Rust 1.95 or later, Linux, macOS, Windows) installed by a curl script, a Homebrew tap, or `cargo install`, with every setting in TOML and no framework code to write.
-The model gets file, shell, search, and sub-agent tools over MCP, and MCP servers register at runtime without a restart.
-Context is assembled once per user message: `AGENTS.md`, the skills whose rules match the prompt (standard `SKILL.md` folders), and the tool bundles those skills need.
-Older turns compress into a summary that cites content-addressed blocks, while the raw messages stay in a per-session archive the `recall` tool returns verbatim, so the prompt cache survives compression.
-Policy lives in `.agents/guardrails.toml` plus scripts: pre-call guards, post-result hooks, and post-turn validators, and `--sandbox` locks writes to the working directory through Landlock on Linux or Seatbelt on macOS.
-The optional Besydr plugin, a separate program octomind downloads on first use, supervises the loop: it keeps the plan, cuts oversized tool results down to the needed lines, refuses a self-reported done until the evidence checks out, and learns lessons from sessions.
-Packaged agents arrive from a tap registry (`octomind run developer`), each one TOML with its prompt, model, MCP servers, and tool permissions.
-The maker is Muvon (Don Karter), the team behind the octomind.dev hosted UI-testing product of 2023; the repository dates from 2025-06-01 and its first crate from 2025-06-26.
+A single static Rust binary on Linux, macOS, and Windows, with every setting in TOML and no framework code to write.
+It runs the same session engine as an interactive CLI, a stdin pipe, a daemon, a WebSocket server, or an ACP agent in an editor, and gives any model repository tools over MCP.
+Policy is deterministic TOML guardrails and scripts checked around every model call, with an optional sandbox locking writes to the working directory on Linux and macOS.
+It is free and open source under Apache-2.0, made by Muvon (Don Karter), the team behind the octomind.dev hosted UI-testing product.
 
 ## Status
 
@@ -97,6 +93,7 @@ Not for anyone who needs a TUI, a large community, or benchmarks verified by som
 - 2026-12-28 - Recorded the 0.86.2 release (published December 27, after the same-day 0.86.0 and 0.86.1 recording: session listings showing saved usage and the active session, effort surviving resumes, workflow branches clearing skipped outputs, and oversized tool images shrunk, read through the release body and the 22-commit compare), sweeping the Status head from 0.86.1 and moving the pushed date to 2026-12-28 (GitHub API), against the GitHub releases API and the tag compare.
 - 2027-01-01 - Recorded the 0.86.3 release (published December 30: PowerShell completion completing agent, role, workflow, and tap names, session titles read once per resume picker, the @ file completion cache refreshing on each new prompt, and role switch notices kept out of JSONL and ACP responses) and the 0.86.4 release (published December 30, 30 seconds later: session probe commands closing stdin and the multilingual README refreshed), sweeping the Status head from 0.86.2 and moving the pushed date to 2027-01-01 (GitHub API), against the GitHub releases API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands and the context, compression, plugin, and tap-registry pipeline walkthroughs; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

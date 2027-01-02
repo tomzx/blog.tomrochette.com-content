@@ -16,9 +16,9 @@ OmO is the working name of code-yeongyu/oh-my-openagent, a source-available CLI 
 
 ## What it is
 
-A terminal agent distributed through an install script (`get.omo.dev`), built on OmO 5.0's announced Pi base: the senpi fork contributes the harness core, and OmO layers a memory system, CodeMode execution, MCP support, multi-model ultracode (running several models on one task), and Anthropic subscription billing.
-Workflow visualization comes through omo-herdr-dag, a companion project that renders live OmO workflow DAGs in a Herdr side pane.
-Through November 2026 the README was sponsor-supported (OpenGateway, an OpenAI-compatible gateway) and named Jobdori, an AI assistant persona, as the maintainer; by 2026-11-24 the README on both the default and master branches carried neither line and held an unsigned first-person Author's Note and a "Loved by professionals at" list in their place.
+A terminal coding agent built on the senpi fork of the Pi harness, layering a memory system, CodeMode execution, MCP support, multi-model ultracode (several models on one task), Anthropic subscription billing, and a workflow-DAG side pane from a companion project.
+It is source-available under a custom per-portion license (Sustainable Use License 1.0, GitHub reports NOASSERTION) rather than a standard license, so its use terms must be read term by term.
+It is published by GitHub user code-yeongyu, with no identifiable company or human maintainer behind it.
 
 ## Status
 
@@ -112,6 +112,7 @@ Not for commercial use without legal review, for teams needing standard licensin
 - 2026-12-30 - Recorded the v5.1.203 and v5.1.205 releases (v5.1.203 published December 29, 11:51 UTC: full access deciding about tool calls only with trusting a project a separate decision through `/trust` once and restart or `--approve` for one run, and a project's program-starting settings, built-in extension choices, and permission rules allowing more than your own taking effect only once the project is trusted while stricter project rules always count; v5.1.205 published December 30, 01:33 UTC, with no v5.1.204 on the feed: the next computer-use engine noticing when macOS hands an app's process id to another app and giving the new app its own accessibility observer so waiting for its window no longer runs to the limit, and a computer-use lease's end recording the user's last input with a last-moment Escape counting as the user's stop on macOS and Windows, neither backend registered yet), sweeping the Status head from the v5.1.202 beta and the pushed date to 2026-12-30 (GitHub API), against the GitHub releases API.
 - 2027-01-01 - Recorded the v5.1.206, v5.1.207, and v5.1.208 releases (v5.1.206 published December 31, 01:23 UTC: the next computer-use engine ending a cancelled call at once and giving the desktop back with a new approval asked after the user stepped in, and the public SDK's connect() client listing and finding machines; v5.1.207 published December 31, 06:26 UTC: Senpi's usage-limit hand-off to your next login for that provider and spent Anthropic limits counting as used up; v5.1.208 published January 1, 07:34 UTC: the computer engine's macOS background pointer route clicking one window on the current Space unregistered), sweeping the Status head from v5.1.205 and the pushed date to 2027-01-01 (GitHub API), against the GitHub releases API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the version history, and the README sponsor and maintainer narrative; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

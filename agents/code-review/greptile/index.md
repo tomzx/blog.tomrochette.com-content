@@ -17,12 +17,9 @@ Greptile is an AI code review service that indexes your repositories into a grap
 
 ## What it is
 
-**It is a validation layer, deliberately not a code generator.**
-The product indexes repos, then parallel agents review PRs for bugs, security issues, and multi-file logic errors, learning each team's conventions by reading GitHub/GitLab comments (learnings isolated per organization).
-TREX (beta) extends review with sandboxed execution, writing and running tests per PR.
-Integrations point both ways: one-click handoff of each finding to Claude Code, Cursor, Codex, or Devin, a Greptile MCP server so agents can pull learned rules and resolve comments, a Claude Code plugin that reads and resolves Greptile comments on its own, /greploop, which lets any coding agent iterate with Greptile until its issues resolve, a CLI, auto-detection of CLAUDE.md and .cursorrules, and Jira/Notion context.
-Self-hosted in your own AWS or air-gapped VPC is supported, with SOC 2 and forge coverage spanning GitHub, GitLab, Bitbucket Data Center, Gitea, and Perforce P4 per the pricing page as of 2026-11-01, plus a bulk API for building your own tools on the index.
-Behind it is Tabnam, Inc., a YC W24 company founded in 2023 by three Georgia Tech graduates (Daksh Gupta, Soohoon Choi, Vaishant Kameswaran).
+Greptile is a validation layer, deliberately not a code generator: it indexes your repositories into a graph and runs parallel review agents over every pull request for bugs, security issues, and multi-file logic errors, learning each team's conventions from its own review comments.
+It hands findings to coding agents and exposes its learned rules to them through an MCP server and a CLI, with optional sandboxed test execution per pull request.
+It runs hosted or self-hosted in your own AWS or air-gapped VPC, as a proprietary product from Tabnam, Inc., a YC W24 company founded in 2023 by Daksh Gupta, Soohoon Choi, and Vaishant Kameswaran.
 
 ## Status
 
@@ -93,6 +90,7 @@ My disagreeable claim: the graph index everyone credits Greptile for is the leas
 - 2026-12-26 - Rotation re-verification: recorded Greptile v6 (December 23, 2026, a rebuilt reviewer combining multiple frontier models per review) and Validation Bench v0.1 (1,046 verified bugs across 168 pull requests from 36 open-source repositories, dataset, graders, and harness published on GitHub, v6 Apex 83.3 percent recall at 81.5 percent precision, v6 Base 69.8 percent at $1 per review) in Status, alongside the homepage FAQ's new 2-percent-of-GitHub-pull-requests claim, and the pricing restructure (Starter retired, Core added at $100/month with unlimited Lite reviews, both paid plans starting with 100 free credits valid two weeks, Lite and Auto credit tiers, the startup program's 20-or-fewer-employees condition) in Pricing with a Price history row; every cited URL re-fetched live, the 22,000-plus-teams claim, the Enterprise forge row, the YC record (35 employees, Active), and both HN threads (253 and 17 points) standing.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched live; prices unchanged (Pro $1 per credit, Core $100/month with unlimited Lite reviews, both starting with 100 free credits, the startup program's condition, the Perforce forge row), the homepage's 22,000-plus-teams and 2-percent-of-GitHub-pull-requests claims still displayed, the YC record (35 employees, Active) standing, and both HN threads unchanged (253 and 17 points); recorded the new sign-in-with-ChatGPT discount (80 percent off eligible credit costs on Pro or Core, pricing page as of 2026-12-30).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the integration and file-name enumerations and the fetch trail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

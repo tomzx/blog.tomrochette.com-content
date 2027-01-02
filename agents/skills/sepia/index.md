@@ -16,13 +16,10 @@ Sepia is an MIT-licensed de-AI writing skill for Claude Code, Codex, Grok Build,
 
 ## What it is
 
-One canonical SKILL.md with thin operation wrappers, maintained by Nanako0129, exposing write, review (diagnose only), refactor (minimal edits), recreate (full rewrite), and opt-in voice profiles (built-in Hemingway and Taiwan long-form journalism voices, plus author-defined persona profiles).
-Fiction gets a three-pass protocol over narrative architecture, discourse flow, and surface style.
-Professional prose gets venue-matched rule files for release notes, PR replies, postmortems, tickets, technical articles, and long-form journalism.
-Chinese text gets a separate calibration file across four evidence layers, including a measured corpus of about two thousand Taiwanese news articles.
-Every rule traces to a research ledger in the repo that digests fifteen studies, led by StoryScope (arXiv:2604.03136, 61,608 stories, 93.2% macro-F1 from narrative features alone), with per-model fingerprints that name which vendors published guidance and which were merely consulted.
-The structural finding has a professional-prose arm too: a 2026 StoryScope replication on 2,250 company blog posts against 11,250 AI mirrors separated them at 97.0 macro-F1 from structural features alone, nearly unchanged when every AI post was reworded by its own model (arXiv:2609.15369 v3; the repo's ledger still quotes the earlier revision's 98.0).
-Install is `npx skills add Nanako0129/sepia -g` or a native plugin marketplace, and the repo runs CI workflows for behavioral evals and version consistency.
+Sepia is one canonical SKILL.md de-AI writing skill, maintained by Nanako0129, exposing write, review, refactor, and recreate operations plus opt-in voice profiles.
+Fiction gets a three-pass protocol over narrative architecture, discourse flow, and surface style, professional prose gets venue-matched rule files, and Chinese text gets its own calibration file.
+Every rule traces to a research ledger in the repository that digests fifteen studies, with per-model fingerprints separating published vendor guidance from consulted material.
+It is free under MIT and portable across the 77-plus agents the Skills CLI reaches, with native packaging for a handful of command surfaces.
 
 ## Status
 
@@ -91,6 +88,8 @@ My disagreeable claim: most humanizer installs, sepia included, are plausibly wa
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live and all claims held (the README with the same operations, packaging list, and four-README links, StoryScope still v6 and SlopShape still v3 at their recorded figures, the HN search re-run with only unrelated sepia stories), the repo state unchanged (still pushed 2026-12-07, v0.14.0 still the newest release, main's head still the 2026-12-05 release merge, open issues and pull requests seven with five issues by the search API); the Hysen Labs review answered 522 again and the Reddit launch thread still 403, both walls re-tried on their reference lines.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the study-detail paragraphs, and the venue and evidence-layer enumerations; the facts and the references that still ground claims are unchanged.
+
 ## See also
 
 - [The Tells Are Structural](../../the-tells-are-structural/index.md) - the corpus essay that makes the same structural-tells argument sepia operationalizes

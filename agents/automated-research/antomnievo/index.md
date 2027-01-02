@@ -16,11 +16,9 @@ AntOmniEvo is an Apache-2.0 auto-evolution framework from the ant-research organ
 
 ## What it is
 
-You provide five things once: a System (how to run your system on one evaluation instance), an Evaluator (a 0 to 1 score whose criteria is the optimization objective), train and validation instances, a TunableArtifactSchema mapping your system's tunable parts onto a directory, and the starting artifacts.
-The framework runs the loop: scheduling, budgets, selection and elimination, and persistence into a CandidateStore that is interruptible and resumable.
-A coding-agent Proposer reads failure trajectories, locates the file to edit, and lands a structured change as a new candidate's artifacts; the run delivers the best candidate's directory, which you can diff, review, and deploy, with a change lineage tying each edit to the failure evidence behind it.
-It fits any system expressible as tunable files with a repeatable, cheap evaluation: agent skill, harness, memory, or extension directories, a workflow's `pipeline.json` plus node scripts, or a single-file algorithm, and the system under optimization need not contain an LLM.
-Per-scenario Agent Skills drive the experiment setup through your coding agent, the docs are bilingual (English and Chinese), and the README cites the Mara Chain paper (arXiv 2609.35855, submitted 2026-09-25), which refines rejected candidates into stepping stones under a fixed chain depth and Pareto-filtered Top-N selection, measured on AppWorld skill optimization, TerminalBench 2.1 harness optimization, and MuSiQue retrieval-pipeline optimization.
+An auto-evolution framework that optimizes any system you can express as a directory of tunable files with a repeatable, cheap evaluation: you supply the system, an evaluator scoring zero to one, and evaluation instances, and a coding-agent proposer edits the files while the framework runs scheduling, budgets, selection, and resumable persistence.
+A run hands back the best candidate's directory to diff, review, and deploy.
+Free and open source under Apache-2.0, made by the ant-research organization.
 
 ## Status
 
@@ -81,6 +79,7 @@ A run costs your own coding-agent usage and compute, with no paid tier, so prici
 - 2027-01-01 - Volatile re-verification: recorded the December 30 late and December 31 batch (pull requests #70 to #74: the MAP-Elites hard-constraint, quality-gate, archive-capacity, and unused-select fixes and the visualizer's minimatch bump), the default-branch count at 180, and the open count re-read at 1 with the search API refusing this repository's query again.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the setup enumeration, the file-name enumerations, and the README and paper commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

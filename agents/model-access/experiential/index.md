@@ -16,11 +16,9 @@ Experiential is a YC-backed, Apache-2.0 model gateway (Rust data plane, Python c
 
 ## What it is
 
-Experiential Labs' gateway runs locally via `pip install experiential` and `exp`, or hosted at platform.experientiallabs.ai with an `xpl_` key and an Anthropic Messages-compatible surface alongside the OpenAI one.
-The routing thesis: standardize agent traces as OTel, mine representative tasks, simulate rollouts with text world models, score with an LLM judge, and fit a nearest-neighbor router on prompt embeddings.
-The team claims a compiled Rust data plane adding under 1 ms for BYOK requests, 1000+ models refreshed daily by an agent that opens PRs, and fine-tuning of a model you own via Tinker.
-A `exp capture` mode records Claude Code and Codex desktop traffic while requests go straight to the provider, which requires macOS and approving a certificate.
-The GitHub repo language reads Python; the Rust data plane claim comes from the team's README and launch post.
+A model gateway from YC-backed Experiential Labs that serves hosted, BYOK, and local models behind one OpenAI-compatible API at zero markup, with budgets, model allowlists, and per-agent attribution enforced on every request.
+It runs self-hosted from the open-source repo or on the company's hosted platform, speaking an Anthropic Messages-compatible surface alongside the OpenAI one.
+A local capture mode records agent traffic to train the routing, and enterprise plans add private networking, data residency, SSO, and security reviews.
 
 ## Status
 
@@ -129,6 +127,7 @@ My disagreeable claim: the traffic-trained router is the demo rather than the pr
 - 2026-12-28 - Push and PyPI refresh: PyPI advanced to 0.8.1 at 303 releases through the day's release-bump commit (#1696), and the gateway named the conversation upstream with a per-rung upstream_session_id (#1695), with exp-code-v0.1.17 (2026-12-16) still the newest release object; the repo pushed 2026-12-28; stars stand at their 2026-10-07 verification.
 - 2026-12-30 - Push and PyPI refresh: PyPI advanced to 0.8.2 at 304 releases through the day's release-bump commit (#1700), and the gateway narrowed a verified catalog snapshot to the pools a pinned revision reaches (#1698), with exp-code-v0.1.17 (2026-12-16) still the newest release object; the repo pushed 2026-12-29; stars stand at their 2026-10-07 verification.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the routing-pipeline walkthrough, the vendor-claims listing, and the docs commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

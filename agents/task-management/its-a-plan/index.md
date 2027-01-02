@@ -16,10 +16,10 @@ It's a Plan is an AGPL-3.0, self-hosted issue tracker and project-management pla
 
 ## What it is
 
-An open-source alternative to Linear, Jira, Trello, and Plane that runs on your own server (Docker Compose, Railway, Coolify, or Helm) with projects, boards, cycles, custom fields, dashboards, docs, and notes.
-Agents work like teammates: an internal agent runs on any model you key (the agent runtime is Mastra), an external agent runs on your machine through the @itsaplan/runner package driving Claude Code, Codex, OpenCode, Antigravity, Copilot, or a custom command, and runs start on an @mention, an assignment, or a schedule.
-Everything is reachable over a REST API with OpenAPI, an MCP server, and webhooks, with pull request links from five forges.
-Andrii Poluosmak (the croffasia identity) maintains it under AGPL-3.0, except the runner package under Apache-2.0; the Pro edition introduced with v1.8.0 (2026-10-23) is the paid path for organizations, and its license funding the Community work is stated on the pricing page.
+A self-hosted issue tracker and project-management platform, an open-source alternative to Linear or Jira, where AI agents are project members with roles, permissions, and their own assignee slots on the board beside people.
+Agents run on your own model keys, either inside the app or on your machine through a companion runner package, started by an @mention, an assignment, or a schedule.
+Everything is reachable over a documented REST API, an MCP server, and webhooks.
+Andrii Poluosmak (the croffasia identity) maintains it under AGPL-3.0, with a paid Pro edition as the path for organizations and the runner package under Apache-2.0.
 
 ## Status
 
@@ -117,6 +117,7 @@ My disagreeable claim: an assignee slot is a sharper agent interface than an MCP
 - 2026-12-31 - Raised main's unreleased count past v2.2.0 to 52 commits dated 2026-12-29 to 12-31 (re-derived from the compare's complete array under the 250 truncation line) and refreshed counts (494 forks, 176 open issues and pull requests, 87 issues and 89 pull requests by the search API, pushed 2026-12-31 on main, 4,283 npm downloads over the trailing month to 2026-12-31 for @itsaplan/runner); v2.2.0 still the newest of 38 releases.
 - 2027-01-01 - Recorded v2.3.0 (2026-12-31, published after the same day's pass read v2.2.0 newest with 52 commits unreleased: the 52-commit block shipped, led by Pro's resolving a request that needs no issue from the Team and Pro plans with a last message added and the request returning to the queue when its sender writes again or is reopened, and agents resolving and reopening requests once the actions are turned on for them) with main sitting level with v2.3.0; refreshed counts (493 forks, 378 open issues and pull requests, 87 issues and 291 pull requests by the search API, 85 contributors, pushed 2026-12-31 on main, 4,485 npm downloads over the trailing month to 2026-12-31 for @itsaplan/runner); v2.3.0 now the newest of 39 releases.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures, the release-train narratives, and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the deployment-path and tool-name enumerations and the Pro-edition version history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

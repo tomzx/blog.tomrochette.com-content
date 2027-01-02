@@ -17,8 +17,8 @@ Gemini CLI is Google's open-source terminal agent for Gemini, Apache-2.0, launch
 
 ## What it is
 
-A TypeScript CLI (`gemini`) running a ReAct loop with built-in file, shell, web-fetch, and Google Search grounding tools, GEMINI.md project context, MCP support, conversation checkpointing, and a GitHub Action for issue triage and PR review.
-It authenticated three ways: **Google OAuth (the famous free tier of 60 requests/minute and 1,000/day)**, a Gemini API key, or Vertex AI.
+A TypeScript CLI from Google that runs the Gemini models in your terminal, open source under Apache-2.0, with file, shell, and web tools, Google Search grounding, MCP support, and conversation checkpointing.
+It served individuals free through Google sign-in at 60 requests a minute and 1,000 a day until Google moved them to its successor, and enterprises on Code Assist licenses or paid API keys still use it.
 
 ## Status
 
@@ -90,6 +90,8 @@ Not for individuals, whatever the 2025 blog posts (several of which I believed a
 - 2026-12-25 - Refreshed the push date to 2026-12-24 (GitHub API), with v0.74.1 (published December 17) still the newest release.
 - 2026-12-28 - Refreshed the push date to 2026-12-28 (GitHub API), with v0.74.1 (published December 17) still the newest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command and file names and the tool enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

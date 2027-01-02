@@ -16,10 +16,9 @@ Peter Steinberger is the PSPDFKit founder who came out of retirement to create O
 
 ## What it is
 
-A personal blog with practitioner essays ("Just Talk To It", "Claude Code Anonymous", "Shipping at Inference-Speed") plus a GitHub fleet of dozens of single-purpose agent tools: CodexBar (22.2k stars as of 2026-10-04), Peekaboo, mcporter, oracle, agent-scripts, and many more, 67k+ stars across personal projects by his own count.
-He created OpenClaw, which the section's OpenClaw note records at about 390k stars with near-daily releases as of 2026-09-22, bootstrapped PSPDFKit to a nine-figure exit, burned out, retired, and then says AI pulled him back in.
-Since February 2026 he has worked at OpenAI on bringing agents to everyone, while OpenClaw moved to an independent foundation he stewards.
-The audience is builders: his Claude Code Anonymous meetups spread to at least six cities on the rule "show us what you learned, not what you sell".
+The personal blog at steipete.md publishes practitioner essays on agentic engineering, alongside a GitHub fleet of dozens of single-purpose agent tools.
+He created OpenClaw, bootstrapped PSPDFKit to a nine-figure exit, and now works at OpenAI while stewarding the independent foundation that owns OpenClaw.
+His writing and tool fleet are free and open source, and his audience is builders.
 
 ## Status
 
@@ -75,6 +74,7 @@ Not for neutral analysis or anyone allergic to hype; his incentives follow his p
 - 2026-12-23 - Rotation re-verification, every cited URL re-fetched and live: the archive still shows one 2026 post (the February 14 OpenAI announcement), the announcement thread holds at 1,449 points with 1,088 comments, followers moved to 53.9k, and CodexBar remains active (pushed 2026-12-23).
 - 2026-12-30 - Rotation re-verification, every cited URL re-fetched and live: the archive still shows one 2026 post (the February 14 OpenAI announcement), the announcement thread holds at 1,449 points, followers moved to 54.0k, and CodexBar remains active (pushed 2026-12-29).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the tool-name and star enumerations, the as-of dates, and the meetup commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

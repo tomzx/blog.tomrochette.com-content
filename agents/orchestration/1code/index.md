@@ -16,7 +16,6 @@ audience_notes: >
 
 1Code is an open-source (Apache-2.0) coding agent client from the 21st.dev team, shipped as a macOS desktop app plus web, Windows, and Linux surfaces, wrapping Claude Code and Codex behind a Cursor-like UI.
 Each chat runs in its own git worktree with diff previews and a built-in git client, sessions organize on a kanban board, and background agents run in cloud sandboxes when the laptop sleeps.
-The feature list also carried BYOK model selection, MCP servers and a plugin marketplace, automations triggered from GitHub, Linear, Slack, or git events, chat forking, voice input, and a PWA plus API for starting and monitoring agents from a phone or a script.
 
 ## Status
 
@@ -79,6 +78,7 @@ Not for adoption; if the idea appeals, evaluate Emdash or the maintained closed 
 - 2026-12-20 - Rotation re-verified: every cited URL re-fetched live except 1code.dev, 503 again on the day (the same server-trouble condition recorded 2026-12-12, kept on purpose); the archive declaration stands (repo API re-read through gh api, 2026-12-20).
 - 2026-12-27 - Re-verified in rotation: every cited URL re-fetched live except 1code.dev, 503 again this run (kept per the server-trouble ruling); the archived-and-dead record stands (repo API re-read through `gh api`).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the feature-list enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

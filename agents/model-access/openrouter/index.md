@@ -14,14 +14,9 @@ OpenRouter is the largest multi-provider LLM gateway, one API key and one prepai
 
 ## What it is
 
-A marketplace gateway founded in early 2023 by Alex Atallah (OpenSea co-founder).
-Provider token prices pass through unchanged; you fund prepaid credits and OpenRouter takes a fee on the purchase, not on inference.
-Routing variants (:nitro for speed, :floor for price, :exacto for tool-calling quality, :free and :batch) change how requests are placed, and BYOK keeps your own provider keys behind OpenRouter's routing, analytics, and fallbacks.
-The dash-suffixed ids are upstream models, not router options: OpenAI serves -pro variants of its GPT-5.6 and GPT-6 Sol/Luna/Terra lines (gpt-5.6-terra-pro, gpt-5.6-sol-pro, gpt-5.6-luna-pro, gpt-6-sol-pro, gpt-6-luna-pro, gpt-6.1-sol-pro) as its own model ids, each described as the same underlying model as its base id with reasoning.mode set to pro.
-They are provider-side serving tiers, not aggregator lines: the endpoints run on OpenAI itself (flex, fast, and ultrafast variants) and Azure, carrying OpenAI's own dated snapshot names, checked 2026-10-23.
-Endpoint token prices match the base ids exactly, so the -pro bill arrives as far more reasoning tokens per answer, not a higher rate.
-The catalog listing rows can disagree with the -pro ids: as of the 2026-12-31 read, openai/gpt-5.6-sol lists $5.50/$33 per 1M tokens with cache reads at $0.55 and cache writes at $6.875 against its -pro id's $5/$30.
-Both ids carry a 272K-prompt-token override that reads $10/$45 on the standard rows and $11/$49.50 on the base id's listing row, so long-context work pays above the headline rate.
+A hosted marketplace gateway founded by Alex Atallah (OpenSea co-founder) where provider token prices pass through unchanged: you fund prepaid credits and OpenRouter takes its fee on the credit purchase, not on inference.
+One key and one balance reach hundreds of models from dozens of providers, with automatic routing and fallback, and BYOK keeps your own provider keys behind its routing, analytics, and fallbacks.
+A free tier sits below paid tiers up to Enterprise.
 
 ## Status
 
@@ -94,6 +89,7 @@ My disagreeable claim: I would pay the 5.5% rather than run the same multi-provi
 - 2026-12-25 - Daily-churn fee re-check: the pricing page re-fetched with the fee state holding on the readable figures (Standard 5.5%, Business 8%, BYOK $25,000 a month then 5%), the models API re-read at 489 catalog entries (from 488) with tencent/hy4.1-flash the new id at $0.035/$0.1405 and -pro ids holding at 19, and the gpt-5.6-sol listing reading $5.50/$33 again, re-opening the listing-versus-endpoints gap closed on 2026-12-22; recorded in What it is and Cautions with the closure date kept; no fee change, so no price history row.
 - 2026-12-31 - Rotation re-verification: every cited source re-fetched live (all 200), the fee state unchanged on the readable figures (5.5% Standard with the $0.80 card minimum, 5% crypto with no minimum, 8% Business, BYOK $25,000 a month then 5%, the one-year credit expiry restated), and the models API re-read at 491 catalog entries with 19 ids ending in -pro, gpt-5.6-sol still listing $5.50/$33 against its -pro id's $5/$30 and gpt-6.1-sol-pro and gpt-5.6-terra-pro still priced identically to their base ids; nothing moved, so no price history row.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the routing-variant flags and the -pro model-id walkthrough with its read dates; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

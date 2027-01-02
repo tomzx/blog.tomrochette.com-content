@@ -16,10 +16,10 @@ Ray Amjad is an engineer-educator (ex-YC technical founder, Cambridge physics) w
 
 ## What it is
 
-A YouTube channel (50K subscribers as of 2026-10-04) run by Ray Amjad, who builds agent-first software under his holding company 21 Dreams (AgentStack, Impello AI, and the open-source HyperWhisper).
-Coverage is Claude Code centric: hooks, forked and nested subagents, output styles, dynamic workflows, and the monitor tool, each explained with a working demo within days of release, plus concept videos on loop engineering and verification.
+A YouTube channel run by Ray Amjad, an engineer who builds agent-first software under his holding company 21 Dreams.
+Coverage is Claude Code centric, with each release explained through a working demo within days of landing, plus concept videos on loop engineering and verification.
 Every description states that he has never accepted a sponsor and that his own products keep the channel running.
-The funnel is agenticcoding.school: a two-week cohort (the December run of "The Software Factory Engineer", 2026-12-07 to 2026-12-18, filled and concluded, the feed now directing viewers to a waitlist, and the cohort page now selling the next run, Mon 2027-01-11 to Fri 2027-01-22, under a New Year banner at 42% off until Fri 2027-01-08 with still no price figure in the page's text; the October run carried 190 lessons and the September run 237), evergreen Claude Code and Codex classes, company training, and consulting.
+The funnel is agenticcoding.school: paid cohorts, evergreen classes, company training, and consulting.
 
 ## Status
 
@@ -76,6 +76,7 @@ Not for someone who wants vendor-agnostic coverage, or who minds that the demos 
 - 2026-12-19 - Rotation re-verification, every cited URL re-fetched and live: no upload since "Anthropic's Rust Rewrite is a Masterclass in Agentic Engineering." (2026-11-27, the feed still serving 24 uploads), the December cohort run filled and concluded with the feed now pointing to a waitlist, and the cohort page moved to the next run (2027-01-11 to 2027-01-22) under a New Year banner at 31% off until 2027-01-08 with still no price figure in its text; the about page answered empty this run so the 53.9K figure keeps its 2026-12-10 as-of.
 - 2026-12-28 - Rotation re-verification, every cited URL re-fetched and live: a new upload, "How Anthropic Works Today Is How You'll Code in 2027" (2026-12-26, 16,508 views within two days), making 25 uploads between April 9 and December 26, with the November view counts moved per the feed (Rust Rewrite 17,948, Verification Layer 24,368, Code Mode 229,716 as of 2026-12-28), the about page refusing to render again so the 53.9K figure keeps its 2026-12-10 as-of, and the cohort banner deepened from 31% to 42% off until 2027-01-08 with still no price figure in its text.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the subscriber count, the product-name enumeration, and the cohort-run history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

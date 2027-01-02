@@ -16,11 +16,8 @@ TokenTracker is a free, MIT-licensed CLI and native desktop app that reads the l
 
 ## What it is
 
-One npm package, `tokentracker-cli` (Node 20 or newer), puts a `tokentracker` command on your path: the first run installs hooks into every supported tool it finds (a SessionEnd hook in Claude Code's `settings.json`, a notify hook in Codex's `config.toml`, passive log readers for the rest), syncs the usage already on disk, and opens a dashboard on localhost:7680.
-Counts land in a local SQLite store in 30-minute UTC buckets, and costs come from LiteLLM's public pricing catalog (2,200-plus models, refreshed daily with a 24-hour cache and a bundled offline snapshot) plus curated overrides for tools the catalog misses.
-Native apps ship for macOS (menu bar), Windows (system tray), and Linux (AppImage, deb, rpm), each bundling its own Node runtime and the dashboard in a native webview, with four desktop widgets, a desktop pet that reacts to coding activity, fifteen achievement tracks, and limit windows for eighteen providers.
-Three things are opt-in and networked: a public leaderboard and cross-device sync through TokenTracker Cloud (a hosted service with an account), a Skills tab that browses 250-plus public skills from GitHub and skills.sh and syncs them into your agents, and git commit attribution, which runs `git log` in each recent session's working directory so the Outcomes view can tie usage to commits.
-It is built by xiufengsun, who holds 1,508 of the commits against 97 for the next-largest contributor, as of 2026-12-17.
+A local CLI and dashboard with native desktop apps for macOS, Windows, and Linux (menu bar, tray, and widgets), limit windows for eighteen providers, and costs estimated from LiteLLM's public pricing catalog.
+It is built by xiufengsun, free and open source under MIT, with its hosted sync and history service sold as an opt-in cloud subscription.
 
 ## Status
 
@@ -101,6 +98,7 @@ Not for anyone who wants no agent-config mutation, no default telemetry, or tran
 - 2026-12-31 - Volatile re-verification: no release after v1.5.76 (read from the per_page=100 releases feed) and npm latest unchanged at 1.5.76, with the 12-31 push applying the 2027 Gemini 3.6/3.7/3.8 Flash rates by usage time (#1402) unreleased; the detection table re-counted at 53 rows on main, unchanged with the headline still reading 49; npm downloads refreshed (30,869 unchanged, window to 2026-12-30, against 761,151 for ccusage); forks 289 to 290, open issues 26 to 29 through the issues-only search with open pull requests 28 to 32 (the repos endpoint's 61 agreeing), the pushed date moved to 2026-12-31.
 - 2027-01-01 - Recorded v1.5.77 (2027-01-01, published 02:02 UTC: Meituan LongCat-2.5 and Tencent Hy4.1 flash pricing, #1400, the 2027 Gemini 3.6/3.7/3.8 Flash rates applied by usage time, #1402, shipping the rates the 12-31 bullet carried unreleased, and the Tencent Hy4 extended discount through March 2027, #1418); npm latest moved to 1.5.77 with trailing-month downloads refreshed (30,869 to 31,909, window 2026-12-02 to 2026-12-31, against 786,625 for ccusage); the unreleased wave growing through 2027-01-01 (Grok 5 Beta and Grok 5 Beta 576k pricing, #1419, BuildItOmi Arka pricing, #1420, Codex compressed sessions over 256 MB counted, #1417, and the Antigravity usage help banner accepted on macOS, #1415); the detection table re-counted at 53 rows on main, unchanged with the headline still reading 49; the Compared-to figures swept per the sibling-count ruling (Tokscale 69 to 70 named stores, Token Monitor 56 to 59 named tools, owed by the 12-31 and v0.118.0 sweeps); forks 290 to 292, open issues unchanged at 29 through the issues-only search with open pull requests 32 to 42 (the repos endpoint's 71 agreeing), the pushed date moved to 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install and hook-registration steps, the feature enumerations, and the contributor-count trail; the contributors reference grounding only that removed content went with it.
 
 ## See also
 
@@ -119,7 +117,6 @@ Not for anyone who wants no agent-config mutation, no default telemetry, or tran
 - https://www.tokentracker.cc/cloud - the Cloud purchase page, fetched 2026-11-29
 - https://registry.npmjs.org/tokentracker-cli - npm latest 1.5.77 (re-fetched 2027-01-01; the 1.5.66 the 12-22 reference carried swept here), package first published 2026-03-20, MIT
 - https://api.github.com/repos/xiufengsun/TokenTracker/releases - the release feed behind the last-release fact, newest v1.5.77 (2027-01-01); the v1.5.45 tag answers 404, shipped to npm without a GitHub release
-- https://api.github.com/repos/xiufengsun/TokenTracker/contributors - the xiufengsun 1,392 and minh-tg 97 commit split
 - https://raw.githubusercontent.com/xiufengsun/TokenTracker/main/LICENSE - the MIT license text, copyright 2026 xiufengsun
 - https://hn.algolia.com/api/v1/search?query=%22TokenTracker%22&tags=story - zero stories, the empty Hacker News footprint this note states
 - https://blog.starmorph.com/blog/ai-token-throughput-tracking-tools - a third-party guide (2026-03-27) cataloging thirty-plus token trackers without this one, the closest thing to outside scrutiny found

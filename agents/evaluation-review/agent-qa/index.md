@@ -16,11 +16,9 @@ agent-qa is vostride's self-improving QA agent that runs plain-English user jour
 
 ## What it is
 
-An npm-distributed CLI (Node 24+) plus a local dashboard that executes natural-language YAML tests: Playwright drives an actual browser on web, Appium an actual device or emulator on Android and iOS, and a separate verifier must agree each step is done before a verdict records.
-Tests, configuration, hooks, and the memidex knowledge store are files in your repository, reviewable in pull requests, while the `.agent-qa/` run evidence stays machine-local or uploads as CI artifacts.
-Self-improvement turns validated run lessons into reviewable records, and marking a verdict wrong corrects the knowledge or the test in the same call.
-Coding agents drive it through an MCP server (20 tools) and four skills; CI runs it with exit codes carrying the verdict and JUnit output.
-Made by vostride, the project of founder Pranshu Chittora, licensed Apache-2.0 since the 2026-12-28 relicensing (the repository carried FSL-1.1-ALv2 with an Apache-2.0 future-license grant before that date, and the old license file still sits beside the new one).
+agent-qa is a self-improving QA agent that runs plain-English user journeys against your actual web and mobile apps, judging each step on screen and keeping the evidence of every verdict.
+It is an npm-distributed CLI with a local dashboard, driving real browsers through Playwright and real Android and iOS devices through Appium, with its tests and learned knowledge kept as reviewable files in your repository and its runs fit for CI.
+Made by vostride, the project of founder Pranshu Chittora, licensed Apache-2.0.
 
 ## Status
 
@@ -88,6 +86,7 @@ Not for anyone wanting a proven adoption base or benchmark numbers someone else 
 - 2026-12-25 - Corrected the Pricing sourcing: the product page no longer carries the explicit no-paid-tier, no-hosted-lock-in, no-seat-fee wording recorded through 2026-12-19 (it still publishes no pricing page and still tells teams to bring their own model), so Pricing now reads from what the page shows today.
 - 2026-12-29 - Recorded the relicensing: a 2026-12-28 commit added an Apache-2.0 LICENSE at the root (what GitHub now detects) while LICENSE.md still carries FSL-1.1-ALv2 with its future-license grant, retiring the fair-source caution's terms and the OSI-approval fragment of the bottom line; v0.3.16 (2026-12-28, improved web observation and a session reference table) recorded as the newest release with npm tracking it, and the trailing-month download figure refreshed from 5,427 to 5,896 (window 2026-11-29 to 2026-12-29).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the engine detail, the file and tool enumerations, and the relicensing history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

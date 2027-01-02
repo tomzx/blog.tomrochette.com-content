@@ -16,10 +16,10 @@ Backlog.md is an MIT-licensed, markdown-native task manager and kanban visualize
 
 ## What it is
 
-Install with `npm i -g backlog.md` and any folder becomes a project board: tasks live as markdown files with acceptance criteria and a reusable Definition of Done, `backlog board` paints a live kanban in the terminal, and `backlog browser` serves a local drag-and-drop web UI.
-The pitch is aimed squarely at the agent era: agents produce more code than you can read, so you review the task spec and the implementation plan before the code exists, one task equals one context window equals one PR.
-It works with Claude Code, Codex, Gemini CLI, Kiro, Cursor, and anything MCP-compatible, auto-configuring them on demand, and the project dogfoods hard: nearly all of its own code is written by agents working through its own backlog.
-It is maintained under the MrLesk identity, with the Devoxx Belgium 2026 talk ([From running a dark software factory to owning my code again with Groma.md](https://mrlesk.com/talks)) carrying the method to a stage.
+A markdown-native task manager and kanban visualizer for any git repository: every task is a plain markdown file with acceptance criteria and a reusable Definition of Done, viewed as a live kanban in the terminal or a local web UI.
+It is aimed at the agent era: agents produce more code than you can read, so you review each task's spec and implementation plan before the code exists.
+It works with the major coding agents and anything MCP-compatible, and nearly all of its own code is written by agents working through its own backlog.
+It is maintained under the MrLesk identity, free and open source under MIT.
 
 ## Status
 
@@ -100,6 +100,7 @@ My disagreeable claim: its three checkpoints are what spec-driven development ac
 - 2026-12-28 - Recorded v2.1.1 (2026-12-27: `--revision` guarded edits across tasks, drafts, docs, and decisions with the view commands printing the revision, damaged task headers named instead of silently dropped, and tasks waiting for you marked in the terminal) with main one chore commit past the tag (the package.json version sync); refreshed counts (79 open issues and pull requests, 58 issues and 21 pull requests by the search API, pushed 2026-12-27); v2.1.1 now the newest release.
 - 2026-12-30 - Raised main's unreleased count past v2.1.1 to 8 commits dated 2026-12-27 to 12-29 (BACK-1173 to BACK-1178: task-view sorting, JSON config output, marker-required task sections with legacy migration, terminal question key fixes, last-Backlog reopening, TUI color test isolation, CI-gated task PR merges, and restored PR approval instructions) and refreshed counts (86 open issues and pull requests, 62 issues and 24 pull requests by the search API, pushed 2026-12-29 on main, 246,266 npm downloads over the trailing month to 2026-12-29); v2.1.1 still the newest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures, the release-train narratives, and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the command and tool-name enumerations, and the talk mention, and removed the talks reference that grounded only that removed line; the facts and the remaining references still ground claims.
 
 ## See also
 
@@ -116,4 +117,3 @@ My disagreeable claim: its three checkpoints are what spec-driven development ac
 - https://api.github.com/repos/MrLesk/Backlog.md/releases - the release list, v2.1.1 (2026-12-27) the newest release
 - https://groma.md - the companion product the integration names (resolves to its GitHub repository)
 - https://api.github.com/repos/MrLesk/groma.md - the companion repo, as of 2026-10-10
-- https://mrlesk.com/talks - the Devoxx Belgium 2026 talk demonstrating the method on stage

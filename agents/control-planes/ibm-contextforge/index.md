@@ -16,11 +16,9 @@ IBM ContextForge (IBM/mcp-context-forge) is an Apache-2.0 gateway, registry, and
 
 ## What it is
 
-A Python and FastAPI application you deploy from PyPI (`mcp-contextforge-gateway`), a GHCR container, Docker Compose, or Helm, over SQLite in development and PostgreSQL plus Redis in production, with Redis-backed federation scaling to multi-cluster Kubernetes.
-It runs as a fully compliant MCP server: MCP servers, A2A agents, and legacy REST or gRPC services (translated to MCP on the fly) register through an admin UI, and clients see one unified endpoint with auth, retries, and rate limiting in front of everything.
-The governance surfaces are enterprise identity ones: RBAC roles and teams, multi-tenant workspaces, SSO through Keycloak, Okta, Microsoft Entra ID, IBM Security Verify, GitHub, or Google, OAuth 2.0 with user-scoped tokens, and metadata tracking with audit trails.
-Security defaults are strict for the category: the gateway fails fast at startup without configured secrets, requires JTI and expiry claims on tokens, keeps public registration off, and applies fail-closed SSRF allowlists to cross-gateway routing.
-IBM announced it as the ContextForge MCP Gateway 1.0.0 Beta on December 15, 2025, and the same post named IBM Elite Support (24x7x365 with a 2-hour SLA) as the paid support path; the project is maintained by IBM, led by Mihai Criveti, a Distinguished Engineer.
+A self-hosted gateway, registry, and proxy that federates MCP servers, A2A agents, and REST/gRPC APIs behind one authenticated endpoint with RBAC, rate limits, SSO, and audit trails.
+It runs as a fully compliant MCP server, deployable from PyPI, a container, or Helm, scaling to multi-cluster Kubernetes with secure-by-default settings.
+Free and open source under Apache-2.0, made and maintained by IBM, with paid Elite Support sold separately.
 
 ## Status
 
@@ -89,6 +87,7 @@ Not for model-cost governance, not for built-in policy verdicts without plugin w
 - 2026-12-27 - Volatile refresh: the counters refreshed by type (829 open issues, 350 open pull requests as of 2026-12-27) with the default branch holding at the Release/1.1.4 merge (#8006) and the 2026-12-24 repository push landing off it.
 - 2027-01-01 - Volatile refresh: the counters refreshed by type (839 open issues, 350 open pull requests as of 2027-01-01) with the default branch holding at the Release/1.1.4 merge (#8006) and the 2026-12-31 repository push landing off it.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures, the release-train narratives, and the adoption commentary, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the deployment-path and SSO-provider enumerations and the launch-history line; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

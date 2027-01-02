@@ -16,14 +16,9 @@ Okto Pulse (OktoLabsAI/okto-pulse) is an Elastic-2.0 local-first SDLC workbench 
 
 ## What it is
 
-`pip install okto-pulse` starts one Python process serving a web UI and API on port 8100 and an MCP server on 8101, with all state local under `~/.okto-pulse/` in SQLite plus an embedded graph database.
-The same vendor ships a sibling product, [Okto Nexus](https://github.com/OktoLabsAI/okto-nexus) (`okto-nexus` 0.6.2 on PyPI, under the same Elastic License 2.0 plus SaaS/Branding Addendum): a local-first MCP coordination hub where agents in one repository get durable identities, presence, messages, inboxes, handoffs, artifacts, an event log, and governance controls without a cloud broker.
-The platform page now lists a third product alongside them, [Okto Neuron](https://oktolabs.ai/platform/neuron/) (formerly Marginalia, 0.3.1, Elastic-2.0 source-available): a local-first knowledge-graph memory that extracts claims from Markdown notes and serves them over MCP with byte-range citations.
-The 0.6.x README reworks that hub as a local team: one `okto-nexus serve` program runs a dashboard on 8202, an MCP server at `/mcp`, and a REST API over one SQLite database in `~/.okto_nexus`, starts the harnesses you already use (Claude Code, Codex, Antigravity, and Pi named), and gives each agent Nexus tools with a key that ends with its process, with the README documenting agents that create agents, exchange messages and handoffs, and share files and rules; the 0.3.2-era single-winner dispatch flags, the eight runtime tools beside memory's three, and the R4 execution-status ladder with its four-adapter caveat no longer appear on it.
-The architecture splits into `okto-pulse-core`, which owns the SDLC domain, the governance gates, and knowledge-graph contracts as pure protocol seams, and `okto-pulse`, which supplies every concrete mechanism (SQLite, the Okto Grafx graph engine, the filesystem, scheduler, and MCP host); an unfilled slot fails closed rather than silently defaulting.
-The gates cover resource readiness, spec coverage across acceptance criteria, requirements, business rules, API contracts, decisions, and test scenarios, plus task validation, test evidence, architecture findings, and sprint closure.
-Tasks cannot start until the parent spec has the required scenario coverage, done transitions are held while unresolved issues remain, and test cards require evidence before being marked passed or failed.
-An embedded knowledge graph keeps decisions, constraints, bugs, and learnings queryable with provenance across sessions.
+A local-first SDLC workbench that runs coding agents over MCP behind named governance gates, refusing status transitions until spec coverage, validation, and test evidence are in place.
+It runs locally as one Python process serving a web UI, an API, and an MCP server, with all state stored on your machine, and an embedded knowledge graph keeps decisions and evidence queryable across sessions.
+Source-available under Elastic License 2.0, published by OktoLabs.
 
 ## Status
 
@@ -87,6 +82,7 @@ The README describes a possible SaaS edition and a core-and-community split, but
 - 2026-12-25 - Full rotation re-verification: every cited URL re-fetched and live (the README's platform table still reading Core MCP tools 285 with 17 named governance gates and its In development: 0.4.3 line, the docs site serving, the sibling at PyPI 0.3.2), PyPI still at 0.4.2 with the v0.4.3 tag thirty-eight days on, the product and Neuron pages both serving a Cloudflare challenge to plain and browser fetchers so their figures carry from the 2026-12-13 product read and the 2026-12-19 Neuron read, and the counters refreshed (19 open items, 9 issues and 10 pull requests by the search API), stars exempt.
 - 2027-01-01 - Full rotation re-verification: every cited URL re-fetched and live (the README still reading 285 Core MCP tools with 17 named governance gates and its In development: 0.4.3 line, the docs site serving, PyPI still at 0.4.2 with the v0.4.3 tag forty-five days on, the product and Neuron pages both serving a Cloudflare challenge again so their figures carry from the 2026-12-13 product read and the 2026-12-19 Neuron read, and the counters unchanged at 19 with 9 issues and 10 pull requests), stars exempt; and the sibling moved: okto-nexus reached 0.6.2 on PyPI (2027-01-01, from 0.3.2), its README reworked as a local teams hub (dashboard on 8202, Claude Code, Codex, Antigravity, and Pi named as harnesses, per-agent keys that end with their process) with the 0.3.2-era dispatch flags, tool counts, and R4 ladder gone from it.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the sibling-product and architecture enumerations, and the version history; the references grounding only the removed sibling content went with it.
 
 ## See also
 
@@ -102,7 +98,4 @@ The README describes a possible SaaS edition and a core-and-community split, but
 - https://api.github.com/repos/OktoLabsAI/okto-pulse - the issue and pull request counts and the default branch's push date
 - https://pypi.org/pypi/okto-pulse/json - the release channel: 0.4.2 published 2026-10-28, Elastic-2.0 license metadata
 - https://oktolabs.ai/platform/pulse/ - product site: workflow, gate and tool counts, value proposition
-- https://oktolabs.ai/platform/neuron/ - the Neuron product page: Marginalia rename, 0.3.1, Elastic-2.0, byte-range provenance, five MCP tools
-- https://github.com/OktoLabsAI/okto-nexus - the sibling product's README: serve ports, tool counts, SQLite/WAL storage, dashboard, licensing
-- https://pypi.org/pypi/okto-nexus/json - okto-nexus 0.6.2 under Elastic License 2.0 plus the SaaS/Branding Addendum (re-checked 2027-01-01)
 - https://docs.oktolabs.ai - documentation index: install, quickstart, MCP setup, knowledge graph

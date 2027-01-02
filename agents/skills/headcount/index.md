@@ -16,12 +16,9 @@ Headcount is an MIT-licensed plugin marketplace, installable into Claude Code, C
 
 ## What it is
 
-A Markdown-only repository built by Chris Brock, packaged as sixteen plugins, one combined plugin for the Claude plugin directory (added by pull request #66 on 2026-12-19, not yet named in the README's install sections), and a searchable org chart page on GitHub Pages. Since 2026-11-30 it also publishes a generated skill directory (a page per skill with the steps to add it to each tool) and ships an eval harness whose first full run, on 2026-11-30, loaded the right skill in 179 of 179 trigger requests on claude-opus-5-5, its same-day rerun on claude-sonnet-5-5 also at 179 of 179 (177 exact).
-Skills load on request match (`security:threat-modeling`, `finance:unit-economics`) or by direct invocation (`/finance:financial-modeling`), so a project installs only the departments it needs.
-Security and Legal & Risk are reviewer-class: their blocking findings cannot be overruled by the department under review, which is why they report to the chief executive.
-The README's install sections now cover Claude Code (`/plugin install security@headcount`), ChatGPT and Codex (each department its own plugin in the ChatGPT plugin directory, two listed and fourteen packaged but not yet listed, with the repository usable as a marketplace meanwhile), GitHub Copilot CLI (`copilot plugin marketplace add cbrock84/headcount`), Cursor (the repository as a plugin marketplace), and Gemini CLI (one skill at a time by path), with the Copilot, Cursor, and Gemini steps following each tool's published format and, by the README's own account, not run end to end.
-Skills that answer questions an outside authority settles cite those authorities, 184 sources so far, each annotated with what you may legally do with it (125 of the 184 are quotable).
-Each department also ships an agent charter in `.claude/agents/`, so a department can be delegated to as a subagent with its own write surface.
+An MIT-licensed, Markdown-only plugin marketplace built by Chris Brock that organizes about 173 skills into 16 corporate departments under a chief executive, each department independently installable into Claude Code, ChatGPT and Codex, GitHub Copilot CLI, Cursor, and Gemini CLI.
+Skills load on request match or by direct invocation, departments own exclusive write surfaces that CI enforces, and the Security and Legal & Risk departments are reviewer-class whose blocking findings cannot be overruled.
+Skills that answer questions an outside authority settles cite those authorities, each annotated with what you may legally do with it, and a searchable org chart plus a per-skill directory sit on GitHub Pages.
 
 ## Status
 
@@ -95,6 +92,8 @@ My disagreeable claim: the sixteen-department metaphor is mostly packaging, the 
 - 2026-12-31 - Volatile refresh on the pushed signal found the project dead a third time: the worklist pass read the repository at pushed_at 2026-12-31T07:15Z with main carrying its most active morning (five merges: #63 a headcount connector with a named address, OpenAI's domain check, and a manual deploy workflow, #74 the sources catalogs refreshed and released as 1.2.1, the repository's first version number, #73 an external audit-must-fix batch, #47 a full-a reviewer added to OpenSiRO, and #62 README pack links), then the repository (queried twice), the cbrock84 account, the events feed, the raw README, and the github.com page all answer 404 against sibling calls served fine, with both Pages deployments dead too this time, matching the first deletion's signature, so the Status moves from active to dead with the 2026-12-31 readings kept; the matrix Kind cell and the index one-liner moved with it.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the feature-arrival history, and the eval and source counts; the facts and the references that still ground claims are unchanged.
+
 ## See also
 
 - [Agent-Native](../agent-native/index.md) - the other curated pack in this category, vendor funnel versus neutral org chart

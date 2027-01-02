@@ -10,16 +10,16 @@ audience_notes: >
   Assumes you know what Claude Code, MCP, and a git worktree are.
 ---
 
-cc-haha is a source-available desktop workbench for Claude Code and other agents, packing sessions, worktree launches, diff review, MCP and subagent management, a skills marketplace, and scheduled tasks into one macOS, Windows, and Linux app, under the cc-haha Community Source License since October 2026, at version 1.1 since December 22, 2026 with an Anthropic exclusion added.
+cc-haha is a source-available desktop workbench for Claude Code and other agents, packing sessions, worktree launches, diff review, MCP and subagent management, a skills marketplace, and scheduled tasks into one macOS, Windows, and Linux app under the cc-haha Community Source License.
 
 **cc-haha is the broadest Claude Code GUI in this category, and its 8,609 forks against 15,023 stars say its audience lives in an ecosystem this section's other evidence channels barely reach.**
 
 ## What it is
 
-A local-first workbench that wraps Claude Code in a GUI: multi-session management with global search, branch and worktree launches, diff review, a built-in browser preview, graphical permission approvals, and model selection across Claude, ChatGPT, Grok, presets, and local endpoints.
-The agent layer is managed visually too: MCP servers and subagents get their own management screens, Agent Teams gives multi-agent collaboration a workbench, and dynamic workflow orchestration sits above the sessions.
-The long tail is unusually wide: model request tracing, image generation, a skills marketplace, Computer Use (on macOS it drives other apps without occupying your mouse and keyboard), desktop pets, H5 remote access, IM access over WeChat, Feishu, DingTalk, Telegram, WhatsApp, WeCom, QQ, and Slack, and scheduled tasks.
-It is built by NanmiCoder in TypeScript, documented first in Chinese with an English README, and distributed as desktop builds through its releases.
+A local-first workbench that wraps Claude Code in a GUI: multi-session management with global search, branch and worktree launches, diff review, a built-in browser preview, graphical permission approvals, and model selection across hosted models, presets, and local endpoints.
+The agent layer is managed visually too: MCP servers and subagents get their own screens, Agent Teams coordinates multiple agents, and workflow orchestration sits above the sessions.
+A wide feature tail adds a skills marketplace, Computer Use that drives other apps on macOS, remote access, IM access over eight chat platforms, and scheduled tasks.
+Built by NanmiCoder in TypeScript and distributed as free desktop builds for macOS, Windows, and Linux under the source-available Community Source License.
 
 ## Status
 
@@ -96,6 +96,7 @@ Not for teams that need an English-first project, a 1.0 stability guarantee, or 
 - 2026-12-28 - Rotation re-verification with every cited URL re-fetched live: the LICENSE file still carries the Community Source License 1.0 text, the release train unchanged at v0.9.6 (December 14) with the repository pushed December 23, 2026 (not archived, license field still NOASSERTION), the README's eight-channel IM list standing, the HN search still returning zero stories, and the marketing site's headless render re-run still carrying the Free & open source badge and the free-and-open-source FAQ answer against the source-available license.
 - 2027-01-01 - Rotation re-verification with every cited URL re-fetched live, and the license record corrected: the LICENSE file now carries the cc-haha Community Source License 1.1, adopted by commits on 2026-12-22 and adding the No Claude Anthropic exclusion (no rights for Anthropic or entities it controls, crawler, training, and evaluation use barred, independent Claude users unexcluded, commercial permission unable to waive it), so the 2026-12-28 rotation's unchanged-1.0 reading is withdrawn; the release train unchanged at v0.9.6 (December 14) with the repository pushed December 29, 2026 (NOASSERTION license field still the expected reading), the README's eight-channel IM list standing, the HN search still returning zero stories, and the marketing site's headless render re-run still carrying the Free & open source badge and FAQ answer, now lagging the 1.1 amendment too.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the IM-platform enumeration and the documentation commentary, and trimmed the definition's license-version history; the facts and the references are unchanged.
 
 ## See also
 

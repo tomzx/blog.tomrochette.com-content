@@ -16,10 +16,9 @@ AI-DLC is AWS Labs' harness-neutral implementation of the AI-Driven Development 
 
 ## What it is
 
-A MIT-0 repository and `aidlc` installer (no Bun or Node required) that packages one hand-authored methodology core into per-harness runtimes for Claude Code, Kiro CLI, Kiro IDE, Codex CLI, Cursor, opencode, and GitHub Copilot; you invoke `/aidlc <request>` and the engine routes it into one of 11 workflow profiles.
-The workflow spans 5 phases and 33 stages from initialization through operation, worked by 14 agents (11 domain experts, 2 reviewers, and an adaptive composer), stopping at human approval gates and recording a 145-event audit trail with persistent state and learned team rules.
-The methodology behind the repo comes from AWS principal solutions architect Raja SP (blog post July 31, 2025): AI plans and asks, humans decide, teams elaborate together ("Mob Elaboration"), and sprints become "bolts" measured in hours or days.
-Amazon's own docs position it as the successor to retrofitting AI onto human processes, and the repo's provider story quietly favors the house: `aidlc config providers` can apply Amazon Bedrock settings, and Kiro needs no provider answer because model access comes with Kiro.
+A whole-lifecycle delivery-method engine from AWS Labs: coding agents run its gated, audited workflow, where AI plans and builds, humans decide at approval gates, and the work leaves a persistent audit trail.
+It installs natively into Claude Code, Kiro CLI and IDE, Codex CLI, Cursor, opencode, and GitHub Copilot.
+Free and open source under the MIT-0 license, with the methodology authored by AWS principal solutions architect Raja SP.
 
 ## Status
 
@@ -99,6 +98,7 @@ Not for solo work, and not for anyone who wants a process layer with no vendor's
 - 2026-12-31 - Volatile refresh: pushed_at 2026-12-31 with main last committing 2026-12-30 (the fix batch: the second-dispatch contribution-file fix (#4452), the review finding's backslashes kept (#4765), the team fetch before Build and Test (#4747), the workspace scan's eight new code file types (#4776), the Continue-automatically review-point notice (#4789), and bounded question-history delivery in resume (#4395), beside the reverse-engineering and docs commits (#4755, #4746, #4733)), the nightly preview train cutting daily (v2.12.1-preview.20261229.1 published 2026-12-30), v2.12.0 still the newest stable release.
 - 2027-01-01 - Volatile refresh: pushed_at 2027-01-01 with main carrying the 01-01 commits (the unattended-run stop (#4799), the mid-chat memory-file change delivered with the rest pointed at (#4778), slide-by-slide PowerPoint reading with speaker notes (#4679), the fresh-clone named-space fix (#3606), and the approved Unit build wait (#4319)), no new release, v2.12.0 still the newest stable release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the installer and invocation commands, the phase and agent enumerations, and the docs commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

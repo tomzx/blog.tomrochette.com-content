@@ -15,11 +15,9 @@ git-lrc is a free commit-time AI code review CLI from Hexmos that hooks `git com
 ## What it is
 
 **The bet is that the commit, not the pull request, is the last moment where fixing agent-written code is cheap.**
-A one-command install sets up a global git hook: every commit first opens a browser review UI with inline LLM comments over the staged diff, and the developer chooses commit, commit and push, or skip.
-Newer surfaces round out the loop: an Issue Navigator filters findings by severity and risk category and can hand them straight to your coding agent, and every completed review also generates a short Summary Deck slide summary.
-Each decision is written into the commit message (`ran (iter:3, coverage:85%)`, `vouched`, or `skipped`), so review behavior becomes part of repository history.
-Reviews run on Gemini by default through the LiveReview cloud, with bring-your-own keys for OpenAI, Claude, DeepSeek, OpenRouter, Atlas Cloud, and Anthropic-compatible endpoints, and a bundled claude-lrc plugin exposes the same loop as Claude Code slash commands.
-It is a Go binary from Hexmos (the company behind the LiveReview platform), source-available under a modified Sustainable Use License whose text (LICENSE.md, read 2026-12-02) permits self-hosting, internal business use, and modifications for your own use, and prohibits resale, offering it as a hosted or competing service, and commercial redistribution of modified versions.
+git-lrc hooks into git commit and reviews the staged diff in an inline browser review, where the developer chooses to commit, commit and push, or skip, and every decision is recorded as an attestation in the commit's git log.
+Reviews run through Hexmos's LiveReview cloud by default, with bring-your-own model keys supported.
+It is a Go binary from Hexmos, the company behind the LiveReview platform, source-available under a modified Sustainable Use License that permits self-hosting and internal use but forbids resale and commercial redistribution.
 
 ## Status
 
@@ -98,6 +96,7 @@ My disagreeable take: recording review attestations in commit messages is the mo
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live and the claim-bearing pages re-read (the price bands and tier contents standing, the free tier's LiveReview-AI-included contents and 3-team-member cap standing, the license's fair-code terms standing, the README's Issue Navigator and Summary Deck sections standing with the AppSumo banner still removed, the AppSumo listing live at the $59 Tier 1 for 100K reviewed LOC per month, the 9-point Show HN unchanged, and the Agent Skills Hub eval line standing); no release or push movement (pushed December 18, main's latest commit the same Update README commit, v0.6.24 still the latest of 58 releases); no factual drift.
 - 2027-01-01 - Volatile re-verification: no movement (pushed still December 30, main's latest commit still the December 18 Update README commit, v0.6.24 still the latest of 58 releases); no factual drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install framing, the surface-name inventory, and the command, provider, and license-file enumerations with the fetch date; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

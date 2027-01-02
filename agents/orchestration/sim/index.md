@@ -16,9 +16,9 @@ Sim is the Apache-2.0, YC X25-backed open-source workspace for building, deployi
 
 ## What it is
 
-A collaborative workspace where agent systems are built visually on a canvas, through chat, or in code, with a knowledge base, tables, files, and block-by-block run logs (sim.ai, docs.sim.ai).
-It is TypeScript, self-hosted via Docker or rented as Sim Cloud, built by the Sim Studio team out of Y Combinator X25 (Launch HN, 2025-05-21).
-The repo sits at 29,812 stars with 3,853 forks, Apache-2.0, created 2025-01-05, and its description claims 100,000+ builders (GitHub API, as of 2026-10-13).
+A collaborative workspace where AI agent workflows are built visually on a canvas, through chat, or in code, with a knowledge base, tables, files, and block-by-block run logs.
+It is TypeScript, self-hostable via Docker or rented as Sim Cloud, and built by the Sim Studio team out of Y Combinator X25.
+Free and open source under Apache-2.0.
 
 ## Status
 
@@ -110,6 +110,7 @@ Not for coding-agent orchestration, and not for anyone needing long-term API sta
 - 2026-12-25 - Volatile refresh: recorded v0.9.91 (2026-12-23) as the train head with the push refreshed to 2026-12-25 (repo-level, GitHub API); the Status prose had lagged the cell's v0.9.90.
 - 2026-12-29 - Volatile refresh: recorded the train moving to v0.9.92 (2026-12-28).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the star and fork figures, the adoption claim, and the dated launch note; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

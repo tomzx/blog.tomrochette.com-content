@@ -17,8 +17,7 @@ The Pragmatic Engineer is Gergely Orosz's engineering newsletter that brings an 
 ## What it is
 
 A long-running engineering newsletter (and podcast) by Gergely Orosz, author of The Software Engineer's Guidebook.
-Its AI coverage is systematic: tooling adoption surveys, printed case studies of teams using coding agents, and interviews with practitioners like Steve Yegge on agent workflows.
-It consistently runs the data-gathering (AI tooling surveys) that individual tool blogs cannot, giving it a rare empirical angle on adoption.
+Its AI coverage is systematic: tooling adoption surveys, case studies of teams using coding agents, and interviews with practitioners like Steve Yegge on agent workflows.
 
 ## Status
 
@@ -80,6 +79,7 @@ Not for someone chasing pure hands-on tool detail who resents a paywall.
 - 2026-12-23 - Rotation re-verification, every cited URL re-fetched and live: Status extended with the four issues since the 2026-12-10 Pulse (the free 2026-12-15 Exact AI-native-language deep dive, the free 2026-12-16 Angie Jones agent interview, the paid 2026-12-17 Pulse on Microsoft's largest-ever outage and the open-model lobbying war, and the free 2026-12-22 essay-challenge winners, part 2), and the subscriber figure recorded as holding above 1,100,000 (per the feed, site, and issue pages fetched this run).
 - 2026-12-30 - Rotation re-verification, every cited URL re-fetched and live: Status extended with the free 2026-12-23 year-in-review "The Pragmatic Engineer in 2026", and the subscriber figure recorded as holding above 1,100,000 (per the feed, site, and issue page fetched this run).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the comparative commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

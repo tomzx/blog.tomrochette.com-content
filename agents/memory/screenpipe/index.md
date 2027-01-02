@@ -17,12 +17,10 @@ Screenpipe is a source-available local capture engine (YC S26) that continuously
 
 ## What it is
 
-A Rust engine with a Tauri desktop app and a CLI (`npx screenpipe record`) from Negentropy Labs, Inc. (founder Louis Beaumont).
-Capture is event-driven: a screenshot is paired with the OS accessibility tree when something changes, falling back to OCR, while system and microphone audio are transcribed locally with Whisper.
-Everything lands in a local SQLite store with FTS5 search, a REST API on localhost:3030, and an MCP server (`npx screenpipe-mcp`) that Claude Desktop, Cursor, and coding agents query.
-Pipes are scheduled AI agents defined as markdown files, with YAML frontmatter permissions (allowed apps, windows, content types, time ranges) enforced in three deterministic layers rather than by prompting.
-`npx screenpipe setup` wires skills and MCP into Claude Code, Codex, Gemini CLI, Cursor, and OpenCode.
-The README has led with workflow discovery and off-platform automation since its 2026-11-17 reframe (pull request #7972): screenpipe maps a repeated workflow from a few observed runs (trigger, steps, decisions, exceptions, and links back to the source captures), you review it, and the reviewed workflow runs in any harness (Screenpipe Cloud, Zapier, n8n, Claude Code, Codex, or your own agent) over MCP, the REST API, the SDK, or a pipe, so the capture timeline is now also the evidence base for automating the work it recorded (as of 2026-12-07).
+A source-available local capture engine from Negentropy Labs, Inc. (founder Louis Beaumont, YC S26): a Rust engine with a desktop app and a CLI that continuously records screen, audio, and meetings into a searchable local timeline, with event-driven capture and audio transcribed locally.
+Agents reach the store over a localhost REST API and an MCP server, and skills and MCP wire into Claude Code, Codex, Gemini CLI, Cursor, and OpenCode.
+Its "pipes" are scheduled AI agents defined as markdown files with permissions enforced deterministically rather than by prompting, and the engine can map a repeated workflow from a few recorded runs and hand the reviewed workflow to other harnesses.
+The Screenpipe Commercial License makes personal and non-commercial use free and commercial use paid.
 
 ## Status
 
@@ -124,6 +122,7 @@ Not for privacy-strict environments, commercial use without a license budget, or
 - 2026-12-31 - Volatile re-verification: recorded app-v2.7.230 (December 31, published after the December 30 pass read the train at app-v2.7.228 with zero commits pending, the lead moved; no app-v2.7.229 release object exists): signed desktop branch previews as workflow artifacts (#8288), the Windows hosted desktop release target paths and CMake profile layout fixes (#8289, #8290), the Windows ARM64 Whisper generator preserved (#8291), the launch cause in one app_started event (#8294), and startup retention verification (#8292); zero commits past the tag; the push date refreshed to 2026-12-31.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the CLI command mentions, the README-reframe history, and the workflow walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,11 +16,9 @@ Continuous Claude is an MIT-licensed Bash script, with a PowerShell runner for W
 
 ## What it is
 
-One iteration creates a branch, runs the selected agent on your prompt, pushes, opens a pull request, waits for the required checks and code reviews, merges once they pass, pulls the updated main branch, and repeats.
-A `SHARED_TASK_NOTES.md` file holds the handoff notes, and the loop stops early when several agents judge the task complete.
-It installs with one `curl` of an install script into `~/.local/bin`; the PowerShell 7 runner supports the core loop, both providers, reviewer passes, shared notes, duration and cost limits, and GitHub pull requests, while worktree management, self-update, and the automatic CI and comment retry workflows stay in the Bash runner only.
-The prerequisites are Claude Code or Codex CLI, the GitHub CLI, and `jq`, and pull request automation needs a GitHub remote because self-hosted forges such as Gitea use different APIs.
-Anand Chowdhary created it on 2025-11-15 for a contract job that asked for a jump from zero to 80 percent test coverage, as MIT code.
+A developer tool that runs Claude Code or Codex in a loop where each iteration lands as a pull request judged by GitHub's own checks and reviews, with shared notes carrying context between iterations and the loop stopping early when the agents judge the task done.
+It ships as a Bash script for macOS and Linux with a PowerShell runner for Windows, and it automates GitHub-hosted pull requests only.
+Free and open source under MIT, created by Anand Chowdhary.
 
 ## Status
 
@@ -75,6 +73,7 @@ Not for a repository whose tests cannot judge the work, or for a loop left runni
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); quiet on main since 2026-10-29 with v0.24.9 (2026-09-27) still the latest release, no factual drift.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); quiet on main since 2026-10-29 with v0.24.9 (2026-09-27) still the latest release, no factual drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue evidence, and the last release per the owner Status ruling, removing the star and fork figures, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the pipeline walkthrough, the file names, and the origin-story date; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,10 +16,9 @@ AutoDev is Phodal's MPL-2.0 multi-agent coding development platform written on K
 
 ## What it is
 
-A Kotlin Multiplatform codebase whose shared mpp-core module holds the agent engine, tools, MCP integration, and AGENTS.md loading, with mpp-idea and mpp-vscode as IDE frontends and CLI, web, and desktop shells around them.
-Xiuper's top-level agents are Document, Coding, Review, ChatDB, and Artifact, backed by nine specialized subagents (analysis, error recovery, NanoDSL UI, charts, codebase investigation, domain dictionary, SQL revision, E2E testing, and web).
-The tool surface includes file system, grep/glob, shell, web fetch, and MCP, with Claude-format skill loading, SpecKit command integration, A2A agent commands, and tree-sitter parsing for seven languages.
-AutoDev 2.0, the stable predecessor on the autodev2 branch, is the Sketch IDE-canvas line (code, diff, terminal, and diagram sketches) with the DevIns agent language.
+AutoDev is a free, open-source (MPL-2.0) coding-agent platform by Phodal that compiles one Kotlin Multiplatform agent engine to IntelliJ, VS Code, CLI, web, desktop, and mobile targets.
+It ships today as the stable AutoDev 2.0 Sketch plugin line beside the alpha AutoDev 3.0 Xiuper platform, whose five top-level agents and nine specialized subagents cover requirements research through review and data query.
+It runs self-hosted inside your IDE and works with your own configured model providers.
 
 ## Status
 
@@ -83,6 +82,7 @@ Not for anyone needing a large community, vendor accountability, or a non-alpha 
 - 2026-12-25 - Rotation re-verification, re-fetching every cited reference (all live, the api.github.com references re-read through the authenticated API): refreshed the JetBrains download counters (Xiuper 777, Sketch 4,764), re-read the contributor table's leading entry (phodal 7,511) and the alpha-only release record unchanged, and left the VS Code install figure standing on its 2026-12-19 dated read as the gallery query POST failed this run with the GET answering 405, against the GitHub API and the JetBrains plugins API.
 - 2026-12-28 - Rotation re-verification, re-fetching every cited reference (the api.github.com ones through the authenticated API, the rest all live): recorded the development train resuming past dependency modernization with the December 28 merges (PR #570 durable SQLite phase 1, PR #571 the autodev4 pi runtime), refreshed the Xiuper plugin downloads to 780, the Sketch plugin to 4,770, the VS Code install count to about 5,557 through the gallery query POST, and phodal's contribution share to 7,623, with the alpha-only release record and the unit-mesh redirect unchanged, against the GitHub API, the plugin APIs, and the marketplace POST endpoint.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the alpha-only release record per the owner's Status ruling, removing the star, fork, and download figures and the commit-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the module, agent, and tool enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

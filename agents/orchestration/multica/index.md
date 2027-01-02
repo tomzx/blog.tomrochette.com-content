@@ -16,10 +16,8 @@ Multica is a source-available, self-hostable workspace that treats coding agents
 
 ## What it is
 
-A platform from multica-ai (the LICENSE names Index Labs (Hong Kong) Limited) with a Next.js frontend, a Go backend, and PostgreSQL with pgvector, offered as a desktop app plus a self-hosted server (Docker Compose, single binary, or Kubernetes/Helm).
-You create an agent with a name, provider, and runtime; the runtime is a daemon on any connected machine (a laptop or a cloud box) that auto-detects installed agent CLIs and executes the work there.
-An issue assigned to an agent moves through enqueue, claim, start, and complete or fail, streaming progress to the UI, and the platform adds squads, reusable skills, autopilots on a cron, chat, projects, execution-log replay, run steering, usage analytics, review gates, an inbox, and automatic retries.
-It self-describes as supporting 26 agent CLIs (Claude Code, Codex, Cursor, Copilot, Kimi, OpenCode, and more), integrates with GitHub, GitLab, Gitea, and Forgejo plus Slack, Lark, DingTalk, WeCom, and Telegram, and ships desktop and iOS apps.
+Multica is a source-available, self-hostable team workspace from multica-ai (the LICENSE names Index Labs (Hong Kong) Limited) where a team assigns issues to coding-agent CLIs as teammates and tracks their runs, diffs, and comments in one place.
+It ships as a desktop and web app plus iOS, with agents executing on any connected machine through a runtime daemon, and it supports about two dozen agent CLIs alongside major Git hosts and chat platforms.
 
 ## Status
 
@@ -106,6 +104,7 @@ Not for solo developers running one agent, teams needing per-agent budget caps t
 - 2026-12-26 - Volatile refresh: recorded v0.17.4 (2026-12-25) as the release head (GitHub API).
 - 2026-12-31 - Recorded the release head moving to v0.19.1 (2026-12-30) past v0.19.0 (GitHub releases feed).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the stack detail, the feature enumeration, and the CLI and integration enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

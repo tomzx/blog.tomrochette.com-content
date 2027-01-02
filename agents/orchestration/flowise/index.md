@@ -16,8 +16,8 @@ Flowise was the drag-and-drop visual builder for LLM applications that reached 5
 
 ## What it is
 
-A visual builder that wrapped LangChain and LlamaIndex into chatflows and agentflows you could assemble on a canvas and self-host from Node (`flowise` 3.1.4 on npm).
-It launched publicly in April 2023, was built by FlowiseAI Inc, and claimed millions of downloads and 42,000+ GitHub stars by the time Workday announced the acquisition on 2025-08-14 (Workday newsroom).
+A visual builder that wrapped LangChain and LlamaIndex into chatflows and agentflows you assembled on a canvas and self-hosted from Node.
+It was built by FlowiseAI Inc, later acquired by Workday, and is now archived and unmaintained.
 The license was Apache 2.0 with the enterprise directory under a commercial license.
 
 ## Status
@@ -74,6 +74,7 @@ Recommended only for existing self-hosters planning an exit to Dify or Sim, and 
 - 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the repository API re-confirmed archived, the Workday press release 403 to every scripted client again, citation kept under its standing preflight-allow with the Wayback snapshot of 2026-11-23 beside it); the dead record stands unchanged.
 - 2026-12-25 - Re-verified in rotation: every cited URL re-fetched (the repository API re-confirmed archived through gh api, the Workday press release 403 to scripted clients again, citation kept under its standing preflight-allow); the dead record stands unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the launch date, the download and star claims, and the version number; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -15,9 +15,9 @@ OpenSandbox is a general-purpose, Apache-2.0 sandbox platform for AI application
 ## What it is
 
 **OpenSandbox is not one boundary but a platform around boundaries: it standardizes sandbox lifecycle, execution, files, and credentials across runtimes, and you choose how hard each boundary is.**
-The project transferred from alibaba/OpenSandbox (the old URL redirects), and the provenance still shows in the artifacts, which publish as com.alibaba.opensandbox on Maven, @alibaba-group/opensandbox on npm, and a github.com/alibaba module path for Go.
-Surfaces shipped in-repo cover Python, Java/Kotlin, JavaScript/TypeScript, C#/.NET, and Go SDKs, the osb CLI, an MCP server, and a documented Sandbox Protocol with lifecycle and execution APIs.
-An ingress gateway with per-sandbox egress controls handles network policy, a Credential Vault injects secrets for outbound requests without exposing them to workloads, and deployment is self-hosted: a Docker server locally, a Kubernetes runtime for clusters.
+Surfaces cover SDKs in five languages plus a CLI, an MCP server, and a documented Sandbox Protocol, served by an ingress gateway with per-sandbox egress controls and a Credential Vault that injects secrets for outbound requests without exposing them to workloads.
+Deployment is self-hosted: a Docker server locally or a Kubernetes runtime for clusters.
+Free and open source under Apache-2.0, published by the opensandbox-group GitHub organization.
 
 ## Status
 
@@ -105,6 +105,7 @@ Not for anyone who needs hardened isolation by default, an independently audited
 
 - 2027-01-01 - Volatile refresh: main ran on through 2027-01-01 (the README's install pins bumped to the 1.3.2 stable release, the release-1.3.2 10-suite baseline report archived in the benchmark docs, the egress sidecar's active-vault lookups moved to native async UDS keep-alives, and the label-free containerd FastPath gate and KVM frame tests added), release-1.3.2 still the newest release, and the repository pushed 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the transfer history, the package-name enumerations, and the SDK tool list; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,8 +16,9 @@ Vanna is the MIT text-to-SQL framework that retrieves your schema, documentation
 
 ## What it is
 
-A Python framework (pip, MIT) by the Vanna AI company, rebuilt in 2.0 as a user-aware agent framework: tools that run SQL and draw charts, user resolvers, row-level security, audit logs, rate limiting through lifecycle hooks, FastAPI routes, and an embeddable `<vanna-chat>` web component.
-The context mechanism is Tool Memory: every successful interaction is saved, and similar questions retrieve and adapt the past SQL and tool-usage patterns, so the agent "learns your database schema, business logic, and query patterns without manual training", in the docs' words; 0.x did the same job by training DDL, documentation, and SQL examples into a vector store, and Context Enrichers still take RAG, memory, or documentation.
+A Python text-to-SQL framework by the Vanna AI company: its Tool Memory saves every successful interaction, and similar questions retrieve and adapt the past SQL, so it learns a database's schema and query patterns without manual training.
+It ships with the enterprise wiring data access through an LLM needs (row-level security, audit logs, per-user quotas) plus an embeddable chat component.
+Free and open source under MIT and self-hostable, with hosted admin features sold on top.
 
 ## Status
 
@@ -86,6 +87,7 @@ The archive is the information: the framework that defined text-to-SQL RAG is no
 - 2026-12-27 - Rotation re-verification: every reachable cited URL re-fetched and intact (the archive banner still on the repository page, the slimmed README still without a Tool Memory mention, PyPI at 2.0.2 across 78 releases with 2026-02-02 the last upload, the docs portal still carrying Tool Memory, the commercial site, the three pricing tiers unchanged with Explorer $50 and Team $500 on the live page, the 547-point launch thread, the scmagazine CVE page fetched intact through the scworld redirect); forks refreshed to 2,553 with issues at 288 as of 2026-12-27; no claim changed.
 - 2027-01-01 - Rotation re-verification: every reachable cited URL re-fetched and intact (the archive banner still on the repository page, the slimmed README still without a Tool Memory mention, PyPI at 2.0.2 across 78 releases with 2026-02-02 the last upload, the commercial site, the three pricing tiers unchanged with Explorer $50 and Team $500 on the live page, the 547-point launch thread, the scmagazine CVE page fetched intact through the scworld redirect); the docs portal now answers 200 with a client-rendered shell scripted fetches read as empty, so the Tool Memory claim stands on the 2026-12-27 read; forks refreshed to 2,554 with issues at 288 as of 2027-01-01; no claim changed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures, the commercial-alive and fetch-trail sentences, and the community-footprint commentary, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version history and the docs-quotation commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

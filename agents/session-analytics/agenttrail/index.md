@@ -16,12 +16,10 @@ Agenttrail is a free, MIT-licensed local observability tool whose Map draws a pr
 
 ## What it is
 
-Agenttrail Map opens at `localhost:5330` after `npx agenttrail` in the repository (Node.js 20+), with Claude Code sessions from `~/.claude/projects` and Codex sessions from `~/.codex/sessions` appearing as run cards from their local logs.
-With a `PLAN.md` the map combines declared intent with observed file changes: components carry ids, tech notes, file globs, the agent responsible, dependencies, and decisions, and a completed component lights up when its files change again.
-With no plan the map is inferred from git, read-only, across every branch and worktree; `npx agenttrail init` adds the convention to `CLAUDE.md` and `AGENTS.md`, creates a starter plan, offers local Claude Code hooks, and adds a `.gitignore` entry.
-Claude Code hooks are optional and add events the moment they happen rather than within a few seconds, a reminder to the agent when the plan has fallen behind the code, and a terminal hand-off.
-Other agents show up by posting events to the board's local `POST /hook` endpoint, documented with a pi extension as the worked example.
-Kelly Sun publishes it as the `agenttrail` npm package, and the README is its only documentation.
+Agenttrail's Map draws a project as a live picture of what each Claude Code and Codex session is working on, read from their local logs, in the browser or beside the agents in the Herdr desktop app.
+With a plan file the map combines declared intent with observed file changes, so a component lights up when its files change again, and with no plan it is inferred from git across every branch and worktree.
+Optional Claude Code hooks deliver events the moment they happen, and other agents can post events to a local hook endpoint.
+It is free and open source under MIT, published by Kelly Sun as an npm package that runs on Node.js 20 or newer.
 
 ## Status
 
@@ -78,6 +76,7 @@ Not for anyone who needs cost or token reporting, a record older than two hours,
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines retried through the authenticated API per the transient-403 ruling, the releases/latest 404 standing as the no-release evidence); repository state unchanged (pushed 2026-11-06, no GitHub release, npm still 0.4.1, forks unchanged at 87, 5 open issues), open pull requests 4 to 5 with the repos endpoint moving 9 to 10 (the split recorded per the count ruling), and the HN search re-read at 49 fuzzy hits whose top hit is a 2-point, comment-free 2026-12-25 story for Cod3XdecodE/agenttrail, a distinct same-named project, nothing about this tool.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com lines retried through the authenticated API per the transient-403 ruling, the releases/latest 404 standing as the no-release evidence); repository state unchanged (pushed 2026-11-06 with main's newest commit still 2026-11-06, no GitHub release, npm still 0.4.1), forks 87 to 88, open issues 5 to 7 through the issues-only search with open pull requests unchanged at 5 (the repos endpoint moving 10 to 12, the split recorded per the count ruling), and the HN search re-read at 37 fuzzy hits (49 at the 12-29 read, the fall recorded with both dates named) whose top hit remains the 2-point, comment-free story for the distinct same-named Cod3XdecodE/agenttrail project, nothing about this tool.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the npx commands, the localhost port, the session-file paths, and the init walkthrough; the facts and the references are unchanged.
 
 ## See also
 

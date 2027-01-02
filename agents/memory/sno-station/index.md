@@ -18,12 +18,9 @@ Sno Station is Sno AI's Apache-2.0 local workstation that gives Codex, Claude Co
 
 ## What it is
 
-A local install (one shell command, then `sno setup` connects every agent it finds) with no daemon and no account required, from Sno AI Corporation in California.
-Each harness gets an adapter that reads and writes the one store; agents talk through the `sno reach` mailbox, and a handoff writes a note (done, half-done, exact commit) that the next agent picks up with context intact.
-The nightly REM pass runs at most once a day per memory part (usually overnight, or earlier once about 100 new memories pile up), and Self Learning reads the day's sessions and proposes skill changes that nothing applies until you accept.
-The store is SQLite encrypted at rest in SQLCipher v4-compatible mode, with a 256-bit key generated once into a local `settings.json` (mode 0600) that Sno never receives.
-Retrieval is local first, then a pinned local model (`Horizon-Labs/multilingual-reranker-small`) reranks at most 32 candidates, with no prompt or memory text sent to Sno in any mode.
-Three data modes surround that core: Local First uploads no memory text, Agent Native (the default) runs memory work on your own agent's model but uploads the day's sessions to Sno each night for Self Learning unless you turn it off, and REM Enhanced sends memory text to your own space in Sno's cloud for processing.
+A local workstation from Sno AI Corporation (California), Apache-2.0, that gives eight agent harnesses (Codex, Claude Code, Gemini, Hermes Agent, Cursor, OpenClaw, Grok, OpenCode) one encrypted shared memory, with quota-exhaustion handoffs and cross-agent peer review on top.
+The store is SQLite encrypted at rest with a key that never leaves your machine, a nightly REM pass strengthens what matters and retires what was replaced, and Self Learning proposes skill changes that nothing applies until you accept.
+Three data modes set what leaves the machine: Local First uploads no memory text, the default Agent Native uploads the day's sessions to Sno nightly for learning, and REM Enhanced sends memory text to your space in Sno's cloud.
 
 ## Status
 
@@ -115,6 +112,7 @@ Not for privacy-strict environments that cannot accept the default nightly sessi
 - 2027-01-01 - Volatile re-verification: recorded v2.7.17 (2027-01-01, published after the December 31 pass read the train at v2.7.16, the lead moved, zero commits past the tag): the turn-end pickup cut, an agent dying mid-job leaving its notes already written for another squad member to finish, shipping the fix the December 23 pass recorded as vanished from the default branch; the push date refreshed to 2027-01-01.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install and command mentions, the file-path and model-name details, and the retrieval walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

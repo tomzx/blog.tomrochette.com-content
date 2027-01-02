@@ -18,12 +18,9 @@ Ivy Tendril is a source-available, local-first desktop software factory from Sto
 
 ## What it is
 
-Ivy Interactive AB, a Stockholm company founded in 2025 by Niels Bosma and Renco Smeding, positions Tendril as "the agentic software factory for 10x builders" that "replaces your IDE in an agentic era".
-The desktop app (macOS, Windows, and Linux, built on the founders' own Ivy C# framework) runs a fixed lifecycle: you create a plan, agents draft implementations in parallel, each in an isolated git worktree, and nothing ships without your review, which the vendor counts as two human checkpoints plus automated verification gates.
-It drives any terminal CLI agent and names Claude Code, Codex, GitHub Copilot CLI, Gemini, and OpenCode, and it ships official skills or plugins for VS Code and Copilot, Claude Code, Cursor, Codex, Gemini CLI, and Antigravity, plus its own VS Code extension.
-An automated inbox ingests GitHub Issues or jam.dev bug reports through webhooks and turns them into plan-backed jobs, and Cloudflare Quick Tunnels expose the local server so you can steer runs from anywhere, including a phone.
-Everything is local-first by design: code stays on your machine, and the only external calls are to the LLM API you configure and to GitHub.
-A headless mode (`tendril --web`) runs the same engine as a local web server without the desktop UI.
+A local-first desktop software factory from Stockholm's Ivy Interactive, founded in 2025 by Niels Bosma and Renco Smeding, that turns a plan into reviewed pull requests by running your terminal coding agents in parallel, each in an isolated git worktree, with your review and automated verification gates before anything ships.
+It runs on macOS, Windows, and Linux, drives any terminal CLI agent such as Claude Code or Codex, and offers a headless web mode of the same engine alongside the desktop app.
+Code stays on your machine with external calls only to your configured LLM API and GitHub, and the tool is source-available under FSL-1.1-ALv2, which restricts competing use until each version converts to Apache-2.0 after two years.
 
 ## Status
 
@@ -92,6 +89,7 @@ Not for anyone needing an OSI open-source license, working documentation links, 
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the push readings restated (main repository pushed 2026-12-21 with the default branch still at the 2026-11-23 Dependabot commit, V2 pushed 2026-11-23 with its branch still at 2026-09-23), v1.2.4 (2026-09-14) still the release head, and the quiet-since-September Cautions line corrected.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the api.github.com citations re-read through `gh api` behind the shared unauthenticated limit); the push readings restated (main repository pushed 2026-12-21 with the development branch still at the 2026-11-23 Dependabot commit, V2 pushed 2026-11-23 with its branch still at 2026-09-23), v1.2.4 (2026-09-14) still the release head, no factual drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the marketing quotes, the agent and plugin enumerations, the intake pipeline walkthrough, and the command mentions; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

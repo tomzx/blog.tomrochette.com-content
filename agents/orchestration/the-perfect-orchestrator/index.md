@@ -16,11 +16,9 @@ The Perfect Orchestrator is an MIT-licensed bash and tmux harness in which one l
 
 ## What it is
 
-A Claude Code plugin (installed with `claude plugin marketplace add daman8271/the-perfect-orchestrator`) from a solo developer, danny (daman8271).
-You talk to one lead session; it spawns N fully interactive Claude Code workers in tmux panes, writes each a task brief, watches their screens, nudges the ones that drift, and lets them coordinate through a shared `bus.md` message bus.
-Each worker appends lines prefixed with its ID, reads peers' findings, writes `agent-n.result.md`, and touches a done flag; the lead reads results and cross-checks each finding with a different worker before reporting anything.
-Coordination is plain files (briefs, bus, results, done flags), so there are no servers, daemons, or message brokers, and the lead stays live to monitor, correct, and re-plan mid-flight.
-The README includes a comparison table against SDK and headless approaches, a security model, and a roadmap.
+A Claude Code plugin from solo developer danny (daman8271) in which one lead Claude Code session spawns multiple interactive Claude Code worker sessions in tmux panes, briefs each with a task, and nudges the ones that drift.
+Findings do not count until a different worker has tried to refute them, and all coordination happens through plain files, with no servers, daemons, or message brokers.
+Free and open source under MIT.
 
 ## Status
 
@@ -80,6 +78,7 @@ Not for anyone who needs a maintained tool, multiple harnesses, worktree isolati
 - 2026-12-22 - Re-verified in rotation: every cited URL re-fetched live; still dormant since the 2026-06-30 push with v0.2.0 (2026-06-06) the last release, no factual drift.
 - 2026-12-29 - Re-verified in rotation: every cited URL re-fetched live; still dormant since the 2026-06-30 push with v0.2.0 (2026-06-06) the last release, no factual drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the file names, the protocol walkthrough, and the README commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

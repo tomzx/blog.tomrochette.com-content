@@ -16,10 +16,8 @@ HarnessTax is an academic benchmark study from UC Berkeley and the Arena team th
 
 ## What it is
 
-A study by Melissa Z. Pan, Shuo Yang, Negar Arabzadeh, Wei-Lin Chiang, Ion Stoica, and Matei Zaharia of UC Berkeley and the Arena team, published free on the web with its data in a public GitHub Pages repository.
-Each pair runs 30 randomly sampled tasks per benchmark, three attempts per task, scored by each benchmark's official evaluator, with 95 percent confidence intervals from 10,000 bootstrap resamples and a fixed September 1, 2026 direct-API price list.
-The design crosses harnesses and models on purpose: three harnesses, seven models, a 100-agent-turn cap, and each harness's native high-effort configuration, so the harness effect can be separated from the model effect statistically rather than by holding one constant.
-The traces the authors promised are published now, as a trace viewer, a download, and a Hugging Face dataset, while the repository itself carries no license as of 2026-12-05.
+HarnessTax is an academic benchmark study from UC Berkeley and the Arena team that measures how much a coding agent's harness matters by running model-harness pairs on standard benchmarks and separating the harness effect from the model effect statistically.
+It is published free on the web, with its study data and recorded run traces available alongside as a public dataset, and its repository carries no license.
 
 ## Status
 
@@ -91,6 +89,7 @@ Not as a harness shopping leaderboard, since three harnesses and two contaminati
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the study site leading with Cost Accountant, the accountant page still selling the local no-network tool with its `uvx harnesstax` install, the trace viewer still showing 8,167 runs on 193 tasks over the 11,887-run dataset, the terms page's CC BY 4.0 split, both GitHub repositories, the PyPI record still 0.1.4 from 2026-12-09, the arXiv paper, the Hugging Face dataset, the launch thread still 233 points, and the SWE-bench Lite page), nothing moved since the 2026-12-09 verification.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live (the study site leading with Cost Accountant, the accountant page, the trace viewer still showing 8,167 runs on 193 tasks over the 11,887-run dataset, the terms page, both GitHub repositories, the PyPI record still 0.1.4, the arXiv paper, the Hugging Face dataset, the launch thread still 233 points, and the SWE-bench Lite page), nothing moved since the 2026-12-09 verification.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the author enumeration, the methodology walkthrough, and the promised-then-published history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

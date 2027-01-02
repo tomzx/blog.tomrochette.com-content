@@ -16,11 +16,8 @@ CodexMonitor is a free MIT Tauri desktop command center for OpenAI's Codex CLI: 
 
 ## What it is
 
-A Tauri 2 + React app for macOS, Windows, and Linux (built from source with Node and a Rust toolchain; signed installers and an in-app updater ship through GitHub releases) that spawns one `codex app-server` per workspace and renders its threads.
-The surface covers workspace and worktree management (agents can run in isolated worktrees under the app data directory), thread pin, rename, archive, and resume, a composer with skills, prompts, reviews, and file-path autocomplete, image attachments, Whisper dictation, model and reasoning-effort pickers, approval handling, and per-workspace settings synced into the Codex config.
-Around the agent sit git diff and staging controls, branch management, GitHub Issues and Pull Requests through the `gh` CLI, a prompt library, a terminal dock, and a sidebar usage-and-credits meter beside a home usage snapshot.
-An optional remote daemon mode runs Codex on another machine, with a Tailscale setup runbook and a headless daemon CLI, and an iOS remote-mode client is in progress.
-Made by Thomas Ricouard (Dimillian), an independent developer, under MIT; the site states the app is not affiliated with OpenAI.
+A desktop app for macOS, Windows, and Linux that drives the local Codex CLI, with an optional remote mode running Codex on another machine.
+Built by Thomas Ricouard (Dimillian), an independent developer, free under MIT, and not affiliated with OpenAI.
 
 ## Status
 
@@ -76,6 +73,7 @@ Its dormancy is the data point: vendor surfaces absorb third-party command cente
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (repository and release APIs, the commits endpoint, README, site, and the near-twin HN thread); dormancy unchanged (last commit still 2026-03-26, releases still ending at v0.7.67 with the 0.7.68 bump unreleased); forks 415 to 414, and the 93 the repos endpoint reads re-split as the issues-only search's 76 beside 17 open pull requests per the count ruling.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live (the repository, releases, and commits API lines retried through the authenticated API per the transient-403 ruling); dormancy unchanged (last commit still 2026-03-26, releases still ending at v0.7.67 with the 0.7.68 bump unreleased) and now stretching past nine months, with the thesis and caution moved with it; forks 414 to 413, open issues and pull requests unchanged at 93 on the repos endpoint.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the build-from-source instructions and the feature enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

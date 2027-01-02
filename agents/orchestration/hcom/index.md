@@ -15,9 +15,9 @@ hcom is an MIT-licensed CLI that lets coding agents message, watch, and spawn ea
 
 ## What it is
 
-hcom, created 2025-07-21 and written in Rust with a Python distribution, puts a thin coordination fabric in front of any terminal: start an agent with `hcom` in front, then prompt normally, and the agents gain the ability to message, watch, and spawn each other.
-It works with thirteen CLIs (claude, codex, opencode, copilot, qoder, grok, pi, omp, agy, cursor, kimi, kilo, gemini), supports spawn, fork, resume, and kill in any terminal emulator or headless, and pane-aware terminals (kitty, wezterm, tmux, zellij, waveterm, cmux, herdr) can even close panes from `hcom kill`.
-It occupies a niche none of this category's boards and platforms fill: coordination as a message bus over the terminals you already run, with no dashboard, database, or worktree model of its own.
+hcom is a free MIT-licensed command-line tool that lets coding agents running in separate terminal sessions message, watch, and spawn each other, turning them into one ad-hoc team.
+It works with thirteen coding-agent CLIs, including Claude Code, Codex, and OpenCode, in any terminal emulator or headless, with no dashboard, database, or worktree model of its own.
+It is made by GitHub user aannoo and distributed through PyPI.
 
 ## Status
 
@@ -73,6 +73,7 @@ Not for teams that need audit trails, review gates, or anything that survives th
 - 2026-12-25 - Re-verified in rotation: every cited URL re-fetched live (repo state through gh api: pushed 2026-11-28, repo-level, not archived, PyPI still 0.7.31); the record stands unchanged, v0.7.31 still the latest release.
 - 2026-12-30 - Rotation re-verified: every cited URL re-fetched and live (repo state through gh api: pushed 2026-12-28, repo-level, not archived); v0.7.32 (2026-12-27) still the latest release with PyPI re-read at 0.7.32.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner's Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the creation date, the CLI and terminal-emulator enumerations, and the command mentions; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

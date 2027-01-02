@@ -16,9 +16,9 @@ Jeeves is PostHog's MIT-licensed research model, a 9B Jev-style decision model (
 
 ## What it is
 
-A research artifact from PostHog, the product-analytics company, acknowledging Kev as its inspiration: the same LoRA-plus-pointer-head architecture, plus a block-4 diffusion drafter, trained with supervised fine-tuning and CISPO so the model drafts a short reasoning chain and then reads out its answer.
-It supports noul, choice, and score questions in one request through a Jev-compatible local server, runs on CUDA in bf16 or fp8 and on Apple Silicon through MPS, and ships full training code, train/dev/test data, and Apache-2.0 weights on Hugging Face.
-Latency is the trade: about 20 ms per request without thinking, a 1.2 s median with the confidence gate (1.9 s when every question reasons, 8.1 s at p90) on one H100 in fp8; on an M4 Pro the thinking runs at about 20 tokens per second and a no-think request takes 0.3 to 0.5 s.
+A research model from PostHog, the product-analytics company, inspired by Kev: a LoRA and pointer head on a Qwen3.5-9B decoder with a small diffusion drafter, so it drafts a short reasoning chain and then reads out its answer.
+It answers noul, choice, and score questions in one request through a Jev-compatible local server, runs on CUDA (bf16 or fp8) and on Apple Silicon through MPS, and ships full training code, train/dev/test data, and Apache-2.0 weights on Hugging Face under MIT code.
+The trade is latency: about 20 ms per request without thinking and a 1.2 s median with the confidence gate on one H100 in fp8.
 
 ## Status
 
@@ -80,6 +80,7 @@ The disagreeable claim I will defend: if brief reasoning generalizes across the 
 - 2026-12-22 - Rotation re-verification, every cited URL re-fetched and holding (repository unchanged since the 2026-12-02 push, the default branch still at its 2026-10-16 head): the README's v2 tables re-read carrying the same figures, the thread re-read at 242 points, the weights re-read at 71 downloads and 9 likes (window drift), forks re-read unchanged at 26, and Ollaya's library re-read with the jeeves:9b row live at its unchanged 0.756 accuracy and 182 ms; nothing else changed.
 - 2026-12-27 - Rotation re-verification, every cited URL re-fetched and holding (repository unchanged since the 2026-12-02 push, the default branch still at its 2026-10-16 head): the README's v2 tables re-read carrying the same figures (0.905 test, 0.896 on the JevBench public items, the fp8 weights repository named), the thread re-read at 242 points, the weights re-read at 66 downloads and 9 likes (window drift), forks re-read unchanged at 26, and Ollaya's library re-checked with the jeeves:9b row live (Jeeves v2, the entry data-updated 2026-10-16, the same row the 2026-12-16 read held at 0.756 accuracy and 182 ms); nothing else changed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the block and CISPO training detail, the p90 and Apple Silicon latency figures, and the hardware-specific parentheticals; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -14,11 +14,9 @@ audience_notes: >
 
 ## What it is
 
-A multi-harness benchmark from Runta, now in its second version.
-The v1.0 launch study ran the same Kimi K3 model through nine coding-agent harnesses in twelve configurations over the same 30 software-engineering tasks, 360 runs total, with identical cold starts, and its public results table put Codex first on quality (66.7 percent pass, $3.47 median per pass), Claude Code second on quality (63.3 percent) at $18.34, still the most expensive cell, Exo Harness first on cost ($1.05), and DSH Minimal first on speed (5m 41s); those v1.0 artifacts have since been removed from the public repository.
-The repository now carries the v1.1 evaluation as Harbor artifacts: a Harbor dataset manifest, the Baseten suite as a plain Harbor job config, a small per-model launcher, and a pinned uv environment, advertising 22 harness configurations at their published versions, 5 models on Baseten, 62 tasks, and 27,280 trials, with the interactive report on the site.
-The npx runner and the agent-neutral re-run skill that shipped with v1.0 are gone, so third-party re-runs now go through Harbor instead.
-The README's v1.1 full-results table reads far flatter than the v1.0 headline: across the 22 configurations over all five models (1,240 scored attempts each), cost per pass runs from $0.937 for Codex CLI (61.1 percent pass rate) to $1.63 for Antigravity CLI (55.0 percent), about 1.7x, and pass rates from 50.6 percent (Exo) to 61.9 percent (ZCode), about 11 points, as of 2026-11-24.
+FrontierHarness Eval is a public benchmark from Runta that holds the model constant and varies only the coding-agent harness, pricing harnesses on cost, pass rate, and speed over a fixed suite of containerized software-engineering tasks.
+Its results are free to read on the site, with the latest evaluation's run assets published in the repository for re-runs through the Harbor framework.
+The repository carries no license, and the benchmark is vendor-run: its publisher sells agent infrastructure.
 
 ## Status
 
@@ -83,6 +81,7 @@ My disagreeable claim: quote the 17.5x figure as a v1.0 anecdote, because the pu
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched and live (the site still advertising 21 harnesses, 5 models, and 62 tasks, the repository's default branch still at its 2026-11-20 merge with the v1.1 full-results table re-confirmed from $0.937 for Codex CLI to $1.63 for Antigravity CLI, both arXiv studies, the launch article, the 82-point launch thread, and the publisher page), the repository unchanged and still unlicensed.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live (the site still advertising 5 models and 62 tasks, the repository's default branch still at its 2026-11-20 merge with the v1.1 full-results table re-confirmed at $0.937 to $1.63 and 61.1 to 55.0 percent, the 82-point launch thread re-confirmed, both arXiv studies, the launch article, and the publisher page), the repository unchanged and still unlicensed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version-by-version history and the results-table walkthroughs; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

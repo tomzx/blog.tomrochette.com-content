@@ -16,12 +16,9 @@ AgentMeasure is a free MIT local CLI that audits coding-agent session records fo
 
 ## What it is
 
-A Python 3.9+ CLI with two halves that share one evidence discipline (installed as `verovo` on PyPI since the rename, `pip install agentmeasure` still yielding the retired 0.8.0 package).
-On 2026-10-30 the project renamed itself Verovo and repositioned its center of gravity on buyer-side verification of AI service charges and delivery: charge review (do the charges match the applicable rules and records) and delivery review (does the work meet the buyer's stated requirements), each reported as separate PASS, FAIL, or UNPROVABLE verdicts.
-The session-record checks this note was created for survive as diagnostics commands (`verovo sources --check` analyzes each local runtime separately, and the response-audit guide remains in the docs), and the free human-run measurement runs carry over, but the billing half is now the headline and the CLI now installs from PyPI as `verovo` 1.1.0 (first published 2026-11-02), with `agentmeasure` 0.8.0 the retired name's last publish; v1.0.0 (2026-11-27) is the first stable release, and v1.1.0 (2026-11-29) reframed the README as agent economic measurement, a framing that no longer names a diagnostics lane.
-The session half reads local Codex and Claude Code logs: `agentmeasure check` reports duplicate records, retry amplification, and token anomalies, `agentmeasure demo` runs a bundled synthetic session with no account, and `response-audit` (0.8.0) compares usage snapshots for the same response across forked or resumed session files, reporting OBSERVED, CONFLICT, or INCOMPLETE rather than picking a winner.
-The billing half re-counts AI customer-support exports (Intercom Fin, Zendesk AI Agents, HubSpot Breeze, Salesforce Agentforce, Ada, plus a generic per-resolution baseline) against each vendor's published rule, pinned and dated in a vendor-rules registry, and builds dispute and recovery packs when a recount disagrees with an invoice.
-Around both sits unusual machinery for a tool this age: a conformance pack with PASS, FAIL, and UNPROVABLE verdicts, a core measurement specification and AMS-1 settlement standard, an MCP provider SDK (0.2.0 on npm) for capturing canonical observations, a claims index of dated findings against other tools, and a whitepaper.
+AgentMeasure, now named Verovo, is a free Python CLI that checks the local Codex and Claude Code logs for duplicate records, retry chains, token anomalies, and response conflicts across forked or resumed sessions.
+Its other half re-counts AI support-billing exports against each vendor's published rule and reports PASS, FAIL, or UNPROVABLE verdicts rather than turning missing evidence into a zero.
+It runs locally, ships on PyPI as the `verovo` package, and offers an MCP provider SDK for capturing canonical observations.
 Made by roy-tong, an independent developer, under MIT.
 
 ## Status
@@ -111,6 +108,7 @@ Not for multi-harness coverage, live observation, transcript search, or anyone w
 - 2026-12-30 - Volatile re-verification: no release after v2.2.0 (read from the releases feed) with the default branch's wave landing 2026-12-29 and 12-30 (the healthcheck first-run guide, #169, the bitpont-001 synthetic fixture and conformance labels with the observer-side doc aligned, #172, and the share summaries preserving the Claude Code runtime, #171); open issues 11 to 10 with open pull requests 3 to 1 (the repos endpoint's 11 agreeing, the issues-only search still refusing the repository per the fallback ruling), forks 17 to 18, the pushed date moved to 2026-12-30.
 - 2026-12-31 - Volatile re-verification: no release after v2.2.0 (read from the releases feed) with the 12-31 pushes landing as docs (a WeChat contact page link in the README headers, and the hardcoded star count replaced with a live badge beside a CITATION.cff, #174); open issues unchanged at 10 with open pull requests 1 to 0 through the issues list (the fallback, its search still refusing the repository, the repos endpoint reading 11 beside them), forks unchanged at 18, the pushed date moved to 2026-12-31.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the rename and version history, the command names, the billing-vendor enumeration, and the SDK and standards enumeration; the facts and the references are unchanged.
 
 ## See also
 

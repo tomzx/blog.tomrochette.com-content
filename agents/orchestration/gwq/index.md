@@ -17,11 +17,9 @@ gwq is an Apache-2.0 Go CLI that manages Git worktrees the way ghq manages clone
 
 ## What it is
 
-A single-binary Go tool by d-kuro (Masayuki Ishii, a Kubernetes engineer), installed from his Homebrew tap, `go install`, or source, with the repository created 2025-05-26.
-Commands cover the lifecycle: `add` (new or existing branch, interactive pick), `list` with a global `-g` flag and JSON output, `get` for shell substitution, `cd` through shell integration, `exec` to run a command inside a worktree, `remove` with dry-run and branch cleanup, `status --watch` with filters, sorting, and CSV, `tmux run/attach/kill` for long-lived processes, and TOML `config` with global and per-project files.
-Discovery is filesystem scanning under `worktree.basedir` (default `~/worktrees`) with no registry, and a naming template of `{{.Host}}/{{.Owner}}/{{.Repository}}/{{.Branch}}`.
-Per-repository `repository_settings` copy untracked files (recursive since v0.1.2, with `.git` never copied) and run setup commands, so a new worktree arrives ready.
-The README's workflow section is blunt about the audience: create three worktrees, run `claude` in each, and watch them with `gwq status --watch`.
+A single-binary Go CLI by d-kuro (Masayuki Ishii, a Kubernetes engineer) that manages git worktrees the way ghq manages clones: fuzzy-finder creation, switching, and deletion across every repository under a base directory, a global status dashboard, and tmux sessions for long-running commands.
+It discovers worktrees by scanning the filesystem with no registry, copies untracked files and runs setup commands so a new worktree arrives ready, and is positioned explicitly for parallel AI coding agents.
+Free and open source under Apache-2.0.
 
 ## Status
 
@@ -81,6 +79,7 @@ Not for anyone expecting review, PR, or session management from the same tool.
 - 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api); recorded v0.2.0 (2026-12-24, gwq add --base) as the release head past v0.1.2 with the push refreshed to 2026-12-24.
 - 2026-12-28 - Volatile refresh: recorded v0.2.2 (2026-12-27) as the release head with the push refreshed to 2026-12-28 (repo-level, GitHub API).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install methods, the command enumeration, the configuration details, and the README commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

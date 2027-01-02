@@ -17,11 +17,9 @@ Juggler is a free, open-source desktop GUI coding agent built by the developer b
 
 ## What it is
 
-A single Go binary with a native desktop app (Wails, no Electron or Node) that runs its own agent loop against the usual providers: Claude Code CLI or API, OpenAI/Codex, GitHub Copilot, Gemini, Mistral, Z.ai, Ollama, OpenRouter, DeepSeek, with your subscription or API keys.
-Conversations are trees, not log files: any point can branch into a sub-thread recursively, with undo/redo, duplication, and backtracking.
-Everything is inspectable, including tool calls, approvals, item properties, and the raw context JSON.
-Sessions live in a database rather than memory, so they survive quits, crashes, and reconnects, and multiple clients (desktop plus browsers, local or remote headless) can view the same live session.
-Made by Julian Storer (JUCE, Tracktion, Cmajor), distributed as signed installers for macOS, Windows, and Linux.
+A free, open-source (AGPL-3.0) desktop GUI coding agent built as a single Go binary by Julian Storer, the developer behind JUCE, distributed as signed installers for macOS, Windows, and Linux.
+It runs its own agent loop against the usual providers (Claude Code, OpenAI/Codex, GitHub Copilot, Gemini, Ollama, OpenRouter, and more) with your subscriptions or API keys.
+Conversations branch into trees you can backtrack, every tool call is inspectable, and sessions survive crashes and can be viewed live from multiple clients.
 
 ## Status
 
@@ -99,6 +97,8 @@ I think the harnesses that win the GUI layer will be the ones that treat convers
 - 2026-12-27 - Refreshed the push date to 2026-12-26 (GitHub API), with v0.9.0 (published December 21) still the newest release.
 - 2027-01-01 - Rotation re-verification, re-fetching every cited reference (all live): recorded the v0.9.1 release (published December 31): quiet transcript mode, editable keyboard shortcuts, experimental Soundscapes ambient sound, Gemini Helium with five thinking levels, a Hugging Face provider, `juggler run` with model and thinking flags writing ATIF trajectories, and ACP agents pickable like models with trust gating, sweeping the Status head from v0.9.0; the studio site re-read holding its free, open-source-core, no-account, existing-subscription claims beside the Claude Code, Codex, Copilot, Gemini, and Ollama provider list; pushed 2026-12-31, against the GitHub releases API and the fetched pages.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the provider enumeration and the implementation detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,10 +16,9 @@ TOON (Token-Oriented Object Notation) is an MIT-licensed, spec-backed encoding o
 
 ## What it is
 
-A format specification (version 4.4, 2026-10-08) maintained in its own repository by Johann Schopplich, with the TypeScript reference implementation at `@toon-format/toon` and community ports across languages (25,494 stars, pushed 2026-10-09, as of 2026-10-13).
-The design combines YAML's indentation for nested objects with CSV-style tabular rows for arrays of uniform objects: each array declares its length and field list once, then one row per item, with a single active delimiter (comma, tab, or pipe) and strings quoted only when required.
-The sweet spot is uniform data, the same fields across many items, where it approaches CSV compactness while keeping structure explicit; the spec itself concedes that deeply nested or non-uniform data can be cheaper as plain JSON.
-The intended use is a translation layer: keep JSON in code, encode to TOON at the prompt boundary, decode back from the model's output.
+A format specification maintained in its own repository by Johann Schopplich, with a TypeScript reference implementation and community ports across languages.
+Its design combines YAML-style indentation for nested objects with CSV-style table rows for arrays of uniform objects, so the same data costs fewer tokens while staying lossless and human-readable.
+The sweet spot is uniform data, where it approaches CSV compactness; deeply nested or non-uniform data can stay plain JSON, and the intended use is a translation layer at the prompt boundary, encoding on the way in and decoding on the way out.
 
 ## Status
 
@@ -80,6 +79,7 @@ Not for deeply nested or heterogeneous payloads, and not yet for contexts where 
 - 2026-12-27 - Full rotation re-verification: every cited URL re-fetched and intact (repository, spec, npm downloads, and the launch thread); the spec still at v4.4 dated 2026-10-08, the 2026-12-26 push resolved as a favicon-size chore (a 48px size added, no spec or implementation change), and the trailing-month npm figure refreshed (13,028,379 summed 2026-11-27 to 2026-12-27, one zero day, the running day, recorded beside the 13,152,809 read for the prior window); the stars figure keeps its 2026-10-13 as-of date.
 - 2026-12-31 - Full rotation re-verification: every cited URL re-fetched and intact (repository, spec, npm downloads, and the launch thread); the spec still at v4.4 dated 2026-10-08, the 2026-12-28 push resolved as docs and social chores (the weather example's token estimates updated to the current CLI output and the social comparison images rendered from code) with no spec or implementation change, and the trailing-month npm figure refreshed (13,390,851 summed 2026-11-30 to 2026-12-30, one zero day, beside the 13,190,633 read for the prior window); the stars figure keeps its 2026-10-13 as-of date.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the spec release per the owner Status ruling, removing the stars figure, the trailing-month download readings, and the launch-thread reception prose, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version and star-count parentheticals and the package and delimiter enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

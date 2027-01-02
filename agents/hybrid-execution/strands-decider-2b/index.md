@@ -16,13 +16,9 @@ Strands Decider 2B is the Strands Agents team's Apache-2.0 decision model, a 2B 
 
 ## What it is
 
-A small decision model in this category's standard pattern: a state and typed questions go in, one probability per option comes out, no generated text.
-The released checkpoint, `strands-decider-2B-qwen3.5-v1-2610` on Hugging Face, is a rank-48 adapter plus a readout head trained on a 246,678-row mix whose builders describe every source family, drop the 20,000 rows whose terms restrict commercial use, and use an Apache-2.0 Gemma 4 teacher with Claude only as an independent row filter whose text never enters the data.
-The v1 line is not one model: the same 2026-10-09 release shipped four Gemma 4 siblings (E2B, E4B, 12B, and a 26B-A4B, each the same pointer head on `google/gemma-4-*-it` bases, every one a three-run soup), with per-model self-run tables reading 180 to 207 right of the 231 JevBench public items and 29.78 to 48.69 against the Decision Index's public suite, and the training configs of all five v1 releases were published under `configs/v1` on 2026-10-16.
-The v1 checkpoint is a soup of three training runs (the per-layer mean of three seeds' LoRA updates with stacked heads), anchored to the previous release with a KL term so answers do not drift.
-Serving is a pip CLI (`pip install strands-decider`, PyPI 0.5.0 since 2026-12-16) with CPU, CUDA, MPS, and MLX extras, MLX running 1.4 to 1.6x faster than MPS on Apple silicon per the README.
-The v2 line, now the project's current version per the README section added 2026-11-23, replaces the v1 pointer head with a token readout: one linear map with a row for each of 255 single-token option codes, read off the hidden state at the last prompt token, on five Gemma 4 instruction-tuned bases from E2B to 31B that read a 32,768-token context and take images.
-It comes from the strands-agents org (the repository answered under strands-labs until the org move recorded on 2026-12-31, the old paths redirecting), the org behind the Strands Agents SDK, an AWS-backed agent framework, and the README positions the model as a natural fit for decisions inside workflows built on that SDK.
+Strands Decider 2B is an Apache-2.0 open decision model from the Strands Agents team, the org behind the AWS-backed Strands Agents SDK: a state and typed questions go in, one probability per option comes out, with no generated text.
+It ships as a pip-installable CLI that serves locally on CPUs, NVIDIA GPUs, and Apple silicon, with the checkpoints published on Hugging Face.
+It is positioned as the decision component for agentic workflows built on that SDK.
 
 ## Status
 
@@ -106,6 +102,7 @@ The disagreeable claim I will defend: the fair comparison is not with the commun
 - 2027-01-01 - Recorded the v0.6.0 release (published 2026-12-31T14:50, PyPI 0.6.0 the same day), which the 2026-12-31 verification predated: the release ships the eight-commit unreleased set the volatile reads had tracked past v0.5.0 together with the 2026-12-30/31 wave, twenty-six pull requests in all, with the release the repository's newest recorded activity (pushed 2026-12-31) at this read; fetched and re-cited.
 - 2027-01-01 - Out-of-rotation board re-fetch at the coordinator handoff: the Decision Index's 2026-12-31 regeneration (443 configurations, generated 2026-12-31T02:12:48Z) crowd-shifted the five v2 rows at unchanged scores (the 31B ninth to seventeenth as the top rebuilt, the 26B-A4B sixty-fourth to seventy-sixth, the 12B ninety-fifth to one hundred ninth, the E4B 148th to one hundred seventy-second, the E2B 244th to two hundred seventy-fifth) with Jev 1.14 to one hundred twenty-fourth, and the decider comparison figures re-read on the same board (the Decider 31B eighty-first, the v2 31B seventeenth); fetched and re-cited.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the checkpoint and version enumerations and the training and serving walkthroughs; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,12 +16,9 @@ File-based agent memory is the convention of giving agents persistent memory as 
 
 ## What it is
 
-There is no vendor; it is a stack of converging conventions.
-Claude Code reads a CLAUDE.md hierarchy (managed, user, project, local) plus path-scoped `.claude/rules/`, and separately maintains auto memory: a `MEMORY.md` index with typed topic files (user, feedback, project, reference) that Claude writes itself, capped at the first 200 lines or 25KB.
-AGENTS.md is the cross-tool standard, adopted by Codex, Cursor, Amp, Jules (in turndown since Google's October 29, 2026 notice: sessions "until November 11, 2026", then "read-only until the end of the year", and Jules "will wind down on December 31, 2026"), Gemini CLI (via config), opencode, Zed, Junie, and the GitHub Copilot coding agent, and now stewarded by the Agentic AI Foundation under the Linux Foundation.
-Cursor supports both `.cursor/rules` (frontmattered `.mdc` files) and plain AGENTS.md, including nested files per directory.
-**Interop started as bridge, not standard, and the bridge is now built in on one side: Claude Code reads AGENTS.md directly since v2.1.277 (by default only when no CLAUDE.md exists, with a Project instructions setting for reading both), so the symlink and `@import` bridges now matter for older versions and both-file setups, and `/init` still ingests rivals' rule files.**
-Products are forming around the convention, notably [memU](../memu/index.md) (14.5k stars as of 2026-10-16), which stores memory as a wiki of markdown files the agent distills itself, shared across Codex, Claude Code, and Cursor.
+There is no vendor: this is the convention of giving coding agents persistent memory as plain markdown files (CLAUDE.md, AGENTS.md, path-scoped rules files) in the repo or home directory, instead of a memory service.
+It works wherever the agent reads those files, spanning most major coding agents, from Claude Code, Codex, and Cursor to Gemini CLI, opencode, Zed, and the GitHub Copilot coding agent, with the AGENTS.md standard stewarded by the Agentic AI Foundation under the Linux Foundation.
+It is free, since the memory is ordinary text files you own and edit yourself.
 
 ## Status
 
@@ -81,6 +78,7 @@ Reach for a memory service only for cross-user or cross-app memory; my disagreea
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the AGENTS.md site, the Karpathy gist, the liao.gg essay, the Claude Code best-practices page, and the HN items), no facts changed.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the harness-behavior and tool enumerations, the version and turndown history, and the adoption figures; the Jules turndown reference grounding only that removed content went with it, and the facts and the references that still ground claims are unchanged.
 
 ## See also
 
@@ -94,7 +92,6 @@ Reach for a memory service only for cross-user or cross-app memory; my disagreea
 
 - https://code.claude.com/docs/en/memory - CLAUDE.md hierarchy, auto memory limits, adherence caveats
 - https://agents.md - the standard, adoption count, and stewardship as of 2026-10-16
-- https://jules.google/docs/changelog/2026-10-29 - Jules Turndown, Google's October 29, 2026 notice: sessions until November 11, 2026, read-only until the end of the year, and Jules "will wind down on December 31, 2026" (fetched 2026-11-25)
 - https://cursor.com/docs/rules - rules types, AGENTS.md support, path scoping
 - https://www.anthropic.com/engineering/claude-code-best-practices - guidance on keeping instruction files short enough to be obeyed
 - https://github.com/NevaMind-AI/memU - a markdown-wiki memory product with real traction (14,546 stars as of 2026-10-16)

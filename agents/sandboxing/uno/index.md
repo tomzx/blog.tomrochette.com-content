@@ -17,10 +17,9 @@ Uno is a hosted platform that gives each AI agent a Firecracker microVM, selling
 
 ## What it is
 
-A proprietary hosted service by Uno (uno.place, console at console.uno.place) running unified Firecracker microVMs from 256 MB to 48+ GB, with Persistent VMs (Always-On or Auto-sleep with memory kept) and Instant VMs that start in about 2 seconds with a per-VM network choice of any, account exit, or no internet.
-The keyless Instant Sandbox is one POST to console.uno.place/api/v1/sandboxes returning a 201 with a running air-gapped Linux microVM (1 vCPU, 512 MB RAM, 4 GB disk, egress deny, 30-minute TTL) and a guest api_key immediately.
-Agents connect through an official remote MCP server (Streamable HTTP with OAuth 2.1, the Apache-2.0 bladerz01/uno-mcp adapter on GitHub) for ChatGPT, Claude, Claude Code, Codex, and Cursor, a curl install script for the CLI, and an llms.txt plus an OpenAPI spec for setup.
-The service carries sites, serverless Sparks functions, Uno Drive storage, and a Compute 2.0 cloud-hour pool that meters both VM kinds, and it cites a #3 rank in the ComputeSDK Sandbox Benchmark (42.79 seconds, 100 percent pass rate) on its own pages.
+A proprietary hosted service by Uno (uno.place) that gives each agent a Firecracker microVM, selling persistent cloud computers that sleep with their memory kept alongside keyless ephemeral Instant VMs.
+Agents connect through a remote MCP server (for ChatGPT, Claude, Claude Code, Codex, and Cursor), a CLI, and a REST API, with web hosting, serverless functions, and storage beside them metered as a cloud-hour pool.
+Hosted only, with no self-hosted option.
 
 ## Status
 
@@ -75,6 +74,7 @@ Not for production boundaries that need an audit, an established vendor, or inde
 - 2026-12-26 - Created from the arjan/awesome-agent-sandboxes addition, profiling the hosted Firecracker platform with its keyless Instant Sandbox.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and alive (homepage, sandboxes page, pricing page, llms.txt, the MCP adapter README, the mcpservers.org listing, the HN search still returning no story for the product), with the yearly 2x launch promotion still stated through 2026-12-31 on its final stated day. The pricing page moved from the three recorded tiers to five: Pro at $70/month (12,000 cloud hours) and Max at $200/month (36,000 cloud hours) joined Free, Small, and Plus, with an over-pool rate of $0.012 per cloud hour, Americas regional pricing, and Uno AI add-on prices recorded in the same reading (Price history rows appended).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the API-call walkthrough, the endpoint and adapter enumerations, and the self-cited benchmark line; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,10 +16,9 @@ Roo Code was an Apache-2.0 VS Code extension coding agent forked from Cline, wit
 
 ## What it is
 
-A VS Code extension (marketplace id RooVeterinaryInc.roo-cline, 2,107,585 installs as of 2026-10-27; the listing itself now returns 404, removed from the marketplace as of 2026-11-06) forked from Cline in early 2025, initially as "Roo Cline".
+A free, Apache-2.0 VS Code extension coding agent forked from Cline, sunset by its team and since removed from the marketplace.
 **Its differentiator was modes**: built-in code, architect, ask, and debug personas plus fully custom modes, each with its own rules, and an orchestrator mode that delegated subtasks to child modes.
-Rules came from `.roorules` files and directories, and the [custom instructions docs](https://roocodeinc.github.io/Roo-Code/features/custom-instructions) show it also read AGENTS.md from the workspace root when present and enabled.
-MCP servers were supported throughout, with [dedicated docs](https://roocodeinc.github.io/Roo-Code/features/mcp/overview), and BYOK to any provider including [Ollama](https://roocodeinc.github.io/Roo-Code/providers/ollama) for local models.
+MCP servers were supported, and BYOK reached any provider including Ollama for local models.
 
 ## Status
 
@@ -83,6 +82,7 @@ The disagreeable claim I will defend: Roo's death was not failure, its team corr
 - 2026-12-27 - Rotation re-verification, every cited URL re-fetched live: the archived repository (still pushed May 15, 2026, not unarchived), the final v3.54.0 release, the archived sunset post, the fork-economics thread (28 points), and roomote.dev's pitch all stand, the open-work split re-read unchanged at 545 issues and 479 pull requests, The New Stack article still serving its 403 wall to curl while reading in full, and the marketplace listing re-checked with a browser user agent answering a plain 404, confirming removal rather than a wall after this run's batched check returned a non-200 status to the script user agent.
 - 2027-01-01 - Rotation re-verification, every cited URL re-fetched live: the archived repository (still pushed May 15, 2026, not unarchived), the final v3.54.0 release, the archived sunset post, the fork-economics thread (28 points), and roomote.dev's pitch all stand, the open-work split re-read unchanged at 545 issues and 479 pull requests, The New Stack article still serving its 403 wall to curl while reading in full, and the marketplace listing still answering its 404 as the evidence of absence.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the marketplace-id and install-count trails, the rule-file enumeration, and the docs commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,10 +16,9 @@ Symphony is OpenAI's Apache-2.0 orchestration service that polls an issue tracke
 
 ## What it is
 
-A long-running daemon (OpenAI calls it a "low-key engineering preview for testing in trusted environments") that reads candidate work from a tracker on a fixed cadence, dispatches with bounded concurrency, and keeps workflow policy in a repo-committed WORKFLOW.md so prompts and runtime settings version with the code.
-The reference implementation drives Codex in App Server mode and ships tracker adapters for Linear, GitHub Issues, Jira Cloud, Asana, and GitLab, executing provider-native tools host-side so the agent child process never holds raw tracker tokens.
-Per-issue workspaces are deterministic and preserved across runs, terminal-state issues stop their active runs, and restart recovery is tracker- and filesystem-driven with no persistent database.
-It is made by OpenAI, works best in codebases that have adopted its harness-engineering practice (its own README's positioning), and self-contained executables ship via Burrito alongside the mise-managed Elixir setup.
+A spec-first orchestration daemon from OpenAI that polls an issue tracker, gives each issue an isolated workspace, and runs an autonomous coding-agent session until the work reaches a handoff state such as human review.
+Its Elixir reference implementation drives Codex and ships tracker adapters for Linear, GitHub Issues, Jira Cloud, Asana, and GitLab, with workflow policy versioned in the repo.
+Free and open source under Apache-2.0, released as an engineering preview for trusted environments.
 
 ## Status
 
@@ -76,6 +75,7 @@ My disagreeable claim: **the 27.6k stars measure OpenAI's brand on a preview, be
 - 2026-12-22 - Rotation re-verified: every cited URL re-fetched live (the repo and releases APIs behind the shared unauthenticated limit re-read through gh api); no push since 2026-09-15 and v0.0.3 still the last release, no factual drift.
 - 2026-12-27 - Rotation re-verified: every cited URL re-fetched live (api.github.com citations re-read through `gh api`); claims hold, v0.0.3 still the only release, quiet since 2026-09-15.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the README quotation, the workflow walkthrough, and the packaging specifics; the facts and the references that still ground claims are unchanged.
 
 ## See also
 
