@@ -14,9 +14,9 @@ tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sand
 
 ## What it is
 
-An Apache-2.0 Go tool that wraps Claude Code, Codex, pi, or a plain shell inside a disposable Linux VM on macOS (Linux support is experimental): your repository is mounted in, the agent runs as root in the guest, and no permission prompts appear because the host is out of reach.
-The boundary is a network allow-list that blocks connections to unknown servers, plus ssh-agent forwarding so `git push` still works and your private keys never enter the VM.
-There is no Dockerfile or devcontainer: the first boot builds a rootfs from any OCI image you point it at, later boots take seconds, and `clawk destroy && clawk` rebuilds a wrecked VM while `--resume` restores the conversation.
+Clawk runs coding agents such as Claude Code or Codex, or a plain shell, inside a disposable Linux virtual machine on macOS, so the agent works without permission prompts while the host stays out of reach.
+Your repository is mounted in, a network allowlist blocks unknown servers, and SSH agent forwarding keeps git push working without exposing private keys.
+It is a free Apache-2.0 CLI published by the clawkwork project; Linux support is experimental.
 
 ## Status
 
@@ -91,6 +91,8 @@ Not for Linux-primary teams (yet), and not for anyone threat-modeling a determin
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and alive (the repository page, the release record still ending at v0.4.0 (2026-08-13), the README's security-model and compared-to sections with the pre-1.0 banner unchanged, the 226-point launch thread); the push date holds at 2026-08-13 and the quiet window extends to one hundred thirty-nine days as of 2026-12-30.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the rootfs-build mechanics and the CLI command detail.
 
 ## See also
 

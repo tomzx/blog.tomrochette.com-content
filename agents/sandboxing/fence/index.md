@@ -16,12 +16,9 @@ Fence is an Apache-2.0 CLI from Tusk that wraps any command or coding agent in a
 
 ## What it is
 
-`fence <command>` runs the command with network blocked by default (a plain curl returns 403), allow-list templates for common needs (a `code` template opens npm, PyPI, and similar), command deny rules (rm -rf, and friends), and filesystem write restrictions, with an audit trail of what was blocked.
-One fence.json applies to anything you run through it: npm install, claude, codex, make test, or bash, which is the tool-agnostic property harness built-ins cannot offer.
-Without `--settings`, Fence looks for fence.jsonc or fence.json in the current directory and its parents, then falls back to `~/.config/fence/`, and treats both as JSONC.
-It doubles as a permission manager for coding agents, with documented wiring for Claude Code, Codex, Amp, Gemini CLI, GitHub Copilot, OpenCode, and Factory's Droid CLI, plus agent hooks and an import path from Claude Code's own settings.
-The docs include a security model, Linux security features, and the bubblewrap mount sequence, unusual transparency for a 0.x tool.
-Built by Tusk, the AI testing-agents company, which the README now names only in its move notice; the repository moved from Use-Tusk/fence to fencesandbox/fence, and Homebrew installs from the new location.
+Fence runs any command with the network blocked by default, layering on allowlists for what a command needs, deny rules for dangerous commands, filesystem write restrictions, and an audit trail of what was blocked.
+One configuration file covers everything you run through it, which also makes it a permission manager for coding agents, with documented wiring for the major agent CLIs.
+It is free Apache-2.0 software on macOS and Linux, built by Tusk, the AI testing-agents company, now published under the fencesandbox organization.
 
 ## Status
 
@@ -86,6 +83,8 @@ Not for containing actively malicious processes, and not on hosts where deprecat
 - 2026-12-31 - Volatile check: the repository-level push moved to 2026-12-29 with no default-branch commit past the 2026-12-15 dependency bump, so the push reads as branch activity, v0.1.70 still the newest release.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the config-search mechanics, the template and agent-name enumerations, and the docs commentary.
 
 ## See also
 

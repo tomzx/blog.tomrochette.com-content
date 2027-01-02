@@ -17,11 +17,10 @@ BoxLite is an Apache-2.0 embeddable micro-VM runtime for AI agents from Polygala
 
 ## What it is
 
-A Rust virtual-machine runtime with Python (3.10+), Node.js (18+), and CLI surfaces, packaged as PyPI `boxlite`, npm `@boxlite-ai/boxlite`, and crates.io `boxlite`.
-Each Box is a hardware-virtualized VM (KVM on Linux, Hypervisor.framework on Apple Silicon) layered with an OS sandbox (seccomp or sandbox-exec), CPU, memory, and resource limits, running any OCI image unchanged.
-Boxes persist: agents install packages, write files, and resume across turns without starting from cold.
-Networking is controlled with per-box `allow_net` egress allowlists, and secret values are injected into configured request headers at a host proxy, so a box sees placeholders while the values stay on the host, beside env sanitization.
-The pitch is one engine from a laptop to a multi-tenant cloud, and the README names embedders (Databricks Omnigent, ByteDance's deer-flow, AstrBot, HKUDS' ClawWork, Moonshot AI's Kimi Agent SDK, Rivet's Sandbox Agent) plus a Discord community.
+BoxLite runs AI agent sessions inside hardware-virtualized machines layered with OS-level sandboxing and resource limits, on a developer laptop or in a multi-tenant cloud.
+Boxes persist across turns, so installed packages and written files survive.
+Network egress is allowlisted per box, and secrets are injected at a host proxy so the values never enter the box.
+Surfaces are Python, Node.js, and a CLI, Apache-2.0, published by BoxLite AI.
 
 ## Status
 
@@ -76,6 +75,8 @@ Recommended for developers building agent runtimes or harnesses who want persist
 - 2027-01-01 - Volatile refresh recording v0.19.0 (published 2026-12-31 09:18 UTC) resolving the 0.19.0 version bump that the 2026-12-31 pass read with no release object: the dashboard's Box terminal fit to mobile screens, native IPv6 qualified on managed v2 Runners, the SDK separating secret-request errors with native Node call coverage, and secrets reporting confirmed CLI writes with redacted test failures, all three language packages carrying 0.19.0 (PyPI, npm dist-tag latest, crates.io fetched 2027-01-01), main's post-release batch through 2027-01-01 (cloud renewing long stop jobs, the runner rebinding agent paths, apps coordinating wake requests, webhooks tolerating delayed test-message visibility, and the dashboard keeping confirmed actions and docking terminals), and the repository pushed 2027-01-01.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the package and embedder enumerations, the backend naming, and the request-header mechanics.
 
 ## See also
 

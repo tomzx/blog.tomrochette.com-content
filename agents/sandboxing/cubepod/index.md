@@ -17,11 +17,10 @@ CubePod is CubePlex's Apache-2.0, Kubernetes-native sandbox platform that gives 
 
 ## What it is
 
-A Go control plane (cubepod-gateway and cubepod-controller) over Kata Containers microVM pods, where each sandbox gets two CSI raw-block PVCs: a rootfs upper volume carrying the OverlayFS delta for /usr, /etc, and /var, and a workspace volume mounted at /workspace, so incrementing `rootfsGeneration` re-images the OS while the workspace survives.
-Suspend is zero-export: the in-guest podd daemon syncs and fsfreezes the filesystems and the pod is deleted, and any incoming request schedules a fresh pod on any node with the PVCs re-attached in about 1 second; a PodWarmPool of pre-formatted blank microVMs is claimed in under 50 milliseconds, and copy-on-write block snapshots fork a sub-agent sandbox in under 1 second.
-Credentials never enter the sandbox: the code sees opaque `cpodref_` references that an in-guest nftables egress sidecar exchanges with a vault over per-sandbox mTLS, and a signed panel reverse proxy serves browser, WebSocket, and WebRTC surfaces (Chromium, Neko, ttyd).
-The API is a claimed 100 percent wire-compatible E2B superset (CEP-0018): the official E2B Python and JavaScript SDKs connect by pointing `E2B_DOMAIN` at the gateway, with MCP clients listed beside them.
-It self-hosts on Kubernetes with Kata and a raw-block CSI provider (Longhorn V2, OpenEBS Mayastor, or local loopback named in the README) or single-node via Docker Compose, and it is the execution layer under the CubePlex agent stack (the CubePlex team workspace and the CubeLoop async runtime), Apache-2.0.
+CubePod self-hosts sandboxed environments for AI agents on a Kubernetes cluster, running each sandbox in a Kata Containers microVM whose workspace volume survives re-imaging and restarts.
+Suspended sandboxes resume on any node, pre-warmed pools keep fresh capacity ready, and credentials never enter the sandbox, which holds only opaque references exchanged with a vault at the network edge.
+It exposes an E2B-compatible API, so the official E2B SDKs connect by pointing them at your deployment.
+It is Apache-2.0, built by the CubePlex team as the execution layer of its agent stack.
 
 ## Status
 
@@ -73,6 +72,8 @@ Recommended for platform teams already running Kubernetes with Kata and fast blo
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and alive (the repository and release record through the GitHub API, the README with its persistence and comparison claims unchanged, the cubepod.dev documentation site, the Hacker News search still returning the single 1-point Show HN); v0.8.7 still the newest release, with the repository push date holding at 2026-12-25.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the component enumeration, the storage and timing mechanics, and the self-host option detail.
 
 ## See also
 

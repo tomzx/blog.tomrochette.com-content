@@ -1,7 +1,7 @@
 ---
 title: Cubicles
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, hosted, desktop, linux]
 readability: 3
@@ -15,10 +15,10 @@ Cubicles rents always-on cloud desktop computers to AI agents: one full Ubuntu 2
 
 ## What it is
 
-A proprietary hosted service (the pages name no company, only a support email, with Paddle as reseller of record) selling one computer per subscription.
-Each computer is an Ubuntu 24.04 GNOME desktop in Finland, on all the time, reachable in a browser and through a REST API and MCP server; the vendor installs the latest version of OpenClaw, Hermes, Claude Code, or Codex on request, and you bring your own accounts.
-Computers multiply per job (one per client or task); stopping one ends its processes and keeps its files, while the subscription continues.
-The developer surface covers start, stop, exec, file read and write, and screenshots over Bearer-key REST at api.cubicles.cloud, an MCP server (Streamable HTTP) for Claude Code, Cursor, VS Code, Codex, and Claude Desktop, and commands that run as the desktop's user with passwordless sudo.
+Cubicles rents always-on Ubuntu desktop computers in the cloud, reachable from a browser and through a REST API or MCP server, so coding agents can run on a full desktop with root-level shell access.
+You rent one computer per subscription and can run several in parallel for different tasks; stopping one keeps its files while the subscription continues.
+The vendor installs a requested coding agent for you at its latest version, and you bring your own accounts.
+It is proprietary and sold through Paddle, and the pages name no company behind it, only a support email.
 
 ## Status
 
@@ -67,6 +67,8 @@ Not for untrusted-code execution (the boundary is undocumented), not for self-ho
 ## Changes
 
 - 2026-12-29 - Created.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the OS-version and location detail, the agent-name enumeration, and the API-operation list.
 
 ## See also
 

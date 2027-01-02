@@ -16,10 +16,9 @@ Agent Sandbox is a Kubernetes SIG Apps project, announced by Google Cloud at Kub
 
 ## What it is
 
-A Go operator introducing CRDs in the `agents.x-k8s.io` group at `v1beta1`: `Sandbox` (a single stateful pod with stable hostname and pause-resume lifecycle), `SandboxTemplate`, `SandboxWarmPool` (pre-warmed capacity), and `SandboxClaim` (allocation from a pool).
-Go and Python SDKs, a router, an in-pod daemon, and an MCP server ship alongside; install paths cover kubectl, Helm, and OLM.
-Isolation comes from the runtime you select via RuntimeClass, not from the project itself.
-Apache-2.0, developed under Kubernetes SIG Apps with Google Cloud backing, built foundationally on gVisor; NVIDIA ships an official NeMo Gym integration for RL workloads.
+Agent Sandbox gives AI agents isolated, pausable sandboxes that run on a Kubernetes cluster, so a session's compute can be parked and resumed instead of rebuilt.
+It deploys as a Kubernetes operator, with SDKs in Go and Python, and isolation comes from the container runtime the cluster selects.
+It is Apache-2.0, developed under Kubernetes SIG Apps with Google Cloud backing and built on gVisor.
 
 ## Status
 
@@ -93,6 +92,8 @@ Not for local developer sandboxing, and not for anyone expecting the 1.0 tag to 
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the v1.0.0 release-object record, the threat model through its raw copy, the Google announcement, the E2B docs, the Modal sandbox guide); v1.0.15 still the newest release with main's one default-branch commit past the 2026-12-23 read the 2026-12-29 warm-pool and watch-mapper DeepCopy optimization (#2803), unreleased, with the repository pushed 2026-12-29; the threat-model paraphrase in the thesis realigned to the document's own wording (Agent Sandbox does not implement isolation, gVisor or Kata recommended through RuntimeClass), the conclusion unchanged.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the CRD, component, and install-path enumerations and the runtime-class mechanics.
 
 ## See also
 

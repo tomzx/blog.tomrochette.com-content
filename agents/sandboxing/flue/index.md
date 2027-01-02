@@ -16,11 +16,10 @@ Flue is the Astro team's open-source TypeScript agent framework, pitched as the 
 
 ## What it is
 
-An agent harness where a `'use agent'` function composes capabilities through hooks: `useModel`, `useSandbox`, `useTool`, `useSkill`, `usePersistentState`, `useSubagent`, `useMcpConnection`, so an agent's tools attach conditionally and evolve mid-conversation.
-Three sandbox tiers: an in-memory virtual sandbox (emulated bash and filesystem, no process spawned, opt-in network), a `local()` host sandbox with no isolation by design and an explicit env allowlist, and remote provider sandboxes via adapters for Daytona, E2B, Modal, and Cloudflare.
-Sessions are durable streams addressable over HTTP, with channels for Slack, Teams, Discord, and GitHub, OpenTelemetry observability, and deploys to Node, Cloudflare Workers, GitHub Actions, and Docker.
-Built on Pi for model providers, Vite for builds, Hono for routing; Apache-2.0, Node 22.19+.
-Made by the Astro Technology Company team under Fred Schott, acquired by Cloudflare in January 2026, $7M seed background.
+Flue is a TypeScript framework for building AI agents in code, where composable hooks attach models, tools, skills, and subagents and can change mid-conversation.
+Sandboxing is built in, from a lightweight in-process mode up to remote provider sandboxes, and sessions are durable streams reachable over HTTP and chat platforms.
+It deploys to Node, serverless platforms, and containers, and it is Apache-2.0.
+It is made by the Astro Technology Company team, acquired by Cloudflare in January 2026.
 
 ## Status
 
@@ -91,6 +90,8 @@ Not for anyone needing the framework itself to be the security boundary, or bett
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched (all alive; the dogfooding coverage still answering 403 to scripted fetches with the article body reading through the text path, the recorded exception holding), the three release surfaces unchanged (npm latest 2.3.1 and next 3.0.0-beta.4, tags at v3.0.0-beta.4, the GitHub releases latest still @flue/cli@2.2.2), main's two Daytona blueprint fixes of 2026-12-31 (an explicit lifetime for Daytona sandboxes, cleanup of failed Daytona creates and pending work) the only default-branch movement, open issues and PRs moving from 3 to 4 by the repository API as of 2027-01-01, and the repository pushed 2026-12-31, the star figure untouched per the exemption.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the hook and tier enumerations, the platform and channel lists, and the version floor.
 
 ## See also
 

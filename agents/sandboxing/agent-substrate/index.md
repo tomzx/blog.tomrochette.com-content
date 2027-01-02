@@ -14,13 +14,10 @@ Agent Substrate is a Google-founded, Apache-2.0 agent execution runtime under th
 
 ## What it is
 
-**Agent Substrate proposes a new unit of compute for agent sessions: an Actor that carries memory, files, and identity between warm Workers, so a session pays for compute only while it acts.**
-An Actor is an ordinary OCI container image holding an agent session's filesystem, environment, memory state, and network rules, and a Worker is a pre-warmed Kubernetes Pod drawn from a WorkerPool.
-When a request arrives for a suspended Actor, the atenet-router holds it in memory (request parking), the controller claims a warm Worker, and the Actor's memory and disk restore from tiered storage onto any available Worker in under 500 milliseconds.
-Isolation is gVisor or Cloud Hypervisor microVMs per Actor, one lifecycle for both, and plain containers are unsupported by design.
-The zero-trust model gives each Actor a short-lived SPIFFE X.509 identity, launches it credential-free with no inbound or outbound network by default, and injects API keys and tokens out-of-band at the egress gateway from pluggable secret stores.
-It runs on any Kubernetes 1.37+ cluster as open source, with a managed surface as Agent Substrate on GKE, and a `kubectl ate` CLI for the actor lifecycle.
-Google created it and remains its steward; Solo.io co-maintains it and ships its kagent 1.0 platform layer on top, and NVIDIA contributes upstream around Dynamo, KAI Scheduler, and DSX OS interoperability.
+Agent Substrate runs AI agent sessions on Kubernetes as Actors, images that carry a session's memory, files, and identity between pre-warmed workers, so compute is billed only while the agent acts.
+Sessions start credential-free with networking off by default, and secrets are injected at the egress gateway rather than inside the sandbox.
+It self-hosts on a Kubernetes cluster and ships as a managed surface on Google Kubernetes Engine.
+Google created it and remains its steward, with Solo.io co-maintaining, and the code is Apache-2.0.
 
 ## Status
 
@@ -91,6 +88,8 @@ Not for workstation or single-agent use (Microsandbox's slot), not for teams who
 - 2027-01-01 - Volatile check: the repository-level push moved to 2027-01-01 with no default-branch commit past the 2026-12-23 nightly-build workflow addition (#4670), so the push reads as branch activity, v1.1.0 still the newest release.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the restore walkthrough and its timing figures, the identity mechanics, and the contributor list.
 
 ## See also
 

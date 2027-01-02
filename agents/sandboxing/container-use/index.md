@@ -17,11 +17,9 @@ Container Use is Dagger's Apache-2.0 Go MCP server and CLI that gives each codin
 
 ## What it is
 
-An MCP server (`container-use stdio`) that any MCP-compatible agent mounts, powered by Dagger for container workflows and git worktrees for branching, installable with Homebrew or a shell script on any host with Docker and Git.
-Each environment is a fresh container plus a branch: the agent runs commands, edits files, and serves URLs inside it, while your working copy stays untouched until you merge or cherry-pick what you want.
-A companion CLI (`cu`, with `container-use` as the long form) lists environments, streams command history and logs, and drops you into an environment's terminal for direct intervention.
-The docs document configuration helpers for eighteen agent clients, including Claude Code, Codex, Cursor, Goose, GitHub Copilot, Amazon Q, Cline, Windsurf, Zed, Sourcegraph Amp, Kilo Code, Qodo Gen, Kiro, OpenCode, Warp, Gemini CLI, JetBrains Junie, and Charm Crush.
-Built by Dagger, the containers-as-CI company; its README has carried an Archived status badge and an archive notice since 2026-12-03.
+Container Use gives MCP-compatible coding agents isolated environments: each task runs in a fresh container paired with its own git branch, so the agent edits, runs, and serves freely while your working copy stays untouched until you merge what you want.
+It runs on any host with Docker and Git, with a companion CLI to inspect and enter environments and documented configuration helpers for many agent clients.
+It is Apache-2.0 and was built by Dagger, the containers-as-CI company.
 
 ## Status
 
@@ -84,6 +82,8 @@ Not for untrusted-code isolation (the kernel is shared and no egress policy exis
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and alive (the repository with its Archived badge standing and the archived flag still set, the README raw copy still carrying the badge and the no-longer-maintained notice, the five docs pages through their raw copies, the release record still ending at v0.4.2 (2025-08-19), the 82-point launch thread); no commit on the default branch past the 2026-12-03 archive notice, so the archived reading stands.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the client-name enumeration, and the CLI command detail.
 
 ## See also
 

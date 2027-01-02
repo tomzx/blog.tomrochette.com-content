@@ -1,7 +1,7 @@
 ---
 title: Cosmonic
 created: 2026-12-29
-updated: 2026-12-29
+updated: 2027-01-02
 status: finished
 tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.3-flash, sandboxing, webassembly, kubernetes, hosted]
 readability: 3
@@ -15,11 +15,10 @@ Cosmonic is one sandbox model sold on two surfaces: deny-by-default WebAssembly 
 
 ## What it is
 
-A vendor note for Cosmonic, the company behind the CNCF wasmCloud project, whose two products and its open-source Agent SDK share one boundary.
-Each workload (an agent, an MCP server, AI-generated code) is a Wasm component that starts with no filesystem, network, environment, or clock, and reaches only what a grant names.
-Cosmonic Control is the generally available surface: a Kubernetes-native control plane, installed with Helm, that packs many sandboxes into shared host pods on cloud, on-premises, or air-gapped clusters, checks grants through RBAC plus the shipped Kyverno and ValidatingAdmissionPolicy sets, makes every model call from the host with credentials the agent never holds, and keeps encrypted sessions in NATS JetStream so an agent resumes on any host.
-Cosmonic Desktop is the free public beta for macOS, Windows, and Linux: the same sandboxes locally, with the app holding the model keys, an Inspect view that shows a workload's boundary before it runs, a Launchpad catalog of sandboxed apps and MCP servers, and local inference through Ollama.
-Agents built on the open-source Agent SDK run on both surfaces unchanged, and named agents (Pi, OpenAI Codex, Goose) ship as packaged components.
+Cosmonic sells sandboxed execution for AI agents built on the CNCF wasmCloud project: every workload starts with no filesystem, network, or credentials and reaches only what a policy grant allows.
+Cosmonic Control is the commercial, generally available product, a Kubernetes-native control plane that packs many sandboxes onto shared hosts in cloud, on-premises, or air-gapped clusters with credentials held by the host.
+Cosmonic Desktop is a free desktop app for macOS, Windows, and Linux that runs the same sandboxes locally.
+Agents built on the vendor's open-source Agent SDK run on both surfaces unchanged, and the maker is Cosmonic, the company behind wasmCloud.
 
 ## Status
 
@@ -68,6 +67,8 @@ Not for workloads that cannot arrive as components, and not yet for anyone who n
 ## Changes
 
 - 2026-12-29 - Created.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the Wasm-component mechanics, the install and policy detail, and the feature enumerations.
 
 ## See also
 

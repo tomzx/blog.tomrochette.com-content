@@ -17,10 +17,10 @@ aicontainer is an MIT devcontainer-spec CLI that runs Claude Code, Codex, and Op
 
 ## What it is
 
-An npm-distributed CLI (`aic`, package aicontainer, bundled with @devcontainers/cli) that generates and maintains a `.devcontainer` per project and manages the agent's life inside it: `aic init`, `aic up`, `aic shell`, `aic sync`, and a `aic preflight` that prints the exact boundary for your actual config.
-The boundary table answers, per surface, what crosses: the project directory read-write (with `.devcontainer/` and the repo's git control files read-only), host home and `.ssh` never, credentials never auto-forwarded (you log in once inside the container), and host git, Claude, Codex, and OpenCode config reduced to a fixed set of safe fields by a root-only, networkless one-shot sanitizer before the agent sees them.
-An always-on block covers IPv4 and IPv6 link-local and common cloud-metadata endpoints; outbound network is otherwise open unless you opt in to the allowlist; a shared PreToolUse guardrail hook refuses obvious `.env` reads, `curl | sh` pipes, and writes to the sandbox control files across all three tools; session transcripts persist in a path-unique per-project volume.
-Solo author (Stefano Ginella), first published 2026-05-22, positioned by its own README as the same design as Trail of Bits's claude-code-devcontainer with Codex and OpenCode added, three explicit Docker-access modes, and managed shell startup.
+aicontainer is a developer CLI that keeps coding agents inside the project's dev container, generating the per-project configuration and managing the agent's life inside it.
+File access, credential forwarding, and outbound network are restricted to what the project needs, and cloud metadata endpoints are blocked outright.
+It installs from npm and runs anywhere Docker runs.
+It is MIT licensed, maintained by solo author Stefano Ginella.
 
 ## Status
 
@@ -90,6 +90,8 @@ Not for anyone needing a kernel or VM boundary, an audited isolation claim, or a
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the subcommand enumeration, the boundary and sanitizer mechanics, and the adjacent-work positioning.
+
 ## See also
 
 - [Sandboxing Feature Matrix](../sandboxing-feature-matrix/index.md) - the category comparison this note joins
@@ -104,5 +106,4 @@ Not for anyone needing a kernel or VM boundary, an audited isolation claim, or a
 - https://api.npmjs.org/downloads/point/2026-12-01:2026-12-31/aicontainer - trailing-month npm downloads, the window behind the Cautions adoption figure
 - https://api.github.com/repos/stefanoginella/aicontainer/releases - the GitHub release objects carrying the train through v0.16.3 (published 2026-12-31), v0.16.0 absent
 - https://containers.dev/ - the devcontainer specification the project implements
-- https://github.com/trailofbits/claude-code-devcontainer - the Trail of Bits devcontainer the README names as adjacent work, 951 stars
 - https://hn.algolia.com/api/v1/search?query=aicontainer&tags=story - no dedicated thread (2026-10-12), the footprint record

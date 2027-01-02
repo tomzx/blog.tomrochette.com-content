@@ -13,9 +13,9 @@ Virtax is a source-available virtualization platform that runs KVM microVMs at s
 
 ## What it is
 
-Virtax is built by boxd and is self-hosted on the Linux KVM hosts you run.
-Machines start from OCI images or memory snapshots, each tenant gets a private network, and egress rules are set per machine, so agent sandboxes are one of the workloads the platform serves alongside CI and game servers.
-The repository splits three ways: the edge (SDKs, CLI, API and clients) is Apache-2.0, the kernel code stays GPL-2.0-only, and the core (VMM, control plane, cluster, storage, networking) is PolyForm Noncommercial 1.0.0 with a Virtax Small Company Exception.
+Virtax is a self-hosted platform for running isolated agent machines on your own Linux KVM hosts, with machines starting from OCI images or memory snapshots.
+Each tenant gets a private network, egress rules are set per machine, and agent sandboxes run beside other workloads like CI.
+It is made by boxd under a split license: Apache-2.0 for the edge, GPL-2.0-only for the kernel, and a noncommercial license with a small-company exception for the core.
 
 ## Status
 
@@ -72,6 +72,8 @@ Not for companies past the 25-person or $10M line without a budget line, and not
 
 - 2027-01-01 - Volatile refresh recording v0.1.30 (2027-01-01 05:47 UTC, the cluster's rules held at 16 with any node still able to take 0.1.29, 23 reported issues closed, every worker getting a new VMM and running machines taking a new init library in place, a live move's lost newest disk writes and a held-still machine's refused calls mended, `up` refusing a `dead_after` under 30 seconds), the newest release moving v0.1.29 -> v0.1.30, with the repository pushed 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the component and workload enumerations.
 
 ## See also
 

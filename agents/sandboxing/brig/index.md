@@ -16,10 +16,9 @@ Brig is NOFire AI's Apache-2.0 Go tooling that runs coding agents such as Claude
 
 ## What it is
 
-A Go CLI (brig) plus an optional session daemon (brigd) that drive a microVM runtime: on Apple Silicon, hull's hvi backend drives Hypervisor.framework directly (six of eight built-in profiles), with Virtualization.framework and Linux nerdctl plus the urunc shim as the other paths, and host-kernel-sharing runc or crun shims refused outright since v0.4.0 rather than merely discouraged.
-The agent gets its own kernel and home directory, the named project mounts read-write at /work/<name>, and nothing else on the host is reachable, with `brig doctor` checking the host and `brig info` printing the exact isolation envelope before a boot.
-Credentials never enter by default: runs read no host credential source, secrets live in a store backed by the macOS keychain or a Linux Secret Service keyring, and profiles name exactly what crosses, delivered as files on a tmpfs mount or as environment variables.
-Built by NOFire AI, the team behind urunc, a CNCF Sandbox project; images, boot assets, and release binaries are cosign keyless-verified against pinned GitHub workflows, and the macOS binaries are Apple notarized.
+Brig runs a coding agent inside a microVM on your own machine, giving the agent its own kernel and one project directory while the rest of the host stays out of reach.
+Credentials never enter by default: secrets live in the OS keyring, and each profile names exactly what crosses the boundary.
+It is a macOS-first CLI with Linux support through container runtimes, Apache-2.0, built by NOFire AI, the team behind the CNCF Sandbox project urunc.
 
 ## Status
 
@@ -102,6 +101,8 @@ Not for Intel Macs, for vz or qemu users who need enforced egress policy, or for
 - 2027-01-01 - Volatile refresh: the channel-main 0.7.6 line added three builds (2027-01-01 08:05, 08:45, and 09:20 UTC) after a quiet 2026-12-31 carrying main's managed-host batch (the hostagent opening a managed host's terminal connection, the introspection sensor kept off a version 1 sandbox and named as the reason of a refused create, sign-in states reported for managed sandboxes, native-start refusals with settings passthrough, wrap's read-only guest directories and plugin forgetting at stop), v0.7.5 still the newest tagged release, with the repository pushed 2027-01-01.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the backend enumeration, the mount and credential-delivery mechanics, and the CLI command naming.
 
 ## See also
 

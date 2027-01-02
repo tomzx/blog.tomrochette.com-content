@@ -14,10 +14,9 @@ CubeSandbox is Tencent's Apache-2.0, self-hosted sandbox service that builds eac
 
 ## What it is
 
-**The pitch is density without giving up the boundary: a dedicated kernel per sandbox at under 5MB of memory overhead, thousands of sandboxes per node through kernel sharing and copy-on-write.**
-The architecture splits into CubeAPI (a Rust E2B-compatible gateway), CubeMaster (cluster orchestration), CubeProxy, Cubelet (per-node lifecycle), CubeVS (an eBPF virtual switch for kernel-level network isolation), CubeEgress (an OpenResty L7 egress gateway with per-domain policy and credential injection), and CubeHypervisor with a containerd shim.
-It requires x86_64 Linux with KVM (ARM64 supported since v0.5, a QEMU dev environment exists but is flagged as poor performance), deploys to Kubernetes in preview since v0.6, and gained cross-node pause and resume over S3 in v0.7.
-Documentation, changelogs, and examples (code execution, browser automation, OpenClaw assistants, RL training) live in-repo, with a Python SDK on PyPI.
+CubeSandbox runs AI agent sandboxes at high density on Linux hosts with KVM, giving each sandbox its own kernel while keeping per-sandbox memory overhead low through kernel sharing.
+It deploys on single nodes or Kubernetes and exposes an E2B-compatible API, with a Python SDK on PyPI.
+It is made by Tencent Cloud, free to self-host under Apache-2.0 for the main code, with some third-party components under different terms.
 
 ## Status
 
@@ -103,6 +102,8 @@ Not for macOS or workstation use, and not for anyone who needs independently ver
 - 2027-01-01 - Volatile refresh recording v1.0.0-rc2 (published 2027-01-01 03:02 UTC, prerelease, the newest release object) beside v0.9.1 the newest versioned release, with main's carrying batch (the default image tags bumped to v1.0.0-rc2, cubelet keeping a sandbox retryable when pause fails before the freeze, the one-click install raising CubeAPI's RLIMIT_NOFILE soft limit, cubemaster's cross-node rollback for ready Cubestor and JFS volumes, and Cubestor filtering NVMe controllers by NQN before named detach), and the repository pushed 2027-01-01.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the component enumeration, the version-attached feature history, and the example list.
 
 ## See also
 

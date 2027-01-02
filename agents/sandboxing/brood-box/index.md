@@ -17,11 +17,10 @@ Brood Box is Stacklok's experimental Apache-2.0 Go CLI that runs coding agents i
 
 ## What it is
 
-A self-contained `bbox` binary (pure Go, no CGO) that boots a libkrun microVM per run: KVM on Linux, Hypervisor.framework on Apple Silicon macOS, with the libkrunfw firmware downloaded at first run and cached.
-The default workspace mode copies your project into a snapshot (FICLONE on Linux, clonefile(2) on macOS), mounts it through virtio-fs, and never writes to your files without passing the diff engine; a direct mode writes through unreviewed but requires an explicit operator flag with --yes, and per-workspace config cannot enable it.
-Five agent commands ship built in (Claude Code, Codex, OpenCode, Hermes, Gemini CLI), custom agents take an OCI image and command in config, and `bbox run-image` runs an arbitrary image one-shot with safer-than-custom defaults.
-A DNS-aware egress firewall offers three profiles (permissive, standard, locked) plus per-host allowlist entries, and a ToolHive proxy forwards MCP servers into the VM.
-Built by Stacklok, the supply-chain security company behind ToolHive and Minder; the README carries an experimental warning badge.
+Brood Box runs a coding agent inside a disposable microVM on Linux or Apple Silicon macOS, with your project copied into a sandbox snapshot that cannot rewrite your files without passing a review step.
+Egress passes a DNS-aware firewall, and MCP servers reach the sandbox through a proxy.
+It ships as a single self-contained binary with popular coding agents supported out of the box and custom images by configuration.
+It is Apache-2.0, built by Stacklok, the supply-chain security company behind ToolHive, and its README marks it experimental.
 
 ## Status
 
@@ -88,6 +87,8 @@ Not for Windows or Intel Macs, for parallel multi-agent fleets (the job Brig doe
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and alive (the repository and raw README with the experimental badge and the opt-in --review workspace modes re-confirmed, the release records re-read through the authenticated API after the unauthenticated fetch path answered 403, still ending at v0.0.28 (2026-12-19), the ToolHive repository, the Algolia query still returning zero stories); the repository-level push moved to 2026-12-29 with no default-branch commit past the 2026-12-26 CONTRIBUTING.md addition, so the push reads as branch activity, and v0.0.28 remains the newest release.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the boot and firmware mechanics, the workspace-mode and firewall-profile detail, and the agent enumeration.
 
 ## See also
 

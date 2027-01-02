@@ -16,12 +16,9 @@ Drop is Jan Wrobel's Apache-2.0, Go-based Linux sandbox that wraps any program o
 
 ## What it is
 
-A single prebuilt binary with a virtualenv-style workflow: `drop init` creates an environment with a TOML config, `drop run` starts a sandboxed shell in it, and environments are disposable while a shared `base.toml` means you configure once and spawn freely.
-The sandbox gets its own writable home directory while the original home is hidden, selected files and directories mount read-only, the current working directory is read-write with `.git` read-only, and your username is preserved, so every program you already installed just works.
-Underneath it uses your existing distribution rather than an image: namespaces isolate the process tree, all capabilities drop before exec so the sandboxed program cannot do privileged operations even within its own user namespace, and a mount namespace rearranges the root filesystem to hide the host.
-Networking runs through pasta with access to localhost services denied by default, and an optional gVisor mode stops sandboxed programs from issuing syscalls to the host kernel directly.
-The docs pitch two use cases: coding agents run with `--dangerously-skip-permissions` so a hallucinated `rm -rf ~` or a prompt injection hunting `~/.ssh` finds nothing, and third-party installs from PyPI or npm contained the way a supply-chain compromise deserves.
-Install is a curl of a release binary for amd64 or arm64 plus the passt/pasta package, with documented AppArmor configuration for Ubuntu 24+ and SELinux configuration for Fedora.
+Drop runs a program, typically a coding agent, inside a sandbox on your existing Linux machine: the sandbox gets its own writable home while the host's home stays hidden, chosen directories mount read-only, and all privileges drop before execution.
+Network access is filtered by default, and an optional gVisor mode stops the sandboxed program from calling the host kernel directly.
+It is a free Apache-2.0 single binary from an independent developer, aimed at coding agents and untrusted third-party installs.
 
 ## Status
 
@@ -91,6 +88,8 @@ Not for macOS, and not as a hardened boundary for hostile code until the solo-ma
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the droprun.sh site and its sandbox-overview docs page, the README raw copy, the v0.3.1 and v0.3.2 release objects, the 193-point launch thread); no release past v0.4.0 (2026-12-22) and no default-branch commit past the 2026-12-23 README firewall mention, open issues holding at 8 by the repository API (8 issues only by the search API), with the Cautions version clause corrected from v0.3.2 to v0.4.0.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command and install detail, the namespace mechanics, and the per-distro hardening notes.
 
 ## See also
 

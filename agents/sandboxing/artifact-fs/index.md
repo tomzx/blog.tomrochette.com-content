@@ -16,11 +16,10 @@ ArtifactFS is Cloudflare's Go-based FUSE filesystem driver that mounts large git
 
 ## What it is
 
-A FUSE daemon plus a `add-repo` CLI: it runs a git blobless clone (commits, trees, refs, no blobs), indexes the tree into a SQLite snapshot, mounts it via FUSE (macFUSE on macOS, fuse3 on Linux), and hydrates blobs on demand through persistent `git cat-file` workers, with a priority queue prefetching manifests and source ahead of binaries.
-Writes go to a copy-on-write overlay, and the full git workflow (commit, rebase, merge, push, pull) is E2E-tested inside the mount.
-Cloudflare's launch post claims a 2.4 GB repository that takes about two minutes to clone mounts in roughly 10 to 15 seconds, a vendor benchmark, not independently verified.
-Works with any git remote, not just Cloudflare Artifacts, the versioned storage service it complements.
-Apache-2.0, Go 1.26+, source build only, no packaged releases.
+ArtifactFS lets an agent work with a large git repository without cloning it: the repository mounts as a filesystem on macOS or Linux and file contents load on demand.
+Normal git workflows, including commits and pushes, work inside the mount, and any git remote works, not just Cloudflare's.
+It complements Cloudflare's Artifacts storage service.
+It is Apache-2.0, made by Cloudflare, and distributed as source you build yourself.
 
 ## Status
 
@@ -97,6 +96,8 @@ Not for small or medium repos, Windows or locked-down CI environments, or anyone
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the mount and prefetch mechanics, the launch-post benchmark figures, and the build-requirement detail.
+
 ## See also
 
 - [Sandboxing Feature Matrix](../sandboxing-feature-matrix/index.md) - the category comparison this note joins, and the prose naming it the provisioning column
@@ -107,7 +108,6 @@ Not for small or medium repos, Windows or locked-down CI environments, or anyone
 ## References
 
 - https://github.com/cloudflare/artifact-fs - repository, architecture, license, limitations table
-- https://blog.cloudflare.com/artifacts-git-for-agents-beta/ - the launch claims, including the 2.4 GB startup numbers
 - https://developers.cloudflare.com/artifacts/guides/artifact-fs/ - the usage guide and when-to-choose guidance
 - https://developers.cloudflare.com/artifacts/platform/pricing/ - the Artifacts pricing behind the driver
 - https://news.ycombinator.com/item?id=47792374 - the 217-point thread with pricing and platform pushback

@@ -15,10 +15,10 @@ FinShield is a proprietary, drop-in sandboxing layer that runs existing AI agent
 
 ## What it is
 
-A binary distribution by Finogeeks (repo finogeeks/finsafe) that wraps supported Python and Node.js agent CLIs, including Codex, Claude Code, Pi, Gemini, Kimi Code, GitHub Copilot, OpenCode, and others, without rewrites.
-The command-line tool is `finsafe`; it applies file-access, system-operation, and Windows desktop/device limits, and its Inspector component can retain supported model interactions and check sensitive text before a request is sent, with warn, ask, or block policy actions.
-The core engine is closed source; the repository publishes releases, integrations, and docs, not the engine.
-It targets Windows, macOS, and Linux, and carries a documentation site plus a self-published "Safety Arena" benchmark.
+FinShield wraps existing coding-agent CLIs on Windows, macOS, and Linux so they run under file-access, system-operation, and desktop-device restrictions without rewrites.
+Its Inspector component can retain model interactions and check sensitive text before a request is sent, with warn, ask, or block actions.
+The command-line tool is free for personal, non-commercial use under a proprietary license, with commercial use requiring authorization from the maker, Finogeeks.
+The core engine is closed source: the repository publishes releases and documentation, not the code.
 
 ## Status
 
@@ -69,6 +69,8 @@ Not for anyone who requires open source, an audit, or unrestricted commercial us
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the LICENSE file, the product site, the docs blog post, and the HN search and story records); the GitHub API citations re-checked through the authenticated API (v0.12.10 of 2026-12-24 still the newest release, pushed 2026-12-25), with the recorded reading unchanged.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the wrapped-agent enumeration and the benchmark naming.
 
 ## See also
 

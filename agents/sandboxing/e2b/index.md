@@ -16,10 +16,10 @@ E2B is the hosted sandbox API that gives each agent session an isolated Firecrac
 
 ## What it is
 
-A cloud service plus SDKs where `Sandbox.create()` returns a full Linux machine: shell, filesystem, network, ports exposed as HTTPS sandbox URLs, and an optional desktop, usable from any model provider or agent framework.
-Every sandbox is a hardware-isolated Firecracker microVM booted by resuming a pre-booted snapshot, with memory pages served lazily through userfaultfd, so fresh creates, resumes, and forks of up to 100 copies take the same fast path.
-Egress is governed per sandbox through nftables with SNI/Host-inspecting domain allow and deny lists, and secrets stay in a vault that injects them at the egress proxy, so values never enter the sandbox filesystem.
-The cloud is SOC 2 Type II compliant with US, EU, and APAC regions; enterprise teams get BYOC on AWS, GCP, or Azure, a private-cloud control plane is in development, and E2B Embed is an Apache-2.0 single-node package (Docker Compose, Terraform, Kubernetes) that runs the whole stack on one x86-64 KVM Linux machine.
+E2B gives AI agents secure cloud sandboxes through its SDKs: one call returns a full Linux machine with shell, filesystem, network, and an optional desktop, usable from any model provider or agent framework.
+Every sandbox is a hardware-isolated microVM that starts, resumes, and forks in the same fast path.
+Egress is allowlisted per sandbox, and secrets are injected at the egress proxy so values never enter the sandbox.
+It is a commercial hosted service with SOC 2 Type II compliance and US, EU, and APAC regions, made by E2B, with an Apache-2.0 open-source runtime and a single-node self-host package.
 
 ## Status
 
@@ -104,6 +104,8 @@ Not for GPU workloads, for $0-marginal-cost fleet scale, or for anyone unwilling
 - 2026-12-31 - Volatile check: the repository-level push moved to 2026-12-29 with no default-branch commit past the 2026-12-23 release cut (branch activity), the releases list still ending at @e2b/acp-python@0.1.5.
 
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the boot-path mechanics, the egress implementation detail, and the deployment-option enumeration.
 
 ## See also
 
