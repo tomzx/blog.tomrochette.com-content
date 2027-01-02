@@ -16,10 +16,10 @@ Zep is an enterprise agent-memory service built on temporal knowledge graphs: fa
 
 ## What it is
 
-Zep Software (founded 2023, founder Daniel Chalef) sells a managed memory platform: Cloud, cloud with your own keys, and bring-your-own-cloud deployments, with SOC 2 Type II and HIPAA BAA options.
-Under it sits Graphiti, the Apache 2.0 temporal context-graph engine (episodes, entities, facts with bi-temporal validity, hybrid semantic/BM25/graph retrieval, an MCP server), which you can also run yourself against Neo4j, FalkorDB, or Neptune.
-**The managed tier adds the parts self-hosting lacks: a proprietary graph engine serving millions of per-user graphs at claimed sub-200ms retrieval, access control, retention policy, and audit.**
-A Memory MCP Server and plugins for Claude Code, Codex, and Cursor push Zep memory into the harnesses themselves.
+Zep is an agent-memory service from Zep Software (founder Daniel Chalef): it keeps an agent's facts in a temporal knowledge graph that tracks what was true when, so memory stays correct as facts change and every fact traces back to its source for audit.
+Applications reach it through APIs and SDKs, and coding agents through memory plugins.
+It runs as a managed cloud service, with options to bring your own encryption keys or run it in your own cloud account under SOC 2 Type II and HIPAA agreements.
+The product is proprietary; its underlying Graphiti graph engine is open source under Apache 2.0 and is the only part you can self-host.
 
 ## Status
 
@@ -90,8 +90,8 @@ Not for solo builders or small budgets, and my disagreeable claim is that Mem0's
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched live, no facts changed (the zep repository still pushed 2026-12-04 with zep-ingest-v0.4.1 (2026-11-17) still the newest release object, and the pricing ladder re-read on the fetched text with the monthly Flex figures standing: Flex $125 with 50,000 credits then $25 per 10,000, Flex Plus $375 with 200,000 then $75 per 40,000, Enterprise custom, and Agent Skills free until January 4, 2027).
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live, no facts changed (the repository still pushed 2026-12-04 with zep-ingest-v0.4.1 (2026-11-17) still the newest release object, and the pricing ladder re-read on the fetched text with the monthly Flex figures standing: Flex $125 with 50,000 credits then $25 per 10,000, Flex Plus $375 with 200,000 then $75 per 40,000, Enterprise custom, and Agent Skills free until January 4, 2027).
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (the repository, Graphiti, the site and pricing page, both blog posts, the arXiv paper), the repository still pushed 2026-12-04 with zep-ingest-v0.4.1 (2026-11-17) still the newest release object, and the pricing ladder re-read unchanged on the fetched text (Flex $125 and Flex Plus $375 monthly, the 10,000/50,000/200,000 credit quotas, the $25 and $75 overage rates, free credits without rollover); recorded the page's copy move: Agent Skills listed as included on both self-serve plans with rate limits and the free-until-January-4 notice gone, paid-plan credit rollover (30 and 60 days) now stated.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the engine, database, and harness name lists, the retrieval-method, latency, and scale claims, and the founding-date detail.
 
 ## See also
 
