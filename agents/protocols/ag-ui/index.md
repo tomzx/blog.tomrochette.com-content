@@ -17,10 +17,9 @@ AG-UI is an open, MIT-licensed, event-based protocol that standardizes how agent
 
 ## What it is
 
-Agent backends emit around 16 standard event types covering streaming text, tool calls, bidirectional state synchronization, human-in-the-loop interrupts, subagent attribution, and reasoning visibility, and they accept a few simple AG-UI-compatible inputs in return.
-A middleware layer lets implementations transform and intercept events, which is how integrations connect existing protocols, in-process agents, or custom backends without rewriting them.
-**The protocol was born from CopilotKit's partnerships with LangChain and CrewAI, and the repository (created 2025-05-07) now lives in its own `ag-ui-protocol` organization, MIT-licensed, with first-party TypeScript, Python, and .NET SDKs plus community Kotlin, Go, Dart, Java, Rust, Ruby, and C++ libraries and the 1.0 specification published at /spec/1.0.**
-Scaffolding an app is one command (`npx create-ag-ui-app`), and the project ships a demo suite, the AG-UI Dojo, with working examples per framework.
+AG-UI standardizes how an agent backend streams state, messages, and tool activity into a web or mobile frontend, including the interrupt-and-approve moments a human-in-the-loop product needs.
+A middleware layer adapts existing agents, protocols, and custom backends to the event stream, so teams adopt it without rewriting what they already run.
+CopilotKit originated the protocol and remains its steward: the MIT-licensed specification and SDKs ship from the ag-ui-protocol organization, with no neutral foundation above them.
 
 ## Status
 
@@ -121,6 +120,7 @@ My disagreeable claim: AG-UI is the most adopted protocol in this index that nob
 
 - 2027-01-01 - Re-verification on the pushed signal: the 2026-12-31 wave past #3793 (a client retry middleware #3729, the claude-agent-sdk replay fixes and frontmatter-hooks and OpenBot-files merges #3792 and #3828, and the mcp-apps-middleware fixes #3848 and #3847 with their mixed-turn coverage #3853), all unreleased past release/2026-12-30 (releases re-read, still the newest); the Status push sentence and the release paragraph moved with the re-reads
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run release-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the event-type and SDK-language enumerations, the install command, the demo-suite mention, and the repository creation date.
 
 ## See also
 
@@ -134,10 +134,8 @@ My disagreeable claim: AG-UI is the most adopted protocol in this index that nob
 - https://github.com/ag-ui-protocol/ag-ui - repository: MIT, created 2025-05-07, default-branch activity through 2026-12-31 (GitHub API, as of 2027-01-01)
 - https://raw.githubusercontent.com/ag-ui-protocol/ag-ui/main/README.md - definition, around 16 event types, transport list, middleware, and the full integration tables
 - https://docs.ag-ui.com - official docs: TypeScript, Python, and .NET SDKs plus the community Kotlin, Go, Dart, Java, Rust, Ruby, and C++ libraries, concepts (state, interrupts, subagents, generative UI), the published 1.0 specification, production support offer
-- https://docs.ag-ui.com/spec/1.0 - the 1.0 specification page
 - https://docs.ag-ui.com/agentic-protocols - the MCP, A2A, and AG-UI complementarity page
 - https://github.com/ag-ui-protocol/ag-ui/releases - dated release series, latest `release/2026-12-30` published 2026-12-30 04:47:56 UTC (@ag-ui/pi 0.0.1), still newest at the 2027-01-01 re-read
 - https://fynk.com/en/blog/fynk-assistant-copilotkit-vue/ - fynk's independent adopter report (2026-11-02): a LangGraph agent behind an AG-UI adapter with CopilotKit rendering the events, about 11,000 fewer lines of its own code, and its Vue port contributed upstream (fetched 2026-11-29)
-- https://registry.npmjs.org/@ag-ui/client - latest 1.0.9, published 2026-12-28
 - https://news.ycombinator.com/item?id=43974484 - Show HN launch, 36 points and 5 comments, 2025-05-13 (re-fetched 2026-11-29)
 - https://hn.algolia.com/api/v1/search?query=AG-UI - the footprint scan: raw hits dominated by false positives, Microsoft adoption story 7 points (2025-11-20), Google A2UI and Oracle integration stories

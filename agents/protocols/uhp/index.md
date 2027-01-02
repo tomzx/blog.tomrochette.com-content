@@ -17,10 +17,9 @@ UHP is an Apache-2.0, versioned HTTP specification for driving complete agent ha
 
 ## What it is
 
-An HTTP contract with three roles: a Client (a product backend, CLI, CI job, or another agent) sends work to a Server, and the Server drives one or more Harnesses, complete agent runtimes identified by stable bases such as `codex`, `claude-code`, or `hermes`.
-Conformance is cumulative across three classes (Core, Extended, Full), tested by a runnable conformance suite the project publishes, and the machine-readable schema ships as OpenAPI 3.1 plus JSON Schema 2020-12.
-A configured harness (base plus model, system prompt, tool restrictions, skills, and budgets) is a first-class addressable object, so a product can retune its agent without redeploying its backend.
-Apache-2.0, maintained in the HarnessRouter repository under a maintainer-led, proposal-first process (UEP issues) where the specification, the reference implementation, and the conformance suite must move in the same change.
+UHP is an HTTP contract for driving complete coding-agent harnesses as shared infrastructure: an application sends tasks to a UHP server, and the server starts, steers, and collects the work of the harnesses behind it.
+Conformance is checked by a runnable suite the project publishes, and a conformant server must accept the OpenAI Responses request subset, so existing Responses clients work against it unchanged.
+The Apache-2.0 specification is maintained in the HarnessRouter repository under a proposal-first process where the spec, the reference implementation, and the conformance suite must move in the same change.
 
 ## Status
 
@@ -120,6 +119,7 @@ My disagreeable claim: the Responses API already owns this lane by gravity, so t
 
 - 2027-01-01 - Re-verification on the pushed and release signals: the stable train ran twenty-one more stops across 2026-12-30 afternoon and 2027-01-01, from v0.47.14's plug name fixes through the MCP control plane opening (v0.47.15) and gaining harness create-update-delete (v0.47.19), the sign-in-off rights fix (v0.47.23), DeepTutor joining as an opt-in tutoring base (v0.48.0), TradingAgents joining as an opt-in financial-research base (v0.49.0), MCP access from other AI tools (v0.49.1), and pictures in answers (v0.49.4), so the newest stable is v0.49.4 with the default branch moving past it on the JiuwenSwarm fixes (#1134) and the kit-relaunch state fix (#1138), unreleased; the spec's changelog moved within the 2026-10-19 version (the conformance suite to 2026.10.19.post14 with T-16 and T-17, the unread-records and question-set additions, and the 2026-12-24 secret-question clarification), the spec version itself unchanged; forks re-read to 567; the Status first paragraph, the new train paragraph, the spec section, and the changelog and releases reference lines moved with the re-reads
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the run-by-run release-train, spec-changelog, implementation, and footprint paragraphs, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the role and harness-base enumerations, the conformance-class and schema-version details, and the configured-harness field list.
 
 ## See also
 

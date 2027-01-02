@@ -17,10 +17,9 @@ AGENTS.md is an open convention for a Markdown file at the repository root that 
 
 ## What it is
 
-Plain Markdown with no required fields: build and test commands, code style, PR conventions, anything you would tell a new teammate.
-Nested AGENTS.md files scope instructions per package, the nearest file wins, and explicit chat prompts override everything.
-It emerged from collaboration across OpenAI Codex, Amp, Jules, Cursor, and Factory, went public on 2025-08-20, and **OpenAI donated it to the Linux Foundation's Agentic AI Foundation on 2025-12-09, where it is stewarded as an open format**.
-The reference repository (MIT, about 24.9k stars as of 2026-10-13) mostly holds the website; the format itself is the convention.
+A project commits an AGENTS.md file at its repository root to tell coding agents how to work in that repository, and nested files scope the instructions to subdirectories.
+It is a convention rather than a product: nothing to install, and any agent that reads Markdown can follow it.
+It emerged from a cross-vendor collaboration, and OpenAI donated it to the Linux Foundation's Agentic AI Foundation, which stewards the format as an open standard under MIT.
 
 ## Status
 
@@ -86,6 +85,7 @@ The disagreeable part: I suspect most AGENTS.md prose is wasted tokens, and the 
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the official site still counts over 60k carrying projects with Jules still on the adopter roster and OpenAI's repository still listed at 88 nested files (all re-read 2026-12-25, six days before the Jules wind-down date), the reference repository stays pushed 2026-09-10 (GitHub API, re-read 2026-12-25), the changelog still records the 2.1.277 and 2.1.281 entries with its newest release now 2.1.358 (2026-12-25 read), and the support request, the built-in mod directory, the ETH Zurich study, the Vercel evals, the AAIF donation page, the announcement quote, and the Jules turndown notice all answered live
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the official site still counts over 60k carrying projects with Jules still on the adopter roster and OpenAI's repository still listed at 88 nested files (all re-read 2026-12-29, two days before the Jules wind-down date), the reference repository stays pushed 2026-09-10 (GitHub API, re-read 2026-12-29), the changelog still records the 2.1.277 and 2.1.281 entries with its newest release still 2.1.358 (2026-12-29 read), and the support request, the built-in mod directory, the ETH Zurich study, the Vercel evals, the AAIF donation page, the announcement quote, and the Jules turndown notice all answered live
 - 2027-01-02 - Reduced the Status section to the activity verdict and the last-activity date per the owner Status ruling, omitting the issue and release lines as inapplicable to the convention's website repository and removing the adoption figures, the adopter roster, and the Claude Code support narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the content-field examples, the precedence mechanics, the launch date, and the dated star figure.
 
 ## See also
 

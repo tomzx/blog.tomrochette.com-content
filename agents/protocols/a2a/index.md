@@ -17,11 +17,9 @@ A2A is an open protocol for communication and interoperability between independe
 
 ## What it is
 
-A client agent delegates tasks to remote agents discovered through Agent Cards, over bindings to JSON and HTTP, gRPC, or JSON-RPC, with polling, streaming, and webhooks for long-running tasks.
-Agents stay opaque: no shared memory, tools, or internal state crosses the boundary.
-**Google created and open-sourced it in April 2025, donated it to the Linux Foundation in June 2025, and a technical steering committee from AWS, Cisco, Google, IBM Research, Microsoft, Salesforce, SAP, and ServiceNow now governs it, Apache-2.0.**
-On 2026-08-27 A2A was accepted into the Linux Foundation's Agentic AI Foundation as a Growth Stage project alongside MCP, goose, and AGENTS.md, with more than 150 backing organizations.
-IBM's rival Agent Communication Protocol merged into A2A in August 2025, consolidating the agent-to-agent space.
+A2A lets a client agent discover remote agents and delegate tasks to them across organizational and trust boundaries, while the agents stay opaque to each other.
+It rides on ordinary web infrastructure, so integrations work with the HTTP tooling companies already run.
+Google created and open-sourced it, and the Apache-2.0 specification now ships under Linux Foundation stewardship, governed by a technical steering committee drawn from the major platform vendors.
 
 ## Status
 
@@ -94,6 +92,7 @@ The disagreeable part: I expect A2A to stay an enterprise convention, and if aut
 
 - 2027-01-01 - Re-verification on the pushed signal: no default-branch commit since the 2026-12-16 pass's partner-PR-guide commit (#2450, 2026-12-15), the 2027-01-01 pushed_at a side-branch push with nothing behind it, the spec still at v1.0.1 (releases re-read), the official CLI's train still ending at v0.5.0 (2026-11-19, release-list re-read), the v1.1.0-rc tag still carrying no release object, and both pypistats trailing-month figures re-read (a2a-sdk to 14,461,775, down from 14,599,216, and the MCP SDK to 430,897,324, up from 414,370,336, as of 2027-01-01); the docs-state sentence, the usage-gap figures, and the pypistats, releases, and a2a-cli reference lines moved with the re-reads
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star figures and the CLI, Extensions List, and adoption paragraphs, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the transport-bindings enumeration, the foundation-acceptance detail, and the IBM ACP-merge history.
 
 ## See also
 

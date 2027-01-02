@@ -17,12 +17,9 @@ PIC Standard is an Apache-2.0 protocol for pre-execution action gating: before a
 
 ## What it is
 
-A protocol plus a Python reference implementation (`pip install pic-standard`, `pic-cli verify`), with a TypeScript verifier (`pic-standard-ts`) that passes the same conformance corpus for canonicalization, core, and trust sanitization as of v0.9.1 (2026-10-14).
-The contract: a proposal carries intent, an impact class (money, privacy, irreversible, compute), provenance entries with trust levels, claims backed by evidence, and the bound tool call; for high-impact actions at least one claim must cite evidence from trusted provenance or the verifier returns block.
-v0.9.1 completed tool binding at the enforcement boundary: the MCP guard and HTTP bridge now bind the sanitized live tool arguments to the verified `action.args` under canonical digest equality, fail-closed, so a call whose arguments diverge from what was verified blocks instead of running.
-The evidence model distinguishes hash evidence (integrity only, never a trust upgrade) from signature evidence (authority-bearing through the configured keyring), a rule tightened in v0.8.3 after issue 133.
-Specification discipline is unusually formal for the footprint: RFC-0001 as a defensive publication with a SHA-256 anchored artifact, a frozen Canonical JSON v1 spec, PIC-Core and PIC-Evidence drafts in BCP 14 normative language, 93 conformance vectors with an eight-token diagnostic taxonomy, differential CI comparing the Python and TypeScript envelopes, an OpenAPI bridge contract, and signed releases.
-The author positions it against identity and delegation work explicitly: PIC decides whether a call is justified to execute now, not who the agent is.
+PIC gates high-impact tool calls before they run: the agent emits a signed action proposal stating intent, impact, provenance, and evidence, and a local verifier checks it fail-closed against a keyring of trusted signers.
+Its trust rule is that integrity evidence never upgrades trust, only a keyring signature does.
+It ships as an Apache-2.0 specification with a Python reference implementation and a TypeScript verifier held to a shared conformance corpus, written and maintained by a solo open-source author.
 
 ## Status
 
@@ -92,6 +89,7 @@ My disagreeable claim: this is the protocol layer agent security actually needs,
 
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the spec train re-confirmed at v0.10.0 (PyPI unchanged at 0.10.0 uploaded 2026-12-06, the spec-status table still naming it the current Python reference implementation), pypistats' trailing-month figure re-read at 559 as of 2027-01-01 (the rolling window moving off the identical 538 the 2026-12-27 re-read returned), another reading taken as no trend, the footprint still the single 1-point Show HN, the TypeScript verifier's evidence-mode parity still open (its newest commit 2026-11-06), and forks and open issues re-read at 46 and 20 with the default branch still quiet since #214 (2026-12-10), unreleased past v0.10.0; the Status as-of dates and the re-read reference lines moved with the re-reads
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures, the download figures, and the release-train and footprint paragraphs, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the version-dated release history, the spec-artifact enumeration, and the impact-class list.
 
 ## See also
 

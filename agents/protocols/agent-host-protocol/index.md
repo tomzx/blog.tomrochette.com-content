@@ -16,11 +16,9 @@ The Agent Host Protocol (AHP) is Microsoft's MIT-licensed wire protocol for a st
 
 ## What it is
 
-A protocol specification plus client SDKs in six languages: Rust (`ahp` on crates.io), TypeScript (`@microsoft/agent-host-protocol` on npm), Kotlin (Maven Central), Go, Swift (SwiftPM), and .NET (NuGet), each released independently on its own SemVer track.
-The core abstraction is the channel, a URI-identified subscribable resource (`ahp-root://`, `ahp-session:/<uuid>`, `ahp-chat:/<uuid>`, plus terminal and changeset channels) that holds either an immutable state tree or a stateless pub/sub topic.
-Clients apply actions optimistically, then reconcile when the host's echo returns stamped with a monotonic sequence number; the docs place AHP in the lineage of LSP and DAP.
-It is agent-agnostic by design, describing client-facing session state without binding clients to a runtime, and an MCP channel exists with MCP relay and LSP relay planned.
-MIT licensed, TypeScript, under the `microsoft` GitHub org, created 2026-03-12.
+AHP gives any number of clients one synchronized, live view of an AI agent session: a host exposes the session as subscribable channels that clients read and act on.
+It is agent-agnostic by design, describing client-facing session state without binding clients to a runtime, and its reference host ships inside VS Code.
+Microsoft makes and maintains it, publishing the specification and client SDKs for the mainstream languages as MIT-licensed open source from its own GitHub organization.
 
 ## Status
 
@@ -107,6 +105,7 @@ The disagreeable part: I think AHP will matter more to daily coding work than A2
 - 2026-12-25 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the 2026-12-23 pushed_at moved with zero default-branch commits behind it (another side-branch push, the newest default-branch commit still the 2026-12-14 cross-spawn bump #772), the release train still ending at v1.1.0 (npm and crates both latest 1.1.0) with 1.2.0 still unreleased; figures refreshed (open issues and pull requests 124 on the repository API with 73 issues on the search API as of 2026-12-25, crate 475,532 lifetime downloads, npm 93,700 for 2026-11-25 to 12-25); the Status figures, the package-count sentence, and the npm-window, npm-registry, and crates reference lines moved with the re-reads
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the 2026-12-25 pushed_at stays a side-branch push with the newest default-branch commit still the 2026-12-14 cross-spawn bump (#772), the release train still ending at v1.1.0 (npm and crates both latest 1.1.0) with 1.2.0 still unreleased; figures refreshed (open issues and pull requests 127 on the repository API with 73 issues on the search API as of 2026-12-30, crate 485,299 lifetime downloads, npm 101,519 for 2026-11-30 to 12-30); the Status figures, the package-count sentence, and the npm-window, npm-registry, and crates reference lines moved with the re-reads
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star, download, and open-issue figures and the run-by-run merge narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the SDK and channel enumerations, the reconciliation walkthrough, and the creation-date and SemVer details.
 
 ## See also
 
@@ -122,7 +121,6 @@ The disagreeable part: I think AHP will matter more to daily coding work than A2
 - https://microsoft.github.io/agent-host-protocol/ - docs home: problem framing, host broadcast model, optimistic-apply reconciliation, and the automations extension now promoted in its own walkthrough section (re-fetched 2026-11-16)
 - https://microsoft.github.io/agent-host-protocol/guide/what-is-ahp - channel abstraction, URI schemes, agent-agnostic stance, planned MCP and LSP relay
 - https://microsoft.github.io/agent-host-protocol/specification/overview - RFC 2119 conventions, the x- extension rule, and the specification's channel list including the automation catalogue (`ahp-automations://`) and automation run (`ahp-automation-run:/<id>`) channels (re-fetched 2026-11-16)
-- https://registry.npmjs.org/@microsoft%2Fagent-host-protocol - TypeScript client, latest 1.1.0, unchanged at the 2026-12-30 re-fetch
 - https://github.com/microsoft/agent-host-protocol/releases - the v1.0.0 spec, client, and SDK tags of 2026-10-02
 - https://github.com/microsoft/agent-host-protocol/releases/tag/v1.1.0 - the v1.1.0 release notes (dated 2026-11-12, published 2026-11-13)
 - https://hn.algolia.com/api/v1/items/48582679 - the Ask HN A2A thread containing the VS Code team's AHP announcement comment (2026-06-18)

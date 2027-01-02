@@ -17,7 +17,7 @@ Centaur is a self-hosted agent platform from Paradigm and Tempo where a Slack me
 ## What it is
 
 Centaur starts an isolated Kubernetes sandbox session for your team when someone tags it in Slack or calls its API, running the coding harness of your choice with transcripts and durable workflows that survive restarts and deploys.
-Agents never hold your raw credentials: sandboxes carry placeholders and a per-sandbox proxy injects the real values only on outbound requests.
+Agents never hold your raw credentials: sandboxes carry placeholders and a per-sandbox proxy injects the actual values only on outbound requests.
 It is self-hosted under a dual Apache-2.0/MIT license, built by Paradigm with Tempo, and has run in production at both companies since January 2026.
 
 ## Status

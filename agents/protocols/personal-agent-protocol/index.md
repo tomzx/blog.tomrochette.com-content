@@ -18,11 +18,9 @@ The Personal Agent Protocol, nicknamed Poppy, is an open standard from Sierra an
 
 ## What it is
 
-Announced 2026-10-06 by Sierra's Bret Taylor and Clay Bavor with Meta, naming Genesys, Instinct, Rocket, Shopify, Stripe, and Walmart as partners, while Meta's same-day post named NiCE and Decagon instead of Instinct, and Decagon shipped its own competing PACT protocol that day.
-Draft 0.1 followed on 2026-10-09 under the Poppy nickname with 35 more design partners, OpenAI among them.
-A company publishes one discovery file at `/.well-known/poppy.json` saying how agents may interact, how customers sign in, and what agents can do; the agent identifies itself, starts a session as a guest or signs the user in, and works through the company's website, its OpenAPI or MCP interfaces, or its conversational company agent, in one session across all three.
-The draft builds on OAuth, JWTs, DPoP token binding, HTTPS, OpenAPI, and MCP, and positions itself as complementary to shopping protocols such as Google and Shopify's UCP, with Shopify co-authoring the commerce extension that links the two.
-Apache-2.0, hosted at personalagentprotocol.org with feedback through issues on the spec repository.
+Poppy is the consumer-side lane of the agent protocol stack: a company publishes a discovery file saying how agents may interact with it and how users sign in, and a personal agent then works with that company across its website, its APIs, and its own chatbot in one session.
+It builds on OAuth and other standards companies already run, positioning itself as complementary to the shopping protocols in its lane rather than a replacement.
+Sierra and Meta created it and steward the Apache-2.0 specification at personalagentprotocol.org, backed by a large cross-industry design-partner roster.
 
 ## Status
 
@@ -91,6 +89,7 @@ My disagreeable claim: the front door now has a landlord, but beri.net's test st
 - 2026-12-25 - Re-verification on the pushed signal: the default branch moved on 2026-12-23 with implementation feedback recorded on draft 1.1, section 3.5 (#238), the release train still the frozen 1.0; the roster re-read from the introduction source at 121 names (unchanged from the 2026-12-19 count), and repository facts refreshed (pushed 2026-12-23, 44 forks, 66 open issues, GitHub API as of 2026-12-25); the Status roster and repository sentences and the introduction and path-to-1 reference lines moved with the re-reads
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched live with no dead sources (the Allbirds storefront file answering 200 again); the roster re-read from the introduction source at 121 names (unchanged, 2026-12-30), the default branch still at its 2026-12-23 commit (#238) with the release train still the frozen 1.0, and the Hacker News footprint re-counted at nine stories and 23 points (two 1-point stories joining since the 2026-12-11 count, a protocol-named story on 2026-12-11 and a checker-tool post on 2026-12-18); repository facts refreshed (45 forks, 74 open issues, GitHub API as of 2026-12-30); the roster as-of, the footprint and repository sentences, and the introduction, path-to-1, and HN reference lines moved with the re-reads
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures, the roster and deployment records, the HN footprint, and the run-by-run default-branch narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the announcement and draft-train dates, the partner-name lists, the conflicting-partner-list detail, and the standards enumeration.
 
 ## See also
 
