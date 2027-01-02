@@ -17,13 +17,10 @@ Code-Graph-RAG is an MIT-licensed Python system that parses a multi-language cod
 
 ## What it is
 
-A `cgr` CLI (PyPI `code-graph-rag`) with two components.
-The parser layer reads every source file with tree-sitter, sharpens facts with compiler frontends where a toolchain exists (libclang for C and C++, go/types for Go, opt-in Roslyn, javac, and Jedi for C#, Java, and Python), and can overlay runtime behavior by tracing a test run or pulling production eBPF profiles into the graph.
-The query-and-edit layer serves deterministic Cypher and graph queries, semantic search, and graph-verified code edits through the `cgr` CLI, a Python SDK, and an MCP server that external agents connect to.
-The interactive LLM chat and Cypher generator the package once shipped were removed in 0.9.1, so the natural-language agent is your harness, not this package.
-The graph is an embedded SQLite file by default (no server, no Docker), with Memgraph and Neo4j available as opt-in backends over the same Cypher.
-Python, TypeScript, TSX, JavaScript, Rust, Go, Java, C, C++, C#, PHP, Lua, Dart, Julia, and Lean 4 are fully supported (Scala in development), with structural support for Ruby, Kotlin, Swift, Elixir, Haskell, Solidity, Bash, and Nix on a pluggable ast-grep tier, under one language-agnostic schema across a monorepo.
-Made by an independent developer, with an Enterprise Services section on the README offering managed cloud-hosted and on-premise or air-gapped deployments beside custom development, training, and support contracts.
+Code-Graph-RAG is a free, MIT-licensed Python system by an independent developer that turns a multi-language codebase into a knowledge graph of code entities and their relationships, so you can answer structural questions (what calls this, what breaks if this changes) and make graph-verified code edits.
+It runs locally on your machine as a command-line tool, a Python library, and an MCP server that external coding agents connect to.
+The graph lives in an embedded SQLite file by default (no server to run), with Memgraph and Neo4j available as opt-in backends, and one schema covers an entire monorepo.
+The developer also sells commercial support, including managed cloud-hosted and air-gapped deployments.
 
 ## Status
 
@@ -117,6 +114,7 @@ My disagreeable claim: this is the version of code retrieval the embeddings era 
 - 2026-12-31 - Refreshed the repository activity (pushed 2026-12-31 with the default branch's latest commit the 0.11.34 version bump, thirty-four bumps past the published 0.11.0, 41 open issues on the repository-API metric, down from 57 on 2026-12-30); PyPI still at 0.11.0 across 50 releases.
 - 2027-01-01 - Refreshed the repository activity (pushed 2027-01-01 at the repository level, a push off main with the default branch's latest commit unchanged at the 0.11.34 version bump, 46 open issues, up from 41 on 2026-12-31) and aligned the Cautions open-issue figure, which had stayed on the roughly-300 reading from before the 2026-12-28 collapse; PyPI still at 0.11.0 across 50 releases.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the release-train and open-issue-count chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the parser-component and language enumerations, and the feature-removal history; the v0.9.1 release-notes reference grounding only that removed content went with it.
 
 ## See also
 
@@ -131,6 +129,5 @@ My disagreeable claim: this is the version of code retrieval the embeddings era 
 - https://raw.githubusercontent.com/vitali87/code-graph-rag/main/README.md - the two-component architecture, compiler frontends, runtime tracing, language support, the embedded SQLite default with Memgraph and Neo4j opt-in, the release-cadence table, and the Enterprise Services section with its cloud-hosted, on-premise, and air-gapped offerings
 - https://raw.githubusercontent.com/vitali87/code-graph-rag/main/NEWS.md - the NEWS ledger grounding the release-cadence pattern behind the Cautions churn line
 - https://pypi.org/pypi/code-graph-rag/json - version 0.11.0 (2026-12-28), 50 releases
-- https://github.com/vitali87/code-graph-rag/releases/tag/v0.9.1 - the 0.9.1 release notes: the transformers model-pin bypass security advisory with upgrade strongly recommended, the removal of the shipped interactive LLM chat and optimisation harness with the MCP server's 55 deterministic tools named as the replacement surface, Go indexed by the Rust engine by default with the release-only `go=python` opt-out, and JS/TS definitions on the Rust engine under preview (fetched 2026-12-26 through the GitHub API)
 - https://hn.algolia.com/api/v1/search?query=Code-Graph-RAG%20knowledge%20graph&tags=story - the footprint scan: the two Show HNs at 1 point each, grounding the Cautions zero-discussion line
 - https://code-graph-rag.com/enterprise - the plans page the README's Enterprise Services section links: Community free forever, Professional and Enterprise by contact, sold through a fixed-price pilot
