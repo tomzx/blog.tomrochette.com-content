@@ -115,7 +115,6 @@ Not for solo coding-agent use, where local files or claude-mem cost nothing, or 
 - 2026-12-29 - Volatile re-verification: no release after v1.4.1; the pending batch extended from 17 to 18 commits past the tag (December 28: the orjson-to-pydantic_core dependency swap #7938); the push date refreshed to 2026-12-28.
 - 2026-12-30 - Volatile re-verification: no release after v1.4.1; the batch stands at 18 commits past the tag (newest December 28) and the pushed_at movement to 2026-12-30 sits outside the default branch; no facts changed.
 - 2027-01-01 - Volatile re-verification: no release after v1.4.1; the pending batch extended from 18 to 21 commits past the tag (December 30-to-31: the memory-defense card-number check narrowed, the worker's startup recovery skipping schemas with nothing to recover, and the root workspace locked to Python 3.11.5+); the push date refreshed to 2026-12-31.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the recall pipeline walkthrough, the bank and disposition details, the org-move history, and the surface enumerations; the v1.3.1 release-notes reference grounding only that removed history went with it, and the facts and the references that still ground claims are unchanged.
 

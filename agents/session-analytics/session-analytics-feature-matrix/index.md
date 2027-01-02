@@ -171,6 +171,7 @@ ctx's moat is different: agent-facing retrieval, where the consumer of the searc
 - 2026-12-30 - The agentsview Agents covered cell moved to 79 session-source rows with Alma, Pi Roam, Octop, and Rovo CLI added on main after v0.53.0 and unreleased, matching the note's 2026-12-30 recount.
 - 2026-12-31 - The Tokscale Agents covered and Kind cells and the founding-question, estimate, breadth, and live-observation prose moved to 70 named clients (Code AF released in v4.30.0), and the Token Monitor Agents covered and Kind cells and prose counts moved to 59 named tools with Vercel AI Gateway added on main after v0.117.0 and unreleased, the breadth line's agentsview figure moved to 79 per the sibling-count ruling, all traced to the same-day volatile passes; no columns added or removed.
 - 2027-01-01 - The Token Monitor Agents covered cell and the founding-question prose moved Vercel AI Gateway to released wording after v0.118.0 shipped the row (published 2026-12-31 13:07 UTC after the morning pass), the note's released named-tool count moving 58 to 59; no cell count changed and no columns added or removed.
+
 ## See also
 
 - [Executions Feature Matrix](../../executions/executions-feature-matrix/index.md) - the trigger-and-run layer whose runs these tools observe

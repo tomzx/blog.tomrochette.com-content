@@ -77,7 +77,6 @@ Not for anyone who needs a supported product, formal guarantees, or verified ben
 - 2026-12-12 - Rotation re-verification: all references re-fetched and live, with no push since October 6 and the HN footprint still at zero; the README's Prompt Economy framing and the topic-to-experiment workflow unchanged.
 - 2026-12-20 - Rotation re-verification: all eight references re-fetched and live, with no push since October 6 and the HN footprint still at zero; the paper's v2 framing, the prompt-surface table, and the sibling records unchanged.
 - 2026-12-28 - Rotation re-verification: all eight references re-fetched and live (the repository API reference re-read through the authenticated API), no push since October 6 and the HN footprint still at zero, and the three AutoResearch-Factory siblings re-read (AutoSR still the most recently pushed, December 1), with the paper's v2 framing and the prompt-surface records unchanged.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command and flag enumerations and the setup guidance; the facts and the references that still ground claims are unchanged.
 

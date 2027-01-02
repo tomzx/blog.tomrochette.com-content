@@ -162,7 +162,6 @@ Not for teams that need a sandboxed security boundary the product does not provi
 - 2026-12-30 - Refreshed the open issue count and the last commit date (the `main` re-check still finding no commits, the `dev` default branch committed 2026-12-30, v0.18.84 still the latest release).
 - 2027-01-01 - Recorded v0.18.85 landing 2026-12-31 carrying the same build-split conventions, with the open issue count and the last-committed date refreshed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the gateway-call naming, the enterprise-feature enumeration, and the license-term detail; the facts and the references that still ground claims are unchanged.
 
 ## See also

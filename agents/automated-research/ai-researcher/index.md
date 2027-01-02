@@ -81,7 +81,6 @@ Not yet for anyone needing a proven maintained system: the reopening has days, n
 - 2026-12-29 - Volatile re-verification: recorded #122's external CLI harness adapters (December 29), and the push date moved to December 29.
 - 2026-12-30 - Volatile re-verification: recorded #123's scientific MCP server and workflow skills (December 30), and the push date moved to December 30.
 - 2027-01-01 - Volatile re-verification: recorded #125's research-harness workflow orchestration (December 31) and #126 to #128 (January 1: durable workflow checkpoints with request replay, the Codex CLI harness hardening, and external-harness LaTeX paper generation with compilation self-repair), and the push date moved to January 1, all unreleased past v0.3.0.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the open-sourcing and license-arrival dates, the author enumeration, and the pipeline walkthrough; the facts and the references that still ground claims are unchanged.
 

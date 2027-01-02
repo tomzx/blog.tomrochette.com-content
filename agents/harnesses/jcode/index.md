@@ -135,7 +135,6 @@ Not for teams needing IDE integration, HTTP MCP, or independent benchmarking tod
 - 2026-12-28 - Refreshed the push date to 2026-12-28 (GitHub API), with v1.12.0 (published December 27) still the newest release, against the GitHub API.
 - 2027-01-01 - Recorded the v1.12.1 release (published January 1: a brief Cloud disconnect rejoined for up to 30 seconds without resending the prompt, new Cloud sessions reusing an existing authorized Cloud login when no model or provider is chosen, and a shared computer reconnecting to a running Bash command or collecting its result after a short outage) and the v1.12.2 release (published January 1: compatible Cloud turns moving to a new runtime after a tool finishes without repeating the command, Cloud showing the current and target runtime with the protocol needed and what keeps a turn on its original server, and a verified client update only when a newer protocol requires it), sweeping the Status head from v1.12.0, with pushes re-checked 2027-01-01, against the GitHub releases API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command names and the provider and feature enumerations; the facts and the references that still ground claims are unchanged.
 
 ## See also

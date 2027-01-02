@@ -90,9 +90,7 @@ Not for local developer sandboxing, and not for anyone expecting the 1.0 tag to 
 - 2026-12-23 - Volatile refresh: main ran on through 2026-12-23 unreleased past v1.0.15 (the retained-PVC fix safe across controller downgrades, the PR template's AI usage disclosure, Helm CRD guidance in the release tooling, and the vscode-sandbox router-path docs), open issues and PRs moving from 238 to 241 (140 issues only by the search API), with the repository pushed 2026-12-23.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the v1.0.0 release-object record, the threat model through its raw copy, the Show HN record); the pushed date holds at 2026-12-23 with v1.0.15 still the newest release, so the active-train reading stands.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the v1.0.0 release-object record, the threat model through its raw copy, the Google announcement, the E2B docs, the Modal sandbox guide); v1.0.15 still the newest release with main's one default-branch commit past the 2026-12-23 read the 2026-12-29 warm-pool and watch-mapper DeepCopy optimization (#2803), unreleased, with the repository pushed 2026-12-29; the threat-model paraphrase in the thesis realigned to the document's own wording (Agent Sandbox does not implement isolation, gVisor or Kata recommended through RuntimeClass), the conclusion unchanged.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the CRD, component, and install-path enumerations and the runtime-class mechanics.
 
 ## See also

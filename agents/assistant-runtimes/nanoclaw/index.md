@@ -93,7 +93,6 @@ My disagreeable claim: the container wall matters more than every permission sys
 - 2026-12-30 - Refreshed the open issue count and the last push date (the default branch's last commit moved to 2026-12-29, v2026.11.0 still the latest stable with the v2026.12.0-beta.1 prerelease still its only member).
 - 2027-01-01 - Refreshed the open issue count, the last push date, and the last-committed date (v2026.11.0 still the latest release).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the channel and provider-skill enumerations and the setup mechanics; the facts and the references that still ground claims are unchanged.
 
 ## See also

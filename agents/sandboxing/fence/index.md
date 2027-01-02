@@ -81,9 +81,7 @@ Not for containing actively malicious processes, and not on hosts where deprecat
 - 2026-12-23 - Volatile check: the repository-level push moved to 2026-12-22 with no default-branch commit past the 2026-12-15 dependency bump, so the push reads as branch activity, v0.1.70 still the newest release.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the docs site, the release record still at v0.1.70); the pushed date holds at 2026-12-22 with v0.1.70 the newest release, so the quiet-train reading stands.
 - 2026-12-31 - Volatile check: the repository-level push moved to 2026-12-29 with no default-branch commit past the 2026-12-15 dependency bump, so the push reads as branch activity, v0.1.70 still the newest release.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the config-search mechanics, the template and agent-name enumerations, and the docs commentary.
 
 ## See also

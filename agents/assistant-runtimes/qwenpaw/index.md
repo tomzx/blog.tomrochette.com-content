@@ -92,7 +92,6 @@ Not for stability-first adopters mid-rewrite, or users who will not read the tel
 - 2026-12-29 - Refreshed the open issue count and the last push date (v2.3.1.post1 still the latest release).
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (repo and README, the docs site, the platform, the PyPI registry, the AgentScope parent repo), v2.3.1.post1 (2026-12-25) confirmed the newest stable on PyPI (newest upload, ahead of v2.3.1 and 2.3.1b3) and the newest release on GitHub, and the seven-channel matrix, the five security layers, and the five QwenPaw-Flash sizes intact in the README, with the open issue count and the last push date refreshed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install-path enumeration, the provider list, and the rewrite history; the facts and the references that still ground claims are unchanged.
 
 ## See also

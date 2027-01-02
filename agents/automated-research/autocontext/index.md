@@ -78,7 +78,6 @@ Not for anyone expecting independently verified performance claims, and not as a
 - 2026-12-18 - Rotation re-verification: every cited URL re-fetched and live, with main still quiet since the November 7 merge and the pushed_at movements through 2026-12-16 all side-branch work, PyPI still at 0.18.0 with the README's 0.19.1 pin still unresolvable, npm still at 0.19.1 with 47 versions, the commit split re-read at 2,231 of 2,303, and the lone Hacker News story still at two points with zero comments.
 - 2026-12-23 - Volatile re-verification: the 2026-12-23 pushed_at read through the events API as pull-request and issue-comment events with no commit behind them, main still quiet since the November 7 merge; no other drift.
 - 2026-12-30 - Volatile re-verification: the 2026-12-30 pushed_at read through the events API as pull-request and issue-comment events with no commit behind them, main still quiet since the November 7 merge; no other drift (the PyPI re-read still at 0.18.0, the README's 0.19.1 pin still unresolvable).
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the package-name and provider enumerations and the pipeline detail; the facts and the references that still ground claims are unchanged.
 

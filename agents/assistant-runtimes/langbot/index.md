@@ -101,7 +101,6 @@ Not for a single player who wants a personal assistant, or anyone who needs inde
 - 2026-12-30 - Refreshed the open issue count and the last push date (v4.12.4 still the latest release).
 - 2027-01-01 - Refreshed the open issue count and the last push date (v4.12.4 stable still the latest release).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install-script naming, the agent-platform integration enumeration, and the founding trivia; the facts and the references that still ground claims are unchanged.
 
 ## See also

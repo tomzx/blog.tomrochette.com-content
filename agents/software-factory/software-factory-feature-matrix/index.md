@@ -157,6 +157,7 @@ The list's 2026-11-19 and 2026-11-23 commits resolve with no admissions: its san
 - 2026-12-25 - Refreshed the HAR Delivery cell's npm figure to the 2.31.0 `latest` tag (the nine-patch run v2.30.1 through v2.30.9 and v2.31.0 shipped 2026-12-23); no membership change.
 - 2026-12-27 - Refreshed the HAR Delivery cell's npm figure to the 2.38.0 `latest` tag (the seven-release plugin wave v2.32.0 through v2.38.0 shipped 2026-12-26); no membership change.
 - 2026-12-26 - Extended to fourteen columns with Orbi, inserted between Open-Inspect and Ouroboros; this reverses the 2026-10-11 long-tail holding on this run's admission, the growth to 275 stars, the daily push train, the docs and pricing surfaces, and the three merged upstream fixes as the recorded evidence, with the zero-HN footprint restated in the note; the isolation and self-improvement prose updated, the long-tail rejection sentence superseded, and the choosing section gained an Orbi bullet.
+
 ## See also
 
 - [Code Factories: Factorio](../../../code-factories-factorio/index.md) - the corpus metaphor this category turns into a tool taxonomy

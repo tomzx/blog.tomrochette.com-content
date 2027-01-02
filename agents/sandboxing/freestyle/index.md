@@ -66,9 +66,7 @@ Not for self-hosting purists, Windows workloads, or anyone who needs an audited 
 - 2026-12-22 - Created.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and alive (the site, the pricing page re-read answering with the plan tiers present and the usage-rate figures beyond the condensed read, the organization API read answering through the authenticated path); the recorded usage rates keep their 2026-12-22 as-of, and with no repository and no release train to track the hosted-product reading stands.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and alive (the site, the docs, the pricing page re-read in full answering with every tier and rate this time: Free $0 with 10 concurrent, Hobby $50 plus usage with 40, Pro $500 plus usage with 400, Enterprise custom with SAML SSO, SCIM, audit logs, and the 99.99 percent SLA, Metal $20k per year at up to 100k concurrent, and the $0.04032 vCPU-hour, $0.0129 GiB-memory-hour, $0.000086 GiB-storage-hour, and $0.02 GB-transfer rates with their included amounts unchanged), so the usage-rate as-of moves to the 2027-01-01 read, and with no repository and no release train to track the hosted-product reading stands.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the feature enumerations, the startup figures, and the network implementation detail.
 
 ## See also

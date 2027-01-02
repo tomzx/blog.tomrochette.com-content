@@ -69,10 +69,8 @@ Not for companies past the 25-person or $10M line without a budget line, and not
 
 - 2026-12-29 - Created from the arjan/awesome-agent-sandboxes addition of 2026-12-29 (the virtax entry added by PR #83, merged 08:38 UTC).
 - 2026-12-31 - Volatile refresh: the daily train moved from v0.1.27 to v0.1.29 (v0.1.28 2026-12-30 19:40 UTC closing 23 reported issues with two security matters and an upgrade-note pointer, v0.1.29 2026-12-31 07:16 UTC raising the cluster's rules to 16, one-way once raised), with the repository pushed 2026-12-31.
-
 - 2027-01-01 - Volatile refresh recording v0.1.30 (2027-01-01 05:47 UTC, the cluster's rules held at 16 with any node still able to take 0.1.29, 23 reported issues closed, every worker getting a new VMM and running machines taking a new init library in place, a live move's lost newest disk writes and a held-still machine's refused calls mended, `up` refusing a `dead_after` under 30 seconds), the newest release moving v0.1.29 -> v0.1.30, with the repository pushed 2027-01-01.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the component and workload enumerations.
 
 ## See also

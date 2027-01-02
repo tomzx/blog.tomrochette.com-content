@@ -74,7 +74,6 @@ Not for production ML engineering: the open package moves slowly, and since Nove
 - 2026-12-12 - Rotation re-verification: all references re-fetched and live, PyPI still at 0.2.2, no push since the November 21 README cleanup, and the README's reference-build framing and MLE-Bench medal claim unchanged.
 - 2026-12-20 - Rotation re-verification: all six references re-fetched and live (the dark star-history chart's batch 403 answered 200 on a solo retry through its redirect), PyPI still at 0.2.2, no push since the November 21 README cleanup, and the launch thread still at one point and zero comments.
 - 2026-12-28 - Rotation re-verification: all six references re-fetched and live, PyPI still at 0.2.2, no push since the November 21 README cleanup, and the launch thread still at one point and zero comments.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version number, the author enumeration, the README-change history, and the MLE-bench reception line; the facts and the references that still ground claims are unchanged.
 

@@ -100,7 +100,6 @@ The disagreeable claim I will defend: multi-user is the assistant category's nex
 - 2026-12-30 - Refreshed the open issue count (the default branch still parked at 2026-12-25 with later pushes landing off it, v1.0.3 stable still the latest release).
 - 2027-01-01 - Recorded the v1.0.4 line opening as a beta (v1.0.4b1, 2026-12-31, GitHub and PyPI the same day: the project-workspace mode, global conversation and file search, named-sandbox storage backends, Tencent Cloud and CAM login, and fixed-window token quotas), with the open issue count and the default-branch commit date refreshed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the architecture detail, the ACP and sub-repo naming, and the feature inventory; the facts and the references that still ground claims are unchanged.
 
 ## See also

@@ -102,9 +102,7 @@ Not for GPU workloads, for $0-marginal-cost fleet scale, or for anyone unwilling
 - 2026-12-25 - Volatile refresh recording the patch train published 2026-12-23 19:30 UTC after that day's pass read e2b@2.68.0 newest (@e2b/acp-python@0.1.5 the newest release object, with @e2b/python-sdk@2.68.1 and @e2b/code-interpreter-python@2.11.16 in the same cut, main's commits the release chores and a python-sdk get_info symlink-type test fix) and the pricing re-read: the named Pro+ and Pro++ concurrency add-ons replaced by per-pack Extra concurrency at $500 per pack stacking to 1,100 with a new SSO add-on at $300 per month on Pro, recorded in Price history, with Hobby, Pro $150, the Enterprise $2,000 floor, and both usage rates unchanged and the repository pushed 2026-12-24 (branch activity past the 2026-12-23 release commit).
 - 2026-12-27 - Volatile read: pushed_at moved to 2026-12-26 with no default-branch commit past 2026-12-25 (branch activity), the releases list still ending at @e2b/acp-python@0.1.5 (2026-12-23), and PyPI holding at 2.68.1.
 - 2026-12-31 - Volatile check: the repository-level push moved to 2026-12-29 with no default-branch commit past the 2026-12-23 release cut (branch activity), the releases list still ending at @e2b/acp-python@0.1.5.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the boot-path mechanics, the egress implementation detail, and the deployment-option enumeration.
 
 ## See also

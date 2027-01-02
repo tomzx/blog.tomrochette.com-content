@@ -95,7 +95,6 @@ The disagreeable claim I will defend: most of the license outrage is disproporti
 - 2026-12-30 - Refreshed the open issue count (the default branch still parked at 2026-12-19 with later pushes landing off it, v0.14.3 still the latest release).
 - 2027-01-01 - Refreshed the open issue count (the default branch still parked at 2026-12-19, v0.14.3 still the latest release).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the retrieval and plugin enumerations and the companion-product list; the facts and the references that still ground claims are unchanged.
 
 ## See also

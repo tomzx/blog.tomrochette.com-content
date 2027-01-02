@@ -67,7 +67,6 @@ Not for workloads that cannot arrive as components, and not yet for anyone who n
 ## Changes
 
 - 2026-12-29 - Created.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the Wasm-component mechanics, the install and policy detail, and the feature enumerations.
 
 ## See also

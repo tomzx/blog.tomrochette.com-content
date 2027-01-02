@@ -90,7 +90,6 @@ Not for individuals, whatever the 2025 blog posts (several of which I believed a
 - 2026-12-25 - Refreshed the push date to 2026-12-24 (GitHub API), with v0.74.1 (published December 17) still the newest release.
 - 2026-12-28 - Refreshed the push date to 2026-12-28 (GitHub API), with v0.74.1 (published December 17) still the newest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the command and file names and the tool enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also

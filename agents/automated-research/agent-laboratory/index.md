@@ -72,7 +72,6 @@ Not for anyone choosing a maintained tool today: the repository has been dormant
 - 2026-12-19 - Rotation re-verification: all six references re-fetched and live, status unchanged (dormant since 2025-08-20, not archived, the two zero-comment Hacker News submissions still the whole footprint); a liveness pass, with the recorded figures standing on the 2026-12-03 re-read.
 - 2026-12-27 - Rotation re-verification: all cited references re-fetched and live, status unchanged (last push still 2025-08-20, not archived, re-read through the batched repository-state pass); a liveness pass, with the recorded figures standing.
 - 2027-01-01 - Rotation re-verification: all cited references re-fetched and live, status unchanged (last push still 2025-08-20, not archived, re-read through the batched repository-state pass, the two zero-comment Hacker News submissions still the whole footprint); a liveness pass, with the recorded figures standing.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the author enumeration, the solver-mechanics walkthrough, and the arXiv-number enumerations; the facts and the references that still ground claims are unchanged.
 

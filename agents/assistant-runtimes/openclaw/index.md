@@ -123,7 +123,6 @@ The disagreeable claim I will defend: the restrictions saga, not the code, is Op
 - 2026-12-30 - Recorded v2026.11.35, the November line's extended-stable gateway patch published 2026-12-28, beside the v2026.12.23 stable and the v2026.12.24 beta pair on the releases list, with the open issue count refreshed.
 - 2027-01-01 - Recorded v2026.12.26 taking the latest-stable spot (106 commits, 98 pull requests, 73 contributors), with the open issue count refreshed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands; the facts and the references that still ground claims are unchanged.
 
 ## See also

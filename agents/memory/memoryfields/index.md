@@ -84,7 +84,6 @@ My disagreeable claim: the tooling does not matter yet, and adopting it now buys
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched live, no facts changed (the spec repository still pushed 2026-09-17 with v0.3 still the newest tagged release, and the tool and skill repositories, the essay, and the SPEC unchanged).
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (the spec repository, SPEC.md, the skill and tool repositories, and the essay), no facts changed (v0.3 still the newest tagged release and the spec repository still quiet since 2026-09-17).
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the spec repository and SPEC.md, the tool and skill repositories, and the essay's HN thread), no facts changed (the spec frozen at v0.3 since September 17, the tool quiet since November 8); the spec's push date re-check refreshed to 2026-09-17.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the field-name and tool enumerations, the version dates, and the star figures; the facts and the references that still ground claims are unchanged.
 

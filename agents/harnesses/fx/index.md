@@ -97,7 +97,6 @@ Not for anyone who needs a stable release line today, or provider-key BYOK beyon
 - 2026-12-27 - Refreshed the push date to 2026-12-27 (GitHub API), with v0.0.21 (published December 18) still the newest release.
 - 2027-01-01 - Rotation re-verification, re-fetching every cited reference (all live): v0.0.21 (published December 18) still the newest release with pushes landing through January 1, 2027, and the site's binary-size claim moved from 7.62 to 7.54 MiB (What it is updated), against the GitHub API and the site.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the version-note measurement, the fetch-dated size figure, the doc-linked feature enumeration, and the permission-mode flags; the permission-mode reference grounding only that removed content went with it.
 
 ## See also

@@ -97,7 +97,6 @@ The disagreeable claim I will defend: the layperson focus that made AnythingLLM 
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched live (the repo and releases APIs, the repo page with the topics still carrying the computer-use and agent-harness terms, the docs site, the Pro overview with the free-tier line intact, the pricing page, and the Show HN thread via the Algolia items API, re-read live at 368 points), v1.21.0 (2026-12-11) confirmed still the latest release, and the pricing page serving the tiers to scripted fetches again after the 2026-12-28 wall (Basic $50/month, Pro $99/month, Enterprise custom re-read unchanged in the markup), with the open issue count refreshed.
 - 2027-01-01 - Refreshed the open issue count and the last push date (v1.21.0 still the latest release).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the provider and skill enumerations, the feature inventory, and the beta-feature catalog; the facts and the references that still ground claims are unchanged.
 
 ## See also

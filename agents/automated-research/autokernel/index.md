@@ -78,7 +78,6 @@ Not for production performance work that needs speedups validated against CUTLAS
 - 2026-12-20 - Rotation re-verification: every cited reference re-fetched and live, status unchanged (the archived flag still true, the default branch still ending at the November 18 docs commit, no tags or releases, and the company pages reading as recorded).
 - 2026-12-22 - Volatile re-verification: recorded the December 22 README merge on the archived repository (pull request #36 naming the optimization service, 07:25 UTC), which ends the November 18 docs commit's run as the default branch's last commit; the archived flag still true.
 - 2026-12-29 - Rotation re-verification: status unchanged (the archive flag still true, last push still 2026-12-22, no release); every cited URL re-fetched, all live.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the creation date, the script pipeline walkthrough, the file-name enumerations, and the starter-kernel list; the facts and the references that still ground claims are unchanged.
 

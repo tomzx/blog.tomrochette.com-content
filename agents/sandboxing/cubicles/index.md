@@ -67,7 +67,6 @@ Not for untrusted-code execution (the boundary is undocumented), not for self-ho
 ## Changes
 
 - 2026-12-29 - Created.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the OS-version and location detail, the agent-name enumeration, and the API-operation list.
 
 ## See also

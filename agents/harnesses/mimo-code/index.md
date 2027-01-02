@@ -109,7 +109,6 @@ My disagreeable claim: the co-evolution story is mostly packaging, since the mat
 - 2026-12-28 - Refreshed the push date to 2026-12-28 (GitHub API), with v0.1.18 (published 2026-11-27) still the newest release, against the GitHub API.
 - 2027-01-01 - Refreshed the push date to 2026-12-29 (GitHub API), with v0.1.18 (published 2026-11-27) still the newest release, against the GitHub API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the agent and task-store enumeration, and the long-horizon pipeline walkthrough; the facts and the references that still ground claims are unchanged.
 
 ## See also

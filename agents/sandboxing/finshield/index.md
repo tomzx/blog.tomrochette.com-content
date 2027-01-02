@@ -67,9 +67,7 @@ Not for anyone who requires open source, an audit, or unrestricted commercial us
 - 2026-12-23 - Recorded the self-published, AI-assisted cryptographic-audit blog article of 2026-12-21 as disclosure evidence rather than an audit, with the no-third-party-audit caution re-dated to 2026-12-23, and the docs-only main batch (the audit article, the experiment-record link, and the README syncs) recorded with the repository pushed 2026-12-21.
 - 2026-12-25 - Volatile refresh: recorded v0.12.10 (2026-12-24, the newest release) and the docs-only main batch (the sitemap-freshness and IndexNow commit, the SEO/GEO review requirement, the bilingual reference-page retirement, and the legacy documentation-entry redirect), with the repository pushed 2026-12-25.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and alive (the repository, the LICENSE file, the product site, the docs blog post, and the HN search and story records); the GitHub API citations re-checked through the authenticated API (v0.12.10 of 2026-12-24 still the newest release, pushed 2026-12-25), with the recorded reading unchanged.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the wrapped-agent enumeration and the benchmark naming.
 
 ## See also

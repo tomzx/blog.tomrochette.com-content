@@ -82,7 +82,6 @@ The disagreeable claim I will defend: the Apache-2.0 badge oversells the freedom
 - 2026-12-30 - Refreshed the open issue count and the last push date (livekit-agents@1.9.7 still the latest release).
 - 2027-01-01 - Recorded livekit-agents@1.9.8 (2026-12-31: BreezeBlue TTS, Mistral Voxtral 3.1 TTS, and OpenAI Realtime TTS plugins beside the threaded-job-logs security fix), with the open issue count and the last push date refreshed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pipeline-component enumeration, the launch history, and the port detail; the facts and the references that still ground claims are unchanged.
 
 ## See also

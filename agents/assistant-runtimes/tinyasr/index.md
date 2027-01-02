@@ -68,7 +68,6 @@ The disagreeable claim I will defend: the "Telegram's speech recognition" framin
 
 - 2027-01-01 - Created when the coordinator routed the dkaraush/tinyasr admission candidate through this scope, on the local-first and edge-deployment precedent beside LiveKit Agents and PicoClaw.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the per-component naming and sizes, the kernel list, and the training-data detail; the facts and the references that still ground claims are unchanged.
 
 ## See also

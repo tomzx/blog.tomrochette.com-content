@@ -134,6 +134,7 @@ I will claim something arguable: the ¥49 China-market ladder proves this produc
 - 2026-12-30 - Daily-churn floor re-check: the kimi-k3 board held at 29 endpoints with Chutes' $2.30/$12.00 figure gone and the third Wafer row's input leg up to $0.517 (from $0.30636) beside every other tracked figure held, including both floors; price history row appended.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the model-version enumeration; the facts and the references that still ground claims are unchanged.
+
 ## See also
 
 - [MiniMax Coding Plan](../minimax-coding-plan/index.md) - the other first-party Chinese coding plan, token-metered where Kimi is window-metered.

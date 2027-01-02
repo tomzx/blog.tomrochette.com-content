@@ -80,9 +80,7 @@ Not for untrusted-code isolation (the kernel is shared and no egress policy exis
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and alive (repository data and the release record still ending at v0.4.2 (2025-08-19) through the GitHub API, the README's Archived badge and no-longer-maintained notice, the five documentation pages, the 82-point launch thread), the GitHub archived flag still set with no push past 2026-12-07, so the archived reading stands.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and alive (the repository with its Archived badge standing, the README through its raw copy, the five docs pages through theirs); the archived reading stands with no push past 2026-12-07 and v0.4.2 still the newest release.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched and alive (the repository with its Archived badge standing and the archived flag still set, the README raw copy still carrying the badge and the no-longer-maintained notice, the five docs pages through their raw copies, the release record still ending at v0.4.2 (2025-08-19), the 82-point launch thread); no commit on the default branch past the 2026-12-03 archive notice, so the archived reading stands.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the client-name enumeration, and the CLI command detail.
 
 ## See also

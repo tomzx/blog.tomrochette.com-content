@@ -80,7 +80,6 @@ Not for production assistants (the project is dormant and unaudited), or anyone 
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched live, no facts changed; the dormancy record extends (no push since 2026-06-07, v0.4.1 still the newest tagged release).
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live (repository API, arXiv report, Hugging Face papers page, releases API, README), no facts changed; the dormancy record holds (no push since 2026-06-07, v0.4.1 still the newest tagged release).
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (repository API, arXiv report, Hugging Face papers page, releases API, README), no facts changed; the dormancy record holds (no push since 2026-06-07, v0.4.1 still the newest tagged release); the stray blank line inside Changes collapsed.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the Hugging Face ranking reception line, and the training-pipeline detail; the facts and the references that still ground claims are unchanged.
 

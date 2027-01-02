@@ -70,9 +70,7 @@ Recommended for platform teams already running Kubernetes with Kata and fast blo
 - 2026-12-22 - Recorded v0.8.5 (published 2026-12-21 04:59 UTC, per-sandbox CPU and memory overrides through the create call's `extension.resource` with cubepod-gate validation and `PodBox.spec.resources`, with the PodTemplate resource-limit fix landed the same day), with the repository pushed 2026-12-21.
 - 2026-12-26 - Rotation re-verification: every cited URL re-fetched and alive (the repository and release record through the GitHub API, the README with its persistence and comparison claims unchanged, the cubepod.dev documentation site, the Hacker News search still returning the single 1-point Show HN); recorded v0.8.6 (2026-12-25 11:02 UTC, the reset-rootfs image refresh) and v0.8.7 (2026-12-25 11:57 UTC, the resolved-image persistence fix) as the newest releases, with the repository pushed 2026-12-25.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and alive (the repository and release record through the GitHub API, the README with its persistence and comparison claims unchanged, the cubepod.dev documentation site, the Hacker News search still returning the single 1-point Show HN); v0.8.7 still the newest release, with the repository push date holding at 2026-12-25.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the component enumeration, the storage and timing mechanics, and the self-host option detail.
 
 ## See also

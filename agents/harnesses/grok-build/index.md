@@ -106,7 +106,6 @@ I would not standardize on it while the default data path concentrates your code
 - 2026-12-29 - Rotation re-verification, re-fetching every cited reference (all live except the changelog page, which answered 403 again): recorded the stable dist-tag promoting v1.0.122 (published December 27, after v1.0.121 on December 26) with the alpha converged on it, ending the stable hold at v1.0.116 that had stood since December 17, refreshed the monthly download window to 391,132 (November 29 to December 28, range query), and re-verified the API prices unchanged with grok-build-0.1 still absent and Grok 4.7 Fast still Grok-Build-only and outside the free tier, against the registry API, the downloads API, and the docs pages.
 - 2026-12-30 - Updated the opencode source-port citation to the repository's current anomalyco path, following the October redirect already recorded in the opencode note.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the CLI flags, the file names, the feature enumeration, and the third-party-notices commentary; the facts and the references that still ground claims are unchanged.
 
 ## See also

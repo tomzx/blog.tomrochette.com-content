@@ -85,11 +85,8 @@ Not for anyone needing a kernel or VM boundary, an audited isolation claim, or a
 - 2026-12-23 - Volatile check: no default-branch commit past the 2026-12-16 CLI fix with the repository-level push holding at 2026-12-21, npm and the GitHub releases still at 0.16.2.
 - 2026-12-27 - Volatile check: the repository-level push moved to 2026-12-26 with the 2026-12-25 FUNDING.yml sponsor-username update the only default-branch commit past the 2026-12-16 CLI fix, npm and the GitHub releases still at 0.16.2.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched (the repository and README boundary table, the npm registry and downloads endpoints, the GitHub releases through the authenticated API after the unauthenticated fetch path answered 403, containers.dev, the Trail of Bits devcontainer, the HN search still returning no story for the project); npm and the GitHub releases still end at 0.16.2 with main's only default-branch move past the 2026-12-16 CLI fix the 2026-12-25 FUNDING.yml update, the repository-level push moved to 2026-12-30 on branch activity, and trailing-month downloads moved from 1,626 to 1,232 (2026-12-01 to 2026-12-31, Cautions corrected to match).
-
 - 2027-01-01 - Volatile refresh recording v0.16.3 (published 2026-12-31 16:13 UTC on npm and as a GitHub release object, hours after that day's rotation read named 0.16.2 the newest on both): the image's uv and Powerlevel10k builds updated, the 2026-12-16 main fix shipping (network preflight flagging unverified cloud metadata protection with firewall-failure explanation, `aic sync` preserving tool and shell choices), and project-name checks refusing linked or changing files, with trailing-month downloads at 1,280 (fetched 2027-01-01) and the repository pushed 2026-12-31.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the subcommand enumeration, the boundary and sanitizer mechanics, and the adjacent-work positioning.
 
 ## See also

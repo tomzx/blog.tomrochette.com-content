@@ -94,7 +94,6 @@ Not for teams that want a coding-specialized harness or a single vendor's suppor
 - 2026-12-29 - Rotation re-verification, re-fetching every cited reference (all live, the v1.62.0 compare re-read through the authenticated API at 45 commits unchanged): v1.64.0 (published December 17) still the newest release, the default branch pushed 2026-12-29, the installation page, the AAIF announcements, the docs guides, and both Hacker News threads (249 points on the launch thread, 3 points on the Block-adoption coverage) re-read holding, against the GitHub API and the fetched pages.
 - 2027-01-01 - Refreshed the push date to 2026-12-31 (GitHub API), with v1.64.0 (published December 17) still the newest release on the feed, against the GitHub API.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the feature walkthroughs, the file and provider enumerations, and the version history, and removed the docs references grounding only that removed content; the facts are unchanged.
 
 ## See also

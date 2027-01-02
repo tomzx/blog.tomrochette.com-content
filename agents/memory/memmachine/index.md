@@ -94,7 +94,6 @@ My disagreeable claim: publishing zero numbers in a benchmark-obsessed category 
 - 2026-12-29 - Volatile re-verification: no release after v0.4.0; the pending batch stands at 52 commits past the tag (December 28-to-29: the unused SQL lease-lock service removed #2151); the push date refreshed to 2026-12-29.
 - 2026-12-30 - Volatile re-verification: no release after v0.4.0; the pending batch extended from 52 to 53 commits past the tag (December 29: the short-term memory implementation removed #2125, now the batch's newest commit); the push date refreshed to 2026-12-30.
 - 2026-12-31 - Volatile re-verification: no release after v0.4.0; the pending batch extended from 53 to 56 commits past the tag (December 30-to-31: the duplicate-UUID upsert refusal #2160, the dead integrations and OpenClaw plugin removed #2165, and the design-doc corrections); the push date refreshed to 2026-12-31.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the package-version detail, the integration enumeration, and the arrival dates; the facts and the references that still ground claims are unchanged.
 

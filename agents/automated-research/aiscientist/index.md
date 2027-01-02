@@ -71,7 +71,6 @@ Not for production use: the repository has been dormant since July 2026 and the 
 - 2026-12-16 - Rotation re-verification: status unchanged (push still 2026-07-21, dormant since July 2026, the name collision unchanged); every cited URL re-fetched, all live.
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, the repository still dormant with no commit since 2026-07-21; no drift.
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live, the repository still dormant with no commit since 2026-07-21; no drift.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the release date, the author enumeration, the README-trajectory claim, and the benchmark-directory enumeration; the facts and the references that still ground claims are unchanged.
 

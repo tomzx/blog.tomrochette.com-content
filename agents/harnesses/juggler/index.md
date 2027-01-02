@@ -97,7 +97,6 @@ I think the harnesses that win the GUI layer will be the ones that treat convers
 - 2026-12-27 - Refreshed the push date to 2026-12-26 (GitHub API), with v0.9.0 (published December 21) still the newest release.
 - 2027-01-01 - Rotation re-verification, re-fetching every cited reference (all live): recorded the v0.9.1 release (published December 31): quiet transcript mode, editable keyboard shortcuts, experimental Soundscapes ambient sound, Gemini Helium with five thinking levels, a Hugging Face provider, `juggler run` with model and thinking flags writing ATIF trajectories, and ACP agents pickable like models with trust gating, sweeping the Status head from v0.9.0; the studio site re-read holding its free, open-source-core, no-account, existing-subscription claims beside the Claude Code, Codex, Copilot, Gemini, and Ollama provider list; pushed 2026-12-31, against the GitHub releases API and the fetched pages.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the provider enumeration and the implementation detail; the facts and the references that still ground claims are unchanged.
 
 ## See also

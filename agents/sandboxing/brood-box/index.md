@@ -85,9 +85,7 @@ Not for Windows or Intel Macs, for parallel multi-agent fleets (the job Brig doe
 - 2026-12-23 - Volatile refresh: main's one commit since the v0.0.28 read a renovate dependency bump on 2026-12-22 (toolhive-core to v0.0.68), v0.0.28 still the newest release, with the repository pushed 2026-12-23.
 - 2026-12-27 - Volatile refresh: main's one commit past the 2026-12-22 renovate bump a 2026-12-26 CONTRIBUTING.md addition recording the standard DCO policy (#289), a docs-only push, v0.0.28 still the newest release, with the repository pushed 2026-12-26.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched and alive (the repository and raw README with the experimental badge and the opt-in --review workspace modes re-confirmed, the release records re-read through the authenticated API after the unauthenticated fetch path answered 403, still ending at v0.0.28 (2026-12-19), the ToolHive repository, the Algolia query still returning zero stories); the repository-level push moved to 2026-12-29 with no default-branch commit past the 2026-12-26 CONTRIBUTING.md addition, so the push reads as branch activity, and v0.0.28 remains the newest release.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
-
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the boot and firmware mechanics, the workspace-mode and firewall-profile detail, and the agent enumeration.
 
 ## See also

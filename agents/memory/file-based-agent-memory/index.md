@@ -76,7 +76,6 @@ Reach for a memory service only for cross-user or cross-app memory; my disagreea
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched live (the memory docs and best-practices pages, both Hacker News threads, the Jules changelog, and the liao.gg essay answering 200 again), no facts changed; no subject repository.
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live (the memory docs and best-practices pages, the AGENTS.md site, the Cursor rules docs, both Hacker News threads, the Jules changelog, the Karpathy gist, and the liao.gg essay), no facts changed; no subject repository.
 - 2026-12-31 - Rotation re-verification: every cited URL re-fetched live (the AGENTS.md site, the Karpathy gist, the liao.gg essay, the Claude Code best-practices page, and the HN items), no facts changed.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the harness-behavior and tool enumerations, the version and turndown history, and the adoption figures; the Jules turndown reference grounding only that removed content went with it, and the facts and the references that still ground claims are unchanged.
 

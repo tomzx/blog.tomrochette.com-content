@@ -89,7 +89,6 @@ Not for anyone expecting to rerun the exact research-model loops, since the mode
 - 2026-12-12 - Rotation re-verification: every cited URL re-fetched and live (the light star-history chart's batch 403 answered 200 on a solo retry), no push since December 2, and the README's Palomar submission framing and project table unchanged.
 - 2026-12-20 - Rotation re-verification: every cited URL re-fetched and live, no push since December 2, and the README's project table and the vp-vnp and isp-hilbert-spaces disclosure cautions standing.
 - 2026-12-27 - Rotation re-verification: every cited URL re-fetched and live (the formal-math light star-history chart's batched 403 answered 200 on a solo re-attempt), no push on formal-math since December 2, the community riemann-hypothesis cleanup repository still moving (pushed December 22) with its recorded description standing, and Nature's November 20 report answering 503 to scripted and browser-user-agent clients, the wall recorded on its citation line.
-
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
 - 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the dated result narratives; the facts and the references that still ground claims are unchanged.
 
