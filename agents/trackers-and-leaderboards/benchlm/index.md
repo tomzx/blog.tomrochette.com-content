@@ -97,6 +97,6 @@ My disagreeable claim: the most valuable writing BenchLM ever shipped was the fa
 - https://benchlm.ai/about - operator identity (Glevd), data sources, Supported/Estimated policy (re-fetched 200, 2027-01-01)
 - https://benchlm.ai/methodology - BenchAlign v6.0 rules, the frozen 92-model reference cohort, and the 40 percent protocol-weight cap (re-fetched 200, 2027-01-01)
 - https://benchlm.ai/data - CC BY-NC 4.0 terms, REST and MCP endpoints, and the 2027-01-01 retirement notice for the anonymous JSON exports (re-fetched 200, 2027-01-01)
-- https://benchlm.ai/data/leaderboard.json - the ranked export whose interval blocks carried the three validation flags false through 2026-12-27 (fetched 2027-01-01, now 410 Gone, code public_export_retired)
+- https://benchlm.ai/data/leaderboard.json - the ranked export whose interval blocks carried the three validation flags false through 2026-12-27 (fetched 2027-01-01, now 410 Gone, code public_export_retired) <!-- preflight-allow: https://benchlm.ai/data/leaderboard.json -->
 - https://benchlm.ai/data/access - the BenchLM Data access page the retirement routes to: the three plan prices (Free $0, Data Pro $29 a month, Commercial $149 a month) (fetched 200, 2027-01-01)
 - https://benchlm.ai/benchmark-confidence - the confidence distribution and sourced-versus-generated coverage (re-fetched 200, 2027-01-01, 157 of 232 ranked Supported)
