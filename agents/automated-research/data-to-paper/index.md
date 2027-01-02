@@ -16,10 +16,9 @@ data-to-paper is the Technion Kishony lab's MIT-licensed pipeline that takes an 
 
 ## What it is
 
-A Python package (`pip install data-to-paper`, MIT) from Tal Ifargan, Lukas Hafner, Maor Kern, Ori Alcalay, and Roy Kishony at Technion's Kishony lab, published in NEJM AI in December 2024 after an April 2024 arXiv preprint.
-In autopilot mode it raises hypotheses, plans the research, writes and debugs analysis code, generates and interprets results, and writes a complete paper from annotated data alone.
-In copilot mode a human oversees every step through the Copilot App: reviewing, rewinding to prior stages, replaying recorded runs, and tracking API costs.
-Rule-based agents hold the pipeline's structure while LLM agents write the code and prose, and standard statistical packages are overridden with coding guardrails to catch common LLM analysis errors.
+data-to-paper is a MIT-licensed, self-hosted Python pipeline from Roy Kishony's lab at Technion that turns an annotated dataset into a complete research manuscript, raising the hypotheses, writing and debugging the analysis code, and drafting the paper.
+It runs autonomously or with a human reviewing and rewinding each step, and every number in the finished manuscript is programmatically linked back to the code and data that produced it.
+The lab published it in NEJM AI.
 
 ## Status
 
@@ -73,6 +72,7 @@ Not for novelty-seeking discovery runs, which the authors themselves score as th
 - 2026-12-22 - Rotation re-verification: all seven references re-fetched, with PyPI still at v1.1.22 with thirteen releases and the Show HN thread still at 139 points; the NEJM AI DOI met its 403 wall again, from the batch with the solo text-client re-attempt erroring, the citation kept with the wall recorded.
 - 2026-12-29 - Rotation re-verification: status unchanged (last push still 2025-07-19, dormant, no release); every cited URL re-fetched, the NEJM AI DOI's 403 wall met again from two clients and recorded on its line.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the full author enumeration, and the agent-architecture walkthrough.
 
 ## See also
 

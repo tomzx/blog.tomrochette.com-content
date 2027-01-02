@@ -16,10 +16,9 @@ EvoMap AutoResearch is the Infinite Evolution Lab's Apache-2.0 two-stage workflo
 
 ## What it is
 
-A Python workflow (github.com/EvoMap/AutoResearch, Apache-2.0, open-sourced September 1, 2026) by the Infinite Evolution Lab at EvoMap, described in the paper "AutoResearch: Insight In, Hallucination Out" (arXiv 2608.17906, revised to v4 on 2026-09-17; the v4 byline lists Xiang Liu, Qumeng Sun, Bruno, Xiao Zhang, and Jiahao Li, with Haoyang Zhang the project leader).
-Idea Generation intersects external research signals with a local domain knowledge base and uses multi-model generation and cross-review to produce grounded, testable plans, with an optional GPT Researcher draft for knowledge directions.
-Idea Execution decomposes a selected plan into experiments, implements and diagnoses them iteratively, and runs independent evaluation, preserving negative results instead of forcing every experiment into a success story.
-The workflow is stateful and recoverable: plans, code, logs, metrics, failure causes, critic reports, and blind reviews land on disk, so a run can be inspected, taken over, or stopped at any point.
+EvoMap AutoResearch is the Infinite Evolution Lab's Apache-2.0 Python workflow that turns a research idea, or directions it mines from papers, developer communities, and open-source trends, into an evidence package of experiment plans, code, run logs, metrics, critic reports, and blind reviews, stopping deliberately before paper writing.
+It runs on your own machine with your own model API keys, and every artifact lands on disk, so a run can be inspected, taken over, or stopped at any point.
+The Infinite Evolution Lab at EvoMap makes it and describes the design in an arXiv paper.
 
 ## Status
 
@@ -75,6 +74,7 @@ Not for production use: seven commits, no releases, and an unresolved attributio
 - 2026-12-22 - Rotation re-verification: the references re-fetched with no drift (the repository quiet since September 16, the arXiv v4 byline, the closed attribution-challenge issue); the PR Newswire announcement still answers 403 in the batch, the wall standing as recorded.
 - 2026-12-29 - Rotation re-verification: the references re-fetched with no drift (the repository quiet since September 16); the star-history chart's batch 403 answered 200 solo, and the PR Newswire announcement still answers 403, the wall recorded.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue evidence, and the no-releases fact per the owner Status ruling, removing the star and download figures and the provenance-incident narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the open-source and paper-revision dates, the stage-by-stage walkthrough, and the GPT Researcher integration mention, and removed the PR Newswire reference that grounded only the removed announcement date.
 
 ## See also
 
@@ -90,4 +90,3 @@ Not for production use: seven commits, no releases, and an unresolved attributio
 - https://arxiv.org/abs/2608.17906 - the paper "Insight In, Hallucination Out": the two-stage design and the v4 revision of 2026-09-17 (fetched 200, 2026-10-28 and 2026-11-15)
 - https://news.ycombinator.com/item?id=49697367 - the critical thread: 3,278 stars in a week, the unsigned Karpathy-attributed commit, and the skeptical replies (fetched via the Algolia API, 2026-10-28 and 2026-11-15)
 - https://github.com/EvoMap/AutoResearch/issues/8 - the September 12 challenge issue and the maintainer exchange (fetched 200 via the API, 2026-10-28 and 2026-11-15)
-- https://www.prnewswire.com/news-releases/evomap-open-sources-autoresearch-giving-ai-agents-a-way-to-test-their-own-research-ideas-302863058.html - the September 1 open-source announcement (fetched 200, 2026-10-28 and 2026-11-15; 403 to curl and webfetch on 2026-11-25, re-confirmed 403 on 2026-12-15, citation kept)

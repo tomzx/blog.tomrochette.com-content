@@ -16,13 +16,9 @@ InternAgent is Shanghai AI Laboratory's unified agentic framework for long-horiz
 
 ## What it is
 
-A Python framework (github.com/InternScience/InternAgent, Apache-2.0, created 2025-05-16 as the rename of NovelSeek) by the InternScience org, the AI for Science group of Shanghai AI Laboratory.
-Version 1.0 open-sourced 2025-10-13 covers twelve autonomous research task types from hypothesis generation to automated experiment execution, described in the paper "InternAgent: When Agent Becomes the Scientist" (arXiv 2505.16938, May 2025).
-Version 1.5 open-sourced 2026-05-07 adds three core subsystems (Generation, Validation, Evolution), a memory module, autonomous paper reproduction, enhanced algorithm discovery, and deep research, and claims leading scores on GAIA (86.06), GPQA (87.37), HLE, and FrontierScience, with validation in biology, earth science, and material science (technical report, February 2026).
-Runs are config-driven and model-agnostic: an OpenRouter gateway, OpenAI-compatible endpoints, or Anthropic keys, with coding agents as experiment backends (`--exp_backend claudecode`) and a self-contained AutoDebug task as the first run.
-The lab exposes InternAgent's deep-research pipeline as a public integration endpoint (scphub, since March 2026).
-
-Its solution-optimization subsystem ships separately as [MLEvolve](https://github.com/InternScience/MLEvolve), a Monte Carlo Graph Search agent for Kaggle-style ML engineering built on AutoMLGen, described in its own paper (arXiv 2606.06473, June 2026); the line continued on 2026-10-15 with MLExpert, a trained 35B MoE agentic model reporting 72.7 percent on MLE-Bench Lite (arXiv 2610.22344).
+InternAgent is Shanghai AI Laboratory's Python framework for long-horizon autonomous scientific discovery: a closed loop that generates hypotheses, plans and executes experiments (computational or wet-lab), verifies the results, and evolves its own approach across research domains, from algorithm discovery to paper reproduction.
+It self-hosts on your own model API keys, can drive coding agents as its experiment backends, and the lab exposes its deep-research pipeline as a public endpoint.
+The lab's InternScience org publishes it as open source under an Apache 2.0 license text (GitHub maps the file to no SPDX id), with the design described in an arXiv paper and the ML-engineering subsystem shipping separately as MLEvolve.
 
 ## Status
 
@@ -77,6 +73,7 @@ Not for anyone needing independently verified wet-lab or reasoning-benchmark cla
 - 2026-12-19 - Rotation re-verification: every existing reference re-fetched and live, with the main repository still quiet since July 29, MLEvolve still ending at its December 3 commit, the MLE-Bench leaderboard rows and closed-submissions notice re-read unchanged, and the story searches for InternAgent and MLEvolve still returning no thread about the project; a liveness pass.
 - 2026-12-27 - Rotation re-verification: every reference re-fetched and live, the main repository still quiet since July 29, and MLEvolve still ending at its December 3 commit; a liveness pass with the recorded figures standing.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the creation date and rename history, the version-by-version feature record, the model-gateway and benchmark-score details, and the subsystem paper timeline.
 
 ## See also
 

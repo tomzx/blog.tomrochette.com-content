@@ -16,12 +16,9 @@ Hyperresearch is Jordan Gibbs's MIT deep-research skill for Claude Code and Open
 
 ## What it is
 
-You give it one question from Claude Code or Codex, after `pip install hyperresearch` and `hyperresearch install`, or through the repository's plugin marketplace or a skills.sh install, and a tier-adaptive 16-step pipeline plans, searches, reads, and writes a cited report.
-The pipeline is a stack of agent roles rather than one long prompt: a width sweep and citation chasing gather sources, a skeptical cite-checker audits whether each cited source supports its sentence, an independence audit clusters derivative copies so syndicated reprints argue with the weight of one source, and four critics attack every draft in parallel while a tool-locked patcher applies only surgical edits.
-Every source read lands in a searchable markdown-plus-SQLite vault that the next session reuses before fetching anything new, browsable by DOI, venue, citation count, retraction status, and manuscript version.
-Scholarly search runs through one client layer over OpenAlex, Crossref, CORE, DOAB, ClinicalTrials.gov, SEC EDGAR, and FRED, and a closed paper is fetched from open-access registries such as Unpaywall instead of being cited from its abstract.
-Bounded queries route to a five-step fast path, and crashed runs resume from a per-run manifest.
-The repository is jordan-gibbs/hyperresearch, created 2026-04-09, MIT, and the same pipeline is sold as a hosted workspace at hyperresearch.ai with an MCP surface.
+Hyperresearch is Jordan Gibbs's MIT-licensed deep-research pipeline for Claude Code and OpenAI Codex: give it one question and a stack of agent roles plans, searches, reads, and writes a cited report, with a cite-checker auditing every citation and critics attacking every draft.
+It installs into the coding agent you already use and runs locally on your own model usage, or rents the same pipeline as a hosted workspace at hyperresearch.ai with per-report and monthly plans.
+Every source it reads lands in a reusable library that later sessions start from.
 
 ## Status
 
@@ -88,6 +85,7 @@ Every account starts with $5 of credit with no card, and a top-up is at least $1
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, v0.13.3 still the latest release, and the open counts restated (26 by the repository API, 12 issues and 14 pull requests by the search API, against 19 on 2026-12-09).
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched and live, v0.13.3 still the latest release with main quiet since the December 8 batch, and the open counts restated (36 by the repository API, 19 issues and 17 pull requests by the search API, against 12 and 14 on December 23).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install routes, the step count, the agent-role and scholarly-source enumerations, and the vault and resume mechanics.
 
 ## See also
 

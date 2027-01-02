@@ -16,12 +16,9 @@ DeepAnalyze is Renmin University of China and Tsinghua's MIT-licensed 8B-paramet
 
 ## What it is
 
-DeepAnalyze-8B, released October 21, 2025 with a paper (arXiv 2510.16872, online October 19), open weights, code, and a 500,000-example instruction dataset (DataScience-Instruct-500K).
-Training uses a curriculum-based agentic paradigm that mimics a data scientist's learning trajectory, with training trajectories synthesized from data sources, so the model learns to question, prepare, analyze, model, visualize, and report without workflow code.
-Given structured data (databases, CSV, Excel), semi-structured files (JSON, XML, YAML), or unstructured text, it runs open-ended data research and produces analyst-grade reports.
-Deployment is `vllm serve DeepAnalyze-8B` plus a WebUI or a Docker-sandboxed WebUI v2, with a hosted API available through HeyWhale key applications.
-The authors are Shaolei Zhang, Ju Fan, Meihao Fan, Guoliang Li, and Xiaoyong Du (Renmin University of China with Tsinghua), and the ecosystem has widened: DA-Studio, the system behind WebUI v2, was accepted to the VLDB 2026 demonstration track, CoDA-Bench evaluates code agents on data-intensive analytical tasks, DeepPrep extends the loop to data preparation, EvoOntology adds a self-evolving ontology layer, and SkillAdam packages the lab's skill-improvement loop as a plugin for Codex, Claude Code, Cursor Agent, and GitHub Copilot.
-It served as the official agent for the 2026 China Collegiate Computer Design Contest's Big Data track.
+DeepAnalyze is an open-weights 8B-parameter model from Renmin University of China and Tsinghua that runs the data-science research loop on its own: give it raw data files and it questions, analyzes, models, and visualizes them into an analyst-grade report, with no orchestration harness beyond a code sandbox.
+You self-host it on a single GPU with an optional web interface, or use a hosted API, under an MIT license for the code.
+Its loop is trained into the model through a curriculum of synthesized research trajectories rather than prompted into a general-purpose LLM.
 
 ## Status
 
@@ -76,6 +73,7 @@ Not for audit-sensitive analysis: the loop's only judge is the model that wrote 
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched and live, the repository still quiet since the November 2 README overhaul, and the Hugging Face usage footprint re-read at 223 trailing-month downloads and 90 likes (from 186 and 90 on December 14), recorded at its fresh fetch date.
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched and live, the repository still quiet since the November 2 README overhaul.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the last push per the owner Status ruling, removing the star and download figures and the trailing-month download chain, keeping the star-history chart, dropping the downloads caution line, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the release date and training-dataset enumeration, the serving commands, the ecosystem project list, and the contest appearance.
 
 ## See also
 

@@ -16,11 +16,9 @@ Evo is evo-hq's Apache-2.0 autoresearch orchestrator that turns a codebase into 
 
 ## What it is
 
-A Python package (evo-hq-cli on PyPI, v0.8.0) installed as a plugin for Claude Code, Codex, Cursor, Kimi, OpenClaw, Hermes, OpenCode, or Pi, authored by Alok Kumar Bishoyi under the evo-hq organization, with a Zenodo DOI and a named debt to Karpathy's autoresearch, which the README calls a pure hill climb that evo extends.
-Two commands run the loop: `/evo:discover` explores the repository, asks what to optimize, and creates the benchmark plus gates against unintended changes, and `/evo:optimize` starts the loop, sizing each round to the benchmark's resource profile.
-The search is a tree, not a single branch: subagents fork from any committed node in their own worktrees, read shared state (failure traces, annotations, discarded hypotheses), and frontier strategies (argmax, top_k, epsilon_greedy, softmax, and a GEPA-inspired pareto_per_task) pick which branch extends next.
-Gates are pass-fail commands that run on every experiment and discard failures even when the score beats the current best, and RLM-inspired scan subagents read trace batches between rounds, surfacing compound failure patterns into shared state.
-Experiments run in local worktrees or on SSH hosts, Modal, E2B, Daytona, AWS, or Azure backends, watched from a local dashboard on 127.0.0.1.
+Evo is the evo-hq organization's Apache-2.0 autoresearch tool that turns your codebase into a self-improving experiment loop: a discovery pass first works out what to measure on your repository and sets correctness gates, then an optimization pass runs parallel coding-agent subagents in git worktrees to push that measurement up, keeping what passes the gates and discarding the rest.
+It installs as a plugin into the coding agent you already use, runs experiments locally or on cloud sandboxes, and reports through a local dashboard.
+Alok Kumar Bishoyi authors it under evo-hq, and the project credits Karpathy's autoresearch as the single-branch hill climb it extends.
 
 ## Status
 
@@ -77,6 +75,7 @@ Not for anyone needing an independently validated loop or a vendor committed to 
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched and live, v0.8.0 still the latest tag and PyPI release with main quiet since the November 17 Daytona pin, and the open counts restated (37 by the repository API, 17 issues and 20 pull requests by the search API, against 38 on November 18).
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched with one wall recorded (the Zenodo citation record answering 403 to both the batch checker and a solo browser-UA curl, the citation kept beside its 2026-10-28 fetch), v0.8.0 still the latest tag and PyPI release with main quiet since the November 17 Daytona pin, and the open counts unchanged (37 by the repository API); no other drift.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install-route and host-harness enumerations, the command walkthrough, the strategy and subagent detail, and the execution-backend list, and removed the Zenodo reference that grounded only the removed DOI mention.
 
 ## See also
 
@@ -95,4 +94,3 @@ Not for anyone needing an independently validated loop or a vendor committed to 
 - https://news.ycombinator.com/item?id=47780457 - the lone launch thread: 2 points, zero comments, April 15, 2026 (fetched via the Algolia API, 2026-10-28)
 - https://evo-hq.com - the company site, now fronting RouterPlus, an LLM-inference-routing product (fetched 200, 2026-10-28)
 - https://evo-hq.com/beta - the beta funnel, now titled Request access to EVO Router (fetched 200, 2026-10-28)
-- https://doi.org/10.5281/zenodo.20447923 - the Zenodo citation record (fetched 200, 2026-10-28; 403 to both the batch checker and a solo browser-UA curl on 2026-12-30, wall recorded, the citation kept)

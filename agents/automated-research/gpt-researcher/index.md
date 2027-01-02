@@ -16,10 +16,9 @@ GPT Researcher is the Apache-2.0 open-source research agent that plans a questio
 
 ## What it is
 
-A Python package (pip install gpt-researcher), a REST API stack, and a Docker image by Assaf Elovic, installable from PyPI or Docker Hub (30,102 stars, pushed 2026-10-10, as of 2026-10-15).
-The loop runs in four stages: plan the sub-questions, search each in parallel across 20-plus sources per report, keep only passages that answer the question, and write the cited report in Markdown, PDF, or Word.
-Around the core sit a recursive deep-research mode that branches until a topic is exhausted, LangGraph and AG2 multi-agent teams that plan, research, review, and publish together, MCP servers as sources, and your own PDFs, Word files, spreadsheets, and Markdown joined with the web.
-Since v3.7.0 the context filter runs Jev by default with a local keyword-ranking fallback, so no embeddings provider or key is required.
+GPT Researcher is Assaf Elovic's Apache-2.0 open-source research agent that plans a question into sub-questions, searches the web or your own documents in parallel, keeps only the passages that answer them, and writes a cited report, on any LLM provider.
+It self-hosts as a Python package, a REST API service, or a Docker container, and reports come out as Markdown, PDF, or Word.
+Running since 2023, it is the de facto open deep-research baseline that academic papers cite as the system to beat.
 
 ## Status
 
@@ -80,6 +79,7 @@ Not for machine-verified conclusions, and not for anyone who needs a vendor SLA 
 - 2026-12-28 - Volatile re-verification: recorded v3.9.1 (published December 27, merged as pull request #2651: unverified labels on image descriptions, sibling sections stopped when a review fails, the MCP adapter installed rather than replaced with Tavily, Windows cache-read coordination, the PDF table-header fix, and the citation emphasis-marker fix), its train bumping the package to 0.18.1 while PyPI stayed at 0.17.0 with pymupdf still required.
 - 2027-01-01 - Volatile re-verification: the 2026-12-31 pushed_at read as branch traffic with no push event and no default-branch commit behind it (main ends at the v3.9.1 release merge), with v3.9.1 still the latest release.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the PR evidence, and the last release per the owner Status ruling, removing the star figure and the version-and-release-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install routes and the star figure, the four-stage loop walkthrough, the multi-agent and MCP feature list, and the Jev version history.
 
 ## See also
 

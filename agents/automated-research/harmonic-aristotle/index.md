@@ -16,12 +16,10 @@ Aristotle is Harmonic's agentic theorem prover, sold as mathematical superintell
 
 ## What it is
 
-A web agent at aristotle.harmonic.fun: give it an English problem and it proves and formalizes from scratch, or point it at your Lean project or code repository and it works on files directly.
-The product page now leads with "Code, proven correct": your agents write more code than your team can review, Aristotle proposes the properties your code must satisfy and proves each one on every commit, and the company banner stays "Mathematical Superintelligence".
-On October 27, 2026, Harmonic expanded Aristotle into formal verification for software and hardware, starting with C (functional correctness and classes of undefined behavior) and Verilog (safety, liveness, and data-path properties), running in CI and deployable on-prem or in a private cloud.
-On November 16, 2026, the expansion reached Rust: Aristotle proves Rust code free of undefined behavior and true to its spec, including inside unsafe blocks, and proves a C-to-Rust rewrite behaves the same as the original, launched with a Solana Foundation partnership for Solana programs. On December 21, 2026, the expansion reached C++, which Harmonic frames as the tool's fourth language and a way to catch bugs where independent verification tools miss them, at the boundaries between languages, with the same propose-review-re-verify-in-CI workflow, self-serve consumption pricing, and enterprise volume deployment beside it.
-Harmonic runs a $1,000,000 Mathematician Sponsorships program (announced 2026-01-22) that takes applications at aristotle.harmonic.fun/sponsorships.
-The company calls its category "Mathematical Superintelligence"; it raised a $120 million Series C at a $1.45 billion valuation led by Ribbit Capital in November 2025, and is led by co-founders Tudor Achim (CEO) and Vlad Tenev (executive chairman).
+Aristotle is Harmonic's hosted agentic theorem prover at aristotle.harmonic.fun: give it a mathematics problem in English and it returns a machine-checked proof, or point it at your Lean project or code repository and it works on the files directly.
+Beyond mathematics it verifies properties of C, Verilog, Rust, and C++ code inside your CI, with enterprise deployment on-prem or in a private cloud.
+It is closed and consumption-priced: no weights, no individual self-hosting, and per-proof amounts that are not published.
+Harmonic is led by co-founders Tudor Achim (CEO) and Vlad Tenev (executive chairman) and raised a $120 million Series C at a $1.45 billion valuation in November 2025.
 
 ## Status
 
@@ -76,6 +74,7 @@ Not for audit-sensitive verification work as of 2026-11-07, where the comparator
 - 2026-12-26 - Rotation re-verification recorded the December 21, 2026 C++ verification announcement (the tool's fourth language, the boundaries-between-languages framing, the same CI workflow and consumption pricing) and the December 8 libcrux-ml-kem FIPS 203 engineering post, with the newsroom roster's older dates re-read matching the note, the Rust launch thread still at 123 points, and the two math.inc comparator pages re-confirmed 404.
 - 2027-01-01 - Rotation re-verification: every reference re-fetched, the twelve live and the two math.inc comparator pages re-confirmed 404; the newsroom roster re-read unchanged (the December 21 C++ announcement and the December 8 libcrux-ml-kem post still the newest items), the Rust launch thread still at 123 points, and the product page's case-study roster re-read with its new C memory-safety entry recorded.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the last-activity date per the owner Status ruling, removing the expansion, case-study, and benchmark narrative.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the dated language-expansion announcements, the product-page positioning quotes, and the sponsorships-program mention.
 
 ## See also
 

@@ -16,10 +16,9 @@ CORAL is the Human-Agent Society team's Apache-2.0 framework for multi-agent sel
 
 ## What it is
 
-A Python package installed via a curl script or uv (`coral` CLI, v0.7.21) from the April 2026 paper "CORAL: Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery" (arXiv 2604.01658, Ao Qu, Han Zheng, and fifteen-plus coauthors).
-Give it a codebase, a grader, and a task.yaml: the manager creates one worktree per agent, agents commit experiments, the grader daemon scores them, and attempts, notes, and reusable skills move through .coral/public while hidden grader state sits in .coral/private.
-It natively drives Claude Code, OpenCode, Codex, Cursor Agent, Kiro, DeepSeek Harness, and Pi, and a Claude Code and Codex plugin marketplace scaffolds tasks from inside those agents.
-v0.6.0 added multi-island runs with migration between islands, April 2026 added rubric LLM judges for open-ended tasks (reports, memos, legal analysis), and the paper adds heartbeat-based interventions, evaluator separation, and resource and health management, claiming state-of-the-art results on math, algorithmic, and systems optimization tasks.
+CORAL is an Apache-2.0 Python framework from the Human-Agent Society research group that evolves a population of coding agents against your own grader on your own codebase: a manager gives each agent its own git worktree, and a grader daemon scores every committed attempt, with what works shared between agents through persistent memory.
+It runs on your machine alongside the coding agents you already use, and it keeps the grader's scoring state hidden from the agents so they cannot optimize against the answer key.
+The design is published as an arXiv paper and accepted at COLM 2026.
 
 ## Status
 
@@ -74,6 +73,7 @@ Not for open-ended work without a rubric you trust, and not for anyone needing a
 - 2026-12-20 - Rotation re-verification: all seven references re-fetched and live, status unchanged (v0.7.21 still the latest release, main still at September 6, and dev still at October 19, with the HN search returning no relevant threads); the release pause re-read at just over fifteen weeks.
 - 2026-12-28 - Rotation re-verification: all seven references re-fetched (the releases and events API references re-read through the authenticated API, the events feed still carrying stars and forks only), status unchanged (v0.7.21 still the latest release, main still at September 6, and dev still at October 19); the release pause re-read at sixteen weeks.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the per-run file-layout walkthrough, the supported-harness list, and the release and version history.
 
 ## See also
 

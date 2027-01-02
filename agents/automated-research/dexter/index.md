@@ -16,12 +16,9 @@ Dexter is Virattt's open-source autonomous financial research agent that turns a
 
 ## What it is
 
-A TypeScript agent built on the Bun runtime, whose README pitches it as "Claude Code, but built specifically for financial research".
-The agent decomposes a question into structured research steps, selects and executes the right tools, and self-validates until it has a data-backed answer, with loop detection and step limits against runaway runs.
-Data comes from the Financial Datasets API (income statements, balance sheets, cash-flow statements), with optional Exa or Tavily web search.
-Models are OpenAI by default, with Anthropic, Google, xAI, OpenRouter, or local Ollama as alternatives.
-Surfaces are the interactive CLI (`bun start`), a watch mode, and a WhatsApp gateway that links your phone so you chat questions to the agent.
-Every run lands in a JSONL scratchpad (`.dexter/scratchpad/`) recording the query, each tool call with its arguments and result, and the agent's reasoning steps.
+Dexter is an open-source autonomous financial-research agent from developer Virattt that turns a financial question into a planned tool-running investigation over live market data and checks its own answers before reporting them.
+It runs locally as a command-line tool, with a watch mode and a gateway for asking questions from your phone, and it works with the major model providers including fully local inference.
+It is free to use but ships without a license file, so its legal terms are unclear, and it depends on a paid financial-data API for its numbers.
 
 ## Status
 
@@ -76,6 +73,7 @@ Not for investment decisions, and not for anyone who needs a licensed repository
 - 2026-12-22 - Rotation re-verification: status unchanged (last push still 2026-09-23, v1.1.0 still the latest release, the license still undetected against the API's null license field and the root listing, and the two one-point Hacker News stories still the whole discussion footprint); every cited URL re-fetched, all live (the LICENSE file still 404).
 - 2026-12-29 - Rotation re-verification: status unchanged (last push still 2026-09-23, v1.1.0 still the latest release, the license still undetected against the API's null license field, and the two one-point Hacker News stories still the whole discussion footprint); every cited URL re-fetched, the deliberately-missing LICENSE file re-confirmed 404.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, dropping the stars-versus-discussion caution line, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the runtime and README pitch quote, the data and model-provider enumerations, and the scratchpad file layout.
 
 ## See also
 

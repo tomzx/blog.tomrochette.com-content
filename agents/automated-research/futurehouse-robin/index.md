@@ -16,10 +16,10 @@ Robin is FutureHouse's open-source multi-agent system that automates the intelle
 
 ## What it is
 
-A Python workflow, Apache-2.0 at github.com/Future-House/robin, that orchestrates three specialized agents: Crow and Falcon for concise and deep literature search (both built on PaperQA2) and Finch for data analysis, which runs eight parallel analysis trajectories and merges them into a consensus.
-It was built by FutureHouse, a San Francisco 501(c)(3) nonprofit founded in 2023 by Sam Rodriques and Andrew White, funded philanthropically (the Schmidts, OpenPhilanthropy, the National Science Foundation, and others), with the for-profit Edison Scientific spinning out in 2025 to commercialize the underlying tools.
-Given a disease target, Robin proposes disease mechanisms, ranks drug candidates in an LLM-judged tournament, proposes the assays, analyzes the raw flow-cytometry and RNA-seq data, and proposes the next round.
-Humans write the protocols, run every physical experiment, and review the ranked candidates before testing: the paper is explicit that human researchers executed the experiments while the intellectual framework was AI-driven.
+Robin is FutureHouse's Apache-2.0 open-source multi-agent system that automates the intellectual half of biological discovery around human-run experiments: given a disease target it proposes mechanisms, ranks drug candidates, proposes the assays, and analyzes the raw experimental data, while people run every physical experiment and review its candidates.
+It is a Python workflow you self-host, built from specialized literature-search and data-analysis agents.
+FutureHouse, a San Francisco nonprofit founded in 2023 by Sam Rodriques and Andrew White and funded philanthropically, makes it, with the for-profit Edison Scientific commercializing the underlying tools.
+The discovery work is published as a peer-reviewed Nature paper.
 
 ## Status
 
@@ -78,6 +78,7 @@ Not for anyone expecting autonomous laboratories; the loop plans and analyzes, a
 - 2026-12-22 - Rotation re-verification: status unchanged (last push still 2026-04-21, Apache-2.0 still detected, the repository not archived, and the 151-point preprint and 18-point writeup threads still the announcement footprint in the re-fetched HN search); every cited URL re-fetched and live.
 - 2026-12-29 - Rotation re-verification: status unchanged (last push still 2026-04-21); every cited URL re-fetched, the Nature paper page answering 503 to two clients this run, the wall recorded on its line.
 - 2027-01-02 - Reduced the Status section to the activity verdict and the last push per the owner Status ruling, removing the star figure, the Nature access and citation counts, and the forum-trend lines, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the agent roster, the step-by-step discovery walkthrough, and the funding-detail enumeration.
 
 ## See also
 

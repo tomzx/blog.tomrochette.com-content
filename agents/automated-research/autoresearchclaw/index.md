@@ -16,11 +16,9 @@ AutoResearchClaw is the MIT-licensed 23-stage pipeline from the aiming-lab organ
 
 ## What it is
 
-A Python pipeline (created 2026-03-15) run from the `researchclaw` CLI, standalone, through an OpenClaw bridge to Discord, Telegram, Lark, or WeChat, or on any ACP-compatible agent backend (Claude Code, Codex CLI, Copilot CLI, Gemini CLI, Kimi CLI).
-The arXiv paper (2605.20025, v2, by 36 authors led by Jiaqi Liu and Shi Qiu) presents five mechanisms: structured multi-agent debate, a self-healing executor with a Pivot/Refine decision loop, verifiable result reporting against fabricated numbers and hallucinated citations, human-in-the-loop collaboration across seven intervention modes, and cross-run evolution that converts past failures into future safeguards.
-Deliverables per run: a paper draft, conference-ready LaTeX (NeurIPS, ICML, ICLR templates), a BibTeX file with references pulled from OpenAlex, Semantic Scholar, and arXiv, a verification report, sandbox experiment code and metrics, charts, multi-agent reviews, and evolution lessons.
-MetaClaw adds cross-run learning (pipeline failures become structured lessons injected into later runs), and the skills library loads 20 preloaded skills plus community contributions.
-The companion ARC-Bench dataset ships on Hugging Face under the AIMING-Lab-UNC account, widened at v0.5.0 (May 2026) to 55 topics across machine learning, high-energy physics, quantum, biology, and statistics.
+AutoResearchClaw is a MIT-licensed, self-hosted command-line pipeline from the aiming-lab organization that turns a one-line research idea into a compile-ready paper: it runs the experiments in a sandbox and verifies every citation against scholarly databases before delivery.
+It runs on your own machine, driven from a terminal, with bridges to chat platforms and coding-agent backends, and it offers human oversight at seven levels of intervention between full autonomy and step-by-step control.
+The aiming-lab group backs it with an arXiv paper and a companion public benchmark dataset.
 
 ## Status
 
@@ -76,6 +74,7 @@ Not for anyone who needs an actively maintained tool (nineteen weeks without a c
 - 2026-12-25 - Rotation re-verification: all seven references re-fetched and live, dormancy confirmed again (last push still 2026-08-19, v0.5.0 still the latest release, the two Hacker News stories still at two and one points with zero comments), with the quiet and dormancy readings re-dated (over eighteen weeks without a commit and over seven months without a release, as of 2026-12-25).
 - 2027-01-01 - Rotation re-verification: all seven references re-fetched and live, dormancy confirmed again (last push still 2026-08-19, v0.5.0 still the latest release, the two Hacker News stories still at two and one points with zero comments), with the quiet and dormancy readings re-dated (over nineteen weeks without a commit and over seven months without a release, as of 2027-01-01).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install and agent-backend surfaces, the paper's mechanism enumeration, the per-run deliverables list, and the ARC-Bench dataset version history.
 
 ## See also
 
