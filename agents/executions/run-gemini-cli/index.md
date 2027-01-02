@@ -16,11 +16,9 @@ Run Gemini CLI is Google's official GitHub Action that runs Gemini CLI inside re
 
 ## What it is
 
-An action (`google-github-actions/run-gemini-cli`) plus a set of prebuilt workflows you copy into `.github/workflows`, with `gemini-dispatch.yml` routing events and comment commands to the right one.
-Mentioning @gemini-cli in an issue or pull request starts a conversational assistant, with slash commands such as `/review` and `/triage`; issues and pull requests also fire automated triage and review workflows, and schedules cover nightly runs.
-A `GEMINI.md` file in the repository carries project instructions, and Gemini CLI extensions and tool calling (including the `gh` CLI) extend what a run can do.
-Authentication is the deepest of the trio: a free-tier Gemini API key from AI Studio, Vertex AI, workload identity federation, or Gemini Code Assist, and observability ships OpenTelemetry traces, metrics, and logs to your own Google Cloud project.
-It is Apache-2.0, published by the google-github-actions organization, and set up from Gemini CLI with `/setup-github`.
+Run Gemini CLI is Google's official GitHub Action for running Gemini CLI inside your repository's workflows, shipped with a copyable suite of workflows for issue triage, pull request review, a @gemini-cli conversational assistant, and scheduled runs.
+It runs on your own Actions runners, and Gemini usage bills through whichever Google credential route you configure, from a free API key to Vertex AI.
+It is Apache-2.0 and published by Google's google-github-actions organization.
 
 ## Status
 
@@ -84,6 +82,7 @@ My disagreeable claim: this is the README I would copy from among the three offi
 - 2026-12-27 - Fully re-verified in rotation with every cited URL re-fetched: the stalled record unchanged (the release train still stops at v0.1.22 of 2026-04-24, more than eight months, and the default branch still carries exactly the three commits since August, none with a release, pushed_at still 2026-12-18), the README claims (the workflow suite with dispatch, triage, review, and assistant workflows, @gemini-cli commands, GEMINI.md, the four auth paths, observability) re-confirmed, the wrapped CLI's activity re-confirmed (pushed 2026-12-24 UTC), the counters refreshed (296 to 297 forks, 90 to 89 open issues and pull requests), and the still-missing dedicated HN thread re-confirmed.
 - 2026-12-31 - Fully re-verified in rotation with every cited URL re-fetched: the stalled record unchanged (the release train still stops at v0.1.22 of 2026-04-24, more than eight months, and the default branch still carries exactly the three commits since August, none with a release, pushed_at still 2026-12-18), the README claims (the workflow suite with dispatch, triage, review, and assistant workflows, @gemini-cli commands, GEMINI.md, the four auth paths, observability) re-confirmed, the wrapped CLI's activity re-confirmed (pushed 2026-12-31 UTC), the counters re-verified unchanged (297 forks, 89 open issues and pull requests), and the still-missing dedicated HN thread re-confirmed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the slash-command, instruction-file, and tool enumerations, the auth-path list, the observability detail, and the setup command.
 
 ## See also
 

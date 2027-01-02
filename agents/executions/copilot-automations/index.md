@@ -16,17 +16,10 @@ Copilot automations run GitHub's Copilot cloud agent automatically, on a schedul
 
 ## What it is
 
-You create an automation (from a repository's Agents tab, the GitHub Copilot app, VS Code's Agents window, or the REST API) by naming it, choosing a **personal** or **shared** type, writing a prompt, picking triggers, a model, and the tools it may use (GitHub tools plus tools from repository-configured MCP servers, the latter not limited to the automation's one repository), with optional search-query and files-changed filters narrowing the event triggers and optional per-run, daily, weekly, and monthly AI-credit limits bounding its spend.
-The type is permanent: it cannot be changed after creation.
-Automations can join groups that share context and propose improvements to their own or each other's tools, triggers, and prompts, with every proposal held for a person to accept or dismiss.
-Event triggers can also exclude events triggered by Copilot in the cloud (including other automations) through the Can be triggered by dropdown.
-Every automation can also fire programmatically through an authenticated API call that can pass extra context into the prompt.
-Runs start Copilot cloud agent sessions on GitHub Actions runners, with each run consuming Actions minutes, and can label issues, open pull requests, or push fixes to one repository.
-The agent those runs start is the one whose earlier documentation paths were filed under `coding-agent`; those paths now redirect to the cloud agent pages, so the Copilot coding agent name leads to the same agent this note schedules.
-Outside automations, a person starts the same agent by hand from a repository's Agents tab, the Copilot panel inside a file, issue, or pull request, the GitHub dashboard, or the Copilot home page, and it researches the repository, plans, edits, and tests in a cloud development environment before opening a pull request.
-Every session, whether it runs on GitHub Actions or in a cloud sandbox, works on one branch at a time and opens at most one pull request per task.
-This note covers the trigger layer; the [Copilot CLI](../../harnesses/copilot-cli/index.md) note covers the terminal half of the same Copilot platform.
-It ships with GitHub, on Copilot Pro, Pro+, Max, Business, and Enterprise plans, and requires only write access to create.
+Copilot automations are saved prompt-and-trigger configurations that start GitHub's Copilot cloud agent on a schedule, on repository events, or on an authenticated API call, without a person starting each run.
+You create one from GitHub's web interface or REST API and choose between a personal type (private to you) and a shared type (team-visible and auditable), a choice that is permanent; runs execute on GitHub's own infrastructure, in private repositories only.
+Each run consumes Actions minutes and AI credits, billed to the creator for a personal automation and to the repository owner for a shared one.
+It ships with GitHub's paid Copilot plans and is made by GitHub.
 
 ## Status
 
@@ -89,6 +82,7 @@ My disagreeable claim: shared automations fix the visibility hole on paper, but 
 - 2026-12-29 - Fully re-verified in rotation with every cited URL re-fetched: the personal-versus-shared type model (permanent at creation, the type not changeable later, personal definitions private and shared ones team-visible), the schedule and event triggers with their search and files-changed filters, the Can be triggered by Copilot-in-the-cloud exclusion, the MCP-server tools note, the automation groups' proposed improvements, the API trigger with the per-run minimum of 30 AI credits, the rationale layer with the Cautious default applying only high-confidence changes, the risks page's attribution split and untrusted-event mitigation, the 59-minute Actions session cap with one branch and one pull request per task, and the coding-agent path's redirect to the cloud agent page all re-confirmed unchanged.
 - 2027-01-01 - Fully re-verified in rotation with every cited URL re-fetched: the personal-versus-shared type model (permanent at creation, the type not changeable later, personal definitions private and shared ones team-visible), the schedule and event triggers with their search and files-changed filters, the Can be triggered by Copilot-in-the-cloud exclusion, the MCP-server tools note, the automation groups' proposed improvements, the API trigger with the per-run minimum of 30 AI credits, the rationale layer with the Cautious default applying only high-confidence changes, the risks page's attribution split and untrusted-event mitigation, the 59-minute Actions session cap with one branch and one pull request per task, and the coding-agent path's redirect to the cloud agent page all re-confirmed unchanged.
 - 2027-01-02 - Reduced the Status section to the activity verdict per the owner Status ruling, removing the commentary lines, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the creation-surface and tool enumerations, the trigger-filter and credit-limit detail, the automation-groups feature, and the coding-agent naming history, along with the reference that grounded only the naming history.
 
 ## See also
 
@@ -105,4 +99,3 @@ My disagreeable claim: shared automations fix the visibility hole on paper, but 
 - https://docs.github.com/en/copilot/concepts/security-governance-and-network-settings/risks-and-mitigations - the automations section of GitHub's risk model (re-fetched 2027-01-01; the section carries the attribution split and the untrusted-event prompt-injection mitigation where the approvals warning sat through 2026-12-04)
 - https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automation-rationale-and-approvals - confidence levels and the approvals caveat (re-fetched 2027-01-01)
 - https://docs.github.com/en/copilot/concepts/copilot-surfaces/copilot-on-github - Actions-powered sessions, 59-minute cap, minutes and credits billing, plus the environment split (GitHub Actions-based sessions against cloud sandboxes), the by-hand session entry points, and one pull request per task (re-fetched 2027-01-01, the 59-minute cap still stated as non-extendable)
-- https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent - the agent's earlier `coding-agent` concept path, which now answers with a 301 redirect to the Copilot on GitHub page above (re-fetched 2027-01-01, still redirecting)

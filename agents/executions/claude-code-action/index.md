@@ -16,10 +16,9 @@ Claude Code Action is Anthropic's official GitHub Action that runs Claude Code i
 
 ## What it is
 
-One action (`anthropics/claude-code-action`) you wire into `.github/workflows`, installed against a GitHub App whose setup is a single `/install-github-app` command from Claude Code.
-Interactive mode fires on the trigger phrase (@claude by default, customizable) in issues, pull requests, and comments, plus optional label and assignment triggers; automation mode takes an explicit `prompt` input and runs on whatever event you attach, including cron schedules.
-It executes entirely on your own Actions runners and authenticates to Claude through an Anthropic API key, a Claude subscription, or one of the cloud providers (Amazon Bedrock, Google Vertex AI, Microsoft Foundry).
-It is MIT-licensed, built by Anthropic, and versioned through a dense v1.0.x release train (v1.0.298 on 2026-12-12), with a documented migration path from the 2025 beta; the GitHub Latest badge still sits on the v1.0 announcement release of 2025-08-26.
+Claude Code Action runs Claude Code inside your repository's GitHub Actions workflows: it answers @claude mentions in issues and pull requests, works assigned issues, and can run on explicit prompts or schedules from the same action.
+Runs execute on your own Actions runners through a GitHub App, with Claude usage billed to whichever channel you configure, from an API key to a cloud-provider endpoint.
+It is MIT-licensed and built by Anthropic.
 
 ## Status
 
@@ -98,6 +97,8 @@ My disagreeable claim: the mention workflow is the best default in this category
 - 2026-12-29 - Volatile refresh after the 2026-12-29 push: the default branch's head moved to the commit adding repository context to agent mode prompts (#2253), above the 2026-12-24 bump to Claude Code 2.1.358 and Agent SDK 0.3.358; the release train re-confirmed unchanged on a re-read of the releases feed (v1.0.298 of 2026-12-12 still the newest cut, the Latest badge still pinned to the 2025 v1 announcement), and the counters refreshed (2,389 to 2,444 forks, 1,026 to 1,036 open issues and pull requests).
 - 2026-12-31 - Volatile refresh after the 2026-12-30 push: the pushed_at moved with the default branch's head unchanged (still the repository-context commit #2253 of 2026-12-29), a push off main under the standing reading; the release train re-confirmed unchanged on a re-read of the releases feed (v1.0.298 of 2026-12-12 still the newest cut, the Latest badge still pinned to the 2025 v1 announcement), and the counters refreshed (2,444 to 2,452 forks, 1,036 to 1,043 open issues and pull requests).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command and the release-train and Latest-badge version history.
+
 ## See also
 
 - [GitHub Agentic Workflows](../github-agentic-workflows/index.md) - the multi-engine compiled alternative on the same platform

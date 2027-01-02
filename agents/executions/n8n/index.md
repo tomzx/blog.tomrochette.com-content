@@ -16,9 +16,9 @@ n8n is a fair-code workflow automation platform with native AI capabilities, whe
 
 ## What it is
 
-Workflows are directed graphs of nodes (1,500+ integrations per the README) that trigger on webhooks, schedules, chat messages, or app events, mixing JavaScript and Python code with visual steps.
-The agents feature (in preview) adds first-class agents with a model, instructions, tools, skills, memory, sub-agents, and channels (Slack, Telegram, Linear, and Microsoft Teams), runnable on schedules from hourly to custom cron, and sensitive tool calls can require human approval before they run.
-Deployment is self-hosted (free Community Edition) or n8n Cloud; the Webhook node exposes test and production URLs with basic, header, JWT, or n8n User Auth (OAuth2) authentication, IP allowlists, and streaming responses for AI agents.
+n8n is a workflow-automation platform where webhook, schedule, chat, and app-event triggers start workflows you assemble on a visual canvas with code nodes, and a preview agents feature adds AI agents with tools, memory, and human-approval gates on sensitive tool calls.
+It deploys self-hosted (the free Community Edition) or on n8n Cloud.
+The n8n company publishes it under its Sustainable Use License, which permits internal business use but is not an open-source license, with enterprise source files gated behind a commercial license.
 
 ## Status
 
@@ -115,6 +115,7 @@ My disagreeable claim: for scheduled and webhook-triggered coding-adjacent work,
 
 - 2027-01-01 - Volatile refresh after the 2027-01-01 push and release signals: n8n@2.50.24 (2027-01-01) the newest 2.50 cut above n8n@2.50.23, while the 3.x line held (n8n@3.7.9 of 2026-12-31 still the newest unflagged cut, n8n@3.8.5 the newest prerelease) and n8n@1.123.113 (2026-12-29) still the newest 1.x cut, the pointer tags still topping the feed; the counters refreshed (62,059 to 62,079 forks).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the integration count, the channel enumeration, and the webhook-authentication detail.
 
 ## See also
 

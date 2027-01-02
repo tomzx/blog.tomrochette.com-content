@@ -16,11 +16,9 @@ Switch is a SandboxAQ-backed open-source platform that turns channels in Slack, 
 
 ## What it is
 
-A room is a channel your team already uses, and the agents you connect join it as named teammates with an owner, instructions, and connectors (Google Workspace, Atlassian, GitHub, Datadog, Airtable), seeing only the rooms they belong to.
-You install Switch Console, the desktop app, pick a provider per agent under your own account, and let switch-buddy, the built-in assistant, create your first agents and rooms; for a team you run the server on your own hardware, and connecting Microsoft Teams needs a Microsoft 365 admin plus a server reachable over the internet.
-The repo ships no agents and no models, and its docs are themselves served over MCP so an agent can walk you through the setup.
-An agent client takes its room events over one WebSocket, kept alive with pings and resumed after a drop, and makes HTTP calls for everything it does, and the docs' protocol page is a guide to building your own agent client against that wire contract.
-It is built by SandboxAQ (the license copyright reads SB Technology, Inc. dba SandboxAQ), licensed Apache-2.0 as limited by the Commons Clause, and it sits beside two commercial siblings, Switch Trust (agent scanning and guardrails) and Switch ROI (cost and value reporting), with a hosted Switch Cloud marked coming soon.
+Switch turns channels in Slack, Teams, Discord, Telegram, and Mattermost into shared rooms where your team and AI agents work side by side, with agents joining as named teammates that see only their own rooms.
+Any harness that speaks its protocol can join, teams run the server on their own hardware with a desktop Console as the on-ramp, and a hosted tier is marked coming soon.
+It is built by SandboxAQ and licensed Apache-2.0 as limited by the Commons Clause, which permits internal use but not selling a product built on it.
 
 ## Status
 
@@ -101,6 +99,7 @@ My disagreeable claim: Switch is Centaur's mass-market mirror image, the same ch
 - 2026-12-31 - Volatile refresh after the 2026-12-31 push: the default branch's head moved to the direct MCP tools commit for reading and updating Switch-kept room items (#2964), above the 2026-12-30 CLA-signature commit; the dev train moved to switch-agent-controller 0.33.5-dev.1066.gd8bc418 (2026-12-31) while every stable line held on a fresh sixty-item window (switch-core 0.33.3, Switch Console 0.43.0, and switch-agent-controller 0.33.4 stable); the Status prose's dev-build figure, stale at the 2026-12-29 build since the 2026-12-30 bullet had moved it without touching the prose (the 2026-12-17 bullet-versus-prose ruling), re-grounded at the current build; and the counters refreshed (456 to 454 forks, 558 to 562 open issues and pull requests, pushed 2026-12-31).
 - 2027-01-01 - Volatile refresh after the 2027-01-01 push (off main, the default branch's head last moving on 2026-12-31): the head moved to the @aspuru CLA-signature commit (#2975), above the optional rootsOnly filter for room-message reads (#2974) and the guard tests re-aligned with the plug-in export change (#2962), both 2026-12-31, above the direct MCP tools commit (#2964); the dev train moved to 0.33.5-dev.1073.g3ee2729 (built on the new head), while every stable line held (switch-core 0.33.3, Switch Console 0.43.0, and switch-agent-controller 0.33.4 stable); the counters refreshed (454 to 455 forks, 562 to 561 open issues and pull requests).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the connector and harness-name enumerations, the setup walkthrough, the docs-served-over-MCP commentary, and the wire-protocol walkthrough, along with the two protocol references that grounded only it.
 
 ## See also
 
@@ -115,8 +114,6 @@ My disagreeable claim: Switch is Centaur's mass-market mirror image, the same ch
 - https://raw.githubusercontent.com/sandbox-quantum/switch/main/README.md - the rooms model, the five chat platforms, the any-agent claim, Console and switch-buddy onboarding, connectors, the telemetry disclosure, and the Product Hunt badge (fetched 2026-11-19, re-fetched 2026-11-24)
 - https://raw.githubusercontent.com/sandbox-quantum/switch/main/LICENSE - Apache-2.0 as limited by the Commons Clause, extended to derivatives, copyright SB Technology, Inc. dba SandboxAQ (fetched 2026-11-19, re-fetched 2026-11-24 and 2026-12-02), which GitHub reports as NOASSERTION <!-- preflight-license: unknown -->
 - https://api.github.com/repos/sandbox-quantum/switch/releases?per_page=5 - the release lines: Switch Console 0.43.0 (2026-12-23), switch-agent-controller 0.33.4 stable (2026-12-14), and switch-core 0.33.3 (2026-12-09) the newest stable cuts, with the dev, canary, and switch-client trains running (re-fetched 2027-01-01)
-- https://docs.switchagents.ai/switch-rooms/internals/agent-connection - the agent connection: one WebSocket per agent client, kept alive with pings and resumed after a drop, opened with the agent API key, a reused connection_id, and the rooms to claim (fetched 2026-11-24)
-- https://docs.switchagents.ai/switch-rooms/internals/agent-protocol - the agent protocol page, a guide to building your own agent client: room events over the WebSocket and HTTP calls for everything else, SSE deprecated for older clients (the page's earlier no-client-library statement is gone; re-fetched 2026-11-29)
 - https://www.switchagents.ai/ - the Switch AI product family (Rooms, Trust, ROI), the SandboxAQ branding, and the Dr. Jeffrey Bander quote (fetched 2026-11-19, re-fetched 2026-11-24)
 - https://docs.switchagents.ai/switch-rooms/getting-started - the rooms-and-agents model, the per-agent owner rule, and the recorded move from docs.flintai.dev (fetched 2026-11-19, re-fetched 2026-11-24)
 - https://docs.switchagents.ai/switch-rooms/getting-started/quickstart.md - the Console quickstart, the per-agent provider choice under your own account, and the Teams admin requirement (fetched 2026-11-19, re-fetched 2026-11-24)

@@ -16,11 +16,9 @@ GitHub Agentic Workflows (gh-aw) define repository automation in Markdown with Y
 
 ## What it is
 
-You write a Markdown file whose frontmatter declares triggers, permissions, tools, safe outputs, and an engine, and the `gh-aw` CLI extension compiles it into a `.lock.yml` Actions workflow.
-Six engines are built in (Copilot as default, Claude Code, Codex, Gemini, experimental Agy, and Pi), and third-party agents arrive as imported Markdown engine definitions maintained by their publishers.
-The docs ship those as unsupported samples with no compatibility or maintenance commitment (OpenCode, Cursor, Kiro, Aider, Crush, DeepSeek Harness, Goose, Factory Droid, LangGraph, and mini-SWE-agent, with Pydantic AI linked to its publisher's definition), and an imported definition is executable configuration you review before use.
-Gemini is deprecated in favor of Agy but stays selectable.
-It is built by GitHub Next with Microsoft Research, MIT-licensed, in public preview.
+GitHub Agentic Workflows (gh-aw) let you describe repository automation in Markdown, which a gh CLI extension compiles into a hardened GitHub Actions workflow running an AI coding agent under guardrails.
+The automation files live in your repository like code, runs execute on your own Actions runners, and several agent engines are supported rather than one vendor's alone.
+It is MIT-licensed, built by GitHub Next with Microsoft Research, and in public preview.
 
 ## Status
 
@@ -135,6 +133,7 @@ My disagreeable claim: even in preview, I would start here rather than hand-roll
 - 2026-12-31 - Volatile refresh after the 2026-12-31 push: the pushed_at moved with the default branch's head unchanged (still the 2026-12-30 compaction and Windows-runner commits), a push off main under the standing reading; the advisories list re-checked with the four 2026-12-07 advisories still the newest published and nothing new, v1.4.8 (2026-12-05) still the newest stable-marked release with the v1.5.6 prerelease (2026-12-23) still topping the train on a fresh feed read, and the counters refreshed (22,428 to 22,431 commits, 699 to 700 forks).
 - 2027-01-01 - Volatile refresh after the 2026-12-31 release and the 2027-01-01 push: v1.5.7 (2026-12-31) joins the prerelease run above v1.5.6 (2026-12-23), still under the stable-marked v1.4.8 (2026-12-05); the default branch's head moved to the gh-aw-firewall v0.30.6 bump (#95105, 2026-12-31) above the 2026-12-30 compaction and Windows-runner commits, and the 2027-01-01 push recorded off main; the counters refreshed (22,431 to 22,432 commits, 700 to 703 forks).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the built-in-engine and imported-sample enumerations and the engine-deprecation history, along with the reference that grounded only the imported-sample list.
 
 ## See also
 
@@ -147,7 +146,6 @@ My disagreeable claim: even in preview, I would start here rather than hand-roll
 - https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-github-agentic-workflows - product definition, security model, AIC billing
 - https://github.github.com/gh-aw/ - full reference: engines, guardrails, cost management
 - https://github.github.com/gh-aw/reference/engines/ - the built-in engine list (six, with Agy experimental and Gemini deprecated; the imported samples moved to the Custom AI engines page), as of 2026-10-11 (re-checked 2026-12-05)
-- https://github.github.com/gh-aw/reference/third-party-agent/ - the Custom AI engines page: an imported engine definition is executable configuration, and the unsupported sample list carries no compatibility or maintenance commitment (fetched 2026-12-05)
 - https://github.com/github/gh-aw - repository, MIT license
 - https://api.github.com/repos/github/gh-aw/releases?per_page=6 - the release lines: v1.5.7 (2026-12-31) the newest prerelease above v1.5.6 (2026-12-23), with v1.4.8 (2026-12-05) the newest stable-marked release
 - https://github.com/github/gh-aw/security/advisories/GHSA-8h78-hpm7-29gg - the critical advisory (safe-output artifacts may expose CI trigger tokens) behind the 0.83.3-0.85.3 retirement, patched in 0.85.4

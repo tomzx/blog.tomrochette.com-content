@@ -16,14 +16,9 @@ Centaur is a self-hosted agent platform from Paradigm and Tempo where a Slack me
 
 ## What it is
 
-You tag @centaur in a Slack thread (or POST to its session API), and the platform assigns the thread its own Kubernetes pod with a shell, git, Python, Node.js, and Bun, running a CLI harness of your choice.
-The README names Amp, Claude Code, and Codex, and the docs carry one harness page each for Hermes, Pi, and OMP as of 2026-12-05, the OMP page still flagged under construction in the docs navigation.
-A Rust control plane (api-rs) owns session lifecycle, durable transcripts in Postgres, tools, workflows, and auth, and every outbound request from a sandbox routes through its own iron-proxy pod, which swaps placeholder strings for the actual credentials only on requests to the hosts and header or query positions each secret is bound to.
-On 2026-11-23 the chart stopped running Rails, with api-rs taking over the Console's schema, the initial-admin bootstrap, and the Slack channel catalog, and the Rails app was deleted from the tree the same night (pull requests 2337 and 2342). The v2026.12.4 snapshot (2026-12-04) is the first cut to carry that removal, with the Console's public URL now a required setting.
-Teams have also contributed ingress integrations for Linear, GitHub, Discord, and Microsoft Teams beside Slack, and the README quickstart now carries the Teams app credentials as an optional local boot.
-Teams extend it by dropping Python tool plugins, SKILL.md skills, and Python workflow files into the repo, or by layering an organization overlay on top of the kernel.
-Workflows are durable, Absurd-inspired Python functions that checkpoint every step to Postgres, can sleep for hours, wait on external events, run child agents, and fire on cron.
-It is built by Paradigm with Tempo, open-sourced on 2026-05-21 after running in production at both companies since January 2026, and licensed under Apache-2.0 or MIT at your option.
+Centaur starts an isolated Kubernetes sandbox session for your team when someone tags it in Slack or calls its API, running the coding harness of your choice with transcripts and durable workflows that survive restarts and deploys.
+Agents never hold your raw credentials: sandboxes carry placeholders and a per-sandbox proxy injects the real values only on outbound requests.
+It is self-hosted under a dual Apache-2.0/MIT license, built by Paradigm with Tempo, and has run in production at both companies since January 2026.
 
 ## Status
 
@@ -105,6 +100,7 @@ My disagreeable claim: Centaur and Airut are this category's two architecture-fi
 - 2026-12-30 - Volatile refresh after the 2026-12-30 push: two default-branch commits recorded above the chart 0.1.253 bump, the OAuth fix that allows Slack user tokens on GET files.slack.com (#2597) and the docs commit listing the official packages beside a warning against unofficial PyPI and npm packages (#2595), both committed 2026-12-28; the release train re-confirmed unchanged on a re-read of the releases feed (centaur-0.1.253 of 2026-12-28 still the newest 0.1.x cut, v2026.12.18 of 2026-12-18 still the newest calendar snapshot), and the counters refreshed (317 to 319 forks, 111 to 120 open issues and pull requests).
 - 2026-12-31 - Volatile refresh after the 2026-12-31 push and release signals: the release train moved on the 0.1.x line, centaur-0.1.254 (2026-12-31, the Helm-chart cut) now the newest 0.1.x cut above 0.1.253, with v2026.12.18 still the newest calendar snapshot; the default branch's head moved to the chart 0.1.254 release bump (#2607), above the ML-DSA-44/65/87 and ES384 support for turn and ID tokens (#2605) and the iron-proxy v0.69.0 bump (#2606), both committed 2026-12-31, above the iron-proxy v0.68.0 bump (#2604, committed 2026-12-30); the counters refreshed (forks steady at 319, 120 to 121 open issues and pull requests, pushed 2026-12-31).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the harness and docs-page enumerations, the Rails-to-Rust migration history with its pull request numbers, the contributed-integration list, and the extension-surface walkthrough, along with the three harness-page references that grounded only them.
 
 ## See also
 
@@ -118,9 +114,6 @@ My disagreeable claim: Centaur and Airut are this category's two architecture-fi
 
 - https://api.github.com/repos/paradigmxyz/centaur - pushed 2026-12-31, 121 open issues and pull requests, created 2026-05-18, Rust, as of 2026-12-31
 - https://raw.githubusercontent.com/paradigmxyz/centaur/main/README.md - the Slack-to-sandbox model, sandbox stack, harness list, tools and workflows, the optional Teams ingress, and the security summary (re-fetched 2026-12-05)
-- https://centaur.run/extend/hermes-harness - the Hermes harness page: Hermes Agent (by Nous Research) runs as a session harness beside Codex, Claude Code, and Amp, started with `--hermes`, a full gateway instead of a spawn-per-turn CLI (fetched 2026-12-05)
-- https://centaur.run/extend/pi-harness - the Pi harness page: `--pi` or a Slack channel default, Slack-only for now, one `pi --mode rpc` process per thread (fetched 2026-12-05)
-- https://centaur.run/extend/omp-harness - the OMP (oh-my-pi) harness page: `--omp`, Slack-only for now, one `omp --mode rpc --no-ui` process per thread; the docs navigation marks the page under construction (fetched 2026-12-05)
 - https://raw.githubusercontent.com/paradigmxyz/centaur/main/LICENSE - the dual Apache-2.0/MIT license text, a short file declaring SPDX-License-Identifier: Apache-2.0 OR MIT, which GitHub reports as NOASSERTION (re-fetched 2026-12-05) <!-- preflight-license: unknown -->
 - https://centaur.run - the positioning, the Paradigm and Tempo backing, and the architecture pitch (re-fetched 2026-12-05)
 - https://centaur.run/security - the threat model, default-deny NetworkPolicy, iron-proxy placeholder credentials, and the docs' own caveats on the open egress default and shared secret store (critical source, re-fetched 2026-12-05)

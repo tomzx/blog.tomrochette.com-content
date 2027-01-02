@@ -16,11 +16,9 @@ Airut is a self-hosted MIT gateway that starts sandboxed Claude Code tasks from 
 
 ## What it is
 
-You send a message (email or Slack) describing a task; Airut authenticates the sender (DMARC for email, workspace membership for Slack, with per-repo sender authorization), provisions an isolated container with the repository cloned, runs Claude Code, pushes a pull request, and replies in the same thread.
-Replying to the thread continues the session, so conversation state, not a terminal, carries the task across days; a cron scheduler runs periodic tasks (daily reviews, nightly checks) and delivers results to email, where a reply re-opens the conversation.
-The gateway is Python, installed from PyPI with `uv tool install airut` onto a Linux host with rootless Podman, configured through a web dashboard with live network-activity logs.
-It is built by Pyry Haulos, MIT-licensed, and developed through its own workflow: the README states all development since the first working version happened by sending instructions to Airut and reviewing the PRs.
-A companion `airut-sandbox` CLI and `airutorg/sandbox-action` extend the same container and allowlist isolation to CI, covering the code an agent's PR triggers on the runner side.
+Airut turns a task you describe in an email or Slack message into a Claude Code run in an isolated container on a Linux host you operate, then reports back in the same thread and opens a pull request.
+Replying to the thread continues the session, and scheduled tasks deliver their results into your inbox the same way, so a task survives across days without a terminal.
+It is MIT-licensed, self-hosted only, and built by Pyry Haulos.
 
 ## Status
 
@@ -92,6 +90,7 @@ My disagreeable claim: at 84 stars this is the least proven member of the catego
 - 2026-12-31 - Volatile refresh after the 2026-12-31 push: the default branch's head moved to a dependency bump across the main and proxy lock files (#726), above the #725 lock-file bump of 2026-12-24; the release train re-confirmed unchanged (v0.29.0 still the newest release), and the counters re-verified unchanged (3 forks, 2 open issues, pushed 2026-12-31).
 - 2027-01-01 - Volatile refresh after the 2027-01-01 push: the default branch's head moved to the commit telling users about tasks interrupted by a restart (#727), above the #726 lock-file dependency bump of 2026-12-31; the release train re-confirmed unchanged (v0.29.0 still the newest release, PyPI carrying it), and the counters re-verified unchanged (3 forks, 2 open issues).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the setup and authorization walkthrough, the companion CLI and CI action, the dashboard detail, and the dogfooding claim.
 
 ## See also
 
