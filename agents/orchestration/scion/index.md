@@ -56,7 +56,7 @@ No paid tiers exist; the hosted modes run on your own GCP bill.
 
 - [AX](../ax/index.md): Google's other orchestration entrant, Kubernetes-first and fleet-scale; choose AX for declarative cluster manifests, Scion for the laptop-to-HA team with per-agent containers.
 - [OpenRig](../openrig/index.md): the local control plane with no isolation at all; choose Scion when sandboxing is the requirement, OpenRig when you want terminal sessions rather than containers.
-- [Emdash](../emdash/index.md): the SSH-first desktop environment; choose Emdash for a GUI over remote machines, Scion for container isolation with a hosted path.
+- [Emdash](../../agentic-development-environments/emdash/index.md): the SSH-first desktop environment; choose Emdash for a GUI over remote machines, Scion for container isolation with a hosted path.
 
 ## Bottom line
 
@@ -88,7 +88,7 @@ Not for anyone who needs a supported product with a roadmap commitment, or whose
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins
 - [AX](../ax/index.md) - Google's cluster-scale sibling in this category
 - [OpenRig](../openrig/index.md) - the control-plane contrast: sessions without isolation
-- [Emdash](../emdash/index.md) - the SSH-first desktop alternative
+- [Emdash](../../agentic-development-environments/emdash/index.md) - the SSH-first desktop alternative
 - [The Agentic Development Environment Landscape](../../the-agentic-development-environment-landscape/index.md) - the tracker this category extends
 
 ## References

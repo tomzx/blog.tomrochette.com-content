@@ -105,7 +105,7 @@ Not for teams that require every client binary open or a coding-agnostic automat
 
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - where Cline sits in the harness layer
 - [Harness Feature Matrix](../harness-feature-matrix/index.md) - capability rows for the harness field
-- [Vibe Kanban](../../orchestration/vibe-kanban/index.md) - the orchestration pattern Cline's kanban app bakes in
+- [Vibe Kanban](../../agentic-development-environments/vibe-kanban/index.md) - the orchestration pattern Cline's kanban app bakes in
 - [my-ai-workflow](../../../my-ai-workflow/index.md) - rotating an open agent into daily practice
 
 ## References

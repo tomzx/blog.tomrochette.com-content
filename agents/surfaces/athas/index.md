@@ -66,7 +66,7 @@ Yearly billing is two months free ($100, $200, $400), and every paid tier reads 
 ## Compared to
 
 - [Zed](../zed/index.md): the other Rust-and-GPUI editor, with its own agent platform and a longer record; Athas is the lighter editor that runs other vendors' agents.
-- [Waku](../waku/index.md): the Rust-and-GPUI desktop app driving nine agent CLIs from one keyboard-first timeline; Waku is the agent timeline, Athas is the editor around it.
+- [Waku](../../agentic-development-environments/waku/index.md): the Rust-and-GPUI desktop app driving nine agent CLIs from one keyboard-first timeline; Waku is the agent timeline, Athas is the editor around it.
 - [puppyone](../puppyone/index.md): the local-first desktop editor where coding CLIs work in one folder; puppyone is files-first and free, Athas sells hosted AI and cloud agents as paid tiers.
 - [VS Code + Copilot](../vscode-copilot/index.md): the default surface with the extension ecosystem; Athas is the native bet against it, without a web-tech extension platform.
 
@@ -93,7 +93,7 @@ My disagreeable claim: a $20 tier sold on sync and $20 of marked-up credit is a 
 ## See also
 
 - [Zed](../zed/index.md) - the Rust-and-GPUI editor whose UI framework Athas rebuilt on
-- [Waku](../waku/index.md) - the other native Rust desktop app built around agent CLIs
+- [Waku](../../agentic-development-environments/waku/index.md) - the other native Rust desktop app built around agent CLIs
 - [puppyone](../puppyone/index.md) - the local-first desktop editor that stays free and single-folder
 - [VS Code + Copilot](../vscode-copilot/index.md) - the default editor surface Athas positions against
 

@@ -54,9 +54,9 @@ No paid tier; the runtime cost is your own agent credits, which is the controver
 
 ## Compared to
 
-- [Conductor](../conductor/index.md) and [Emdash](../emdash/index.md): polished GUI dashboards for a handful of agents; choose them under 10 sessions, Gas Town when the town is the unit.
-- [Vibe Kanban](../vibe-kanban/index.md): the kanban pattern without supervision hierarchy; a ghost town next to this.
-- [OpenChamber](../../surfaces/openchamber/index.md): the session cockpit at calmer scale; choose it when you want visibility, not a civil service.
+- [Conductor](../../agentic-development-environments/conductor/index.md) and [Emdash](../../agentic-development-environments/emdash/index.md): polished GUI dashboards for a handful of agents; choose them under 10 sessions, Gas Town when the town is the unit.
+- [Vibe Kanban](../../agentic-development-environments/vibe-kanban/index.md): the kanban pattern without supervision hierarchy; a ghost town next to this.
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md): the session cockpit at calmer scale; choose it when you want visibility, not a civil service.
 
 ## Bottom line
 
@@ -86,8 +86,8 @@ The disagreeable claim I will defend: strip the metaphors away and what remains 
 ## See also
 
 - [beads](../../task-management/beads/index.md) - the ledger Gas Town runs on, same org
-- [Conductor](../conductor/index.md) - the funded GUI counterpoint
-- [Vibe Kanban](../vibe-kanban/index.md) - the orphaned kanban predecessor pattern
+- [Conductor](../../agentic-development-environments/conductor/index.md) - the funded GUI counterpoint
+- [Vibe Kanban](../../agentic-development-environments/vibe-kanban/index.md) - the orphaned kanban predecessor pattern
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - where orchestration sits in the map
 
 ## References

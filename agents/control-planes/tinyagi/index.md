@@ -88,7 +88,7 @@ The disagreeable claim I will defend: TinyAGI's death was not failure of executi
 
 - [Paperclip](../paperclip/index.md) - the flagship that absorbed this audience
 - [Control Planes Feature Matrix](../control-planes-feature-matrix/index.md) - the category compared
-- [Vibe Kanban](../../orchestration/vibe-kanban/index.md) - the orchestration layer's own orphan record
+- [Vibe Kanban](../../agentic-development-environments/vibe-kanban/index.md) - the orchestration layer's own orphan record
 - [Crystal](../../orchestration/crystal/index.md) - the pivot record for worktree managers, the same consolidation one layer down
 
 ## References

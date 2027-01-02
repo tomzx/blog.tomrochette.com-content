@@ -54,9 +54,9 @@ You pay the embedded agents' providers (Anthropic, OpenAI, xAI, Google, or the p
 
 ## Compared to
 
-- [Vibeyard](../vibeyard/index.md) - a desktop IDE wrapping Claude Code, Codex CLI, and Gemini CLI behind a kanban; choose it for a code repository, and Claudian when the working material is a note vault.
+- [Vibeyard](../../agentic-development-environments/vibeyard/index.md) - a desktop IDE wrapping Claude Code, Codex CLI, and Gemini CLI behind a kanban; choose it for a code repository, and Claudian when the working material is a note vault.
 - [puppyone](../puppyone/index.md) - an agent editor whose Agents panel drives your own CLIs beside a design MCP server; choose it for code and design work in an editor.
-- [Waku](../waku/index.md) - a keyboard-first desktop app driving nine agent CLIs from one timeline; choose it for a keyboard-driven workflow over code.
+- [Waku](../../agentic-development-environments/waku/index.md) - a keyboard-first desktop app driving nine agent CLIs from one timeline; choose it for a keyboard-driven workflow over code.
 - [claude-obsidian](../../memory/claude-obsidian/index.md) - the memory category's Claude Code plugin that builds a knowledge graph from a folder of sources; it is a plugin for one agent, where Claudian is a host for seven.
 
 ## Bottom line
@@ -88,7 +88,7 @@ Not for anyone who needs a mobile surface, cloud agents, or independent coverage
 
 ## See also
 
-- [Vibeyard](../vibeyard/index.md) - the desktop IDE member wrapping three agent CLIs, the closest code-first counterpart.
+- [Vibeyard](../../agentic-development-environments/vibeyard/index.md) - the desktop IDE member wrapping three agent CLIs, the closest code-first counterpart.
 - [puppyone](../puppyone/index.md) - the agent editor member whose Agents panel drives your own CLIs.
 - [Claude Code](../../harnesses/claude-code/index.md) - the harness Claudian embeds through the Agent SDK.
 - [OpenCode](../../harnesses/opencode/index.md) - the harness Claudian reaches over its HTTP server.

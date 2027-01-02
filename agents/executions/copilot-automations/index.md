@@ -52,7 +52,7 @@ There is no separate automation fee, but a nightly test-fix automation is a recu
 
 - [GitHub Agentic Workflows](../github-agentic-workflows/index.md): versioned in your repo, multi-engine, guardrail-heavy; choose it when automation logic should be reviewed like code.
 - [Claude Code routines](../claude-code-routines/index.md): Anthropic's equivalent scheduled runs inside the Claude ecosystem, still creator-private where Copilot automations now offer a shared, team-visible type.
-- [OpenChamber](../../surfaces/openchamber/index.md): cron-scheduled prompts on your own machine with your own harness, no vendor metering.
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md): cron-scheduled prompts on your own machine with your own harness, no vendor metering.
 
 ## Bottom line
 
@@ -90,7 +90,7 @@ My disagreeable claim: shared automations fix the visibility hole on paper, but 
 - [VS Code + Copilot](../../surfaces/vscode-copilot/index.md) - the interactive surface of the same Copilot platform
 - [Copilot CLI](../../harnesses/copilot-cli/index.md) - the terminal half of the same platform, where this note covers the hosted, event-triggered runs
 - [Claude Code hooks](../claude-code-hooks/index.md) - event triggers inside a harness versus hosted scheduled runs
-- [OpenChamber](../../surfaces/openchamber/index.md) - self-hosted scheduling with no per-run billing
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md) - self-hosted scheduling with no per-run billing
 
 ## References
 

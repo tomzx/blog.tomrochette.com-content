@@ -57,7 +57,7 @@ No hosted tier, no token markup, and no OpenRig API keys; agents run on the Clau
 ## Compared to
 
 - [Omnara](../omnara/index.md): the other control plane that owns agent execution and state, with machine pools and dashboard, phone, CLI, API, and Slack supervision; choose Omnara for hosted execution and mobile reach, OpenRig for cross-harness teams of actual Claude Code and Codex sessions on your own machine.
-- [Conductor](../conductor/index.md): the polished closed macOS GUI for parallel sessions; choose Conductor for a shallow, well-reviewed Mac workflow, OpenRig for a self-hosted daemon that defines, boots, and restores a named team.
+- [Conductor](../../agentic-development-environments/conductor/index.md): the polished closed macOS GUI for parallel sessions; choose Conductor for a shallow, well-reviewed Mac workflow, OpenRig for a self-hosted daemon that defines, boots, and restores a named team.
 - [Squad](../squad/index.md): a persistent agent team as versioned repo files inside GitHub Copilot CLI; choose Squad to stay inside Copilot, OpenRig for harness-independent, tmux-backed seats with a durable cross-session queue.
 
 ## Bottom line
@@ -106,7 +106,7 @@ Not for anyone who needs agent sandboxing, a Windows desktop, or a managed cloud
 
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins
 - [Omnara](../omnara/index.md) - the closest control-plane rival
-- [Conductor](../conductor/index.md) - the closed Mac GUI incumbent
+- [Conductor](../../agentic-development-environments/conductor/index.md) - the closed Mac GUI incumbent
 - [Squad](../squad/index.md) - the Copilot CLI team harness
 - [The Agentic Development Environment Landscape](../../the-agentic-development-environment-landscape/index.md) - the tracker this category extends
 

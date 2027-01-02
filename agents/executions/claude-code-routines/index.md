@@ -84,7 +84,7 @@ My disagreeable claim: shipping every account connector into an unattended run b
 - [Claude Code hooks](../claude-code-hooks/index.md) - the in-session event surface these out-of-session triggers complement
 - [GitHub Agentic Workflows](../github-agentic-workflows/index.md) - the in-repo, versioned route to the same chores
 - [Claude Code](../../harnesses/claude-code/index.md) - the harness every routine run instantiates
-- [OpenChamber](../../surfaces/openchamber/index.md) - self-hosted cron scheduling on your own machine, outside any subscription
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md) - self-hosted cron scheduling on your own machine, outside any subscription
 
 ## References
 

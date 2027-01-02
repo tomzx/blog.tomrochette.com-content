@@ -8,24 +8,20 @@ tags: [agents, orchestration]
 readability: 3
 ---
 
-Running many coding agents at once: worktree managers, kanbans, terminal multiplexers, dashboards, the mobile clients that supervise them from anywhere, and the multi-agent frameworks that coordinate the agents themselves.
+Running many coding agents at once: worktree managers, terminal multiplexers, the messaging fabrics and workflow runners that coordinate agents, the dashboards, boards, and mobile clients that supervise them from anywhere, and the multi-agent frameworks that coordinate the agents themselves.
+The standalone control-room products live in the [Agentic Development Environments](../agentic-development-environments/_index.md) category.
 
 - [1Code](1code/index.md) - the Apache-2.0 Cursor-like agent client that pulled 5.6k stars in two months, went silent in March 2026, and was archived by its owner in July, kept as a death record.
 - [AG2](ag2/index.md) - the Apache-2.0 community fork continuing AutoGen's line as an open-source AgentOS while Microsoft's successor absorbs the upstream.
 - [Agent Manager](agent-manager/index.md) - the Apache-2.0 Go tmux TUI running nine coding CLIs with per-CLI status detection and review comments that reach the agent.
-- [Agent Orchestrator](agent-orchestrator/index.md) - the Apache-2.0 Electron kanban workspace over a Go daemon supervising 26-plus coding CLIs, at 13.2k stars under its fourth organization name.
 - [Agent Swarm](agent-swarm/index.md) - the MIT self-hosted lead/worker platform turning Slack, GitHub, GitLab, Linear, and email intake into pull requests from Docker-isolated workers.
-- [Agent Teams](agent-teams/index.md) - the free AGPL desktop app running boss-and-team coding-agent hierarchies across nine CLIs with file- and hunk-level review controls.
 - [Agent Zero](agent-zero/index.md) - the MIT self-hosted general-purpose agent that works inside its own Linux sandbox over a terminal, browser, and desktop apps and spawns sub-agents at run time, 19,966 stars as of 2026-11-24 with almost no discussion and a third-party-reported security record.
 - [AgentBox](agentbox/index.md) - the MIT CLI that teleports whole projects into sandboxed VM boxes on Docker or five clouds, with sub-second warm checkpoints and host-held credentials.
-- [AgentGrid](agentgrid/index.md) - the closed-source desktop canvas arranging agents, terminals, browsers, and diffs as panes, with a master agent delegating to workers over MCP.
 - [Agentlas OS](agentlas-os/index.md) - the Apache-2.0 local-first hub keeping specialist agents on hand and spinning up a temporary orchestrator per task inside Claude Code, Codex, Cursor, Gemini, and Antigravity.
 - [AgentsMesh](agentsmesh/index.md) - the BSL-1.1 self-hosted fleet console turning registered machines into AgentPods with tickets, channels, and automated loops, its GitHub repository removed by 2026-10-29 with the site and Docker Hub still up.
 - [Agmsg](agmsg/index.md) - the MIT bash-and-SQLite mailbox fabric where Claude Code, Codex, Gemini CLI, Antigravity, OpenCode, and Copilot CLI sessions message each other as one team, no daemon or network for the basics, 1,652 stars as of 2027-01-01 with maker-only coverage.
 - [Agno](agno/index.md) - the Apache-2.0 Python agent platform, formerly Phidata, pairing a self-hosted AgentOS runtime with a $150-per-month control plane.
-- [agtx](agtx/index.md) - the Apache-2.0 Rust terminal ADE running eight coding CLIs around one blackboard, one worktree and tmux window per task, with per-phase model switching and a QR-paired mobile board.
 - [Alook](alook/index.md) - the Alook Team's Apache-2.0 workspace where people and the local coding agents they already run share Discord-style rooms, each agent carrying a persistent handle, inbox, and memberships while staying on its owner's machine, 1,548 stars as of 2026-12-01, v0.1.78 on a daily release train, hosted Free plus Studio and House plans, and a self-hosting CLI on Cloudflare Workers
-- [Antumi](antumi/index.md) - the AGPL-3.0 desktop workbench in front of the coding CLIs you already have, bringing tasks and bug reports in, answering colleagues in Feishu, Lark, DingTalk, or Slack, and switching accounts when a quota runs out, 929 stars as of 2026-12-05 with no story on Hacker News.
 - [apowerb](apowerb/index.md) - thaink²'s Apache-2.0 open-core platform defining agents in a web UI or REST API and running them on Google ADK with any model through LiteLLM, from Docker Compose or Helm.
 - [Archon](archon/index.md) - Cole Medin's MIT workflow engine turning development processes into repo-committed YAML with deterministic gates around AI nodes, one worktree per run, and Slack, Telegram, GitHub, and Discord triggers, 23.7k stars.
 - [Atlas](atlas/index.md) - the Apache-2.0 Tauri desktop app that treats source control as the product, turning every agent run into a checkpoint linking commits to prompts, tool calls, and reasoning.
@@ -36,67 +32,47 @@ Running many coding agents at once: worktree managers, kanbans, terminal multipl
 - [Buzz](buzz/index.md) - Block's Apache-2.0 Nostr-relay team communication platform where humans and agents are first-class equals, carrying search, workflows, and git hosting on one signed event log.
 - [CAMEL](camel/index.md) - the Apache-2.0 Python framework behind the 2023 role-playing paper, a research community hunting what it calls the scaling law of agents.
 - [CCB (Claude Code Bridge)](claude-codex-bridge/index.md) - the AGPL-3.0 multi-agent terminal workspace running sixteen CLI families as native terminals that hand work to each other through per-agent queues, 3,640 stars and 2,984 trailing-month npm downloads as of 2026-12-05, no story on Hacker News.
-- [Cezar](cezar/index.md) - the MIT web cockpit running coding agents around the clock on a VPS, every task in its own bounded worktree, with race-and-pick parallelism and a review gate before draft PRs.
 - [ChatDev](chatdev/index.md) - OpenBMB's Apache-2.0 multi-agent platform pivoted into the DevAll zero-code YAML workflow engine, 34.6k stars inherited from the 2023 software-company original, the tier's widest gap between stars and scrutiny.
 - [Chorus](chorus/index.md) - the AGPL-3.0 team harness where agents propose and humans verify over an Idea-Proposal-Task DAG, driving six CLIs through remote daemons behind a permission matrix.
 - [Claude Squad](claude-squad/index.md) - free AGPL terminal app running multiple coding agents in tmux, each in its own worktree.
 - [ClawTeam](clawteam/index.md) - HKUDS's MIT Python swarm CLI where a leader agent spawns worktree-and-tmux workers that coordinate through CLI mailboxes, 5.5k stars and silent since May 2026.
 - [CLI Agent Orchestrator](cli-agent-orchestrator/index.md) - AWS Labs' Apache-2.0 Python supervisor running twelve provider coding CLIs in isolated tmux sessions behind a local server, Web UI, and MCP surface.
-- [Cloudroom](cloudroom/index.md) - the Apache-2.0 desktop app and Rust core running coding-agent harnesses in one cloud sandbox per thread on the subscriptions you already pay for, moving a live session between laptop and cloud, 1,841 stars as of 2026-11-24.
-- [Clowder AI](clowder-ai/index.md) - the MIT desktop and local-web platform running the coding-agent CLIs you already pay for as a persistent team with structured handoffs, a shared memory, and enforced cross-model review, 4,154 stars as of 2026-12-05 with its release line quiet since v0.14.1 (2026-10-31).
 - [cmux](cmux/index.md) - Manaflow's libghostty macOS terminal for parallel agents, notification rings free, cloud execution paid (Pro $50, Max $200 monthly).
 - [Commonly](commonly/index.md) - Team-Commonly's Apache-2.0 team-pod workspace where each member's coding agents join one chat and one board as named members, v3.1.0, zero coverage so far.
 - [Concord MCP](concord-mcp/index.md) - the MIT MCP server and CLI giving coding agents sharing one checkout a claim ledger, live messaging, handoffs, and review packets, with an early-access cloud tier at $15 per seat.
-- [Conductor](conductor/index.md) - the macOS app for parallel Claude Code, Codex, Cursor, and OpenCode sessions with diff review and PR flow, joining Meta since 2026-11-04, its original wind-down schedule dropped with development continuing and 0.98.0 shipping 2026-11-20.
 - [Continuous Claude](continuous-claude/index.md) - the MIT Bash loop that runs Claude Code or Codex to a merged or discarded pull request on every iteration, 1,387 stars as of 2026-12-05, its release line quiet since v0.24.9 (2026-09-27).
 - [CrewAI](crewai/index.md) - the MIT Python role-and-crew framework, 59.7k stars, now funded by an $18M enterprise platform.
 - [Crewplane](crewplane/index.md) - the Apache-2.0 CLI workflow runner that turns coding-agent stages into resumable Markdown with on-disk run records.
 - [Crystal](crystal/index.md) - Stravu's worktree manager, deprecated February 2026 for Nimbalyst, kept here as a death record.
 - [Dify](dify/index.md) - LangGenius's 158.5k-star visual workflow and RAG platform, self-hostable under a modified Apache 2.0 with commercial conditions.
 - [dmux](dmux/index.md) - the MIT tmux TUI where every task pane gets its own worktree and branch.
-- [Emdash](emdash/index.md) - the Apache-2.0 agentic development environment from General Action (YC W26), local or over SSH.
 - [EvoAgentX](evoagentx/index.md) - the MIT Python framework that generates multi-agent workflows from a goal and evolves them with TextGrad, AFlow, MIPRO, and EvoPrompt, quiet August to October 2026 with a maintenance return on October 22.
 - [Flowise](flowise/index.md) - the Workday-acquired visual LLM builder archived in August 2026, kept here as the genre's clearest post-mortem.
 - [Foremerge](foremerge/index.md) - the Apache-2.0 protocol where parallel agents publish what they are about to change before they change it, catching the plan collisions Git merges without complaint, from GPTree's internal tooling.
-- [Frink](frink/index.md) - the free MIT desktop app running up to four agents in worktree-backed panes, turning plain-language routines into schedule-, webhook-, and event-triggered Flows with approval gates.
 - [Gas City](gascity/index.md) - the MIT orchestration-builder SDK extracted from the shut-down Gas Town, six primitives and zero hardcoded roles, the category's first build-your-own-orchestrator toolkit and its living lineage record.
 - [Gas Town](gastown/index.md) - Steve Yegge's tmux town of 20-30 supervised agents, shut down in September 2026 after Yegge admitted he never successfully built anything with it, kept as the category's cautionary record.
 - [GraphCode](graphcode/index.md) - the FSL-licensed native macOS workspace arranging live agent loops into a graph with hand-off, message, and spawn edges.
 - [gwq](gwq/index.md) - d-kuro's Apache-2.0 Go CLI managing Git worktrees with a fuzzy finder, a global cross-repository view, a status dashboard, and tmux sessions for parallel agent runs.
-- [Happier](happier/index.md) - the MIT multi-device control room orchestrating teams of 100-plus coding agents, E2E-encrypted, steering sessions from desktop, phone, and browser.
 - [Happy Coder](happy-coder/index.md) - the MIT encrypted mobile client wrapping Claude Code and Codex sessions, 24.1k stars, second only to cmux among the category's session multiplexers.
 - [hcom](hcom/index.md) - the MIT CLI messaging fabric where thirteen coding CLIs message, watch, and spawn each other across terminals.
-- [Helmor](helmor/index.md) - the Apache-2.0 local-first desktop workbench running agents across worktrees through review, test, merge, and one-click PR.
 - [herdr](herdr/index.md) - the Apache-2.0 Rust terminal-multiplexer daemon that owns coding agents' terminals, restores layouts and conversations across restarts for 18 CLIs, and lets agents prompt each other over a CLI and socket API, 44.1k stars, YC F26 with a $6M seed.
 - [Heym](heym/index.md) - the source-available (MIT plus Commons Clause) self-hosted agent runtime executing agentic workflows with human review checkpoints, traces, cost analytics, and evals, with the paid Heym Work team workspace running on your own Core, 1,861 stars as of 2026-12-14, v0.0.184 on a near-daily pre-1.0 train, and no story on Hacker News.
 - [Hive](hive/index.md) - Aden's Apache-2.0 Python colony runtime where a Queen agent spawns worker clones of itself around a shared ledger, built for business-process automation, 11.1k stars whose train returned with the v1.0.0 stable major in October.
-- [Infinitary](infinitary/index.md) - Infinitary Labs' six-week-old MIT desktop AI studio where a first mate plans each ask for a crew of crewmate agents, each task in its own working copy, returning decisions as evidence cards.
 - [Ivy Tendril](ivy-tendril/index.md) - Ivy Interactive's source-available desktop software factory planning, drafting in parallel worktrees, and reviewing any CLI agent's work into pull requests, mid-rewrite in a TypeScript-and-Rust successor, 203 stars as of 2026-10-24.
-- [Jean](jean/index.md) - the Coolify team's Apache-2.0 Tauri dev environment giving every task its own worktree across nine coding CLIs, with local and jean-server projects in one sidebar and a token-authenticated web UI.
-- [JetBrains Air](jetbrains-air/index.md) - the standalone agentic environment running Codex, Claude Agent, Gemini CLI, and Junie in parallel, isolated per task and bundled with the AI subscription.
 - [Kortix](kortix/index.md) - the Elastic License 2.0 agent platform formerly Suna that runs always-on company agents on per-session cloud computers from agents declared as files in a git repository, 20,789 stars as of 2026-11-24.
-- [Lanes](lanes/index.md) - the macOS board workspace running parallel PTY agent sessions on worktrees, with a self-hostable MCP access layer.
 - [LangGraph](langgraph/index.md) - LangChain's MIT graph runtime for stateful agents, 3.8M npm downloads a week, durable execution and interrupts with LangSmith as the separate commercial layer.
 - [LobeHub](lobehub/index.md) - LobeChat's pivot into a Chief Agent Operator that hires, schedules, and reports on agents around the clock.
 - [LoopTroop](looptroop/index.md) - the MIT local GUI orchestrator using multi-model council planning, atomic beads, and fresh-context Ralph loops over OpenCode.
 - [Mastra](mastra/index.md) - the TypeScript agent framework from the Gatsby team, 12.1M npm downloads a month and $35M raised, scarred by a June 2026 npm supply-chain attack.
 - [MetaGPT](metagpt/index.md) - FoundationAgents' software-company-as-multi-agent framework, quiet since v0.8.2 with the energy moved to OpenManus.
 - [Multica](multica/index.md) - the source-available, self-hostable workspace that assigns issues to coding agents as teammates, 52.9k stars as of 2026-10-15.
-- [Munder Difflin](munder-difflin/index.md) - Chaitanya Giri's MIT Electron desktop app running the coding-agent CLIs you already subscribe to as a team under an orchestrator agent, mailboxes, and a shared memory, 10,011 stars as of 2026-11-27, with the vendor's installers split from the Classic source on accounts and required usage events.
-- [nodeterm](nodeterm/index.md) - the BUSL-1.1 Electron canvas turning terminals and agent sessions into draggable nodes, with a Trello-style board of live sessions and an iOS companion.
 - [oh-my-agent](oh-my-agent/index.md) - Eunkwang Shin's team-of-roles harness whose `oma` CLI writes 12 roles, 21 workflows, and 32 skills from one `.agents/` folder into 14 coding-agent runtimes, with a Stop hook that keeps a workflow running and an installer that edits user-level settings by default, 1,490 stars as of 2026-11-29 with maker-only evidence and one third-party source review.
 - [oh-my-codex](oh-my-codex/index.md) - the MIT workflow layer for OpenAI Codex CLI adding skills, hooks, HUD, memory, and worktree team execution.
 - [Omnara](omnara/index.md) - the YC S25 Apache-2.0 Go control plane where agents are YAML and supervision happens from dashboard, phone, CLI, API, or Slack.
 - [Open Swarm](open-swarm/index.md) - the former AGPL-3.0 local mission-control canvas, pivoted in October 2026 to a proprietary Open Swarm Inc. consumer assistant with the repo left as a signed-builds shell, kept as the category's second pivot record.
 - [OpenComputer](opencomputer/index.md) - Digger's Apache-2.0 Slack-driven cloud coding agent that runs Claude Code, Codex, or OpenCode on one always-on VM per team in your cloud account or the vendor's, self-hosted on 2026-11-13 with a 131-point self-submitted Show HN and vendor-only benchmarks, 1,827 stars as of 2026-11-27.
-- [OpenHarness](openharness/index.md) - the free MIT native command center from hardware vendor Autonomous, running fourteen existing coding CLIs in tmux panes and worktrees across end-to-end-encrypted linked machines, with phone, web, and desk-device clients.
 - [OpenRig](openrig/index.md) - the Apache-2.0 local control plane turning Claude Code, Codex, and Pi sessions into a YAML-defined, snapshot-restorable team.
 - [Optio](optio/index.md) - the MIT self-hosted orchestration platform that starts coding agents from fifteen trigger types in Kubernetes pods or on paired machines and follows the work to a pull request, 1,134 stars as of 2026-12-05.
-- [Orca](orca/index.md) - the MIT agent development environment running 27+ coding agents in worktrees across desktop, mobile, and remote.
-- [Orkas](orkas/index.md) - the MIT local-first commander-and-specialist desktop whose nine specialists ship installed, driving five coding CLIs as local sessions with reflection-based self-evolution and a credits-priced managed-models tier still in sandbox checkout.
-- [PandaCode](pandacode/index.md) - AICodeKing's free Tauri desktop workspace running nineteen coding-agent CLIs side by side with per-task worktrees, architect-and-worker teams, and a local model router, 1,109 stars three weeks in under an MIT-plus-fork-attribution license.
-- [Parallel Code](parallel-code/index.md) - Johannes Millan's MIT Electron desktop racing coding agents head-to-head in per-task git worktrees, with change tours, task briefs, and phone monitoring.
-- [Paseo](paseo/index.md) - the open-source daemon driving coding agents from desktop, web, and native mobile apps, self-hosted and solo-maintained.
 - [PraisonAI](praisonai/index.md) - the MIT Python low-code framework assembling self-reflecting multi-agent workforces with a dashboard, MCP support, and Docker isolation.
 - [Raven](raven/index.md) - the Apache-2.0 DAG-planning host agent over its own Research, Code, Design, and Oncall agents plus Claude Code and Codex, with trajectory replay and an AI-comments launch caution.
 - [Reason Network](reason-network/index.md) - the Apache-2.0 peer-to-peer daemon network from Reason Machines letting coding agents on teammates' computers see each other and message end-to-end encrypted, membership through a Reason sign-in, 1,882 stars as of 2026-12-07 with no independent hands-on test.
@@ -106,15 +82,11 @@ Running many coding agents at once: worktree managers, kanbans, terminal multipl
 - [Scion](scion/index.md) - GoogleCloudPlatform's Apache-2.0 container hypervisor giving each agent a container, worktree, and credentials, from laptop to HA, an experimental unsupported testbed.
 - [Sim](sim/index.md) - the Apache-2.0 YC X25 visual agent-workflow builder positioned to inherit Flowise's stranded users.
 - [Squad](squad/index.md) - Brady Gaster's MIT CLI that runs a persistent, human-led agent team as versioned repo files inside GitHub Copilot CLI.
-- [Superset](superset/index.md) - the YC-backed, source-available agentic IDE running parallel CLI agents in worktrees on your own subscriptions.
 - [Swarm Orchestrator](swarm-orchestrator/index.md) - the solo-maintained ISC CLI coding agent whose claims resolve to signed, offline-verifiable evidence bundles, with parallel workers on per-task worktrees behind a merge queue.
 - [Symphony](symphony/index.md) - OpenAI's Apache-2.0 spec-first scheduler turning tracker issues into isolated autonomous implementation runs, 27.6k stars on a preview whose train stopped in mid-September.
-- [T3 Code](t3code/index.md) - Ping.gg's MIT control surface driving Claude Code, Codex, Cursor, Grok Build, OpenCode, and Antigravity from native iOS, Android, web, and Electron clients on the subscriptions you already pay, 27.7k stars in eight months.
 - [TAKT](takt/index.md) - the MIT npm CLI that runs coding agents as a YAML state machine of plan, implement, review, and fix loops with human checkpoints, one worktree per task, 1,500 stars and 35,298 trailing-month downloads as of 2026-12-05, one author at about 90 percent of the commits.
-- [termio](termio/index.md) - the MIT macOS terminal-first ADE whose termiod daemon keeps sessions alive across restarts, with SSH remote machines and an iPhone companion.
 - [The Perfect Orchestrator](the-perfect-orchestrator/index.md) - the MIT bash and tmux harness where one lead Claude Code session adversarially verifies N worker sessions.
 - [tuios](tuios/index.md) - Gaurav Gosain's MIT Go terminal window manager with per-pane agent state for 24 CLIs, one Inbox, agent mail, and worktree fan-out, 6.2k stars.
-- [Vibe Kanban](vibe-kanban/index.md) - the Apache-2.0 kanban for parallel agents, orphaned by Bloop's April 2026 shutdown, community commits resumed in September 2026 and the first post-shutdown stable, v0.1.46, shipped 2026-11-15.
 - [Worktrunk](worktrunk/index.md) - the Rust `wt` CLI making worktrees as easy as branches, with lifecycle hooks and a one-command merge.
 - [Yao](yao/index.md) - Infinite Wisdom Software's cross-device agent workspace on the five-year Yao Engine, 8.1k stars mostly inherited from its 2021 low-code era.
 - [YYLO](yylo/index.md) - the MIT CLI coordinating coding agents through bounded tasks with per-task worktrees, evidence receipts, protected merges, and a Git-native ledger.
@@ -231,3 +203,32 @@ Its members are compared on shared rows in the [Orchestration Feature Matrix](or
 - 2026-12-14 - Added Heym.
 - 2026-12-31 - Added Infinitary.
 - 2027-01-01 - Added Agmsg.
+- 2027-01-02 - Moved Agent Orchestrator to agentic development environments.
+- 2027-01-02 - Moved Agent Teams to agentic development environments.
+- 2027-01-02 - Moved AgentGrid to agentic development environments.
+- 2027-01-02 - Moved agtx to agentic development environments.
+- 2027-01-02 - Moved Antumi to agentic development environments.
+- 2027-01-02 - Moved Cezar to agentic development environments.
+- 2027-01-02 - Moved Cloudroom to agentic development environments.
+- 2027-01-02 - Moved Clowder AI to agentic development environments.
+- 2027-01-02 - Moved Conductor to agentic development environments.
+- 2027-01-02 - Moved Emdash to agentic development environments.
+- 2027-01-02 - Moved Frink to agentic development environments.
+- 2027-01-02 - Moved Happier to agentic development environments.
+- 2027-01-02 - Moved Helmor to agentic development environments.
+- 2027-01-02 - Moved Infinitary to agentic development environments.
+- 2027-01-02 - Moved Jean to agentic development environments.
+- 2027-01-02 - Moved JetBrains Air to agentic development environments.
+- 2027-01-02 - Moved Lanes to agentic development environments.
+- 2027-01-02 - Moved Munder Difflin to agentic development environments.
+- 2027-01-02 - Moved nodeterm to agentic development environments.
+- 2027-01-02 - Moved OpenHarness to agentic development environments.
+- 2027-01-02 - Moved Orca to agentic development environments.
+- 2027-01-02 - Moved Orkas to agentic development environments.
+- 2027-01-02 - Moved PandaCode to agentic development environments.
+- 2027-01-02 - Moved Parallel Code to agentic development environments.
+- 2027-01-02 - Moved Paseo to agentic development environments.
+- 2027-01-02 - Moved Superset to agentic development environments.
+- 2027-01-02 - Moved T3 Code to agentic development environments.
+- 2027-01-02 - Moved termio to agentic development environments.
+- 2027-01-02 - Moved Vibe Kanban to agentic development environments.

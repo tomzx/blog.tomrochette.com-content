@@ -57,7 +57,7 @@ The design-partner program is a sales motion, not a price list, so no price hist
 
 - [Whiteboard](../whiteboard/index.md): the other review-first surface; Whiteboard is a canvas the agent draws its work onto, px0 renders the codebase itself for review.
 - [VS Code + Copilot](../vscode-copilot/index.md): the heavyweight default px0 benchmarks itself against; keep VS Code for extension breadth and general editing, pick px0 when the loop is read, diff, approve, dispatch.
-- [OpenChamber](../openchamber/index.md): the session cockpit for driving agents; OpenChamber supervises the runs, px0 supervises the code those runs produce.
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md): the session cockpit for driving agents; OpenChamber supervises the runs, px0 supervises the code those runs produce.
 
 ## Bottom line
 
@@ -88,7 +88,7 @@ My disagreeable claim: review, not authoring, is the editor's remaining job in t
 
 - [Whiteboard](../whiteboard/index.md) - the other review-first surface, a canvas where this is the codebase
 - [VS Code + Copilot](../vscode-copilot/index.md) - the heavyweight default px0 benchmarks against
-- [OpenChamber](../openchamber/index.md) - the session cockpit watching the runs px0 reviews
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md) - the session cockpit watching the runs px0 reviews
 - [roborev](../../code-review/roborev/index.md) - the resident daemon automating the same commit-review loop
 - [Surface Feature Matrix](../surface-feature-matrix/index.md) - the category comparison this note joins
 

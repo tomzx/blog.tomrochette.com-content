@@ -132,7 +132,7 @@ Not for single-agent users well served by built-in cost views, or teams wanting 
 
 - [Session Analytics Feature Matrix](../session-analytics-feature-matrix/index.md) - the category comparison this note seeds
 - [Model Selection for Coding Tasks](../../model-selection-for-coding-tasks/index.md) - the per-token economics these reports feed
-- [OpenChamber](../../surfaces/openchamber/index.md) - the session cockpit on the run side rather than the analytics side
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md) - the session cockpit on the run side rather than the analytics side
 - [Claude Code](../../harnesses/claude-code/index.md) - the largest single source of the sessions it indexes
 
 ## References

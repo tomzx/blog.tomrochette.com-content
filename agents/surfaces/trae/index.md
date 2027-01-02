@@ -63,7 +63,7 @@ Annual billing prices the same three paid tiers at $16.67, $50, and $166.67 a mo
 
 - [Cursor](../cursor/index.md): the direct rival at matching tier prices since the reprice; pick Cursor for ecosystem and trust surface, Trae only where the telemetry question is settled.
 - [Kiro](../kiro/index.md): both meter usage; Kiro brings specs and AWS gravity, Trae brings a plain VS Code fork without the spec ceremony.
-- [Void](../void/index.md): the open-source fork route when trust rules out both.
+- [Void](../../agentic-development-environments/void/index.md): the open-source fork route when trust rules out both.
 
 ## Bottom line
 

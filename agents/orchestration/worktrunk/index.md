@@ -92,7 +92,7 @@ Not for GUI-first workflows, and not for anyone who needs a project to promise s
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins
 - [Claude Squad](../claude-squad/index.md) - the TUI-supervisor alternative
 - [dmux](../dmux/index.md) - the tmux-centric alternative
-- [OpenChamber](../../surfaces/openchamber/index.md) - the session-cockpit layer above the same worktrees
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md) - the session-cockpit layer above the same worktrees
 
 ## References
 

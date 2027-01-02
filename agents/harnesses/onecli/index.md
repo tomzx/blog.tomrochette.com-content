@@ -66,7 +66,7 @@ All as of 2026-11-20, when the live pricing page replaced the earlier seats-and-
 ## Compared to
 
 - [NanoClaw](../../assistant-runtimes/nanoclaw/index.md): the personal multi-agent runtime that adopted OneCLI's vault; NanoClaw serves one operator, OneCLI v2 serves the whole org.
-- [Conductor](../../orchestration/conductor/index.md): team-scale parallel agent work without a credential gateway; pick Conductor for shipping velocity, OneCLI for least privilege.
+- [Conductor](../../agentic-development-environments/conductor/index.md): team-scale parallel agent work without a credential gateway; pick Conductor for shipping velocity, OneCLI for least privilege.
 - [Agent Sandbox](../../sandboxing/agent-sandbox/index.md): the isolation concepts OneCLI productizes into a managed platform.
 
 ## Bottom line
@@ -118,7 +118,7 @@ I think the prompt-based permission systems across every other harness in this s
 - [NanoClaw](../../assistant-runtimes/nanoclaw/index.md) - the adopter of its earlier vault
 - [Agent Sandbox](../../sandboxing/agent-sandbox/index.md) - the isolation concepts it productizes
 - [Sandboxing Feature Matrix](../../sandboxing/sandboxing-feature-matrix/index.md) - the sandboxing treatment across the section
-- [Conductor](../../orchestration/conductor/index.md) - team-scale agents without the gateway
+- [Conductor](../../agentic-development-environments/conductor/index.md) - team-scale agents without the gateway
 
 ## References
 

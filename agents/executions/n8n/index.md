@@ -61,7 +61,7 @@ Self-hosting the Community Edition is free; Business-and-up self-hosted licenses
 
 - [GitHub Agentic Workflows](../github-agentic-workflows/index.md): repository-centric execution with safe-output gates; n8n is integration-centric with the whole SaaS world as its toolbox.
 - Zapier and Make: closed SaaS automation with per-step or per-operation billing; n8n gives you the source, self-hosting, and per-execution pricing.
-- [OpenChamber](../../surfaces/openchamber/index.md): schedules coding-agent prompts on your machine; n8n schedules general agents against APIs, not repos.
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md): schedules coding-agent prompts on your machine; n8n schedules general agents against APIs, not repos.
 
 ## Bottom line
 
@@ -121,7 +121,7 @@ My disagreeable claim: for scheduled and webhook-triggered coding-adjacent work,
 - [GitHub Agentic Workflows](../github-agentic-workflows/index.md) - the repo-centric execution platform
 - [Copilot automations](../copilot-automations/index.md) - hosted scheduling inside GitHub
 - [Claude Code](../../harnesses/claude-code/index.md) - an MCP client that can build and manage n8n agents
-- [OpenChamber](../../surfaces/openchamber/index.md) - local, self-hosted scheduling for coding sessions
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md) - local, self-hosted scheduling for coding sessions
 
 ## References
 

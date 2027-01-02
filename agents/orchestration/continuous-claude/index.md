@@ -58,7 +58,7 @@ The cost is your Claude or Codex subscription or API usage, paid once per iterat
 
 [TAKT](../takt/index.md) declares the steps, review loops, and gates of a workflow in YAML and runs one worktree per task; choose TAKT when the loop itself should be a file under review, Continuous Claude when a one-line prompt and the repository's own checks are enough.
 [Agent Swarm](../agent-swarm/index.md) runs many issues in parallel under a lead agent in Docker-isolated workers; choose it for breadth, Continuous Claude for one job ground through in sequence.
-[Clowder AI](../clowder-ai/index.md) keeps a persistent team under an enforced cross-model review gate; choose it when a second model should read every change before it merges.
+[Clowder AI](../../agentic-development-environments/clowder-ai/index.md) keeps a persistent team under an enforced cross-model review gate; choose it when a second model should read every change before it merges.
 
 ## Bottom line
 

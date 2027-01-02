@@ -56,7 +56,7 @@ The published ladder shares accounts and credits with Zed: Personal at $0/month 
 ## Compared to
 
 - [Zed](../zed/index.md): the editor that coexists with it; Delta is the collaboration layer beside the editor, sold on the same account, so the choice is not editor versus environment but whether the thread layer earns its server-side storage.
-- [OpenChamber](../openchamber/index.md): the open, local-first session cockpit; OpenChamber keeps code and conversations on your machine under MIT, Delta trades that ownership for multiplayer review and hosted history.
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md): the open, local-first session cockpit; OpenChamber keeps code and conversations on your machine under MIT, Delta trades that ownership for multiplayer review and hosted history.
 - [Cursor](../cursor/index.md): the platform rival that kept pull requests; Cursor's cloud agents land as PRs into your existing forge, Delta asks the team to move review itself into threads.
 
 ## Bottom line
@@ -86,7 +86,7 @@ The disagreeable claim I will defend: the durable idea here is not replacing Git
 ## See also
 
 - [Zed](../zed/index.md) - the editor from the same vendor, whose plans and credits Delta shares
-- [OpenChamber](../openchamber/index.md) - the open-source, local-first answer to the same parallel-sessions problem
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md) - the open-source, local-first answer to the same parallel-sessions problem
 - [Cursor](../cursor/index.md) - the platform rival that kept the pull-request workflow Delta removes
 - [Rolling Out the Unread Review](../../../rolling-out-the-unread-review/index.md) - what a review process change like this has to survive organizationally
 

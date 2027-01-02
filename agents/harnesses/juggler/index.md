@@ -104,7 +104,7 @@ I think the harnesses that win the GUI layer will be the ones that treat convers
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - where a GUI-native harness sits in the surface layer
 - [Harness Feature Matrix](../harness-feature-matrix/index.md) - the terminal incumbents Juggler diverges from
 - [OpenCode](../opencode/index.md) - the open terminal harness with a comparable community-driven ethos
-- [Conductor](../../orchestration/conductor/index.md) - the other GUI bet, but as a multi-session Mac manager around existing agents
+- [Conductor](../../agentic-development-environments/conductor/index.md) - the other GUI bet, but as a multi-session Mac manager around existing agents
 
 ## References
 

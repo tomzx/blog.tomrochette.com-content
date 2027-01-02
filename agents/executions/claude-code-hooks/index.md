@@ -56,7 +56,7 @@ There is no separate hooks tier.
 
 - GitHub Copilot hooks: the same lifecycle-trigger idea in Copilot cloud agent and CLI, but bound to GitHub's ecosystem rather than your local shell.
 - [Claude Code routines](../claude-code-routines/index.md): scheduled execution in Claude's cloud; hooks are event-triggered inside a session, routines are cron outside it.
-- [OpenChamber](../../surfaces/openchamber/index.md): schedules prompts on cron across sessions, but does not intercept the tool loop itself.
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md): schedules prompts on cron across sessions, but does not intercept the tool loop itself.
 
 ## Bottom line
 
@@ -108,7 +108,7 @@ I would go further: a team that relies on prompt instructions instead of PreTool
 
 - [Claude Code](../../harnesses/claude-code/index.md) - the harness these triggers live inside
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - where the harness sits in the four-layer map
-- [OpenChamber](../../surfaces/openchamber/index.md) - the cron-style counterpart for scheduled runs outside the session
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md) - the cron-style counterpart for scheduled runs outside the session
 - [Claude Code routines](../claude-code-routines/index.md) - the hosted scheduler that fires whole sessions where hooks fire inside one
 
 ## References

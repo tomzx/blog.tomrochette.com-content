@@ -55,7 +55,7 @@ Costs are your provider accounts, and the LICENSE file offers a commercial licen
 ## Compared to
 
 [Agent Manager](../agent-manager/index.md) runs nine coding CLIs in one tmux TUI with per-CLI status detection; choose it for a single session you watch, CCB for queued messaging between agents that delegate to each other.
-[Clowder AI](../clowder-ai/index.md) is a desktop team under an enforced cross-model review gate; choose Clowder AI for the gate, CCB for a terminal you never leave.
+[Clowder AI](../../agentic-development-environments/clowder-ai/index.md) is a desktop team under an enforced cross-model review gate; choose Clowder AI for the gate, CCB for a terminal you never leave.
 [oh-my-agent](../oh-my-agent/index.md) writes roles and workflow commands into each runtime's own skills folder; choose it when the CLIs should stay in their own windows, CCB when they should share one.
 
 ## Bottom line
@@ -78,8 +78,8 @@ Not for a team that needs the canonical license text on file, a queue implementa
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins
 - [Agent Manager](../agent-manager/index.md) - the tmux TUI running nine coding CLIs with status detection
 - [oh-my-agent](../oh-my-agent/index.md) - the multi-runtime roles and workflow pack written into each runtime
-- [Clowder AI](../clowder-ai/index.md) - the desktop team with an enforced cross-model review gate
-- [Antumi](../antumi/index.md) - the desktop workbench that also stands in front of installed CLIs
+- [Clowder AI](../../agentic-development-environments/clowder-ai/index.md) - the desktop team with an enforced cross-model review gate
+- [Antumi](../../agentic-development-environments/antumi/index.md) - the desktop workbench that also stands in front of installed CLIs
 
 ## References
 

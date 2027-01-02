@@ -55,7 +55,7 @@ No paid tiers; the site credits FormKit, Inc. for sponsorship.
 ## Compared to
 
 - [Claude Squad](../claude-squad/index.md): simpler, single Go binary, AGPL; choose it when you want less machinery.
-- [Conductor](../conductor/index.md): the polished, funded Mac GUI covering the same workflow; choose it when you want review ergonomics over terminal control.
+- [Conductor](../../agentic-development-environments/conductor/index.md): the polished, funded Mac GUI covering the same workflow; choose it when you want review ergonomics over terminal control.
 - Raw tmux plus worktree aliases: free forever, but you rebuild naming, merge, and PR plumbing yourself.
 
 ## Bottom line

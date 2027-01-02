@@ -63,7 +63,7 @@ Access is still waitlist-only, the pricing page published 2026-11-23 is not yet 
 ## Compared to
 
 - GitHub PR review: asynchronous, post-push, permanent record; Plannotator covers the pre-push loop where corrections reach a live agent in seconds, though it can review PR URLs too.
-- Orchestration app review (Conductor, [Superset](../../orchestration/superset/index.md)): those review within a session lifecycle they manage; Plannotator is deliberately harness-agnostic and plugs into whatever you already run.
+- Orchestration app review (Conductor, [Superset](../../agentic-development-environments/superset/index.md)): those review within a session lifecycle they manage; Plannotator is deliberately harness-agnostic and plugs into whatever you already run.
 - Terminal diff review: faster for a 50-line diff; Plannotator pays off on long plans, multi-file diffs, and team annotation, with its own TUI for the middle ground.
 
 ## Bottom line
@@ -142,7 +142,7 @@ Not for minimal-install purists, and not yet for teams whose review process requ
 ## See also
 
 - [Evaluation and Review Feature Matrix](../evaluation-review-feature-matrix/index.md) - the category comparison this note joins
-- [Superset](../../orchestration/superset/index.md) - review inside the orchestration layer
+- [Superset](../../agentic-development-environments/superset/index.md) - review inside the orchestration layer
 - [OpenCodeReview](../../code-review/open-code-review/index.md) - the machine-reviewed counterpart
 - [Claude Code hooks](../../executions/claude-code-hooks/index.md) - the hook mechanism Plannotator builds on
 

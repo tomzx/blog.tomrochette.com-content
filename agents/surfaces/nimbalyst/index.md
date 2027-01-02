@@ -54,9 +54,9 @@ Without stated prices there is no price history to track.
 
 ## Compared to
 
-- [Cate](../cate/index.md): the canvas workspace; Cate is spatial supervision of terminals, Nimbalyst is document co-editing with the agent.
+- [Cate](../../agentic-development-environments/cate/index.md): the canvas workspace; Cate is spatial supervision of terminals, Nimbalyst is document co-editing with the agent.
 - [Whiteboard](../whiteboard/index.md): the review canvas where a finished agent draws its work; Whiteboard is harness-agnostic and built for reading, Nimbalyst is a full editor where both sides write.
-- [Vibeyard](../vibeyard/index.md): the CLI cockpit with the task board; Vibeyard supervises the run, Nimbalyst edits the artifacts.
+- [Vibeyard](../../agentic-development-environments/vibeyard/index.md): the CLI cockpit with the task board; Vibeyard supervises the run, Nimbalyst edits the artifacts.
 
 ## Bottom line
 
@@ -99,9 +99,9 @@ Not for terminal-first developers, and not for teams that need an independently 
 ## See also
 
 - [Crystal](../../orchestration/crystal/index.md) - the deprecated predecessor this workspace continues
-- [Cate](../cate/index.md) - the canvas neighbor supervising the same parallel sessions
+- [Cate](../../agentic-development-environments/cate/index.md) - the canvas neighbor supervising the same parallel sessions
 - [Whiteboard](../whiteboard/index.md) - the review-side canvas that shares the visual-review thesis
-- [Vibeyard](../vibeyard/index.md) - the board-first cockpit beside this editor-first workspace
+- [Vibeyard](../../agentic-development-environments/vibeyard/index.md) - the board-first cockpit beside this editor-first workspace
 
 ## References
 

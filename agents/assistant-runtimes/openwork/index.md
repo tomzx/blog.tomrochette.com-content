@@ -86,7 +86,7 @@ It churned an eighteenth time by 2026-10-30: the two add-ons returned to the pag
 ## Compared to
 
 - Claude Cowork: polished, closed, subscription-tied with managed security, and as of 2026-09-16 merging into Claude chat itself, which narrows the workflow gap OpenWork was built for (Anthropic's Cowork product page billed the product as "Cowork is now part of Claude" on the 2026-12-28 re-read, rolling out to Pro, Max, and Ultra plans); choose OpenWork for parity workflows without vendor or model lock-in.
-- [Superset](../../orchestration/superset/index.md): the developer-IDE side of the same open wave; choose Superset for coding workflows, OpenWork for files-and-skills knowledge work beyond code.
+- [Superset](../../agentic-development-environments/superset/index.md): the developer-IDE side of the same open wave; choose Superset for coding workflows, OpenWork for files-and-skills knowledge work beyond code.
 - [Eigent](../eigent/index.md): the multi-agent workforce desktop; choose OpenWork for the OpenCode ecosystem and MCP portability, Eigent for visual multi-agent teams.
 
 ## Bottom line

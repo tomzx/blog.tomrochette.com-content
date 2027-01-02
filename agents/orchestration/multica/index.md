@@ -65,7 +65,7 @@ Self-hosting carries the free Community edition for internal use, with Enterpris
 
 - [Omnara](../omnara/index.md): an Apache-2.0 control plane where agents are YAML and supervision spans dashboard, phone, CLI, API, or Slack; choose Multica for an issue-board and teammate model with a desktop and mobile app.
 - [LobeHub](../lobehub/index.md): a Chief Agent Operator that hires, schedules, and reports on agents; choose Multica when the unit of work is a ticket assigned to a named agent.
-- [Superset](../superset/index.md): a local IDE for parallel worktree sessions; choose Multica when work is team-scoped and needs assignment, review gates, and an audit trail.
+- [Superset](../../agentic-development-environments/superset/index.md): a local IDE for parallel worktree sessions; choose Multica when work is team-scoped and needs assignment, review gates, and an audit trail.
 
 ## Bottom line
 
@@ -111,7 +111,7 @@ Not for solo developers running one agent, teams needing per-agent budget caps t
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins
 - [Omnara](../omnara/index.md) - the YAML-config control plane alternative
 - [LobeHub](../lobehub/index.md) - the agent-hiring and scheduling platform
-- [Superset](../superset/index.md) - the local parallel-session IDE
+- [Superset](../../agentic-development-environments/superset/index.md) - the local parallel-session IDE
 - [Managing Many Concurrent LLM Agent Sessions](../../../managing-many-llm-agent-sessions/index.md) - the supervision problem Multica answers
 
 ## References

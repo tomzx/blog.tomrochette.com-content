@@ -111,7 +111,7 @@ Keesan12's MartinLoop stays out on the Ralph-loop family rejection recorded 2026
 
 - [Harness Feature Matrix](../../harnesses/harness-feature-matrix/index.md) - the same treatment for terminal harnesses
 - [Claude Code](../../harnesses/claude-code/index.md) - the harness that six of the fifteen columns build on or drive
-- [OpenChamber](../../surfaces/openchamber/index.md) - self-hosted cron scheduling for coding sessions, no per-run billing
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md) - self-hosted cron scheduling for coding sessions, no per-run billing
 - [Surface Feature Matrix](../../surfaces/surface-feature-matrix/index.md) - the sibling matrix for editors and environments
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - the map these columns come from
 

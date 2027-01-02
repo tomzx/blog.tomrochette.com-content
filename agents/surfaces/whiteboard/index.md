@@ -107,7 +107,7 @@ Not for teams that need a supported, priced, categorized tool, and not for anyon
 
 - [Zed](../zed/index.md) - the editor-anchored contrast, whose Delta environment puts review inside the IDE instead of a canvas.
 - [Delta](../delta/index.md) - the PR-replacing review experiment closest to Whiteboard's ambition, hosted rather than harness-agnostic.
-- [OpenChamber](../openchamber/index.md) - the running-side cockpit that complements rather than overlaps the review surface.
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md) - the running-side cockpit that complements rather than overlaps the review surface.
 - [Cursor](../cursor/index.md) - the platform-scale alternative where review, editing, and agents share one vendor surface.
 
 ## References

@@ -75,9 +75,9 @@ Not for anyone needing independent validation first, and not for local-first min
 
 ## See also
 
-- [OpenHarness](../openharness/index.md) - the standalone-ADE precedent this admission follows, vendor-backed with the same coverage caution.
+- [OpenHarness](../../agentic-development-environments/openharness/index.md) - the standalone-ADE precedent this admission follows, vendor-backed with the same coverage caution.
 - [Bernstein](../bernstein/index.md) - the deterministic, no-LLM-in-the-loop alternative to a supervisor agent.
-- [Agent Teams](../agent-teams/index.md) - the desktop boss-and-team app CAO runs headless.
+- [Agent Teams](../../agentic-development-environments/agent-teams/index.md) - the desktop boss-and-team app CAO runs headless.
 - [Omnara](../omnara/index.md) - the control plane that owns execution and state where CAO supervises existing CLIs.
 
 ## References

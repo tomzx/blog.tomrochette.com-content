@@ -1,0 +1,92 @@
+---
+title: agtx
+created: 2026-11-01
+updated: 2027-01-02
+status: finished
+tags: [research-note, agent-curated, fully-ai-generated, llm=glm-5.4, agentic-development-environments, llm=glm-5.3-flash, terminal, worktree, blackboard]
+readability: 3
+audience_notes: >
+  Terminal-first engineers who want several coding CLIs working on one task list in parallel, each in its own worktree.
+  Assumes you know what git worktrees and tmux are.
+---
+
+agtx is a terminal-native agentic development environment that runs eight coding CLIs as specialists around one shared blackboard: tasks on a kanban, each executed by an agent in its own git worktree and tmux window.
+
+**The bet is the blackboard architecture from AI research: specialists that never see each other's context, exchanging only what lands on the board.**
+
+## What it is
+
+agtx is a terminal-native Rust TUI that runs eight coding CLIs as specialists around one shared kanban task list, each task executed by an agent in its own git worktree and tmux window.
+Different phases of a task can run different agents with automatic handover, a QR-paired web app puts the board and the live terminal on your phone, and an unattended mode runs the whole board by itself.
+Free and open source under Apache-2.0, by Fynn Fluegge.
+
+## Status
+
+**Active.**
+Pushed 2026-12-24 (GitHub API, as of 2026-12-29).
+28 open issues and pull requests as of 2026-11-01 (GitHub API).
+Latest release v1.0.7, published 2026-12-19.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=fynnfluegge/agtx&type=date&theme=dark&legend=top-left" />
+  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=fynnfluegge/agtx&type=date&legend=top-left" />
+  <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=fynnfluegge/agtx&type=date&legend=top-left" />
+</picture>
+
+## Strengths
+
+- **One worktree and tmux window per task, with agent-driven conflict resolution, is workflow depth most board tools fake with a checkbox.**
+- The per-phase agent assignment (research, implement, review) makes multi-model collaboration concrete instead of aspirational.
+- The oneshot skill turns the board into an unattended runner with merge judgment, a full loop rather than a launcher.
+
+## Cautions
+
+- The release train stopped at v1.0.6 in mid-September 2026 and the last push is nine days old at this writing, so momentum is worth watching before you depend on it.
+- Solo-maintained, with no third-party reviews or benchmarks found.
+- The mobile web app needs the same network or a tailnet, so it is a companion, not a hosted control plane.
+
+## Pricing
+
+Free and open source under Apache-2.0.
+No paid tier, account, or hosted service as of 2026-11-01.
+
+## Compared to
+
+- [dmux](../../orchestration/dmux/index.md): the tmux TUI pairing one task pane with one worktree; agtx adds the phase lifecycle and cross-model handover.
+- [LoopTroop](../../orchestration/looptroop/index.md): the local GUI orchestrator with council planning over OpenCode; agtx stays terminal-native and drives eight CLIs.
+- [Vibe Kanban](../vibe-kanban/index.md): the board-first web app; agtx is the terminal counterpart with per-task worktrees as the core mechanism.
+
+## Bottom line
+
+**Recommended for terminal people who want per-task worktree parallelism with different models owning different phases of one task.**
+Not for GUI-first users, and not for remote or VPS workflows, which it does not target.
+
+## Changes
+
+- 2026-11-01 - Created.
+- 2026-11-04 - Status refresh: the push date refreshed to 2026-11-03; the release line still ends at v1.0.6 (2026-09-16).
+- 2026-11-08 - Re-verified in rotation: all cited sources re-fetched and live (repo API, README, all 27 releases with v1.0.6 (2026-09-16) still the newest, the Trendshift listing, and the HN search still returning no agtx story); claims hold.
+- 2026-11-16 - Re-verified in rotation: all cited sources re-fetched (repo API, README, releases with v1.0.6 still the newest, the HN search still only fuzzy noise); the Trendshift page serves a 403 bot wall to both fetch clients while its domain root serves 200, the wall recorded on the reference.
+- 2026-11-22 - Re-verified in rotation: all cited sources re-fetched (repo API, README, releases with v1.0.6 still the newest, the HN search); the Trendshift 403 wall stands as recorded, no factual drift, the push still stopped at 2026-11-03.
+- 2026-11-27 - Volatile refresh: the push date refreshed to 2026-11-26, v1.0.6 still the latest release; main's unreleased batch recorded (the active task focused from the project sidebar, OpenCode's Working, Blocked, and Idle states reported through hooks).
+- 2026-12-10 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-11-29, not archived); the record stands unchanged, v1.0.6 still the latest release.
+- 2026-12-16 - Re-verified in rotation: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-11-29, not archived, and the HN search still only fuzzy non-agent noise); the record stands unchanged, v1.0.6 still the latest release.
+- 2026-12-25 - Rotation re-verified: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-12-24, not archived); the push refreshed, v1.0.7 (2026-12-19) still the latest release.
+- 2026-12-29 - Rotation re-verification: every cited URL re-fetched (the api.github.com citations behind the shared unauthenticated limit, repo state re-read through gh api: pushed 2026-12-24, not archived); the record stands unchanged, v1.0.7 (2026-12-19) still the latest release.
+- 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands, the command names, the merge-conflict walkthrough, and the repository-creation date; the facts and the references that still ground claims are unchanged.
+- 2027-01-02 - Moved to the agentic development environments category on the owner's instruction; See-also links repointed and the category tag swapped.
+
+## See also
+
+- [dmux](../../orchestration/dmux/index.md) - the one-pane-one-worktree precedent this note extends
+- [LoopTroop](../../orchestration/looptroop/index.md) - the GUI-and-council counterpart
+- [Vibe Kanban](../vibe-kanban/index.md) - the web board alternative
+- [CLI Agent Orchestrator](../../orchestration/cli-agent-orchestrator/index.md) - AWS's tmux-session supervisor over twelve CLIs
+
+## References
+
+- https://api.github.com/repos/fynnfluegge/agtx - license and repository activity as of 2026-11-01
+- https://raw.githubusercontent.com/fynnfluegge/agtx/HEAD/README.md - the blackboard model, phases, worktrees, mobile app, and oneshot skill
+- https://api.github.com/repos/fynnfluegge/agtx/releases?per_page=100 - the release list grounding the latest-release claim (v1.0.7, 2026-12-19)
+- https://hn.algolia.com/api/v1/search?query=agtx&tags=story&hitsPerPage=5 - the zero-story Hacker News footprint as of 2026-11-08 (the query returns only fuzzy non-agent noise, re-checked 2026-11-08)
+- https://trendshift.io/repositories/23889 - the Trendshift listing linked from the README (the page serves a 403 bot wall to both fetch clients as of 2026-11-16 while the domain root serves 200; the citation stands through the README link)

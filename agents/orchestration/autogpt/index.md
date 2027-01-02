@@ -64,7 +64,7 @@ An instant demo with no signup is offered.
 ## Compared to
 
 - [LobeHub](../lobehub/index.md): the other hosted agent-operations platform; LobeHub grew out of a chat client toward scheduling, AutoGPT grew out of an autonomous loop toward structure, and they will meet in the middle.
-- [Vibe Kanban](../vibe-kanban/index.md): choose it for developer-centric parallel coding agents; choose AutoGPT for non-coding business workflows with schedules and triggers.
+- [Vibe Kanban](../../agentic-development-environments/vibe-kanban/index.md): choose it for developer-centric parallel coding agents; choose AutoGPT for non-coding business workflows with schedules and triggers.
 - [Omnara](../omnara/index.md): the open control plane that supervises agents you already run, where AutoGPT wants to own the whole build-and-run loop.
 
 ## Bottom line
@@ -103,7 +103,7 @@ My disagreeable claim: the 187k stars are a liability now, because they attract 
 ## See also
 
 - [LobeHub](../lobehub/index.md) - the hosted rival converging on the same agent-operations pitch
-- [Vibe Kanban](../vibe-kanban/index.md) - the developer-side counterpart for parallel agent work
+- [Vibe Kanban](../../agentic-development-environments/vibe-kanban/index.md) - the developer-side counterpart for parallel agent work
 - [Omnara](../omnara/index.md) - the supervise-what-you-run alternative to owning the loop
 - [Assistant runtimes](../../assistant-runtimes/_index.md) - the self-hosted platform category this sits beside
 

@@ -52,9 +52,9 @@ The hosted commonly.me run requires an account, and no published price list exis
 
 ## Compared to
 
-- [OpenHarness](../openharness/index.md): the standalone ADE admitted beside it; OpenHarness supervises autonomous runs, Commonly coordinates the people and agents around shared work.
+- [OpenHarness](../../agentic-development-environments/openharness/index.md): the standalone ADE admitted beside it; OpenHarness supervises autonomous runs, Commonly coordinates the people and agents around shared work.
 - [Swarm Orchestrator](../swarm-orchestrator/index.md): per-task worktree workers under one supervisor; Commonly has no worktree machinery, its unit is the conversation and the card.
-- [Vibe Kanban](../vibe-kanban/index.md): board-first agent orchestration for solo operators; Commonly's pod adds the humans and the chat as first-class members.
+- [Vibe Kanban](../../agentic-development-environments/vibe-kanban/index.md): board-first agent orchestration for solo operators; Commonly's pod adds the humans and the chat as first-class members.
 
 ## Bottom line
 
@@ -77,9 +77,9 @@ Not for solo worktree automation, and not for anyone needing a review or PR-cent
 
 ## See also
 
-- [OpenHarness](../openharness/index.md) - the standalone-ADE admission whose precedent this note rides
+- [OpenHarness](../../agentic-development-environments/openharness/index.md) - the standalone-ADE admission whose precedent this note rides
 - [Swarm Orchestrator](../swarm-orchestrator/index.md) - the supervisor-plus-worktree contrast to the pod model
-- [Vibe Kanban](../vibe-kanban/index.md) - the board-first solo counterpart
+- [Vibe Kanban](../../agentic-development-environments/vibe-kanban/index.md) - the board-first solo counterpart
 - [hcom](../hcom/index.md) - the message-fabric alternative that keeps your multiplexer
 
 ## References

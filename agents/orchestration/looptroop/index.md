@@ -57,7 +57,7 @@ You pay only for the model providers OpenCode is configured to use.
 
 - [Crewplane](../crewplane/index.md): a CLI-first Markdown workflow runner; choose LoopTroop when you want council planning and a GUI rather than repo-owned workflow files.
 - [Sandcastle](../sandcastle/index.md): a TypeScript library that sandboxes and merges agents; choose LoopTroop when the problem is planning and recovery for big tickets, not sandbox plumbing.
-- [Conductor](../conductor/index.md): the polished Mac dashboard for many small parallel sessions; choose LoopTroop for fewer, long, high-correctness feature runs.
+- [Conductor](../../agentic-development-environments/conductor/index.md): the polished Mac dashboard for many small parallel sessions; choose LoopTroop for fewer, long, high-correctness feature runs.
 
 ## Bottom line
 
@@ -88,7 +88,7 @@ Not for anyone who needs multi-harness support, parallel tickets, or a mature to
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins
 - [Crewplane](../crewplane/index.md) - the Markdown-workflow counterpart
 - [Sandcastle](../sandcastle/index.md) - the sandboxed-library alternative
-- [Conductor](../conductor/index.md) - the parallel, small-session incumbent
+- [Conductor](../../agentic-development-environments/conductor/index.md) - the parallel, small-session incumbent
 - [OpenCode](../../harnesses/opencode/index.md) - the single execution backend LoopTroop drives
 
 ## References

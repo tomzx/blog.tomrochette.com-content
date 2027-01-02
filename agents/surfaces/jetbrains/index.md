@@ -94,7 +94,7 @@ Not for anyone who needs an open editor or a large community ecosystem.
 
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - the surface layer this note belongs to
 - [Junie](../../harnesses/junie/index.md) - the agent that ships inside these IDEs
-- [JetBrains Air](../../orchestration/jetbrains-air/index.md) - the orchestration-layer note on the Air system this vendor's AI family entry page presents
+- [JetBrains Air](../../agentic-development-environments/jetbrains-air/index.md) - the orchestration-layer note on the Air system this vendor's AI family entry page presents
 - [Iterating on Agent Skills](../../../iterating-on-agent-skills/index.md) - the skill formats the AI layer consumes
 - [my-ai-workflow](../../../my-ai-workflow/index.md) - keeping a heavy IDE and a lean agent in the same rotation
 

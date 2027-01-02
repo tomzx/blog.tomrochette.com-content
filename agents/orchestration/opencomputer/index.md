@@ -60,7 +60,7 @@ The model is $0 extra with a Claude or ChatGPT subscription, or your own key, or
 
 ## Compared to
 
-- [Paseo](../paseo/index.md): a self-hosted daemon driving the agents on machines you own from desktop, web, and phone; choose Paseo when the agents should run where you sit or on your own boxes with a mobile client, OpenComputer when the team's entry point is a Slack thread and the machine is in a cloud account.
+- [Paseo](../../agentic-development-environments/paseo/index.md): a self-hosted daemon driving the agents on machines you own from desktop, web, and phone; choose Paseo when the agents should run where you sit or on your own boxes with a mobile client, OpenComputer when the team's entry point is a Slack thread and the machine is in a cloud account.
 - [Omnara](../omnara/index.md): a control plane where agents are YAML and supervision happens from dashboard, phone, CLI, API, or Slack; choose Omnara for a vendor-neutral supervision layer over many harnesses, OpenComputer for one packaged cloud agent plus the compute under it.
 - [Switch](../../executions/switch/index.md): the Slack-to-sandbox chat bridge line; both start work from a Slack mention, but Switch is a bridge into sandboxes while OpenComputer ships its own harness, machine, and pull-request flow.
 - [OpenHands](../../harnesses/openhands/index.md): an agent with its own harness and models; choose OpenHands for a harness you can read and change, OpenComputer when you want Claude Code or Codex themselves running in a cloud your company controls.
@@ -85,7 +85,7 @@ Not for anyone who needs a review gate before commands run, macOS or Windows env
 
 ## See also
 
-- [Paseo](../paseo/index.md) - the self-hosted daemon alternative whose phones and own-machine execution it lacks
+- [Paseo](../../agentic-development-environments/paseo/index.md) - the self-hosted daemon alternative whose phones and own-machine execution it lacks
 - [Omnara](../omnara/index.md) - the supervision control plane over many harnesses
 - [Switch](../../executions/switch/index.md) - the Slack-to-sandbox bridge on the executions line
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins

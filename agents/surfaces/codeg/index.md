@@ -53,9 +53,9 @@ Free and open source under Apache-2.0; no paid tier exists.
 
 ## Compared to
 
-- [OpenChamber](../openchamber/index.md): the OpenCode-only cockpit with fusion and cron; OpenChamber goes deep on one harness, Codeg goes wide across many.
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md): the OpenCode-only cockpit with fusion and cron; OpenChamber goes deep on one harness, Codeg goes wide across many.
 - [Nimbalyst](../nimbalyst/index.md): the visual-editing workspace; Nimbalyst makes you a co-editor of the artifacts, Codeg makes you the operator of the sessions.
-- [Cate](../cate/index.md): the canvas supervisor; Cate shows agent state in space, Codeg unifies agent state into one timeline.
+- [Cate](../../agentic-development-environments/cate/index.md): the canvas supervisor; Cate shows agent state in space, Codeg unifies agent state into one timeline.
 
 ## Bottom line
 
@@ -107,9 +107,9 @@ Not for anyone who needs an independently reviewed tool, a 1.0 release, or an ed
 
 ## See also
 
-- [OpenChamber](../openchamber/index.md) - the single-harness incumbent this note joins as the many-harness aggregator
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md) - the single-harness incumbent this note joins as the many-harness aggregator
 - [Nimbalyst](../nimbalyst/index.md) - the visual workspace neighbor, editor-first where Codeg is session-first
-- [Cate](../cate/index.md) - the canvas supervisor over the same parallel-agent workload
+- [Cate](../../agentic-development-environments/cate/index.md) - the canvas supervisor over the same parallel-agent workload
 - [ACP](../../protocols/acp/index.md) - the protocol that lets any agent join Codeg's twenty built in
 
 ## References

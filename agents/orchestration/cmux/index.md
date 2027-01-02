@@ -77,7 +77,7 @@ The plan table observed 2026-10-12 also differentiates the tiers by largest sing
 
 - [dmux](../dmux/index.md): tmux-based and cross-platform; pick dmux off macOS, cmux for notifications.
 - [Claude Squad](../claude-squad/index.md): free AGPL tmux manager; lighter, rougher, no cloud ambitions.
-- [Vibe Kanban](../vibe-kanban/index.md): kanban abstraction over agents versus staying in the terminal metaphor.
+- [Vibe Kanban](../../agentic-development-environments/vibe-kanban/index.md): kanban abstraction over agents versus staying in the terminal metaphor.
 
 ## Bottom line
 

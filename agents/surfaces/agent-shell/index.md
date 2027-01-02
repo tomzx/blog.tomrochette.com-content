@@ -56,7 +56,7 @@ You pay each agent's provider through that agent's own subscription or API key.
 ## Compared to
 
 - [sidekick.nvim](../sidekick-nvim/index.md) - the Neovim member pairing Copilot next-edit suggestions with a terminal for AI CLIs; choose it in Neovim, and agent-shell in Emacs when you want buffers instead of a terminal emulator.
-- [Waku](../waku/index.md) - the desktop member driving nine agent CLIs from one timeline; choose it for a GUI, and agent-shell to stay inside Emacs.
+- [Waku](../../agentic-development-environments/waku/index.md) - the desktop member driving nine agent CLIs from one timeline; choose it for a GUI, and agent-shell to stay inside Emacs.
 - [Zed](../zed/index.md) - the editor whose team developed ACP with Google's, per the launch post; choose it for a full editor built around the protocol, and agent-shell to keep your own configuration.
 - [Avante.nvim](../../harnesses/avante-nvim/index.md) - the harnesses member running its own agentic loop in Neovim on your providers; it is an agent, where agent-shell is a host for agents with their own CLIs.
 
@@ -86,7 +86,7 @@ Not for anyone who wants a GUI, a mobile or cloud surface of its own, or a tagge
 ## See also
 
 - [sidekick.nvim](../sidekick-nvim/index.md) - the Neovim member that hosts AI CLIs in a terminal, the closest counterpart in another editor.
-- [Waku](../waku/index.md) - the desktop member driving nine agent CLIs from one timeline.
+- [Waku](../../agentic-development-environments/waku/index.md) - the desktop member driving nine agent CLIs from one timeline.
 - [Zed](../zed/index.md) - the editor member whose team developed ACP with Google's.
 - [ACP](../../protocols/acp/index.md) - the protocol agent-shell speaks to every agent.
 - [Claude Code](../../harnesses/claude-code/index.md) - the harness agent-shell reaches through the claude-code-acp adapter.

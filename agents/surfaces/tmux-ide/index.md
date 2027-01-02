@@ -57,7 +57,7 @@ You pay the agent's provider, since tmux-ide runs the CLIs you already authentic
 
 - [Horizon](../horizon/index.md) - the MIT GPU-accelerated canvas board; choose Horizon for spatial layout in a native app, and tmux-ide to stay inside the tmux keys and sessions you already have.
 - [Intelligent Terminal](../intelligent-terminal/index.md) - Microsoft's Windows Terminal fork hosting ACP agents in one pane; choose it on Windows, and tmux-ide on macOS, Linux, or an SSH box.
-- [Cate](../cate/index.md) - the Electron canvas workspace with editors and agent chats; choose Cate when editors and diffs belong on the canvas, and tmux-ide when the terminal is the canvas.
+- [Cate](../../agentic-development-environments/cate/index.md) - the Electron canvas workspace with editors and agent chats; choose Cate when editors and diffs belong on the canvas, and tmux-ide when the terminal is the canvas.
 
 ## Bottom line
 
@@ -83,7 +83,7 @@ Not for anyone who wants a GUI-first editor, cannot accept a pipe-to-sh installe
 
 - [Horizon](../horizon/index.md) - the other terminal-native agent board, an infinite canvas instead of tmux.
 - [Intelligent Terminal](../intelligent-terminal/index.md) - the Windows-terminal member of the same host-the-CLIs family.
-- [Cate](../cate/index.md) - the Electron canvas that also hosts agent terminals beside editors.
+- [Cate](../../agentic-development-environments/cate/index.md) - the Electron canvas that also hosts agent terminals beside editors.
 - [Claude Code](../../harnesses/claude-code/index.md) - the harness whose agent teams and lifecycle hooks tmux-ide integrates directly.
 
 ## References

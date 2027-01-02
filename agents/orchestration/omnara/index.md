@@ -63,8 +63,8 @@ You pay your own model costs when you bring your own keys.
 
 ## Compared to
 
-- [Paseo](../paseo/index.md): the closest sibling, also FOSS self-hosted supervision from your phone; Paseo wraps CLI agents you already run, while Omnara wants to own execution and state via its API.
-- [Conductor](../conductor/index.md): the Mac-native multi-session manager for local parallel work; Conductor is a desktop app around Claude Code/Codex sessions, Omnara is a server-grade control plane.
+- [Paseo](../../agentic-development-environments/paseo/index.md): the closest sibling, also FOSS self-hosted supervision from your phone; Paseo wraps CLI agents you already run, while Omnara wants to own execution and state via its API.
+- [Conductor](../../agentic-development-environments/conductor/index.md): the Mac-native multi-session manager for local parallel work; Conductor is a desktop app around Claude Code/Codex sessions, Omnara is a server-grade control plane.
 - [Claude Code](../../harnesses/claude-code/index.md): Anthropic's own managed-agent offering is the closed counterpart Omnara positions against; pick Claude Managed Agents for turnkey, Omnara for openness and BYOK.
 
 - Open Managed Agents (openma-ai/open-managed-agents, rejected 2026-11-26): the description-level twin of this note's subject, a vendor-authored sibling with 375 stars as of 2026-11-26, two package trains (sdk, cli), and directory and competitor-roundup coverage only; it stays rejected below the zero-coverage band and reopens on traction or independent coverage.
@@ -112,9 +112,9 @@ I believe every serious agent deployment eventually needs exactly what Omnara is
 ## See also
 
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the supervision layer Omnara belongs to
-- [Paseo](../paseo/index.md) - the closest open-source sibling for phone-based agent supervision
+- [Paseo](../../agentic-development-environments/paseo/index.md) - the closest open-source sibling for phone-based agent supervision
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - where control planes sit above harnesses
-- [OpenChamber](../../surfaces/openchamber/index.md) - self-hosted scheduling, the unattended complement to interactive supervision
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md) - self-hosted scheduling, the unattended complement to interactive supervision
 
 ## References
 

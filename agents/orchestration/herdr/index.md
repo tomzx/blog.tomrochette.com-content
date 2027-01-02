@@ -55,7 +55,7 @@ No paid tier as of 2026-10-10; the company is seed-funded and hiring, with no pu
 
 - [cmux](../cmux/index.md): the other agent-first terminal, macOS-only and built around attention routing; choose cmux on a Mac for notification rings, herdr for cross-platform daemons, SSH machines, and the automation API.
 - [hcom](../hcom/index.md): pure message fabric over the terminals you already run, herdr included; choose hcom to keep your multiplexer, herdr to replace it.
-- [Conductor](../conductor/index.md): the macOS session manager whose product is the diff review flow; choose Conductor for PR ergonomics, herdr when terminal-native scale and remote machines matter more.
+- [Conductor](../../agentic-development-environments/conductor/index.md): the macOS session manager whose product is the diff review flow; choose Conductor for PR ergonomics, herdr when terminal-native scale and remote machines matter more.
 
 - Sheprd (sheprd-labs/sheprd, 2,385 stars and 219 forks as of 2026-11-27, Apache-2.0, created 2026-09-20): an unaffiliated native Rust and GPUI desktop client that runs Herdr 1, Herdr 2 (herdr-core), or tmux beneath workspaces, worktrees, review, and SSH and cloud machines on macOS, Linux, and Windows; choose it when you want herdr's daemon under a desktop app instead of a terminal client, with zero independent coverage recorded so far.
 

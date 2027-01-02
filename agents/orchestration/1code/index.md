@@ -54,9 +54,9 @@ At launch, the hosted web tier cost $20 per month for remote sandboxes; the host
 
 ## Compared to
 
-- [Emdash](../emdash/index.md): the open cross-platform client that kept shipping; choose Emdash for a maintained Apache-2.0 alternative to the closed Mac apps.
-- [AgentGrid](../agentgrid/index.md): the closed canvas client that is still releasing near-daily; AgentGrid is what 1Code's momentum looks like when it continues.
-- [Vibe Kanban](../vibe-kanban/index.md): the other vendor-lost project in this category, with the difference that its community kept committing after the shutdown, while 1Code has no recorded handoff at all.
+- [Emdash](../../agentic-development-environments/emdash/index.md): the open cross-platform client that kept shipping; choose Emdash for a maintained Apache-2.0 alternative to the closed Mac apps.
+- [AgentGrid](../../agentic-development-environments/agentgrid/index.md): the closed canvas client that is still releasing near-daily; AgentGrid is what 1Code's momentum looks like when it continues.
+- [Vibe Kanban](../../agentic-development-environments/vibe-kanban/index.md): the other vendor-lost project in this category, with the difference that its community kept committing after the shutdown, while 1Code has no recorded handoff at all.
 
 ## Bottom line
 
@@ -82,10 +82,10 @@ Not for adoption; if the idea appeals, evaluate Emdash or the maintained closed 
 
 ## See also
 
-- [Emdash](../emdash/index.md) - the maintained open client in the same genre
-- [Vibe Kanban](../vibe-kanban/index.md) - the vendor-loss comparison case with a living community
+- [Emdash](../../agentic-development-environments/emdash/index.md) - the maintained open client in the same genre
+- [Vibe Kanban](../../agentic-development-environments/vibe-kanban/index.md) - the vendor-loss comparison case with a living community
 - [Flowise](../flowise/index.md) - the archived genre-mate whose post-mortem named coding agents as the cause
-- [Conductor](../conductor/index.md) - the funded closed client that shows what continued investment looks like
+- [Conductor](../../agentic-development-environments/conductor/index.md) - the funded closed client that shows what continued investment looks like
 
 ## References
 

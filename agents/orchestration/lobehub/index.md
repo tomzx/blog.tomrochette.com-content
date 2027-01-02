@@ -66,7 +66,7 @@ Self-hosting is free to run against your own provider keys, with private-model a
 ## Compared to
 
 - [AutoGPT](../autogpt/index.md): the closest hosted rival; AutoGPT builds structure around workflows, LobeHub wraps operations around chat agents, and LobeHub's license is less restrictive for commercial use.
-- [Vibe Kanban](../vibe-kanban/index.md): the developer-side scheduling board; choose it when the agents are coding agents in worktrees, LobeHub when they are general assistants.
+- [Vibe Kanban](../../agentic-development-environments/vibe-kanban/index.md): the developer-side scheduling board; choose it when the agents are coding agents in worktrees, LobeHub when they are general assistants.
 - [Omnara](../omnara/index.md): the open control plane for supervising agents you already run, closer to LobeHub's reporting story but developer-first and Apache-style licensed.
 
 ## Bottom line
@@ -105,7 +105,7 @@ My disagreeable claim: the hire-and-schedule framing will not hold, because the 
 ## See also
 
 - [AutoGPT](../autogpt/index.md) - the hosted platform rival chasing the same operations story
-- [Vibe Kanban](../vibe-kanban/index.md) - the developer-side take on scheduled parallel agents
+- [Vibe Kanban](../../agentic-development-environments/vibe-kanban/index.md) - the developer-side take on scheduled parallel agents
 - [Assistant runtimes](../../assistant-runtimes/_index.md) - the sibling category of self-hosted chat and agent runtimes
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this column joins
 

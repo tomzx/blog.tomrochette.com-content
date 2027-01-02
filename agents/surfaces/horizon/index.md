@@ -57,9 +57,9 @@ BrowserStack panels run on an account you name in settings, and Device Sync assu
 
 ## Compared to
 
-- [Cate](../cate/index.md) - the Electron canvas workspace with editors, terminals, browsers, and agent chats; choose Cate when code editors and diffs belong on the canvas, and Horizon when the canvas holds terminals and agent TUIs in a GPU-rendered native app.
+- [Cate](../../agentic-development-environments/cate/index.md) - the Electron canvas workspace with editors, terminals, browsers, and agent chats; choose Cate when code editors and diffs belong on the canvas, and Horizon when the canvas holds terminals and agent TUIs in a GPU-rendered native app.
 - [Intelligent Terminal](../intelligent-terminal/index.md) - the Windows Terminal fork hosting ACP agents in one pane; choose it to stay inside a conventional terminal on Windows, and Horizon for many sessions laid out in space on Linux or macOS.
-- [Waku](../waku/index.md) - the desktop member driving nine agent CLIs from one timeline; choose Waku for a chronological view of agent work, and Horizon for the live terminals side by side.
+- [Waku](../../agentic-development-environments/waku/index.md) - the desktop member driving nine agent CLIs from one timeline; choose Waku for a chronological view of agent work, and Horizon for the live terminals side by side.
 
 ## Bottom line
 
@@ -85,9 +85,9 @@ Not for anyone who needs a packaged release with the current features, a Windows
 
 ## See also
 
-- [Cate](../cate/index.md) - the other infinite-canvas workspace, an Electron app with editors and agent chats beside terminals.
+- [Cate](../../agentic-development-environments/cate/index.md) - the other infinite-canvas workspace, an Electron app with editors and agent chats beside terminals.
 - [Intelligent Terminal](../intelligent-terminal/index.md) - the Windows terminal fork that hosts ACP agents in a pane.
-- [Waku](../waku/index.md) - the desktop member driving nine agent CLIs.
+- [Waku](../../agentic-development-environments/waku/index.md) - the desktop member driving nine agent CLIs.
 - [Claude Code](../../harnesses/claude-code/index.md) - one of the agent CLIs Horizon runs as a first-class panel and hands its browser MCP server.
 
 ## References

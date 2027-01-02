@@ -54,7 +54,7 @@ The commercial license required at enterprise scale is quote-based with no publi
 
 - [Omnara](../omnara/index.md): the other control plane that wants phone-and-dashboard supervision, but Omnara wraps the CLI agents you already run while Yao wants its own workspace products on your devices.
 - [LobeHub](../lobehub/index.md): the other platform born as something else (a chat UI) that pivoted into agent operations and sells a hosted tier; Yao's console exists, but hosted agent execution is unverified.
-- [Emdash](../emdash/index.md): the desktop-workspace rival that wraps 25-plus existing CLIs locally; Yao's agents are its own, running on the devices you register.
+- [Emdash](../../agentic-development-environments/emdash/index.md): the desktop-workspace rival that wraps 25-plus existing CLIs locally; Yao's agents are its own, running on the devices you register.
 
 ## Bottom line
 

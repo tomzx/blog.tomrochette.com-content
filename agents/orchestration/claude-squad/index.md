@@ -55,7 +55,7 @@ No paid tier, hosting, or subscription exists.
 ## Compared to
 
 - [dmux](../dmux/index.md): also tmux-based but multi-select fan-out and MIT; choose dmux for breadth, Claude Squad for a single static binary.
-- [Emdash](../emdash/index.md): a full desktop app with SSH remoting; choose it when you want a GUI and issue tracking.
+- [Emdash](../../agentic-development-environments/emdash/index.md): a full desktop app with SSH remoting; choose it when you want a GUI and issue tracking.
 - Plain tmux plus a worktree script: still viable, and what Claude Squad automates is only about 200 lines of shell away.
 
 ## Bottom line

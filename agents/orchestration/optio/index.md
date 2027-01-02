@@ -57,7 +57,7 @@ Costs are your cluster, your provider accounts, and the optional managed Postgre
 
 [Agent Swarm](../agent-swarm/index.md) turns Slack, GitHub, GitLab, Linear, and email intake into pull requests from Docker-isolated workers under a lead agent; choose it when intake is chat and issues and you do not run Kubernetes, Optio when schedules and alert payloads are first-class triggers and a cluster is already yours.
 [TAKT](../takt/index.md) fixes the steps, review loops, and gates of a workflow in YAML; choose TAKT when the workflow itself should be a file under review, Optio when it should be a queue fed by events.
-[Agent Orchestrator](../agent-orchestrator/index.md) is a desktop kanban over a daemon supervising 26-plus coding CLIs; choose it for work you steer by hand, Optio for work that starts while nobody is watching.
+[Agent Orchestrator](../../agentic-development-environments/agent-orchestrator/index.md) is a desktop kanban over a daemon supervising 26-plus coding CLIs; choose it for work you steer by hand, Optio for work that starts while nobody is watching.
 
 ## Bottom line
 

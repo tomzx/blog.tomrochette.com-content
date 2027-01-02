@@ -79,8 +79,8 @@ Not for anyone who wants a supported release line, a second maintainer, or a gra
 
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins
 - [Archon](../archon/index.md) - the YAML workflow engine with triggers and a web UI, the closest alternative
-- [Clowder AI](../clowder-ai/index.md) - the team-of-roles platform where agents route the work instead of a file
-- [Munder Difflin](../munder-difflin/index.md) - the office-simulation harness where a lead agent routes work at run time
+- [Clowder AI](../../agentic-development-environments/clowder-ai/index.md) - the team-of-roles platform where agents route the work instead of a file
+- [Munder Difflin](../../agentic-development-environments/munder-difflin/index.md) - the office-simulation harness where a lead agent routes work at run time
 - [Managing Many Concurrent LLM Agent Sessions](../../../managing-many-llm-agent-sessions/index.md) - the supervision problem the category answers
 
 ## References

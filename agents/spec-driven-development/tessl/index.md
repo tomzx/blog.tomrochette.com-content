@@ -94,7 +94,7 @@ The disagreeable claim I will defend: Tessl will either prove specs are buyable 
 - [GitHub Spec Kit](../spec-kit/index.md) - the free movement root
 - [OpenSpec](../openspec/index.md) - the free living-ledger alternative
 - [Spec Driven Development Feature Matrix](../spec-driven-development-feature-matrix/index.md) - the category compared
-- [Vibe Kanban](../../orchestration/vibe-kanban/index.md) - the shutdown record for funded agent-layer SaaS
+- [Vibe Kanban](../../agentic-development-environments/vibe-kanban/index.md) - the shutdown record for funded agent-layer SaaS
 
 ## References
 

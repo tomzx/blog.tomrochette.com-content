@@ -54,8 +54,8 @@ The current signed builds are proprietary with no published price; the successor
 
 ## Compared to
 
-- [Lanes](../lanes/index.md): macOS board-first with real PTY sessions and an access-governance endpoint; the approval-centric canvas Open Swarm pioneered has no maintained open-source successor.
-- [Conductor](../conductor/index.md): the polished closed Mac worktree dashboard; it stayed closed and stayed alive longest, until the Meta wind-down of November 2026 proved even the funded half of this layer is fragile.
+- [Lanes](../../agentic-development-environments/lanes/index.md): macOS board-first with real PTY sessions and an access-governance endpoint; the approval-centric canvas Open Swarm pioneered has no maintained open-source successor.
+- [Conductor](../../agentic-development-environments/conductor/index.md): the polished closed Mac worktree dashboard; it stayed closed and stayed alive longest, until the Meta wind-down of November 2026 proved even the funded half of this layer is fragile.
 - [OpenRig](../openrig/index.md): the Apache-2.0 local control plane with YAML-defined seats and approvals, the closest maintained open-source substitute for the pre-pivot workflow.
 
 ## Bottom line
@@ -90,10 +90,10 @@ The note stays as the category's second pivot record, after Flowise's archive, a
 ## See also
 
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins
-- [Lanes](../lanes/index.md) - the board-first macOS workspace
-- [Conductor](../conductor/index.md) - the closed Mac incumbent
+- [Lanes](../../agentic-development-environments/lanes/index.md) - the board-first macOS workspace
+- [Conductor](../../agentic-development-environments/conductor/index.md) - the closed Mac incumbent
 - [Claude Squad](../claude-squad/index.md) - the free terminal alternative
-- [OpenChamber](../../surfaces/openchamber/index.md) - the session-centric surface
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md) - the session-centric surface
 
 ## References
 

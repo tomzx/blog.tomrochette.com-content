@@ -57,7 +57,7 @@ Provider subscriptions, model access, and API charges are separate, and DeepMyst
 
 - [agent-shell](../agent-shell/index.md) - the Emacs member hosting 25 agent CLIs over ACP; choose it to stay in buffers, and Mysti for a GUI with debate and handoff flows built in.
 - [sidekick.nvim](../sidekick-nvim/index.md) - the Neovim member pairing Copilot suggestions with a CLI terminal; choose it for a light terminal host, and Mysti for multi-agent review.
-- [Vibeyard](../vibeyard/index.md) - the desktop IDE member wrapping three agent CLIs behind a kanban; choose it for session management, and Mysti for agents reviewing each other in one conversation.
+- [Vibeyard](../../agentic-development-environments/vibeyard/index.md) - the desktop IDE member wrapping three agent CLIs behind a kanban; choose it for session management, and Mysti for agents reviewing each other in one conversation.
 - [Claudian](../claudian/index.md) - the Obsidian member hosting seven agent CLIs with cross-session messaging; choose it for a notes vault, and Mysti for a code repository.
 
 ## Bottom line
@@ -81,7 +81,7 @@ Not for anyone who needs parallel writes into one workspace, a production-suppor
 - [agent-shell](../agent-shell/index.md) - the Emacs member hosting 25 agent CLIs.
 - [sidekick.nvim](../sidekick-nvim/index.md) - the Neovim member hosting AI CLIs in a terminal.
 - [Claudian](../claudian/index.md) - the Obsidian member hosting seven agent CLIs with cross-session messaging.
-- [Vibeyard](../vibeyard/index.md) - the desktop IDE member wrapping three agent CLIs behind a kanban.
+- [Vibeyard](../../agentic-development-environments/vibeyard/index.md) - the desktop IDE member wrapping three agent CLIs behind a kanban.
 - [Claude Code](../../harnesses/claude-code/index.md) - the harness Mysti drives first.
 
 ## References

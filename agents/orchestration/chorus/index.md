@@ -54,7 +54,7 @@ No paid tier or hosted plan found as of 2026-11-01.
 
 - [Commonly](../commonly/index.md): the team-pod workspace coordinates people and agents around a chat and board; Chorus adds the permission-gated proposal pipeline and remote execution.
 - [OpenRig](../openrig/index.md): the YAML-defined local team over Claude Code, Codex, and Pi; Chorus is the web-first, multi-agent, permission-gated counterpart with a kanban.
-- [Vibe Kanban](../vibe-kanban/index.md): board-first solo orchestration without the proposal stage or the permission model.
+- [Vibe Kanban](../../agentic-development-environments/vibe-kanban/index.md): board-first solo orchestration without the proposal stage or the permission model.
 
 ## Bottom line
 
@@ -78,7 +78,7 @@ Not for solo terminal speed runs, and not for teams needing inline diff review, 
 
 - [Commonly](../commonly/index.md) - the team-pod admission this note lands beside
 - [OpenRig](../openrig/index.md) - the local-first team control plane contrast
-- [Vibe Kanban](../vibe-kanban/index.md) - the board-first counterpart without permissions
+- [Vibe Kanban](../../agentic-development-environments/vibe-kanban/index.md) - the board-first counterpart without permissions
 - [Bernstein](../bernstein/index.md) - the governance-layer sibling enforcing merge gates instead of a task DAG
 
 ## References

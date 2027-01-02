@@ -53,7 +53,7 @@ You pay the agent's provider: GitHub Copilot CLI, the default, needs a GitHub pl
 ## Compared to
 
 - [VS Code + Copilot](../vscode-copilot/index.md) - the editor-side member from the same vendor, with Copilot, Claude Code, and Codex as swappable harnesses; choose it for code edits and diffs, and Intelligent Terminal when the shell is where you work.
-- [Waku](../waku/index.md) - the desktop member driving nine agent CLIs from one timeline; choose it for a cross-platform GUI, and Intelligent Terminal to stay in a Windows terminal.
+- [Waku](../../agentic-development-environments/waku/index.md) - the desktop member driving nine agent CLIs from one timeline; choose it for a cross-platform GUI, and Intelligent Terminal to stay in a Windows terminal.
 - [agent-shell](../agent-shell/index.md) - the Emacs member hosting 25 agent CLIs over the same protocol; choose it to stay in buffers, and Intelligent Terminal to stay in a terminal.
 
 ## Bottom line
@@ -81,7 +81,7 @@ Not for anyone outside Windows, or anyone who needs a non-experimental release l
 
 - [VS Code + Copilot](../vscode-copilot/index.md) - the editor-side member from the same vendor, with Copilot agent mode and ACP harnesses.
 - [agent-shell](../agent-shell/index.md) - the Emacs member that hosts agents over the same protocol.
-- [Waku](../waku/index.md) - the desktop member driving nine agent CLIs.
+- [Waku](../../agentic-development-environments/waku/index.md) - the desktop member driving nine agent CLIs.
 - [ACP](../../protocols/acp/index.md) - the protocol that lets the terminal stay replaceable.
 - [Horizon](../horizon/index.md) - the GPU-rendered terminal board that spreads shells and agent CLIs across an infinite canvas on Linux and macOS, the counterpart to this Windows fork.
 

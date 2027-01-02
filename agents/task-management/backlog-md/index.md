@@ -107,7 +107,7 @@ My disagreeable claim: its three checkpoints are what spec-driven development ac
 - [beads](../beads/index.md) - the graph-database counterpoint from the same era
 - [Task Master](../task-master/index.md) - the productized pipeline
 - [GitHub Spec Kit](../../spec-driven-development/spec-kit/index.md) - the spec-first process layer it complements
-- [Vibe Kanban](../../orchestration/vibe-kanban/index.md) - the kanban pattern applied to agents themselves
+- [Vibe Kanban](../../agentic-development-environments/vibe-kanban/index.md) - the kanban pattern applied to agents themselves
 
 ## References
 

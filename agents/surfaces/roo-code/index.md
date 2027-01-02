@@ -56,7 +56,7 @@ Roo Code Cloud and Router were paid until the shutdown, with unused balances ref
 
 - [Cline](../../harnesses/cline/index.md): the upstream that outlived the fork and absorbed its best ideas; the recommended and correct landing spot.
 - [Continue](../continue/index.md): the same generation's other death, by acquisition instead of pivot.
-- [Void](../void/index.md): the fellow open-source surface that stalled rather than sunset, a quieter version of the same story.
+- [Void](../../agentic-development-environments/void/index.md): the fellow open-source surface that stalled rather than sunset, a quieter version of the same story.
 
 ## Bottom line
 
@@ -88,7 +88,7 @@ The disagreeable claim I will defend: Roo's death was not failure, its team corr
 
 - [Cline](../../harnesses/cline/index.md) - the upstream and successor
 - [Continue](../continue/index.md) - the acquisition death completing the pattern
-- [Void](../void/index.md) - the stall death next door
+- [Void](../../agentic-development-environments/void/index.md) - the stall death next door
 - [VS Code + Copilot](../vscode-copilot/index.md) - the host surface all three lived in
 
 ## References

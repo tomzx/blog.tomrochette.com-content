@@ -77,9 +77,9 @@ The earlier table (Free, Pro $20, Team $100, Business $200 per month) is kept in
 
 ## Compared to
 
-- [Conductor](../conductor/index.md): the macOS app for parallel Claude Code and Codex sessions; Conductor is steadier, Atlas adds the per-session audit history.
+- [Conductor](../../agentic-development-environments/conductor/index.md): the macOS app for parallel Claude Code and Codex sessions; Conductor is steadier, Atlas adds the per-session audit history.
 - [cmux](../cmux/index.md): the terminal-first take on parallel agents; choose cmux for keyboard-driven work, Atlas for a GUI with queryable history.
-- [Orca](../orca/index.md): the broader agent development environment across desktop, mobile, and remote; Orca covers more surfaces, Atlas goes deeper on source-control integration.
+- [Orca](../../agentic-development-environments/orca/index.md): the broader agent development environment across desktop, mobile, and remote; Orca covers more surfaces, Atlas goes deeper on source-control integration.
 
 ## Bottom line
 
@@ -113,9 +113,9 @@ Not for teams needing a stable 1.0 or a tool with independent community validati
 
 ## See also
 
-- [Conductor](../conductor/index.md) - the established macOS parallel-agent app Atlas competes with
+- [Conductor](../../agentic-development-environments/conductor/index.md) - the established macOS parallel-agent app Atlas competes with
 - [cmux](../cmux/index.md) - the terminal-first alternative for running agents side by side
-- [Orca](../orca/index.md) - the broader agent development environment peer
+- [Orca](../../agentic-development-environments/orca/index.md) - the broader agent development environment peer
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this column joins
 
 ## References

@@ -40,7 +40,7 @@ The latest post on record is the December 18, 2026 Gemini Helium announcement.
 - Weekly (not daily) free-tier limits means a heavy Tuesday can idle you until Monday.
 - Account bans lock the whole Google identity, not just the product.
 - The terms are exposure too: a September 2026 HN thread (338 points) discusses the clause covering use of the service in connection with products Google does not provide, under which third-party harness usage can get the whole Google account suspended, though the Antigravity team's Varun Mohan clarified inside that thread that the clause concerns the Antigravity account rather than the whole Google identity, with a rewording promised.
-  That usage is now ordinary in this category: [Codeg](../codeg/index.md) installs the Antigravity CLI from its agent settings (v0.50.2), [Nimbalyst](../nimbalyst/index.md) runs its Gemini sessions on it (the v0.84.6 pre-release), [Athas](../athas/index.md) lists it among its external agents, and [bb](../bb/index.md) ships it as a built-in agent (0.51.0).
+  That usage is now ordinary in this category: [Codeg](../codeg/index.md) installs the Antigravity CLI from its agent settings (v0.50.2), [Nimbalyst](../nimbalyst/index.md) runs its Gemini sessions on it (the v0.84.6 pre-release), [Athas](../athas/index.md) lists it among its external agents, and [bb](../../agentic-development-environments/bb/index.md) ships it as a built-in agent (0.51.0).
 - The client is closed; trust rests on Google's incident response, which the bans thread suggests is blunt.
 - BYOK arrived by the 2026-12-23 read: the plans page now carries a Bring your own Gemini API key section where its no-BYOK statement stood, the models docs document configuring a Gemini API key (what uses the key versus your plan, key storage, limitations), and the pricing page pitches pay-as-you-go billing through Gemini or Google Cloud; the key must still be Google's, so the surfaces run only Google's model list with no bring-your-own-endpoint for other providers, and the SDK's local-model support remains the offline escape hatch.
 
@@ -62,7 +62,7 @@ Organizations: Gemini Team plans (Team Standard from $20 per seat per month bill
 ## Compared to
 
 - [Cursor](../cursor/index.md): the commercial benchmark; Antigravity's free tier undercuts it, Cursor's polish and ecosystem still lead.
-- [OpenChamber](../openchamber/index.md): the open alternative for multi-agent management on your own model keys.
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md): the open alternative for multi-agent management on your own model keys.
 - [Gemini CLI](../../harnesses/gemini-cli/index.md): the product Antigravity replaced for individuals; read its note for the transition terms.
 
 ## Bottom line

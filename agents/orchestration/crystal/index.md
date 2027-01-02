@@ -55,7 +55,7 @@ Nimbalyst is free for individuals with MIT-licensed desktop and iOS apps, and se
 
 ## Compared to
 
-- [Conductor](../conductor/index.md): the counterexample, a funded pure session manager that kept shipping until it joined Meta with a wind-down announced 2026-11-04.
+- [Conductor](../../agentic-development-environments/conductor/index.md): the counterexample, a funded pure session manager that kept shipping until it joined Meta with a wind-down announced 2026-11-04.
 - [Claude Squad](../claude-squad/index.md): the terminal equivalent, still maintained, same minimal scope Crystal abandoned.
 - [dmux](../dmux/index.md): a newer terminal tool betting the minimal scope still works.
 
@@ -83,8 +83,8 @@ My disagreeable claim: Stravu read the market correctly, because harness CLIs we
 
 ## See also
 
-- [Conductor](../conductor/index.md) - the funded counterexample that stayed a session manager
-- [Vibe Kanban](../vibe-kanban/index.md) - the other 2026 exit in this category, a shutdown instead of a pivot
+- [Conductor](../../agentic-development-environments/conductor/index.md) - the funded counterexample that stayed a session manager
+- [Vibe Kanban](../../agentic-development-environments/vibe-kanban/index.md) - the other 2026 exit in this category, a shutdown instead of a pivot
 - [Claude Squad](../claude-squad/index.md) - the still-active minimal terminal alternative
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - the map showing where this layer sits
 

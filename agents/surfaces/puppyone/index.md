@@ -66,8 +66,8 @@ The cloud plans are Free $0 (one editing member, five cloud computer hours a mon
 ## Compared to
 
 - [Nimbalyst](../nimbalyst/index.md): the richer co-editing workspace for people and agents on code and documents; pick it for per-block diff review of editor artifacts, puppyone for a plain folder any agent already knows how to work in.
-- [Cate](../cate/index.md): the canvas of agent terminals for hands-on supervision; puppyone is for leaving agents in a folder and reviewing what they wrote.
-- [OpenChamber](../openchamber/index.md): the OpenCode session cockpit; choose it for parallel session management, puppyone for document-heavy shared work.
+- [Cate](../../agentic-development-environments/cate/index.md): the canvas of agent terminals for hands-on supervision; puppyone is for leaving agents in a folder and reviewing what they wrote.
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md): the OpenCode session cockpit; choose it for parallel session management, puppyone for document-heavy shared work.
 
 ## Bottom line
 
@@ -102,8 +102,8 @@ Not for anyone needing a session grid, scheduled work, or a product with an inde
 ## See also
 
 - [Nimbalyst](../nimbalyst/index.md) - the co-editing workspace neighbor with the same agents-swap stance and richer editors
-- [Cate](../cate/index.md) - the canvas workspace supervising the same parallel-agent problem from the terminal side
-- [OpenChamber](../openchamber/index.md) - the session cockpit that shares the your-machines-only stance on where work runs
+- [Cate](../../agentic-development-environments/cate/index.md) - the canvas workspace supervising the same parallel-agent problem from the terminal side
+- [OpenChamber](../../agentic-development-environments/openchamber/index.md) - the session cockpit that shares the your-machines-only stance on where work runs
 - [Surface Feature Matrix](../surface-feature-matrix/index.md) - the category comparison this note joins
 
 ## References

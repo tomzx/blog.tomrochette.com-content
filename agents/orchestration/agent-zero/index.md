@@ -90,7 +90,7 @@ Not for unattended use on anything you care about, for exposure to the internet,
 - [ChatDev](../chatdev/index.md) - the other high-star framework with a thin discussion record, the scale-and-activity exception this tier set
 - [OpenClaw](../../assistant-runtimes/openclaw/index.md) - the personal-assistant runtime with the same self-hosted, channel-driven outline
 - [OpenWorker](../../assistant-runtimes/openworker/index.md) - the governed desktop coworker, the approvals-and-sandboxing counterpoint to an agent that acts without asking
-- [Cloudroom](../cloudroom/index.md) - the cloud-agent app whose adapters run Agent Zero's `a0` bridge in a cloud thread
+- [Cloudroom](../../agentic-development-environments/cloudroom/index.md) - the cloud-agent app whose adapters run Agent Zero's `a0` bridge in a cloud thread
 
 ## References
 

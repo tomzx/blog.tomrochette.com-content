@@ -67,9 +67,9 @@ Free and open source at $0 forever with the full platform (plan lifecycle manage
 
 ## Compared to
 
-- [Conductor](../conductor/index.md): the polished closed macOS session manager covers the same review-gated parallel loop for Claude Code and Codex, while Tendril is cross-platform, source-available, and adds the plan lifecycle and verification gates.
+- [Conductor](../../agentic-development-environments/conductor/index.md): the polished closed macOS session manager covers the same review-gated parallel loop for Claude Code and Codex, while Tendril is cross-platform, source-available, and adds the plan lifecycle and verification gates.
 - [Agent Swarm](../agent-swarm/index.md): the MIT self-hosted lead/worker platform turns the same issue-to-PR intake into Docker-isolated workers, where Tendril keeps the loop on your desktop behind human gates.
-- [Agent Orchestrator](../agent-orchestrator/index.md): the Apache-2.0 kanban drives 26-plus CLIs at 13.2k stars with looser gates, the volume alternative to Tendril's tighter, smaller factory.
+- [Agent Orchestrator](../../agentic-development-environments/agent-orchestrator/index.md): the Apache-2.0 kanban drives 26-plus CLIs at 13.2k stars with looser gates, the volume alternative to Tendril's tighter, smaller factory.
 
 ## Bottom line
 
@@ -94,9 +94,9 @@ Not for anyone needing an OSI open-source license, working documentation links, 
 ## See also
 
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - the category comparison this note joins
-- [Conductor](../conductor/index.md) - the closed macOS seat Tendril's review-gated loop most resembles
+- [Conductor](../../agentic-development-environments/conductor/index.md) - the closed macOS seat Tendril's review-gated loop most resembles
 - [Agent Swarm](../agent-swarm/index.md) - the MIT issue-to-PR platform alternative
-- [Agent Orchestrator](../agent-orchestrator/index.md) - the high-volume open kanban alternative
+- [Agent Orchestrator](../../agentic-development-environments/agent-orchestrator/index.md) - the high-volume open kanban alternative
 
 ## References
 

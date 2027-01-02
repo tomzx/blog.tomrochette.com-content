@@ -95,9 +95,9 @@ Not for multi-provider orchestration, worktree isolation, or Windows and Linux d
 
 ## See also
 
-- [Paseo](../paseo/index.md) - the daemon-based rival that actually contests the mobile slot
+- [Paseo](../../agentic-development-environments/paseo/index.md) - the daemon-based rival that actually contests the mobile slot
 - [Omnara](../omnara/index.md) - the control-plane take on phone-first supervision
-- [Conductor](../conductor/index.md) - the closed macOS session manager
+- [Conductor](../../agentic-development-environments/conductor/index.md) - the closed macOS session manager
 - [Orchestration Feature Matrix](../orchestration-feature-matrix/index.md) - where this note's column lives
 - [Agentic Coding Tools Landscape](../../agentic-coding-tools-landscape/index.md) - the map that places mobile clients in the stack
 
