@@ -16,10 +16,9 @@ OpenClaw is the self-hosted personal AI assistant (Node.js, MIT, from the OpenCl
 
 ## What it is
 
-Install from npm or a curl script, run `openclaw onboard`, and a local Gateway becomes the control plane for sessions, tools, events, and channel connections, with a Control UI, CLI, and TUI on top.
-Channels bring the assistant to WhatsApp, Telegram, Slack, Discord, Google Chat, Signal, iMessage, and more; companion apps add voice, Canvas, camera, and device-local actions.
-It is designed for a single operator, works with hosted and local model providers, and extends through tools, skills, and plugins.
-Security is pairing-based by default (unknown senders must be approved), and the README is blunt that tools run on the host unless you configure sandboxing.
+OpenClaw is the OpenClaw Foundation's MIT-licensed, self-hosted personal AI assistant and the root of the whole -claw variant family.
+One Gateway process on your own device serves a single operator, connecting model providers, tools, and messaging channels such as WhatsApp, Telegram, Slack, Discord, Signal, and iMessage, with a control UI, a CLI, and companion apps on top.
+Channel access is pairing-based by default, and tools run on the host unless you configure sandboxing.
 
 ## Status
 
@@ -124,6 +123,8 @@ The disagreeable claim I will defend: the restrictions saga, not the code, is Op
 - 2026-12-30 - Recorded v2026.11.35, the November line's extended-stable gateway patch published 2026-12-28, beside the v2026.12.23 stable and the v2026.12.24 beta pair on the releases list, with the open issue count refreshed.
 - 2027-01-01 - Recorded v2026.12.26 taking the latest-stable spot (106 commits, 98 pull requests, 73 contributors), with the open issue count refreshed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install commands; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

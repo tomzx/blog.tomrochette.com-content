@@ -16,12 +16,9 @@ PrivateGPT is the Apache-2.0 API layer from Zylon that sits above any OpenAI-com
 
 ## What it is
 
-PrivateGPT does not run models; it connects to Ollama, llama.cpp, vLLM, or any server implementing the OpenAI chat endpoints, installable via a Homebrew tap or a uv tool install.
-The API is the product: standard messages with streaming and async, token counting, artifact ingestion, agentic RAG with citations, built-in web search, web fetch, and code execution tools, custom tools, MCP connectors, and structured database and CSV access.
-Integration guides cover Claude Code, Claude Desktop and Cowork, Claude for Microsoft 365, and OpenCode, with n8n, OpenClaw, and Hermes Agent named as API consumers.
-A workbench UI ships at /ui, but the docs are explicit that it is a demonstrator and the API is the actual product.
-The compatibility table against the Claude API is candid: skills are basic, prompt caching and OAuth are missing, and structured outputs are inference-dependent.
-Commercially, Zylon builds the enterprise platform on top: an on-premise, air-gapped AI infrastructure for regulated industries with fixed pricing, connectors, and governance.
+PrivateGPT is Zylon's Apache-2.0 API that gives your application Claude-style AI primitives (messages, files, retrieval with citations, and tools) on top of models you host yourself.
+It runs no models of its own; it connects to Ollama, llama.cpp, vLLM, or any OpenAI-compatible inference server you deploy.
+Zylon sells the commercial enterprise platform built on it separately.
 
 ## Status
 
@@ -88,6 +85,8 @@ The disagreeable claim I will defend: the star count is a museum of the 2023 dem
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the docs site, zylon.ai still carrying the on-premise regulated-industries positioning and the Zylon in a Box banner, the launch thread via Algolia), v1.0.1 (2026-06-18) confirmed still the latest release, main still last committed 2026-12-14 with the pushes still landing off it, and the Status line moved to 66 open issues and pull requests (3 of them issues) as of 2026-12-29 with the commentary count re-matched.
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the Fern docs site, which now renders readable content to scripted fetchers behind the /llms.txt index after the script-shell reads through 2026-12-29, zylon.ai still carrying the on-premise regulated-industries positioning and the Zylon in a Box banner, the launch thread via Algolia), v1.0.1 (2026-06-18) confirmed still the latest release, main still last committed 2026-12-14 with the pushes landing off it through 2026-12-31, and the Status line moved to 73 open issues and pull requests (4 of them issues) as of 2027-01-01 with the commentary count re-matched.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install methods, the API-feature enumeration, the integration-guide naming, and the compatibility-table detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

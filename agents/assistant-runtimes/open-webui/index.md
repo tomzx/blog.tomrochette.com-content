@@ -16,12 +16,9 @@ Open WebUI is the self-hosted web interface (and now platform) for local and Ope
 
 ## What it is
 
-A Python backend with a SvelteKit frontend that connects to Ollama or any OpenAI-compatible API (LM Studio, vLLM, OpenRouter, Groq, and more).
-Retrieval is deep: nine vector database options, hybrid BM25 plus vector search with reranking, dozens of web search providers, and OCR-backed document ingestion.
-The surface is ChatGPT-like chat plus multi-model conversations, persistent memory, notes, shared channels, calendars, and scheduled automations.
-Administration is where it separates from hobbyist UIs: granular RBAC, LDAP, SSO, SCIM provisioning, usage analytics, OpenTelemetry, and Redis-backed horizontal scaling.
-Extensibility runs through Filters, Actions, Pipes, Tools, and Skills plugins, MCP via MCPO and OpenAPI tool servers, and agent models that wrap a base model with instructions, knowledge, and tools.
-The ecosystem now includes a native desktop app, an Open Terminal sandboxed execution environment, an Open WebUI Computer companion agent, and oikb knowledge base sync.
+Open WebUI is the self-hosted web interface and platform, created by Timothy Jaeryang Baek, for running local and OpenAI-compatible models through a ChatGPT-like UI.
+It deploys via pip, Docker, or Kubernetes, layers retrieval, memory, plugins, and MCP tools on top of chat, and carries the user management and scaling features team deployments need.
+It is free under the Open WebUI License, which keeps the branding requirement on larger deployments, with enterprise licenses sold for white-labeling.
 
 ## Status
 
@@ -98,6 +95,8 @@ The disagreeable claim I will defend: most of the license outrage is disproporti
 - 2026-12-30 - Refreshed the open issue count (the default branch still parked at 2026-12-19 with later pushes landing off it, v0.14.3 still the latest release).
 - 2027-01-01 - Refreshed the open issue count (the default branch still parked at 2026-12-19, v0.14.3 still the latest release).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the retrieval and plugin enumerations and the companion-product list; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

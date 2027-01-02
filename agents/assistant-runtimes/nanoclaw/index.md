@@ -16,10 +16,9 @@ NanoClaw is a MIT-licensed Node.js personal agent (nanocoai) that runs each agen
 
 ## What it is
 
-One process and a handful of files; its author built it because giving "complex software I didn't understand full access to my life" was not acceptable, and the README keeps that argument on page one.
-**Agents are sandboxed in Linux containers (Docker on macOS, Linux, WSL2) where bash runs inside the container, not on your host**, and channels arrive as `/add-<channel>` skills that copy one adapter from a long-lived `channels` branch into your own fork rather than compiled into trunk, which ships only the registry, the infrastructure, and a terminal channel, nineteen named in the README as of 2026-12-08: WhatsApp and its Cloud API, Telegram, Discord, Slack, Teams, Mattermost, Signal, iMessage, Matrix, Google Chat, Webex, Linear, GitHub, WeChat, Delta Chat, Dial, Emacs, and email.
-It uses Claude Code natively through the Claude Agent SDK, with `/add-codex`, `/add-opencode` (OpenRouter, Google, DeepSeek, and local OpenAI-compatible servers), and `/add-cursor` as drop-in providers picked per agent group, and credentials never sit in the agent: outbound calls route through a credential gateway that injects keys at request time under per-agent policies, OneCLI's Agent Vault by default or Iron Proxy from setup's Advanced screen, behind a provider seam.
-Each agent group gets its own container, workspace, memory, and mounts; Slack provisioning gives every agent its own app; scheduled tasks, templates, and a Claude-Code-assisted installer round it out.
+NanoClaw is nanocoai's MIT-licensed personal agent, a deliberately small Node.js codebase that runs each of your agents inside its own Linux container so shell commands never touch the host.
+You self-host it on macOS, Linux, or WSL2, reach it through chat channels installed as optional skills plus a terminal channel, and keep credentials out of the agents themselves, since a gateway injects API keys at request time.
+Claude Code powers the agents natively, with other coding agents available as drop-in providers.
 
 ## Status
 
@@ -94,6 +93,8 @@ My disagreeable claim: the container wall matters more than every permission sys
 - 2026-12-30 - Refreshed the open issue count and the last push date (the default branch's last commit moved to 2026-12-29, v2026.11.0 still the latest stable with the v2026.12.0-beta.1 prerelease still its only member).
 - 2027-01-01 - Refreshed the open issue count, the last push date, and the last-committed date (v2026.11.0 still the latest release).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the channel and provider-skill enumerations and the setup mechanics; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

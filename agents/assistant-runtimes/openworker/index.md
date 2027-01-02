@@ -16,10 +16,9 @@ OpenWorker is an MIT-licensed, open-source desktop AI coworker from Andrew Ng's 
 
 ## What it is
 
-A desktop app (macOS Apple Silicon, signed and notarized, with the README linking a Windows 10/11 x64 build whose builds are not yet code-signed) in open beta, self-updating, from the DeepLearning.AI orbit.
-It runs on your machine, takes a bring-your-own key for OpenAI, Anthropic, Google, or an open-weight provider, or runs fully local through Ollama, and ships specialist coworkers whose tools, working style, and check-ins come preconfigured for one job.
-The launch cohort is security work: codebase and dependency review where findings combine deterministic scanners (semgrep) with model reasoning and proposed fixes are re-scanned and diff-reviewed before approval, plus cloud-posture audit and incident triage.
-Every action an agent takes is governed and logged, approvals are configurable, and commands can run inside sandboxes: NVIDIA OpenShell on Linux and Mac, the macOS built-in sandbox with nothing to install, or a Windows hidden local account, each with its own doc in the repo.
+OpenWorker is an MIT-licensed desktop AI coworker from Andrew Ng's team that runs assigned tasks to finished deliverables on your own machine.
+It is an open-beta app for macOS and Windows that takes your own API keys or runs local models, with specialist coworkers preconfigured for particular jobs such as security review.
+Every action is governed and logged, approvals are configurable, and commands can run inside sandboxes.
 
 ## Status
 
@@ -93,6 +92,8 @@ Not for anyone needing a mature, broadly capable assistant today, or Windows-fir
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live (repo and releases APIs, the raw README, the OpenShell sandbox doc and the approval-guidance doc answering 200, the product site and its desktop page serving again), v0.3.1 (2026-10-05) confirmed still the latest desktop release with the skills-v0.1.0-beta.2 prerelease (2026-11-07) still newest, and the open-beta disclaimer, the Harness SDK line, and the unsigned Windows note intact, while the 2026-12-22 outage partially lifted: openworker.com resolved again serving the downloads-and-online-services-are-paused service-update banner while download.openworker.com still does not resolve and every download remains paused, the site citations re-grounded and their evidence-of-absence preflight-allow markers dropped, with the push date refreshed (2026-12-28).
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched live (the repo page and its README with the open-beta disclaimer, the Harness SDK line, and the unsigned Windows note intact, the releases API, the OpenShell sandbox doc, the approval-guidance doc, and both site pages serving behind the downloads-and-online-services-are-paused service-update banner while download.openworker.com still did not resolve), v0.3.1 (2026-10-05) confirmed still the latest desktop release with the skills-v0.1.0-beta.2 prerelease (2026-11-07) still newest, and the HN footprint still one 5-point thread plus a pair of 2-point follow-ups; the Cautions outage line, still reading the 2026-12-27 both-hosts-NXDOMAIN state, re-dated to the partial rebound, with the push date unchanged at 2026-12-28.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the sandbox-vendor naming, the scanner mechanics, and the launch-cohort detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

@@ -16,11 +16,9 @@ Eigent is an Apache-2.0, Electron-based desktop app for building and running AI 
 
 ## What it is
 
-A TypeScript Electron frontend over a Python FastAPI backend, organized as Space, Session, Task, with two modes: a single-agent harness and a multi-agent Workforce where specialized workers execute in parallel (built on the founder's CAMEL-AI framework).
-Tools include an extensive MCP integration catalog, a skills system, browser and terminal toolkits, and human-in-the-loop escalation; automations cover scheduled, event, and app triggers.
-Model-agnostic: BYOK cloud APIs, Eigent Cloud credits, or local models via Ollama, vLLM, and LM Studio (the README's local-model line names those three as of 2026-12-04, so SGLang is dropped); full self-hosting with a local backend is documented.
-macOS (Intel and Apple Silicon), Windows, and Linux.
-By Eigent AI (EIGENT UK LTD), founded by Guohao Li, who also founded CAMEL-AI; funding undisclosed.
+Eigent is Eigent AI's Apache-2.0 desktop app for building workforces of specialized AI agents that execute tasks in parallel, founded by CAMEL-AI creator Guohao Li.
+It runs on macOS, Windows, and Linux as an Electron frontend over a self-hostable Python backend, with browser and terminal tools and human-in-the-loop approval.
+It takes your own API keys, local models, or Eigent Cloud credits, and it positions itself as the free and local alternative to Claude Cowork.
 
 ## Status
 
@@ -109,6 +107,8 @@ Not for buyers who need vendor accountability history, and not for the quick-sta
 - 2026-12-30 - Repair: v1.0.13 (published 2026-12-29 13:24 UTC: image thumbnails opening in a viewer with zoom and download, formulas rendering as math instead of raw TeX, and agents reading files attached from outside the Space) and v1.0.14 (published 2026-12-29 15:18 UTC: an approval answer reaching the step that asked so the Task carries on right away instead of waiting out the request, the app moving to Electron 45, and a dead login returning to sign-in) shipped after the 2026-12-29 volatile pass recorded v1.0.12 still the latest release and are recorded here with the Status chain extended, with the open issue count and the last push date refreshed.
 - 2027-01-01 - Recorded v1.0.15 (2026-12-31: Eigent's own Python in agent terminals, Windows terminal output restored, per-Space Tasks kept on the computer holding the Space's files, downloads up to 55 MB smaller), with the open issue count and the last push date refreshed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the structural walkthrough, the tool and automation enumerations, and the funding detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

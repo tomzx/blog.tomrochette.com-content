@@ -16,11 +16,9 @@ AnythingLLM is a local-first, MIT-licensed AI workspace from Mintplex Labs that 
 
 ## What it is
 
-An Electron desktop app for macOS, Windows, and Linux, plus a Docker image with multi-user management and permissions, a hosted cloud, and an Android mobile app.
-Workspaces are the organizing unit: documents go in, retrieval comes out, and the default LanceDB vector database plus built-in embedding model mean most users never see either.
-Providers swap freely between local (Ollama, LM Studio, KoboldCPP, or the built-in engine) and cloud (Anthropic, OpenAI, Gemini, Bedrock, OpenRouter, and more).
-The agent layer is substantial: built-in skills for SQL, file systems, Gmail, Google Calendar, Outlook, and scheduled jobs, a no-code Agent Flows builder, MCP compatibility on desktop and Docker, and a Community Hub for sharing skills and connectors.
-Beta features push it toward an OS-level assistant: AI computer use and live document sync, plus Magic dictation and screen-aware tools in the Pro tier.
+Mintplex Labs' AnythingLLM is an MIT-licensed, local-first AI workspace that turns your documents into chat-ready workspaces with an agent layer on top.
+It runs as a desktop app on macOS, Windows, and Linux, as a multi-user Docker deployment, as an Android app, and on paid hosted tiers.
+It works with local and cloud model providers, and the bundled database and embedding model keep setup out of most users' way.
 
 ## Status
 
@@ -99,6 +97,8 @@ The disagreeable claim I will defend: the layperson focus that made AnythingLLM 
 - 2026-12-30 - Rotation re-verification: every cited URL re-fetched live (the repo and releases APIs, the repo page with the topics still carrying the computer-use and agent-harness terms, the docs site, the Pro overview with the free-tier line intact, the pricing page, and the Show HN thread via the Algolia items API, re-read live at 368 points), v1.21.0 (2026-12-11) confirmed still the latest release, and the pricing page serving the tiers to scripted fetches again after the 2026-12-28 wall (Basic $50/month, Pro $99/month, Enterprise custom re-read unchanged in the markup), with the open issue count refreshed.
 - 2027-01-01 - Refreshed the open issue count and the last push date (v1.21.0 still the latest release).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the provider and skill enumerations, the feature inventory, and the beta-feature catalog; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

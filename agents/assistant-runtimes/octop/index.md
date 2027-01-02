@@ -18,11 +18,9 @@ Octop is Tencent Cloud's MIT-licensed, self-hosted AI assistant platform: one Py
 
 ## What it is
 
-A Python 3.12+ FastAPI application that runs as a single restart-safe process: state lives in a control-plane database under `~/.octop/` (SQLite by default, PostgreSQL optional), and every surface (web dashboard, IM, cron) routes through one in-process HarnessProcessor.
-Users get "experts", per-user agent profiles with their own workspace, providers, channels, and cron, plus 16 MBTI persona templates, an expert market for sharing configurations, and an AgentTeams beta where a coordinator schedules multiple experts on multi-step work.
-The IM bridge (octop-gateway) normalizes Feishu, DingTalk, QQ, WeChat, WeCom, Telegram, and Discord into one processing pipeline, and ACP works in both directions: `octop acp` serves your Octop agent to Zed or OpenCode, and outbound runners delegate to OpenCode, Claude Code, CodeBuddy, or Codex with permission gates.
-Providers are OpenAI-compatible APIs, DashScope (Qwen), Ollama, and other presets configured per agent, with a RAG knowledge base, CDP-based browser automation, remote desktop, and plugins rounding out the surface.
-It is published under the TencentCloud GitHub org and built from four focused sub-repos: octop-harness (the agent runtime), octop-gateway, octop-memory, and octop-browser.
+Octop is Tencent Cloud's MIT-licensed, self-hosted assistant platform that gives every member of a household or team their own agents, called experts, each with its own workspace and schedule.
+One Python process serves a web dashboard, a CLI, desktop clients, and connections to chat platforms such as Feishu, DingTalk, QQ, WeChat, Telegram, and Discord.
+It speaks to OpenAI-compatible, Qwen, and local model providers and extends through plugins.
 
 ## Status
 
@@ -102,6 +100,8 @@ The disagreeable claim I will defend: multi-user is the assistant category's nex
 - 2026-12-30 - Refreshed the open issue count (the default branch still parked at 2026-12-25 with later pushes landing off it, v1.0.3 stable still the latest release).
 - 2027-01-01 - Recorded the v1.0.4 line opening as a beta (v1.0.4b1, 2026-12-31, GitHub and PyPI the same day: the project-workspace mode, global conversation and file search, named-sandbox storage backends, Tencent Cloud and CAM login, and fixed-window token quotas), with the open issue count and the default-branch commit date refreshed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the architecture detail, the ACP and sub-repo naming, and the feature inventory; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

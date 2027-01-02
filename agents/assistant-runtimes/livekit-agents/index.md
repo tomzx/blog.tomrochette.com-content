@@ -17,10 +17,9 @@ LiveKit Agents is the Apache-2.0 agent framework from LiveKit that runs realtime
 
 ## What it is
 
-A Python framework (with a separate AgentsJS port for Node.js) where an `AgentSession` joins a LiveKit room over WebRTC and handles the full voice loop: provider plugins for STT, LLM, TTS, and realtime APIs, a transformer-based semantic turn detector, interruption handling, built-in job scheduling and dispatch, telephony through LiveKit SIP, native MCP support, and a built-in test framework with judges.
-It does not ship a chat UI or a channel gateway; it is the server-side runtime that turns a model pipeline into a participant that can see, hear, and speak, and it runs on LiveKit Cloud or fully self-hosted against your own LiveKit server.
-LiveKit Incorporated, the vendor behind it, maintains both the open-source WebRTC stack and the optional cloud, and the framework is the one OpenAI's Advanced Voice Mode ran on at launch, which is where its 2024 HN moment came from.
-License: Apache-2.0 for the SDK, with the turn-detection models released separately under the LiveKit Model License (see Pricing and Cautions).
+LiveKit Agents is LiveKit's Apache-2.0 framework for building voice and multimodal AI agents that join LiveKit rooms as participants, listening, speaking, and taking turns.
+It runs as a server-side worker against LiveKit Cloud or your own self-hosted LiveKit server, with telephone calls reachable through LiveKit SIP.
+The SDK is open source, while its turn-detection models ship separately under a LiveKit-specific model license.
 
 ## Status
 
@@ -83,6 +82,8 @@ The disagreeable claim I will defend: the Apache-2.0 badge oversells the freedom
 - 2026-12-30 - Refreshed the open issue count and the last push date (livekit-agents@1.9.7 still the latest release).
 - 2027-01-01 - Recorded livekit-agents@1.9.8 (2026-12-31: BreezeBlue TTS, Mistral Voxtral 3.1 TTS, and OpenAI Realtime TTS plugins beside the threaded-job-logs security fix), with the open issue count and the last push date refreshed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the pipeline-component enumeration, the launch history, and the port detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

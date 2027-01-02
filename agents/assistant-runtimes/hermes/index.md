@@ -16,10 +16,9 @@ Hermes Agent is Nous Research's MIT-licensed self-improving personal agent: a Py
 
 ## What it is
 
-Install with a curl script (the installer bundles uv, Python 3.14, Node.js, ripgrep, and ffmpeg, and stages a verified Git for Windows archive when Git is absent; the official site also ships desktop installers for macOS 12+ and Windows 10/11), and one gateway process serves Telegram, Discord, Slack, WhatsApp, Signal, Email, and a CLI, with voice-memo transcription and conversation continuity across platforms.
-**The learning loop is the differentiator: it creates skills autonomously after complex tasks, improves them during use, nudges itself to persist knowledge, searches its own past sessions (FTS5 with LLM summarization), and builds a user model through Honcho, compatible with the agentskills.io open standard.**
-Any model goes in (Nous Portal, OpenRouter, OpenAI, custom endpoints) and switching is a `hermes model` command with no code changes.
-Execution spans six built-in terminal backends (local, Docker, SSH, Modal, Daytona, Vercel Sandbox) plus plugin backends such as Singularity and Apptainer, with serverless persistence that hibernates when idle, and a built-in cron scheduler delivers reports to any platform.
+Hermes Agent is Nous Research's MIT-licensed personal agent that lives in your chat channels (Telegram, Discord, Slack, WhatsApp, Signal, and email among them) and builds skills from its own experience.
+You run its gateway process on your own server, from a small VPS to serverless sandboxes, and bring any model provider.
+The runtime is free, with optional paid plans sold through Nous Portal.
 
 ## Status
 
@@ -118,6 +117,8 @@ The disagreeable claim I will defend: the channel-list era of this category is o
 - 2026-12-30 - Refreshed the open issue count and the last push date (v1.1.2 still the latest release).
 - 2027-01-01 - Refreshed the open issue count and the last push date (v1.1.2 still the latest release), with the security-record count re-matched in the matrix.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command with its bundled-tool list, the learning-loop mechanism detail, and the backend enumeration; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

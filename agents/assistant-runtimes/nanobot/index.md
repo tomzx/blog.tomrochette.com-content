@@ -16,10 +16,9 @@ Nanobot is an MIT-licensed, self-hosted personal AI agent runtime in Python that
 
 ## What it is
 
-A Python 3.11+ package (`pip install nanobot-ai`) with one agent loop over an OpenAI-compatible provider abstraction: WebUI on localhost, terminal TUI, one-shot CLI, background gateway, and 15-plus chat apps per the README's current count (Telegram, Discord, Slack, WeChat or Feishu, Email, WhatsApp, Mattermost, Teams, and Linear among them).
-Tools cover files, shell, web search, images, and MCP; memory includes a long-horizon "Dream" mechanism; v0.3.0 added inline subagents and automation scheduling.
-Model routing spans any OpenAI-compatible API, Ollama, and vLLM with per-session presets and fallback chains, and a Python SDK supports embedding; the standalone OpenAI-compatible HTTP API server (`nanobot serve`) retired with v0.4.2.
-Started by Xubin Ren as a personal project, now under the HKUDS lab banner (the Data Intelligence Lab at HKU), MIT-licensed, Docker and Render deploy paths.
+Nanobot is an MIT-licensed personal AI agent runtime, started by Xubin Ren and now maintained under HKU's HKUDS lab, that you self-host and reach through a web UI, a terminal UI, and more than a dozen chat apps.
+It wraps tools, long-term memory, scheduled automations, and MCP support around one small agent core that speaks to OpenAI-compatible APIs, Ollama, and vLLM.
+A Python SDK lets other software embed it.
 
 ## Status
 
@@ -93,6 +92,8 @@ Not for production assistants unattended on the open internet, or anyone who nee
 - 2026-12-30 - Refreshed the open issue count and the last push date (v0.5.1 still the latest release).
 - 2027-01-01 - Refreshed the open issue count and the last push date (v0.5.1 still the latest release).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install command, the channel and tool enumerations, and the version history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

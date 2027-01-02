@@ -16,9 +16,9 @@ PicoClaw is Sipeed's ultra-light personal assistant in Go (MIT): one binary that
 
 ## What it is
 
-Written in Go from scratch through what the README calls a self-bootstrapping process (the agent itself drove the architecture migration), cross-compiled for x86_64, ARM64, MIPS, RISC-V, and LoongArch.
-The company behind it, [Sipeed](https://sipeed.com), sells the LicheeRV-Claw board on AliExpress to run it, an Android APK exists at picoclaw.io, and the feature set is full-family: MCP server management, a Web UI, channels including Matrix, IRC, WeCom, WeChat, and Discord, providers including Kimi, MiniMax, Xiaomi MiMo, AWS Bedrock, and Azure.
-It reached 20k stars in 17 days from a February 2026 start.
+PicoClaw is Sipeed's MIT-licensed personal assistant, a single Go binary small enough to run personal agents on tiny RISC-V boards in tens of megabytes of RAM.
+You self-host it with a Web UI and chat-channel connections, and Sipeed sells a companion board to run it on.
+It carries the family feature set in miniature, from MCP tools to a range of model providers.
 
 ## Status
 
@@ -86,6 +86,8 @@ My disagreeable claim: the size race is now the category's main axis of progress
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live (repo, picoclaw.io, docs.picoclaw.io, the Show HN thread via Algolia, the NanoBot inspiration repo) with the releases/latest endpoint and the raw README re-read off the API, v0.3.1 (2026-07-03) confirmed still the latest release, both README banners (the production warning and the no-crypto scam notice with picoclaw.io the only official domain) intact, the default branch still quiet since 2026-08-19 with the repo-level pushed-at unchanged at 2026-11-26, and the naming ladder still absent, with the issue count refreshed (37 open issues and pull requests, 25 of them issues).
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (repo and releases/latest APIs, the raw README, picoclaw.io with its certificate valid through 2027-04-14 re-read off the live handshake, docs.picoclaw.io, the Show HN thread, the NanoBot inspiration repo), v0.3.1 (2026-07-03) confirmed still the latest release, both README banners (the production warning and the no-crypto scam notice with picoclaw.io the only official domain) intact, the naming ladder still absent, the default branch still quiet since 2026-08-19, and the repo-level pushed-at moved to 2026-12-31 with the side-branch pushes resuming, with the issue count refreshed (31 open issues and pull requests, 21 of them issues).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the architecture list, the channel and provider enumerations, and the growth history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

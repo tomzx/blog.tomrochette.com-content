@@ -16,10 +16,9 @@ OpenWork is a free, MIT-licensed desktop app for macOS, Windows, and Linux that 
 
 ## What it is
 
-An Electron desktop workspace for agent cowork sessions: chat on local files, install and run skills, automate Chrome, schedule tasks, and reuse capabilities across agents through the OpenWork MCP gateway (`search_capabilities` / `execute_capability`), so the same skills work from Claude Code, Codex, Cursor, or any MCP client.
-It wraps OpenCode as its runtime, so any model OpenCode supports works, with BYO keys and local models; desktop mode keeps files local, and a web version plus an enterprise control plane (OpenWork Den: skill publishing, policies, SSO) round out the surface.
-License is directory-split: the root LICENSE file puts everything outside `ee/` under MIT and `ee/` under the OpenWork Enterprise Edition (EE) License in `ee/LICENSE`, which requires a subscription for production use except for organizations of up to five users (excluding the Enterprise Features), a 30-day internal evaluation, and development or testing, converts each version to MIT on the second anniversary of its first public release, and leaves versions from before the EE License under the Functional Source License 1.1.
-By different-ai (Benjamin Shafii), YC-backed.
+OpenWork is a desktop app from YC-backed different-ai that runs AI agent cowork sessions on your local files, with shared skills, browser automation, and scheduled tasks, positioned as the open alternative to Claude Cowork.
+It wraps OpenCode as its runtime, so any model OpenCode supports works with your own keys, and its skill gateway keeps the same capabilities reusable from other MCP clients.
+The desktop app is free under MIT, while the enterprise control plane sits under a separate Enterprise Edition license.
 
 ## Status
 
@@ -163,6 +162,8 @@ Not for teams that need a sandboxed security boundary the product does not provi
 - 2026-12-30 - Refreshed the open issue count and the last commit date (the `main` re-check still finding no commits, the `dev` default branch committed 2026-12-30, v0.18.84 still the latest release).
 - 2027-01-01 - Recorded v0.18.85 landing 2026-12-31 carrying the same build-split conventions, with the open issue count and the last-committed date refreshed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the gateway-call naming, the enterprise-feature enumeration, and the license-term detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

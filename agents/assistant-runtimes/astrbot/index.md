@@ -17,10 +17,9 @@ AstrBot is an AGPL-3.0 Python agent-chatbot platform, started by Soulter in 2022
 
 ## What it is
 
-A Python 3.12+ asynchronous platform deployable as a `uv tool install astrbot` one-liner, Docker or Docker Compose, a desktop app (AstrBot-desktop), a Windows launcher, NAS panels (CasaOS, 1Panel, BT-Panel), or RainYun one-click cloud.
-Official adapters cover QQ, OneBot v11, Telegram, WeCom and its AI bot, WeChat Official Accounts, Feishu (Lark), DingTalk, Slack, Discord, LINE, Satori, KOOK, Misskey, and Mattermost, with Matrix, Rocket.Chat, and VoceChat as community plugins and WhatsApp marked coming soon.
-Model providers span OpenAI-compatible endpoints, Anthropic, Gemini, Moonshot, Zhipu, DeepSeek, Ollama, and LM Studio, plus a long table of Chinese API gateways, and the platform also bridges to the Dify, Alibaba Bailian, and Coze agent platforms; STT and TTS are built in.
-The agent layer has sub-agents, tool calls, workflow orchestration, context compression, a knowledge base, native MCP and skills, and an Agent Sandbox for isolated code and shell execution, all managed through a visual WebUI and a web ChatUI.
+AstrBot is an AGPL-3.0 Python platform, started by Soulter and maintained under the AstrBotDevs org, that runs your personal AI assistant inside the chat apps you already use.
+It self-hosts through pip, Docker, a desktop app, NAS panels, or one-click cloud deploys, with adapters connecting QQ, WeChat, Telegram, Slack, Discord, and about twenty other platforms.
+A web UI administers the agents, the large plugin marketplace, MCP tools, and a sandbox for isolated code execution.
 
 ## Status
 
@@ -99,6 +98,8 @@ Not for anyone who needs permissive licensing for a hosted offering, or who cann
 - 2026-12-30 - Refreshed the open issue count and the last push date (v4.30.5 still the latest release).
 - 2027-01-01 - Refreshed the open issue count and the last push date (v4.30.5 stable still the latest release).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the adapter and provider enumerations and the install commands; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

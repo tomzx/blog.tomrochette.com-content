@@ -17,12 +17,9 @@ TinyASR is a lightweight on-device speech recognition library and a collection o
 
 ## What it is
 
-A Rust library with a C API that builds as a static library (`libtinyasr.a`), plus one model file per language group that your app downloads from Hugging Face.
-Recognition runs in two stages: live streaming with interim updates while you speak, then a higher-accuracy full-context second pass over the finished recording with a constant 2-3 MiB of audio RAM.
-The output pipeline includes punctuation, capitalization, word timestamps, paragraph splitting (a 700 KB `tinypar` model), built-in Silero VAD, end-of-turn detection, and spoken language identification (`tinylid`, 78 languages, about 4 MiB).
-Compile targets are Android and iOS through Rust cross-compilation, the browser through a WebAssembly demo that runs in the page with no audio leaving the device, and desktop natively, with SIMD kernels for ARM, x86_64, and WASM.
-License: Apache-2.0 including the model files; training data is primarily YODAS v3 (ESPnet, CC BY 3.0, a corpus of Creative Commons-licensed YouTube audio), and the voice activity detection is Silero VAD (MIT).
-The models are published under the TelegramMessenger org on Hugging Face, while the code repository sits on the author dkaraush's personal GitHub account (see Cautions for what that affiliation does and does not document).
+TinyASR is a lightweight, Apache-2.0 speech-recognition library by developer dkaraush that transcribes 75 languages entirely on the device, with its quantized models published under Telegram's TelegramMessenger org on Hugging Face.
+It embeds into apps through a Rust library with a C API, targeting Android, iOS, and desktop natively and the browser through WebAssembly, where audio never leaves the page.
+It streams results while you speak, then refines the finished recording with a second pass, at a few tens of megabytes per language model.
 
 ## Status
 
@@ -71,6 +68,8 @@ The disagreeable claim I will defend: the "Telegram's speech recognition" framin
 
 - 2027-01-01 - Created when the coordinator routed the dkaraush/tinyasr admission candidate through this scope, on the local-first and edge-deployment precedent beside LiveKit Agents and PicoClaw.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the per-component naming and sizes, the kernel list, and the training-data detail; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

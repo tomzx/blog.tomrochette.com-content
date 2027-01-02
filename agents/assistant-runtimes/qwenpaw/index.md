@@ -16,11 +16,9 @@ QwenPaw is the AgentScope team's Apache-2.0, self-hostable personal AI assistant
 
 ## What it is
 
-A Python (3.11 to 3.13) runtime with working context, verbatim history, and a self-evolving Markdown knowledge base (via the ReMe project), cron-style scheduled tasks, document skills, a file workspace, browser and computer use, multi-agent spawning, and MCP extensibility.
-It ships purpose-trained QwenPaw-Flash 2B, 4B, 9B, 27B, and 35B-A3B models with a built-in llama.cpp runtime, so it runs fully offline, plus DashScope, OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter, Ollama, and LM Studio providers.
-v2.0 (July 2026) was a ground-up rewrite on the same org's AgentScope 2.0 framework (about 31k stars).
-Install via pip, curl script, Docker, Alibaba Cloud ECS one-click, a free cloud platform, or a beta Tauri desktop app.
-Apache-2.0, by the AgentScope team; Alibaba involvement is visible in the deploy and model stack but the repo itself credits the team, not the company.
+QwenPaw is the AgentScope team's Apache-2.0 personal AI assistant, self-hosted on your own machine or on the team's free cloud, and reachable through seven chat apps, a web console, and a TUI.
+It carries long-term memory, scheduled tasks, and computer use, and its own small Qwen models let it run fully offline.
+Alibaba's involvement is visible in the deploy and model stack, while the repository credits the AgentScope team itself.
 
 ## Status
 
@@ -94,6 +92,8 @@ Not for stability-first adopters mid-rewrite, or users who will not read the tel
 - 2026-12-29 - Refreshed the open issue count and the last push date (v2.3.1.post1 still the latest release).
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live (repo and README, the docs site, the platform, the PyPI registry, the AgentScope parent repo), v2.3.1.post1 (2026-12-25) confirmed the newest stable on PyPI (newest upload, ahead of v2.3.1 and 2.3.1b3) and the newest release on GitHub, and the seven-channel matrix, the five security layers, and the five QwenPaw-Flash sizes intact in the README, with the open issue count and the last push date refreshed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install-path enumeration, the provider list, and the rewrite history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

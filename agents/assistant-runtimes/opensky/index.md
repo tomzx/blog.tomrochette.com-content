@@ -17,9 +17,9 @@ Opensky is an MIT-licensed, free desktop-control agent for macOS, Windows, and L
 
 ## What it is
 
-An Electron desktop app (signed Mac and Windows installers, the Mac app also notarized) with a command bar: speak or type a request, and it opens apps, points at buttons, clicks, scrolls, and types across windows, with a per-action approval setting and the local approval checks documented in SECURITY.md.
-Model connections span ChatGPT via Codex, Gemini Live with live screen sharing, OpenAI Realtime, OpenRouter, TrustedRouter, and custom OpenAI-compatible APIs, or an offline path of Whisper speech plus local vision models (Ollama, MiniCPM Live, a Studio-loaded model), with 74 interface languages.
-It was created 2026-12-14 by GitHub user saadkamal, with 31 contributors listed in its first three days while every release tag publishes under his account, and it ships GOVERNANCE.md, ROADMAP.md, and coordinated-disclosure security text unusual for its age, beside a README comparison table against OpenAI Skydive.
+Opensky is a free, MIT-licensed desktop-control agent by GitHub user saadkamal that turns voice or text requests into clicks, scrolls, and typing across your own applications.
+It ships as an Electron desktop app for macOS, Windows, and Linux, connecting to ChatGPT, Gemini Live, OpenAI Realtime, OpenRouter, or fully local models.
+Actions can require your approval one by one, and the project positions itself against OpenAI's hosted Skydive.
 
 ## Status
 
@@ -76,6 +76,8 @@ Not for anyone who needs a supported or audited product, and not yet evidence of
 - 2026-12-30 - Recorded v0.9.21 (2026-12-30: spoken confirmations answered with a per-question number so a video cannot say yes for you, listening continuing after a pause or a problem, voice control of the settings, Linux speech working right after the download, and many rare-problem fixes), with the Status train reference moved to v0.9.21, the tracker count re-read at 123 open issues and pull requests (78 of them issues), and the last push date refreshed.
 - 2027-01-01 - Recorded v0.9.21 (2026-12-30: hands-free spoken answers with numbered voice confirmations and Linux speech working right after the download) and v0.9.22 (2026-12-30: short answers staying visible until closed), with the open issue count and the last push date refreshed.
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the model-connection enumeration, the governance-document detail, and the contributor history; the facts and the references that still ground claims are unchanged.
 
 ## See also
 

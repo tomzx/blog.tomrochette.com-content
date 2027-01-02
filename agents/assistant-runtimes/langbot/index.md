@@ -18,10 +18,9 @@ LangBot is an Apache-2.0 Python platform for building agentic instant-messaging 
 
 ## What it is
 
-A Python 3.11+ platform (the PyPI package classifies itself Production/Stable) self-hosted through a one-line install script that installs lbctl, the LangBot CLI, and deploys natively or with Docker (a webUI on localhost:5300), with Docker Compose and the hosted LangBot Cloud as the other paths.
-The multi-pipeline architecture runs different bots for different scenarios in one deployment, each with its own configuration, and a browser dashboard configures and monitors them all without YAML editing.
-Plugins are a separate install from the project's plugin market, and the integration list leans on agent platforms: Dify, Coze, n8n, Langflow, Deerflow, and Tencent's Weknora beside native LLM providers.
-Created 2022-12-07, one day before AstrBot, and now maintained under the langbot-app org with bilingual documentation and a Chinese-first community alongside a Discord server.
+LangBot is an Apache-2.0 Python platform from the langbot-app org for running agentic bots inside instant-messaging apps such as Discord, Telegram, Slack, QQ, WeChat, and Lark.
+You self-host it natively or in Docker and drive everything from a web dashboard, with one deployment able to run several differently configured bots.
+A plugin market and MCP support extend it, and managed LangBot Cloud is the paid path.
 
 ## Status
 
@@ -102,6 +101,8 @@ Not for a single player who wants a personal assistant, or anyone who needs inde
 - 2026-12-30 - Refreshed the open issue count and the last push date (v4.12.4 still the latest release).
 - 2027-01-01 - Refreshed the open issue count and the last push date (v4.12.4 stable still the latest release).
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and download figures and the run-by-run volatile-number chains, keeping the star-history chart, and trimmed the References to match.
+
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the install-script naming, the agent-platform integration enumeration, and the founding trivia; the facts and the references that still ground claims are unchanged.
 
 ## See also
 
