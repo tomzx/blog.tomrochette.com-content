@@ -18,11 +18,9 @@ llms.txt is an open convention, proposed by Jeremy Howard of Answer.AI in Septem
 
 ## What it is
 
-A Markdown file served at `/llms.txt` (or, since v2, at any path root, covering the pages under that path) with an H1 carrying the project name, a blockquote summary, and sections of links with one-line descriptions, plus an optional companion full-content file.
-Pages that agents may need are asked to serve a clean Markdown version at their own URL, either by appending `.md` or replacing the extension, both blessed in v2.
-**V2 (August 2026) added the discoverability machinery: `rel="alternate" type="text/markdown"` points to a page's Markdown version and `rel="describedby"` points to the covering llms.txt file, expressible as HTML `<link>` elements or an HTTP `Link:` header, so agents can find the files without guessing URLs.**
-V2.1 (November 2026) let file lists carry relative URLs against an optional `Base URL: https://.../` line in the top section, allowed H3 and deeper subheadings inside that section, let each section open with a brief summary paragraph, and dropped the Optional section convention from the specification and examples. <!-- preflight-allow: https://.../ -->
-It is a convention, not a foundation standard: no required fields, no registry, no versioning beyond the spec site's own v1, v2, and v2.1.
+A site publishes a Markdown file at its root that indexes the site's content for language models, and the pages an agent may need serve a clean Markdown version at their own URL, so an agent reads the site instead of scraping HTML.
+Link relations let a server or a page point agents at the index file and each page's Markdown version, so discovery needs no URL guessing, and documentation platforms can generate the file automatically.
+**It is a convention, not a foundation standard: no required fields, no registry, no conformance process, authored and governed by Answer.AI since Jeremy Howard proposed it in September 2024.**
 
 ## Status
 
@@ -78,6 +76,7 @@ My disagreeable claim: llms.txt succeeded by failing at its original goal, becau
 - 2026-12-23 - Rotation re-verification: every cited URL re-fetched live with no dead sources (ppc.land still whole-domain 403, the citation standing on the 2026-12-07 ruling); the spec site still serves v2.1 (re-fetched 2026-12-23), the served reality refreshed (Anthropic's file now 1,430 lines, OpenAI's fetched 200), and the footprint scan re-confirmed (launch thread 206 points and 175 comments, directory thread 106 points and 52 comments, Backpack thread 31 points and 21 comments) with the newest entry still the 2026-12-04 Show HN audit
 - 2026-12-29 - Rotation re-verification: every cited URL re-fetched live with no dead sources (ppc.land still whole-domain 403, the citation standing on the 2026-12-07 ruling); the spec site still serves v2.1 (re-fetched 2026-12-29), the served reality re-read (Anthropic's file holding at 1,430 lines, OpenAI's fetched 200), and the footprint scan re-confirmed (launch thread 206 points and 175 comments, directory thread 106 points and 52 comments, Backpack thread 31 points and 21 comments) with the newest entry still the 2026-12-04 Show HN audit; the Status served-reality sentence moved with the re-read, corrected from the 2026-12-18 figure and date the last pass had left behind its refreshed reference line
 - 2027-01-02 - Reduced the Status section to the activity verdict and the newest spec revision per the owner Status ruling, omitting the issue and release lines as inapplicable to the pure convention, removing the adoption, served-reality, and footprint paragraphs (the note carries no chart), and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the file-format field walk-through, the v2 and v2.1 revision history, and the link-relation mechanism enumerations.
 
 ## See also
 

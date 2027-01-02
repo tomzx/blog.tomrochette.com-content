@@ -18,10 +18,9 @@ The Agent Protocol is LangChain's open, MIT-licensed REST/OpenAPI specification 
 
 ## What it is
 
-The OpenAPI document (v0.1.6, re-fetched 2026-11-16) defines endpoints for run execution with search, stream, wait, and cancel, thread CRUD plus history and copy, agent listing and schemas, a Store key-value surface for long-term memory, and thread-scoped streaming over SSE, WebSocket, and an HTTP command sidecar, so any conforming server exposes the same serving surface.
-A companion streaming specification added primitives with a CDDL schema and generated Python and TypeScript bindings for live agent execution, the Python side published to PyPI as `langchain-protocol` (0.0.22 as of 2026-11-19), but the project marked that streaming protocol deprecated on 2026-12-11 (#114): **LangChain's Agent Server and SDKs are moving off it, its packages (`@langchain/protocol` on npm and `langchain-protocol` on PyPI) get no more releases, and the runs, threads, store, and agents core of the spec is not affected.**
-The repository ships a Python server stub generated from the spec (FastAPI and Pydantic v2), an open-source LangGraph.js implementation using in-memory storage, and self-hosted async-subagent server examples in the deepagents projects.
-MIT licensed, stewarded in the `langchain-ai` GitHub organization (repository created 2024-11-12, not a fork), with the README framing it as framework-agnostic: any agent can sit behind the API.
+**The spec is the serving contract between a production application and a hosted agent: Runs, Threads, and a Store for long-term memory, exposed through one OpenAPI document any conforming server implements, so an application speaks the same API to any agent backend.**
+The document describes serving resources rather than LangChain internals, so any framework's agent can sit behind it.
+It is MIT licensed and stewarded by LangChain in its `langchain-ai` GitHub organization, whose LangGraph Platform is the commercial superset implementation.
 
 ## Status
 
@@ -86,6 +85,7 @@ My disagreeable claim: this lane matters more than the protocol-sprawl critics a
 
 - 2027-01-01 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the spec stays at OpenAPI 0.1.6 and PyPI at 0.0.22 (uploaded 2026-11-19), the repository stays pushed 2026-12-11 with 66 forks, the streaming deprecation notice stands as re-read, the footprint scans re-run 2027-01-01 still find no dedicated launch thread (69 stories for the phrase), and the Aegra site still lists its four named production users; Aegra's release train moved past the last pass's read with v0.14.1 published 2026-12-27 11:44 UTC (the releases endpoint's newest object, arriving after the 12-27 read that found v0.14.0 tag-only), with Aegra pushed 2026-12-31 and forks 310; the Status as-of dates and the reference lines moved with the re-reads
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the adoption and footprint paragraphs, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the endpoint and streaming-surface enumerations, the streaming-protocol deprecation history, and the repository artifact list.
 
 ## See also
 

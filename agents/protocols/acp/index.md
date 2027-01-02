@@ -17,10 +17,9 @@ ACP is an open protocol that standardizes communication between code editors and
 
 ## What it is
 
-Agents run as editor subprocesses speaking JSON-RPC over stdio, with message types for the coding UX that matters (session lifecycle, permission requests, diffs).
+**A coding agent runs as an editor subprocess speaking JSON-RPC over stdio, so one agent integration works in every ACP editor and one editor hosts every ACP agent.**
 The protocol reuses MCP's JSON representations where it can and keeps user-readable text in Markdown.
-**Zed originated it, JetBrains co-developed it after merging its own internal Junie protocol effort, and the repository now lives under the vendor-neutral `agentclientprotocol` organization, Apache-2.0.**
-The current stable protocol version is 1, with v2 now in Preview (moved from Draft on 2026-11-20, after 17 alpha releases of the v2 schema and a beta.1 schema tag), a migration guide already published, and official Kotlin, Java, Python, Rust, and TypeScript SDKs: both flagship SDKs crossed 1.0.0 in June 2026 and have kept moving, with the Rust crate at 5.10.0 (published 2026-12-22) and the TypeScript package at 2.16.1 (published 2026-12-24), as of 2027-01-01 (registry re-reads, both unchanged); the Rust 5.0.0 major (2026-11-02) adopted schema 1.15, split its API into v1 and v2 surfaces, and dropped JSON-RPC batch support.
+Zed originated it, JetBrains co-developed it, and the repository lives under the vendor-neutral `agentclientprotocol` GitHub organization, Apache-2.0.
 
 ## Status
 
@@ -111,6 +110,7 @@ The disagreeable part: I think ACP matters more than any single agent or editor 
 
 - 2027-01-01 - Re-verification on the pushed signal: CI dependency-bump commits only since the last pass (#3212 to #3215, 2026-12-31, the GitHub App-token and install-action actions and two minor groups), with the trains standing at v1.26.1 with schema-v1.39.1 and schema-v2.0.0-beta.9, both flagship SDKs at their 2026-12-22 and 12-24 publishes (registry re-reads unchanged), and the agents list holding at 58
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star figure, the client and agent counts, and the run-by-run release-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the message-type and SDK enumerations and the protocol and SDK version trains.
 
 ## See also
 
@@ -124,10 +124,7 @@ The disagreeable part: I think ACP matters more than any single agent or editor 
 
 - https://agentclientprotocol.com - official introduction: stdio model, MCP type reuse, protocol version 1
 - https://github.com/agentclientprotocol/agent-client-protocol - Apache-2.0 repository, the SDK list, default-branch pushes through 2026-12-31 (GitHub API, as of 2027-01-01)
-- https://agentclientprotocol.com/announcements/sdk-1-0-releases - the Rust and TypeScript SDKs at 1.0.0 (June 2026), fetched via the site's markdown mirror
-- https://agentclientprotocol.com/announcements/acp-v2-preview.md - the v2 Preview announcement (2026-11-20): Draft to Preview, the 17 alpha releases behind it, background work and subagents in the v2 baseline, the eight features stabilized in both v1 and v2, remote transports still outside, and the Claude and Codex adapters serving v2 next to v1 (fetched 2026-11-21)
 - https://crates.io/api/v1/crates/agent-client-protocol - the Rust SDK: latest 5.10.0, published 2026-12-22 (re-read 2027-01-01)
 - https://registry.npmjs.org/@agentclientprotocol/sdk - the TypeScript SDK: latest 2.16.1, published 2026-12-24 (re-read 2027-01-01)
-- https://github.com/agentclientprotocol/rust-sdk/releases/tag/v5.0.0 - the Rust SDK 5.0.0 release notes: the schema 1.15 adoption, the v1/v2 API split, and the batch-support removal (fetched 2026-11-03)
 - https://blog.jetbrains.com/ai/2025/12/bring-your-own-ai-agent-to-jetbrains-ides/ - co-creation story, 25.3 beta, the UX trade-off admission
 - https://news.ycombinator.com/item?id=45074147 - launch thread criticism (LSP and MCP comparisons, protocol proliferation, name collision)

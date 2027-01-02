@@ -16,10 +16,9 @@ A2UI is Google's open, Apache-2.0 declarative format that lets agents describe r
 
 ## What it is
 
-A versioned specification suite published at a2ui.org (v1.0 current since 2026-11-06, with v0.9.1 and v0.9 previous and v0.8 deprecated) plus renderer libraries for Lit, Angular, React, Flutter, Markdown, SwiftUI, and Jetpack Compose, with community renderers (Lynx, Svelte, Vue, Compose Multiplatform, Go, and BinaryTape's a2ui-kmp Compose Multiplatform port) listed on the docs ecosystem page.
-An agent emits a flat, streaming list of JSON component descriptions with ID references, and the client maps each component to its own native widget, so the same payload renders on web, mobile, or desktop.
+An agent emits a flat, streaming list of JSON component descriptions with ID references, and the client renders each component from its own trusted catalog as a native widget, so one payload drives web, mobile, and desktop interfaces.
 **The security model is the design's core: the client maintains a catalog of pre-approved components and the agent can only request components from that catalog, which the project summarizes as "safe like data, but expressive like code".**
-Google created it and opened it on 2025-12-15, and the repository now lives in its own `a2ui-project` GitHub organization with contributions from the CopilotKit team.
+Google created and opened it in December 2025, and the Apache-2.0 specification lives in its own `a2ui-project` GitHub organization with the versioned spec suite published at a2ui.org.
 
 ## Status
 
@@ -109,6 +108,7 @@ My disagreeable claim: A2UI will matter more to what end users see than AG-UI do
 
 - 2027-01-01 - Re-verification on the pushed signal: the default branch's 2026-12-31 SwiftUI fixes (#5044, #5045, #5004) past the last pass's 2026-12-29 evening batch, with the tagged train unchanged at the 2026-12-22 wave on this pass's releases re-read (cli-v0.8.0 still newest); the Status push sentence moved with the re-reads
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the run-by-run release-train narrative, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the spec-suite version list and the renderer-library enumerations.
 
 ## See also
 
@@ -125,7 +125,6 @@ My disagreeable claim: A2UI will matter more to what end users see than AG-UI do
 - https://api.github.com/repos/a2ui-project/a2ui/releases - release history through the 2026-12-22 four-registry wave, cli-v0.8.0 the newest GitHub tag (re-fetched 2026-12-23)
 - https://developers.googleblog.com/introducing-a2ui-an-open-project-for-agent-driven-interfaces/ - launch announcement (2025-12-15): Opal, Gemini Enterprise, Flutter GenUI, and CopilotKit collaborators, and the MCP Apps and ChatKit positioning
 - https://hn.algolia.com/api/v1/items/46286407 - launch thread, 164 points and 75 comments (2025-12-16), the injection and hallucination skepticism
-- https://a2ui.org/llms.txt - the docs index serving the version table (v1.0 current, v0.9.1 and v0.9 previous, v0.8 deprecated), the official SDK list (React, Lit, Angular, Flutter, Swift, Jetpack Compose on Google Maven, plus the Python and TypeScript agent SDKs), and the Markdown-edition convention (re-fetched 2026-12-15, unchanged)
 - https://developers.googleblog.com/en/a2ui-10-build-delightful-fast-reliable-agentic-experiences/ - Google's A2UI 1.0 launch post (2026-11-11): the first-stable-version framing
 - https://docs.ag-ui.com/concepts/generative-ui-specs - the generative-UI spec landscape (A2UI, Open-JSON-UI, MCP-UI) and AG-UI's native support for all three
 - https://api.github.com/repos/flutter/genui - Flutter GenUI SDK, the Flutter-side adoption evidence

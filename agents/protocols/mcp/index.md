@@ -17,11 +17,10 @@ MCP is an open protocol that standardizes how AI applications connect to externa
 
 ## What it is
 
-The protocol defines JSON-RPC messages between hosts (LLM applications), clients (connectors inside the host), and servers that expose tools, resources, and prompts, with per-request capability negotiation.
-It openly borrows its playbook from the Language Server Protocol, which solved the same N-times-M integration problem for editors and languages.
-Anthropic created it (David Soria Parra and Justin Spahr-Summers), open-sourced it on 2024-11-25, and donated it to the Linux Foundation's Agentic AI Foundation (AAIF) on 2025-12-09.
-**The spec and schema carry a mixed license under a transition from MIT to Apache-2.0 (new code and specification contributions are Apache-2.0, documentation outside the specifications is CC-BY-4.0, and contributions from authors who have not consented to relicense remain MIT, which is why GitHub asserts no single license), and the current specification revision is 2026-07-28, grown through opt-in extensions (Tasks, Skills over MCP, MCP Apps, and Events, the SEP-3415 subscription-and-delivery extension registered in the docs on 2026-11-20 with its spec final and the extension in beta).**
-Pinning now has a schedule to plan against: the docs gained a release-cycle page on 2026-11-26 (#3550) stating that specification releases publish every six months, generally on the last Tuesday of March and September, on an eight-month cycle with dated milestones (soft freeze 2.5 months out, hard freeze 1 month out), and the maintainers file names the 2027-03-30 release with appointed release managers.
+**An AI application (the host) connects through an embedded client to servers that expose tools, resources, and prompts over JSON-RPC, with capabilities negotiated per connection, so one server integration works across every host that speaks the protocol.**
+Clients embed in coding agents, IDEs, and AI assistants, servers run as local processes or remote services, and the design repeats the Language Server Protocol's standardization move for the agent-to-tool pair.
+Anthropic created and open-sourced it in November 2024 and has since donated it to the Linux Foundation's Agentic AI Foundation, whose modelcontextprotocol organization publishes the date-stamped specification revisions.
+The spec and schema carry a mixed license in transition from MIT to Apache-2.0: new code and specification contributions are Apache-2.0, documentation outside the specifications is CC-BY-4.0, and contributions from authors who have not consented to relicense remain MIT, which is why GitHub asserts no single license.
 
 ## Status
 
@@ -105,6 +104,7 @@ The disagreeable part: MCP's security story lags its adoption story, and teams a
 
 - 2027-01-01 - Re-verification on the pushed signal: no default-branch commit since the 12-29 pass's Ruby-tutorial sync (#3712, 2026-12-29), the 2026-12-31 pushed_at moved by a side-branch push, the schema directory's newest dated folder still 2026-07-28 (GitHub contents API, with draft beside it), and 2026-07-28 still the newest release (releases re-read)
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and commit counts and the adoption, governance, SDK-split, and xmcp ecosystem paragraphs, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the specification-revision and extension history, the release-cycle page detail, and the creator names.
 
 ## See also
 
@@ -116,7 +116,6 @@ The disagreeable part: MCP's security story lags its adoption story, and teams a
 
 ## References
 
-- https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/community/release-cycle.mdx - the release-cycle page added 2026-11-26 (#3550): the six-month release cadence on the last Tuesday of March and September, the eight-month cycle and its milestones (fetched 2026-11-27, re-fetched 2026-11-29)
 - https://modelcontextprotocol.io - official site: what MCP is, client ecosystem
 - https://modelcontextprotocol.io/specification/latest - current spec revision 2026-07-28, JSON-RPC core, extensions
 - https://github.com/modelcontextprotocol/modelcontextprotocol - spec repository, default-branch activity through 2026-12-29 (GitHub API, as of 2027-01-01); its LICENSE file states the transition from MIT to Apache-2.0, so GitHub asserts no single license <!-- preflight-license: unknown -->
@@ -124,5 +123,4 @@ The disagreeable part: MCP's security story lags its adoption story, and teams a
 - https://www.anthropic.com/news/model-context-protocol - launch announcement (2024-11-25) and named creators
 - https://aaif.io/news/linux-foundation-announces-formation-of-aaif - Linux Foundation donation and member roster (the original aaif.io/press/... address redirects here)
 - https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks - the tool poisoning and rug pull critique
-- https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/docs/extensions/events/overview.mdx - the Events extension's docs page: SEP-3415 final and the extension in beta, the three delivery modes (poll, push, signed webhook), cursor resumption, the ext-events specification repository, and the 2026-07-28-or-later revision requirement (fetched 2026-11-21)
 - https://backpackforlaravel.com/articles/opinions/llms-txt-and-mcp-didn-t-move-the-needle-for-us-here-s-what-did - the Backpack for Laravel maintainer's report (2026-10-20) that a docs-only MCP server and an llms.txt file barely helped, with guidelines loaded into the agent's context ranked first (fetched 2026-11-25)

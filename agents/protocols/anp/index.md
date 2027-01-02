@@ -18,9 +18,9 @@ ANP (Agent Network Protocol) is an open-source protocol suite for connecting age
 
 ## What it is
 
-A versioned specification suite published at agent-network-protocol.com: a technical white paper, an agent description protocol, an agent discovery protocol, the DID:WBA identity method (a did:web derivative), and a nine-part messaging profile ladder (core binding, discovery, direct and group messaging, direct and group end-to-end encryption, attachments, federation, mentions), with an agent communication meta-protocol, an agent payment protocol, and a DID-based authorization protocol (v0.7, unreleased) still in draft.
-Apache-2.0, driven by a community working group with bilingual English and Chinese documentation, currently at spec version 1.2 (1.0 and 1.1 archived).
-Working code exists around the spec: the `anp` implementation repository, an open DID server, npm packages under the `@agent-network-protocol` scope, and an `mcp2anp` bridge that turns MCP tools into ANP-advertised services.
+**An agent describes itself, gets discovered by peers on the open web, and opens end-to-end encrypted conversations, with DID-based identity verifying the parties across domains and no platform in the middle.**
+The suite ships as versioned specification releases from its own site, Apache-2.0, with working implementations kept in companion repositories under the same GitHub organization.
+A community working group maintains it with bilingual English and Chinese documentation, and no foundation or corporate backer sits behind it.
 
 ## Status
 
@@ -87,6 +87,7 @@ My disagreeable claim: if autonomous agents on the open web ever emerge, ANP's D
 - 2026-12-22 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the spec hub still serves ANP 1.2 as latest with 1.1 and 1.0 archived, the footprint scan still finds the same three stories at 2, 1, and 1 points, the default branch stays quiet since the two 2026-12-17 docs commits (forks 114 and open issues 25 re-read as of 2026-12-22), and the OSSA survey citation moved to its Wayback snapshot after the live page went behind a GitLab Pages access gate (401 through the redirect)
 - 2026-12-28 - Rotation re-verification: every cited URL re-fetched live with no dead sources; the spec hub still serves ANP 1.2 as latest with 1.1 and 1.0 archived, the README still carries the digital-currency disclaimer and the ANP-05 v0.7 draft outside the 1.2 release, the footprint scan still finds the same three stories at 2, 1, and 1 points, the default branch stays quiet since the two 2026-12-17 docs commits with open issues holding at 25, forks re-read to 117 as of 2026-12-28, and the companion org re-read unchanged (the anp repo still pushed 2026-11-13, mcp2anp dormant since 2026-01)
 - 2027-01-02 - Reduced the Status section to the activity verdict, the issue and PR evidence, and the last release per the owner Status ruling, removing the star and fork figures and the adoption-footprint commentary, keeping the star-history chart, and trimmed the References to match.
+- 2027-01-02 - Rewrote the What-it-is section as a brief human summary per the owner ruling, dropping the specification-document and protocol-part enumerations and the working-code tool list.
 
 ## See also
 
